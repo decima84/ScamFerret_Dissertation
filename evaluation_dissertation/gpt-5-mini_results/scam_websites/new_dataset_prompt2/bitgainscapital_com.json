@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitgainscapital.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "Unverified operators, aggressive ROI language, and lack of clear licensing or regulatory disclosures consistent with investment scam patterns."
+    }
+}

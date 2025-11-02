@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://norwegianblockexchange.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam exchange: (1) Pricing \u0026 Offers: Promotional language about high returns/leverage and CTAs to \u0027Start Trading\u0027 without verifiable market presence. (2) Financial Promises: Implied high returns/leverage features; referral/earn language in promotional blurbs (unrealistic gains implied). (3) Psychological Tricks: Prominent urgency CTAs and \u0027Start Trading\u0027 prompts; links to instant chat groups (Telegram) to pressure users. (4) Company Legitimacy: Claimed Norwegian address and phone appear on site but WHOIS shows domain privacy and recent creation date; no verifiable corporate registration or regulator listing. (5) Contact Info: Business contact is a generic email hosted at the site domain and a phone number that cannot be verified; social chat invites encourage private messaging. (6) Website Quality: Minor grammar/formatting issues, generic template and identical templates observed elsewhere, lack of verifiable license numbers. (7) Credibility Signals: Certificate is basic DV (Let\u0027s Encrypt), domain is very new, registrar privacy hides owner; no presence on reputable exchange aggregators or news. (8) Payment Methods: Encourages crypto and bank transfer with incomplete account details and unusual instructions — risky. (9) Presence/History: Minimal search engine footprint, no reviews on authoritative sites. Collectively these signs indicate a high risk of fraud and the site should be treated as a scam."
+                     },
+    "total_tokens":  2492,
+    "prompt_tokens":  944,
+    "completion_tokens":  1548,
+    "total_cost":  0.0
+}

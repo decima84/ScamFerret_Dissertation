@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://blog.qa.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL http://blog.qa.stockfund.co is a scam website based on content."
+}

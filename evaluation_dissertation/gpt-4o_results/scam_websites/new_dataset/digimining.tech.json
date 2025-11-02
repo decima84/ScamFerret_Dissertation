@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digimining.tech",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high claims of earning up to $5,000 daily, free offers targeting psychological weaknesses, masked WHOIS data, complaints on search engines and social platforms, and lack of security features in DNS records."
+    }
+}

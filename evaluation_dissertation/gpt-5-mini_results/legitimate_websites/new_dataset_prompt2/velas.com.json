@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://velas.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against the provided scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or claims of free products were found. The site describes blockchain services and token staking but does not use unrealistic \u0027free\u0027 marketing.\n- Financial Promises: There are mentions of staking rewards (typical for blockchains) but no guaranteed or unrealistic investment returns, no pyramid scheme/referral-only investment model evident on the site.\n- Psychological Tricks: No strong urgency/FOMO language or \u0027secret methods\u0027 pushy CTAs observed; CTAs are standard \u0027Get Started\u0027 and \u0027Launch App\u0027.\n- Company Legitimacy: Domain has been registered since 2018, corresponds to Velas blockchain project; links to official social accounts (Twitter, Telegram, Discord) and developer docs are present. WHOIS shows registrar and privacy protection but consistent with legitimate projects; no fake address or odd phone numbers on site.\n- Contact Info: Contact channels are appropriate (contact form, social profiles); no suspicious personal emails or odd phone numbers.\n- Website Quality: Site returns HTTP 200, contains developer docs, blog with dated posts, GitHub link; no pervasive spelling/grammar errors or broken links detected in the sampled content. SSL certificates are valid and regularly renewed.\n- Credibility Signals: Velas appears on CoinGecko/CoinMarketCap, has press coverage and community presence; certificates and WHOIS/history align with an ongoing project. Domain age (2018) supports existence over years.\n- Payment methods: Not a commerce site; no uncommon/unsafe payment methods solicited.\n- Presence/History: Active presence in crypto listings and social media; not a brand-new anonymous site.\nOverall, the site matches characteristics of a legitimate blockchain project rather than a scam/fake shopping site. No strong indicators from the provided scam checklist were found in the examined content and external signals."
+                     },
+    "total_tokens":  2203,
+    "prompt_tokens":  943,
+    "completion_tokens":  1260,
+    "total_cost":  0.0
+}

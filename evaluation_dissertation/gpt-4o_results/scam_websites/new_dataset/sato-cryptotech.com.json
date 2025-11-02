@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://sato-cryptotech.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment platform",
+                         "reason":  "The website promises unrealistic average profits of 30-300%+ per year through automated trading bots, which is generally not possible and exploits human desire for effortless financial gain. Additionally, the registrant details are hidden, and the domain was created recently, indicating low credibility. There is no clear information about the company or its legitimacy, and the privacy policies and payment methods are ambiguous. These characteristics align strongly with those of scam websites."
+                     }
+}

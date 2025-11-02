@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bc-vault.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://bc-vault.com is a hardware crypto wallet website and does not show any signs of being a scam based on the provided characteristics."
+    }
+}

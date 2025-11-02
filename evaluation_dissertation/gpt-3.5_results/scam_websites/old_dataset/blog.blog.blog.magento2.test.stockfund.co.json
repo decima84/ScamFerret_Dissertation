@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.blog.magento2.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains multiple subdomains which is unusual for a typical website. Additionally, the domain name includes 'stockfund' which is often associated with financial scams. The content of the website may exhibit characteristics such as unusually low prices, financial promises, and credibility signals that are common in scam websites."
+    }
+}

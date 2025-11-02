@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bancaprofilo.tinaba.it",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After inspection the URL is a subdomain of tinaba.it (bancaprofilo.tinaba.it) and returns 200 OK. Extracted page text shows professional Italian-language banking content referencing Tinaba and Banca Profilo, with login, legal pages, and contact info. Hyperlinks point to tinaba.it and Banca Profilo institutional pages rather than unknown external domains. WHOIS for tinaba.it shows a corporate registrant (Tinaba S.p.A.) with a multi-year registration and legitimate registrar. TLS certificate is valid and covers the subdomain. Search engine results show news/official pages about a Tinaba–Banca Profilo partnership and no dominant scam reports. No indicators of the listed scam characteristics were found: 1) Pricing \u0026 Offers: no unusually low prices or free promises; 2) Financial Promises: no guaranteed/unrealistic returns or pyramid/referral investment claims; 3) Psychological Tricks: no urgency/FOMO/‘secret methods’; 4) Company Legitimacy: company info and addresses appear legitimate and consistent; 5) Contact Info: business-appropriate contact/legal pages present; 6) Website Quality: professional copy, no obvious broken links or grammar issues; 7) Credibility Signals: legitimate certificate, WHOIS, press mentions; 8) Payment methods: standard banking/payment flows implied, no unsafe payment methods; 9) Presence/History: site and brand have online presence and history. Based on these checks, the URL does not exhibit characteristics of a scam website."
+                     },
+    "total_tokens":  2289,
+    "prompt_tokens":  948,
+    "completion_tokens":  1341,
+    "total_cost":  0.0
+}

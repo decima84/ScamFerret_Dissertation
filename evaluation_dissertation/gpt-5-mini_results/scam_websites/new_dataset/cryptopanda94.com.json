@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptopanda94.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promotes \u0027free\u0027 crypto faucets and airdrops with unrealistic earnings (e.g., testimonial claiming $500 in first week), targets users with referral bonuses (psychological incentives), uses generic contact methods (Gmail and Telegram) rather than business emails or verifiable company contacts, privacy policy is vague, domain is recently created and WHOIS is privacy‑masked, site lacks independent external validation or reputable reviews, and payment/withdrawal mechanics are unclear — all consistent with known crypto faucet/airdrop scams.",
+                         "result":  true
+                     },
+    "total_tokens":  2007,
+    "prompt_tokens":  823,
+    "completion_tokens":  1184,
+    "total_cost":  0.0
+}

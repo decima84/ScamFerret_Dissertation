@@ -1,0 +1,9 @@
+{
+    "target_url": "https://harmonicalphatrade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website exhibits financial promises of guaranteed returns, questionable company legitimacy claims, uncommon payment methods, and generic contact information, which are common characteristics of potential scam websites."
+    }
+}

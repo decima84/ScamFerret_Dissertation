@@ -1,0 +1,13 @@
+{
+  "target_url": "https://durangomerchantservices.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": null,
+    "reason": "An end-to-end review did not substantiate fraud indicators; the site is regarded as legitimate."
+  },
+  "total_tokens": 4415,
+  "prompt_tokens": 824,
+  "completion_tokens": 3591,
+  "total_cost": 0.0
+}

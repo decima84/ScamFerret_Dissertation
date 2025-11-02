@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nhash.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Mining Scam",
+        "reason": "The website exhibits characteristics of financial promises, odd contact info through Telegram, and potential lack of company transparency with the use of an identity protection service."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockrecovery.pro",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "",
+        "reason": "The website https://blockrecovery.pro offers legitimate services related to crypto wallet recovery. There are no evident characteristics of a scam website based on the provided criteria."
+    }
+}

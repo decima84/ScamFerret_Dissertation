@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.m.demo.relay.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake Shopping Site",
+        "reason": {
+            "Pricing & Offers": true,
+            "Financial Promises": false,
+            "Psychological Tricks": false,
+            "Company Legitimacy": true,
+            "Contact Info": true,
+            "Website Quality": true,
+            "Credibility Signals": true,
+            "Payment methods": true,
+            "Presence/History": true
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinexbank.finance.blog",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website makes financial promises of 'get more profits through cryptocurrency' and 'start your investment in cryptos with us today', which are unrealistic and indicative of a financial scam. Additionally, the WHOIS information reveals that the domain was created in 2016 but claims to have been updated in 2024, which could be an attempt to deceive visitors about the website's legitimacy."
+    }
+}

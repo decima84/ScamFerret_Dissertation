@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://realtychain.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Contains claims of \u0027low minimum investments\u0027 and \u0027fractional ownership\u0027 (e.g., invest from £250) which can attract users; not an explicit \u0027too-good-to-be-true\u0027 pricing or free claims.",
+                                        "Financial Promises":  "Mentions \u0027passive income\u0027 and \u0027potential for appreciation and rental income\u0027 but does not promise guaranteed returns or unrealistic ROI; no overt pyramid or referral-based investment scheme detected on homepage.",
+                                        "Psychological Tricks":  "Uses typical marketing FOMO language such as \u0027Join the waitlist\u0027, \u0027early access\u0027, and CTAs to \u0027secure your spot\u0027 — mild psychological pressure.",
+                                        "Company Legitimacy":  "Lists a London address and phone number, but WHOIS uses privacy protection (registrant redacted) — mixed signals. No explicit regulator license numbers visible; claims to be \u0027compliant\u0027 but lacks verifiable regulatory identifiers on the site.",
+                                        "Contact Info":  "Provides a business email (contact@realtychain.com) and a plausible UK phone number; no suspicious messaging-app invites were found.",
+                                        "Website Quality":  "Site loads fine, grammatical content, working links, recent blog updates. Team bios present though not prominent industry figures. Moderate overall quality.",
+                                        "Credibility Signals":  "Domain created in 2018 (established age). TLS certificate valid. Limited presence on major review sites; small fintech coverage exists. No clear fake awards or fabricated reviews found.",
+                                        "Payment methods":  "Accepts bank transfers, card, and crypto. Crypto payment acceptance increases risk profile for irreversible payments, but is not definitive evidence of fraud.",
+                                        "Presence/History":  "Some media mentions dating back years and social accounts exist. Lack of broad third-party reviews is neutral but suggests limited track record."
+                                    }
+                     },
+    "total_tokens":  2836,
+    "prompt_tokens":  943,
+    "completion_tokens":  1893,
+    "total_cost":  0.0
+}

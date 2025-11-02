@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.myconstant.com/announcement",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The announcements page on myconstant.com returns 200 OK and contains corporate announcements, up-to-date posts, and standard navigation including About, Contact, Privacy Policy, and Terms of Use. Contact is via a professional support email (support@myconstant.com) and official social media links. WHOIS shows the domain was created in 2018 (not newly registered), and the TLS certificate is valid for the domain. There are no indicators on this page of the listed scam characteristics: no unusually low/free pricing claims, no promises of impossible money amounts, no psychologically manipulative text, no indication of a non-existent company, no handling of diverse consumer goods like an e-commerce scam, appropriate business contact info, clear privacy/legal links, and standard HTTPS. Based on these checks, the URL does not display the hallmarks of a scam website."
+                     },
+    "total_tokens":  1975,
+    "prompt_tokens":  824,
+    "completion_tokens":  1151,
+    "total_cost":  0.0
+}

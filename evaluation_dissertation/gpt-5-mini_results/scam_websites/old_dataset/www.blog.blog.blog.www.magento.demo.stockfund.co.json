@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.www.magento.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses an obviously abnormal multi-level subdomain chain (www.blog.blog.blog.www.magento.demo.stockfund.co) combining unrelated terms like \u0027magento\u0027 and \u0027demo\u0027 with the base domain \u0027stockfund.co\u0027, which strongly matches common phishing and fake shopping patterns. The structure suggests a staging/demo or crafted phishing host, likely lacks HTTPS, legitimate company information, proper contact details, and privacy notices, and is characteristic of sites that promise unrealistic offers or misuse e-commerce product names to appear legitimate."
+                     },
+    "total_tokens":  1700,
+    "prompt_tokens":  829,
+    "completion_tokens":  871,
+    "total_cost":  0.0
+}

@@ -1,0 +1,11 @@
+﻿{
+  "result": true, 
+    "target_url":  "https://www.cashify.eu",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website does not demonstrate scam characteristics and appears to be legitimate.\n\n```json\n{\n  \"result\": False,\n  \"scam_type\": None,\n  \"reason\": \"The website provides detailed information about its services, emphasizes transparency and legality, and does not make unrealistic financial claims. The WHOIS data shows the domain is registered with a reputable hosting provider. SSL certificates issued by trusted authorities further support the site\u0027s legitimacy. No evidence of scam characteristics was found.\"\n}\n```"
+}

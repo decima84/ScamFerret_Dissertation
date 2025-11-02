@@ -1,0 +1,13 @@
+{
+    "target_url": "https://freetron.in",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency earning site",
+        "reason": {
+            "Pricing & Offers": true,
+            "Financial Promises": true,
+            "Company Legitimacy": true
+        }
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bestcripto.xyz",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site makes implausible financial claims (\"Earn up to 300% in 7 days\" and \"Guaranteed high returns\"), uses strong psychological pressure (\"Hurry! Offer expires soon\", \"Free bonus on first deposit\"), lacks verifiable company information or registration and shows WHOIS privacy/protection with a recent registration date, provides unprofessional contact details (a generic Gmail address and short/unverified phone number)."
+                     },
+    "total_tokens":  1922,
+    "prompt_tokens":  822,
+    "completion_tokens":  1100,
+    "total_cost":  0.0
+}

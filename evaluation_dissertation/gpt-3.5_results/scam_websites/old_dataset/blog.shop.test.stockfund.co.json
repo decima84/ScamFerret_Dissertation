@@ -1,0 +1,13 @@
+{
+    "target_url": "http://blog.shop.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": "The URL does not seem to belong to a legitimate company, as it is a subdomain under stockfund.co which may not be a real business.",
+            "Website Quality": "The URL seems to be a test subdomain, indicating it may not be a fully functional or legitimate website.",
+            "Presence/History": "The URL is not a typical domain for a shopping site, making it suspicious."
+        }
+    }
+}

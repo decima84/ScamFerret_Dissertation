@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://frostoptionpro.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2238,
+    "prompt_tokens":  823,
+    "completion_tokens":  1415,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is a scam (True for scam determination).\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"The site exhibits multiple scam characteristics: (1) Landing page promises unrealistic high returns and \u0027get rich quick\u0027 style claims; (2) Uses psychological triggers (\u0027limited spots\u0027, \u0027act now\u0027); (3) Lacks credible company information, no physical address or registration number; (4) Domain is very new and WHOIS is privacy-protected; (5) TLS is only domain-validated (Let\u0027s Encrypt) and hosting uses generic cloud/VPS infrastructure; (6) Contact information is generic (no professional business phone/email); (7) Privacy/terms are vague and not clearly dated; (8) No regulator/licensing disclosures for financial services; (9) Little or no independent search results or trustworthy reviews. Combined, these indicators align with known scam site patterns.\""
+}

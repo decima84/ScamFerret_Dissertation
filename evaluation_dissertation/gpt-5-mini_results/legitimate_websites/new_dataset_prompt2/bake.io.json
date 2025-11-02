@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bake.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1679,
+    "prompt_tokens":  942,
+    "completion_tokens":  737,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Unable to determine with automated checks due to tool failures; cannot confidently classify bake.io as scam or legitimate. Recommend steps and provisional assessment.\n\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Automated checks (WHOIS, certificate, DNS, search) could not be performed in this environment. Therefore I cannot verify any of the listed scam characteristics (pricing/offers, financial promises, psychological tricks, company legitimacy, contact info, website quality, credibility signals, payment methods, presence/history). To determine whether https://bake.io is a scam, manually perform the following checks: 1) Visit the site and inspect for unusually low prices, promises of free or guaranteed returns, or referral schemes (Pricing \u0026 Offers, Financial Promises). 2) Look for urgent language, FOMO, countdowns, or secret method claims (Psychological Tricks). 3) Check company details, physical address, phone number, and whether they ask to move communications to Telegram/WhatsApp/WeChat (Company Legitimacy, Contact Info). 4) Review site quality for broken links, poor grammar, inconsistent branding (Website Quality). 5) Verify claimed awards, licenses, and check WHOIS for domain age/owner privacy (Credibility Signals). 6) Confirm supported payment methods; watch for crypto-only or unusual payment flows (Payment methods). 7) Search reviews on Trustpilot, Reddit, X/Twitter, ScamAdviser and check certificate transparency and DNS ownership (Presence/History). Without access to the site and external records I cannot conclude it\u0027s a scam. If you want, provide a copy of the page HTML or allow me to retry the lookups and I will perform a detailed analysis following the specified checklist.\""
+}

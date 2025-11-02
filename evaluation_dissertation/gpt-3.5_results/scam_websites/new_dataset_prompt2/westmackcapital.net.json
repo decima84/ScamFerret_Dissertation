@@ -1,0 +1,9 @@
+{
+    "target_url": "https://westmackcapital.net/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website shows characteristics of a scam website such as unrealistic financial promises, lack of company legitimacy, absence of clear contact information, and use of psychological tricks to attract investors."
+    }
+}

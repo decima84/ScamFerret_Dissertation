@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://centurionwealthcircle.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website contains ambiguous claims about wealth creation and payday loans targeting psychological weaknesses, lacks credible company information, uses private WHOIS registration to obscure ownership, and does not provide verifiable business contact details. These characteristics align with scam website traits."
+                     }
+}

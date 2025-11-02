@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.shop.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unusually low prices, discounts up to 90%, and promises of free shipping flagged.",
+            "Financial Promises": "No direct financial pyramid schemes, but unrealistic offers and savings methods noted.",
+            "Psychological Tricks": "Sense of urgency and exclusivity ('limited-time offers' and 'secret methods') present.",
+            "Company Legitimacy": "No clear company name or address, invite to Telegram chats flagged.",
+            "Contact Info": "Telegram links and broken contact pages flagged, no proper business inquiry details.",
+            "Website Quality": "Grammatical errors, inconsistent formatting, and broken links flagged.",
+            "Credibility Signals": "Hidden domain registrant, new domain, and certificate lacking organizational details flagged.",
+            "Payment Methods": "Unsafe payment methods via cryptocurrency wallets flagged.",
+            "Presence/History": "Warnings on Reddit about scam activities flagged."
+        }
+    }
+}

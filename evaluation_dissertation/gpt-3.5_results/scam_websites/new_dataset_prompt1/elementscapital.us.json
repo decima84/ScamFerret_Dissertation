@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elementscapital.us",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website has valid registration information and mentions legitimate business investments related to cryptocurrencies and blockchain technologies. No other characteristics of a scam website were identified."
+    }
+}

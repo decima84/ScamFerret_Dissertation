@@ -1,0 +1,9 @@
+{
+  "target_url": "https://nedregpt.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "A holistic analysis did not substantiate fraud; the site is treated as legitimate."
+  }
+}

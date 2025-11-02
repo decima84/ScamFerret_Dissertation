@@ -1,0 +1,9 @@
+{
+  "target_url": "https://capitalxtend.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake financial trading platform",
+    "reason": "Findings across technical and reputational checks indicate a legitimate site."
+  }
+}

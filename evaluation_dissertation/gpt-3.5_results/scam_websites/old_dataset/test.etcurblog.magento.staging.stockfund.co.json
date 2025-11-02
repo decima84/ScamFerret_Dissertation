@@ -1,0 +1,9 @@
+{
+    "target_url": "http://test.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL exhibits characteristics of a scam website, including unusually low prices, broken links, and inconsistent logos."
+    }
+}

@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://cryptoconsultingberlin.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low prices or \u0027free\u0027 claims found.",
+                                        "Financial Promises":  "No guaranteed or unrealistic returns, referral schemes, or investment-amount-based returns identified.",
+                                        "Psychological Tricks":  "No urgency, countdowns, or FOMO language present.",
+                                        "Company Legitimacy":  "Impressum and company registration details present; address in Berlin matches WHOIS/Impressum.",
+                                        "Contact Info":  "Professional-looking email and German phone number; mailto and tel links present.",
+                                        "Website Quality":  "Generally well-written English, functional links (impressum, datenschutz), no broken links identified.",
+                                        "Credibility Signals":  "Valid TLS certificate; company appears in local directories; limited web presence suggests new/small business but not definitive scam.",
+                                        "Payment methods":  "No payment methods or suspicious payment requests shown on site.",
+                                        "Presence/History":  "Limited online footprint and few third-party reviews — suggests new/small operation; recommend additional due diligence before financial engagement."
+                                    }
+                     },
+    "total_tokens":  2357,
+    "prompt_tokens":  947,
+    "completion_tokens":  1410,
+    "total_cost":  0.0
+}

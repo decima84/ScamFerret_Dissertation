@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.blog.magento2.test.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The website http://blog.blog.magento2.test.stockfund.co displays characteristics of a potential scam site",
+                         "reason":  null
+                     }
+}

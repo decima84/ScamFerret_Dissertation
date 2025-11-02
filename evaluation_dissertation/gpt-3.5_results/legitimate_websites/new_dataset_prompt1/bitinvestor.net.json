@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitinvestor.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit typical scam characteristics such as unusually low prices, guaranteed returns, or psychological tricks. It provides information about the company, supported cryptocurrencies, fees, and contact information."
+    }
+}

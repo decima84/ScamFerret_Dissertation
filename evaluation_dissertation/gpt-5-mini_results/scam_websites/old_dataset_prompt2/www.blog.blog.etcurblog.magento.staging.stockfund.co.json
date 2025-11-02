@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags detected: (1) Pricing \u0026 Offers: no content available to verify pricing — absence of legitimate product pages is suspicious. (2) Financial Promises: N/A due to no content but domain context (stockfund) could be misleading. (3) Psychological Tricks: N/A (no content), but the hostname uses \u0027magento.staging\u0027 suggesting a non-public or cloned storefront. (4) Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant; no verifiable company information or legitimate contact details. The subdomain is unusually long and includes development/staging indicators, not a proper company domain. (5) Contact Info: no contact info found; WHOIS privacy and lack of site content mean no valid business contact. (6) Website Quality: site returned 404/not found; absence of pages indicates broken or placeholder site; hostname suggests a staging/dev instance or a cloned site. (7) Credibility Signals: no presence in search results, no reviews, newly issued certificates — credibility missing. (8) Payment methods: no payment info available. (9) Presence/History: domain is new and has no entries on review sites. Overall, combine new domain, WHOIS privacy, lack of content, odd multi-level staging-like hostname, and no online presence =\u003e high risk. Recommended: do not trust or transact with this URL; treat as suspicious/likely scam or misconfigured staging site."
+                     },
+    "total_tokens":  1905,
+    "prompt_tokens":  952,
+    "completion_tokens":  953,
+    "total_cost":  0.0
+}

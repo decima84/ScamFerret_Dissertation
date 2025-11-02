@@ -1,0 +1,9 @@
+{
+    "target_url": "https://shaamining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of high returns on investment (Characteristic #2), psychological targeting with promises of easy money (Characteristic #3), dubious company information with hidden registrant details (Characteristic #4), ambiguous privacy policy (Characteristic #7), unusual payment methods like cryptocurrency only (Characteristic #8), and public complaints about fraudulent activity on social media."
+    }
+}

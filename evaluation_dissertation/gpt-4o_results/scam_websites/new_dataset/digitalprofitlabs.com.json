@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalprofitlabs.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of scam websites: minimal content with ambiguous promises, no clear business or product information, use of domain privacy services to obscure ownership details, and lack of external verification from forums and social media. Additionally, there are no indications of legitimate business operations or common e-commerce structures."
+    }
+}

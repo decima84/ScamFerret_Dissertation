@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://forexincrypto.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays unusually large profit claims and promises of free signup (characteristics #1 and #2). It targets psychological weaknesses with phrases like \u0027financial freedom\u0027 (characteristic #3), lacks legitimate company information (characteristic #4), and has anonymous WHOIS registration details. Additionally, social media reports confirm user complaints about scams."
+                     }
+}

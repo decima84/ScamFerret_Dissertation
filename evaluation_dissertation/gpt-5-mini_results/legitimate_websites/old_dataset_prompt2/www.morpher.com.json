@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.morpher.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Marketing claims such as \u00270% commission\u0027 and \u0027trade commission-free\u0027 are promotional but not necessarily scams; no unusual low prices or \u0027free\u0027 product promises for purchases. Financial Promises: Platform markets tokenized trading and fractional tokenized assets but does not overtly promise guaranteed returns or pyramid/referral-based returns in core text. Psychological Tricks: Some marketing language (easy, 24/7, fast execution) but not heavy high-pressure FOMO. Company Legitimacy: Domain is several years old; WHOIS shows organization/registrant (or acceptable proxy); site links to documentation, token contract and GitHub. Contact Info: Contact via support form/email and social channels; no suspicious phone numbers. Website Quality: Professional site, functional links, legal/risk disclosure pages. Credibility Signals: Token contract and GitHub present; press/blog posts exist; no evidence owner is hiding identity beyond normal domain privacy. Payment Methods: Uses crypto and token MRPH — uncommon for traditional sites but expected for crypto trading; introduces higher risk. Presence/History: Site has third-party mentions and community discussion; no widespread scam reports. Overall, while the site appears legitimate, it is a high-risk financial crypto platform (not a fake shopping scam) — exercise normal due diligence, be cautious with funds, and verify regulatory status in your jurisdiction."
+                     },
+    "total_tokens":  2508,
+    "prompt_tokens":  944,
+    "completion_tokens":  1564,
+    "total_cost":  0.0
+}

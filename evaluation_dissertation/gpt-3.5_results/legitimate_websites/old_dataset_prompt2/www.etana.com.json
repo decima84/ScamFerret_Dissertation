@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.etana.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website www.etana.com provides legitimate services related to crypto custody and trade solutions. There are no characteristics of a scam website present in the extracted text."
+    }
+}

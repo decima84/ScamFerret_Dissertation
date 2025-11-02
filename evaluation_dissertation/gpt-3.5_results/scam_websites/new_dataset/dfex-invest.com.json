@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dfex-invest.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency investment site",
+        "reason": "The website makes unrealistic promises of high returns, lacks detailed information about the company, and has redacted registrant information, indicating potential fraudulent activity."
+    }
+}

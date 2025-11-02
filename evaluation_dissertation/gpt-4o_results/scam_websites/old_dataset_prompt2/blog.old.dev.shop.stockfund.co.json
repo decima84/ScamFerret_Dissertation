@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.old.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Not analyzed due to lack of content retrieval.",
+            "Financial Promises": "Not analyzed due to lack of content retrieval.",
+            "Psychological Tricks": "Not analyzed due to lack of content retrieval.",
+            "Company Legitimacy": "The website's domain creation date is in the future (2024-05-02), which is inconsistent with its current active status. This strongly indicates illegitimacy.",
+            "Contact Info": "Registrant information is redacted for privacy, preventing verification of legitimacy.",
+            "Website Quality": "Hyperlinks extracted returned empty results, indicating poor website quality or a lack of functional navigation.",
+            "Credibility Signals": "WHOIS details indicate inconsistency with the domain's creation date and its current active status, suggesting fraudulent activity.",
+            "Payment Methods": "Not analyzed due to lack of content retrieval.",
+            "Presence/History": "No additional evidence was gathered, but the domain's future creation date is a major red flag."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.crypto-consultants.co.uk",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No red flags were identified in the analysis based on the characteristics of scam websites. The domain is registered, the website is accessible, and the content appears professional and informative."
+    }
+}

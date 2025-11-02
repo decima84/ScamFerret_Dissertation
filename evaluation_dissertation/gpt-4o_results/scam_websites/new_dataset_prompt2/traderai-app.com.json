@@ -1,0 +1,9 @@
+{
+    "target_url": "https://traderai-app.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website displays a notice stating it has been seized by the State Bureau of Investigation Baden-W\u00fcrttemberg on behalf of the General Public Prosecutor's Office Karlsruhe for investment fraud. This confirms it is a scam aligned with characteristic #2 (claims to get unrealistic money) and characteristic #3 (targeting psychological weaknesses)."
+    }
+}

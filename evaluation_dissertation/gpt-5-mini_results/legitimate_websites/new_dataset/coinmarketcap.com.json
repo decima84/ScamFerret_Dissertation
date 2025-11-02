@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinmarketcap.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "N/A (not a fake shopping site) ",
+                         "reason":  "The site is a well-known, long-established cryptocurrency market data provider (CoinMarketCap). Evidence: site reachable over HTTPS with a valid certificate; WHOIS shows domain created ~2013 (not newly created); DNS points to reputable CDN/hosting; homepage text contains market data, API, privacy policy and terms, and contact/support links. The site does not show the scam characteristics listed: no unusually low prices or \u0027free money\u0027 claims, no impossible financial promises, no manipulative pressure texts, company/background information is consistent and verifiable, it does not sell a diverse set of unrelated e-commerce products, contact and privacy policy are present and appropriate, payment methods are not unusual (site primarily provides data), and content is actively updated. Overall indicators align with a legitimate, reputable site rather than a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  2809,
+    "prompt_tokens":  822,
+    "completion_tokens":  1987,
+    "total_cost":  0.0
+}

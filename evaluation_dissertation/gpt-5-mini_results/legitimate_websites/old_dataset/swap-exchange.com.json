@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://swap-exchange.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: The site is a crypto token/exchange project exhibiting multiple scam indicators: newly registered domain with privacy-protected WHOIS; generic domain-validated TLS; prominent claims of extremely high APYs (\"up to 10000%\") and “get rich”/FOMO language targeting psychological weaknesses; lack of verifiable company information or business contact (no legitimate business phone or email",
+                         "reason":  null
+                     },
+    "total_tokens":  1885,
+    "prompt_tokens":  822,
+    "completion_tokens":  1063,
+    "total_cost":  0.0
+}

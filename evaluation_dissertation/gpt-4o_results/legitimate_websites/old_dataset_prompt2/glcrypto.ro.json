@@ -1,0 +1,9 @@
+{
+  "target_url": "https://glcrypto.ro",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake investment site",
+    "reason": "A holistic assessment supports a legitimate classification."
+  }
+}

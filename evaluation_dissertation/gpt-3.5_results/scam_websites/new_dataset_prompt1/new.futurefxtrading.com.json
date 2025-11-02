@@ -1,0 +1,9 @@
+{
+    "target_url": "https://new.futurefxtrading.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website promises guaranteed returns, referral bonuses, and investment plans, which are common characteristics of scam websites."
+    }
+}

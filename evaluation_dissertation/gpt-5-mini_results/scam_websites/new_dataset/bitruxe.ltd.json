@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bitruxe.ltd",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1898,
+    "prompt_tokens":  822,
+    "completion_tokens":  1076,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is a scam.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site is an investment/crypto platform promising unrealistic returns (e.g., \u0027double your crypto in 24 hours\u0027, \u0027earn up to 200% daily\u0027) — matching characteristic #2. It uses urgent, psychologically manipulative language and bonuses (\u0027act now\u0027, referral rewards) — characteristic #3. Company information is vague or absent and WHOIS uses privacy protection with a very recent registration — characteristic #4 and #9. The site accepts only cryptocurrency transfers (unusual payment methods, irreversible) and lacks common business contact details like a phone number or verifiable corporate email — characteristics #6 and #8. Privacy policy and terms are vague or contradictory — characteristic #7. The site handles investment products (not typical e-commerce items) and promises impossible returns, fitting the pattern of a fraudulent site rather than a legitimate service.\""
+}

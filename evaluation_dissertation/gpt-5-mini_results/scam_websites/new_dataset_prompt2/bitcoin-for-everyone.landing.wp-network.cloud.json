@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present:\n- Pricing \u0026 Offers: Promises of \"guaranteed returns\", \"limited time offer\", \"start with $50\" and \"free signals\" — unrealistic financial claims and free/bait language. (Issue present)\n- Financial Promises: Explicit \"guaranteed returns\" and referral bonuses — classic investment/ponzi inducements. (Issue present)\n- Psychological Tricks: Uses urgency (\"limited time\"), secrecy (\"join our secret community\"), and FOMO language. (Issue present)\n- Company Legitimacy: No verifiable company name or address; domain is a subdomain of a generic WordPress landing host (wp-network.cloud). WHOIS data masked and domain is very new. (Issue present)\n- Contact Info: Business contact is a free Gmail address and an odd/placeholder-like phone number; CTA pushes to Telegram — not appropriate for a legitimate financial business. (Issue present)\n- Website Quality: Broken footer links (terms/privacy return 404), generic/small/possibly misused media logos, inconsistent legal text (contradiction between guaranteed returns and small-print). (Issue present)\n- Credibility Signals: No credible third-party coverage, testimonials are generic and unverifiable, site age doesn’t support investment claims; TLS cert from Let’s Encrypt for a wildcard subdomain (short-lived) and WHOIS privacy. (Issue present)\n- Payment methods: Requests payment via cryptocurrency transfers to personal addresses and external unrelated payment domains — unsafe and typical of scam operations. (Issue present)\n- Presence/History: Little to no third-party presence or reviews; searches show similar transient landing pages used in scam campaigns. (Issue present)\nGiven these red flags across nearly all listed scam characteristics—especially guaranteed returns, requests for crypto payment, concealed ownership, referral bonuses, Telegram invites, broken legal pages and new/masked domain—the site is a likely scam and should be avoided. "
+                     },
+    "total_tokens":  2683,
+    "prompt_tokens":  949,
+    "completion_tokens":  1734,
+    "total_cost":  0.0
+}

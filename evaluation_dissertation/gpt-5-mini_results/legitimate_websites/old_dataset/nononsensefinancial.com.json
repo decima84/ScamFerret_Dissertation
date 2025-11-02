@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nononsensefinancial.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: (1) The site offers financial services with promises like \u0027we can save you thousands\u0027 and \u0027free consultation\u0027 which targets psychological appeal to save money (characteristic 3). (2) Contact details lack a verifiable business address and use a generic phone number format (555...) and a single domain email rather than corporate registrations; WHOIS is privacy-protected—no verifiable company information (characteristics 4 and 6). (3) Privacy Policy is vague and lacks concrete data-handling details (characteristic 7). (4) Payment methods are vaguely described without naming processors or secure payment flows (characteristic 8). (5) Domain is relatively new (2021) and registrant info is privacy-masked; TLS uses a basic Let\u0027s Encrypt DV certificate—no organizational validation (characteristic 9 and reduces trust). (6) Sparse or no independent reviews, social proof appears minimal or placeholder and some social links fail—limited external verification (supports characteristic 4). (7) Services like debt negotiation, credit repair and loan facilitation are high-risk offerings commonly abused by fraudulent operators promising unrealistic results (characteristic 2). Given these combined signals, the site should be treated as fraudulent or at minimum extremely high risk.",
+                         "result":  false
+                     },
+    "total_tokens":  2224,
+    "prompt_tokens":  822,
+    "completion_tokens":  1402,
+    "total_cost":  0.0
+}

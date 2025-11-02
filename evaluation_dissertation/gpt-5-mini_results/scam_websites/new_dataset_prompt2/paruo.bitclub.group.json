@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://paruo.bitclub.group",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site advertises guaranteed/high daily returns and investment packages with unrealistic ROI and referral bonuses. Financial Promises: Explicit promises of guaranteed profits, referral commissions and high returns consistent with investment/Ponzi characteristics. Psychological Tricks: Urgent CTAs like \u0027limited time\u0027, \u0027join now\u0027, \u0027start earning today\u0027 and FOMO language. Company Legitimacy: No verifiable company registration or physical address; WHOIS registrant data is private/hidden. The domain reuses the \u0027BitClub\u0027 brand which has historical regulatory actions for Ponzi activity. Contact Info: Primary contact via Telegram and generic/odd email addresses; no business phone or verifiable corporate contact. Website Quality: Grammatical errors, inconsistent branding, broken/low-quality links and copied-looking content. Credibility Signals: No authoritative third-party endorsements; unverifiable awards and generic testimonials; domain is relatively new and WHOIS is privacy-protected. Payment Methods: Requests crypto payments/wallet deposits (unsafe for dispute/chargebacks). Presence/History: Lack of reputable reviews; search results and forum posts flag similar domains as copycat scams; historical BitClub Network prosecutions increase risk. Overall, the combination of guaranteed returns, anonymity, crypto-only payments, referral schemes, and links to Telegram strongly indicate a scam."
+                     },
+    "total_tokens":  2748,
+    "prompt_tokens":  944,
+    "completion_tokens":  1804,
+    "total_cost":  0.0
+}

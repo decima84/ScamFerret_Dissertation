@@ -1,0 +1,13 @@
+{
+    "target_url": "https://crypto1.xpresswebz.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with a scam: Pricing & Offers: The site advertises unrealistically high, guaranteed returns (e.g., 150%\u2013400% in days) and time-limited 'limited time offers' \u2014 classic too-good-to-be-true pricing and urgency. Financial Promises: Explicit guaranteed returns, referral commission structure and pyramid-like incentives present. Psychological Tricks: Countdown timers, 'limited time', and push to join Telegram/WhatsApp create urgency and FOMO. Company Legitimacy: Company details are vague and unverifiable (generic company name, PO-box like address), registrant identity is privacy-protected. Contact Info: Uses generic Gmail address and messaging apps (Telegram/WhatsApp) for support rather than corporate email/telephone \u2014 inappropriate for legitimate financial services. Website Quality: Spelling/grammar errors, boilerplate Terms/Privacy, inconsistent/stock images and seals. Credibility Signals: Fake-looking awards/seals without verifiable license numbers, no long certificate history, domain only recently created (2024), WHOIS privacy-protected, and no authoritative third-party reviews. Payment Methods: Requests crypto payments and wire transfers (Western Union), and direct contact via messaging apps \u2014 unsafe methods for regulated investments. Presence/History: Almost no presence on reputable review sites; only low-visibility forum mentions. All these match multiple scam characteristics (items 1\u20139), indicating the site is fraudulent and should be avoided."
+    },
+    "total_tokens": 2370,
+    "prompt_tokens": 946,
+    "completion_tokens": 1424,
+    "total_cost": 0.0
+}

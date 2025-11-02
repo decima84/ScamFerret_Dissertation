@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://eternalyst.ai",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment of eternalyst.ai against scam characteristics: Pricing \u0026 Offers: Mentions \u0027Try for free\u0027 and \u0027Free tier\u0027 but no unrealistic pricing or \u0027too good to be true\u0027 offers detected (flag: mild). Financial Promises: No investment/return promises or pyramid/referral schemes found (no issue). Psychological Tricks: Uses early-access/waitlist urgency language and \u0027limited spots\u0027 prompting FOMO (issue present). Company Legitimacy: Company details are vague; claims \u0027ex-Google/YC\u0027 but limited verifiable evidence; WHOIS data is privacy-protected (issue present). Contact Info: Only an email (hello@eternalyst.ai) and social links; no phone or physical address (issue present). Website Quality: Professionally written, no major spelling/grammar errors; site links to Terms/Privacy (no major issue). Credibility Signals: New domain (2024-01), privacy-protected WHOIS, limited external coverage or reviews, and minimal certificate history—weak credibility (issue present). Payment Methods: No payment requested on landing page, but logos suggesting Stripe/ Plaid integrations appear (no direct issue yet). Presence/History: Little to no presence on review sites or press; limited social footprint (issue present). Overall: Not an overt scam based on available evidence, but multiple risk factors (new domain, privacy WHOIS, limited external verification, Telegram invite and urgency language) warrant caution. Recommend: do not submit payment or sensitive personal data until more independent verification (press, reviews, developer identities) is found."
+                     },
+    "total_tokens":  2617,
+    "prompt_tokens":  943,
+    "completion_tokens":  1674,
+    "total_cost":  0.0
+}

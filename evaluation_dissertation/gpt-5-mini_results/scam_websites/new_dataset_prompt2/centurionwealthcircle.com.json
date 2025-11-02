@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://centurionwealthcircle.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises guaranteed returns and lists membership/partnership plans with commission/referral bonuses (Financial Promises). It uses urgency/FOMO language and invites users to join Telegram/WhatsApp groups (Psychological Tricks). The domain is very new and WHOIS uses privacy protection; no verifiable company registration or regulatory disclosures (Company Legitimacy, Presence/History). Contact uses generic email and messaging apps rather than verifiable corporate channels (Contact Info). Website contains marketing-heavy content, some grammar/quality issues, and unverifiable trust badges (Website Quality, Credibility Signals). Payment and payout mechanisms are opaque and likely off-platform (Payment methods). Search returns show no reputable third-party reviews or registry entries (Presence/History). These combined indicators align with known scam patterns (pyramid/ponzi-style referral/investment scam)."
+                     },
+    "total_tokens":  2794,
+    "prompt_tokens":  944,
+    "completion_tokens":  1850,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://exchanger101.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Claims of \u0027first exchange fee-free\u0027 and \u0027best rates guaranteed\u0027 look like promotional free/too-good-to-be-true offers. Financial Promises: Promises of \u0027best rates\u0027 and instant transfers could create unrealistic expectations; no verifiable regulatory oversight. Psychological Tricks: Use of urgency/limited-time offers and CTAs to \u0027Join our Telegram\u0027 encourage quick action. Company Legitimacy: Domain created recently (2024-01-12), WHOIS privacy enabled, no Companies House registration or visible license numbers; vague \u0027partner licensing\u0027. Contact Info: Contact email is domain-based but registrant hidden; phone number formatted plausibly but unverified; invites to Telegram/WhatsApp for support. Website Quality: Minor spelling/grammar errors, placeholder-like company registration page, testimonials lack verifiable details. Credibility Signals: SSL present but issued recently by Let\u0027s Encrypt; fake awards/images and no listing on major review sites; testimonials unverified. Payment methods: Accepting crypto (BTC/USDT) and possibly non-reversible methods, which is risky. Presence/History: Very new site, no reputable third-party reviews and no regulator listings. Based on these flags, the site is likely fraudulent and should be treated as a scam."
+                     },
+    "total_tokens":  2679,
+    "prompt_tokens":  943,
+    "completion_tokens":  1736,
+    "total_cost":  0.0
+}

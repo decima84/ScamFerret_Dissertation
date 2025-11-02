@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.demo.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits several scam characteristics: unrealistic earning claims (\u0027Earn $10,000 in 24 hours with no investment!\u0027), ambiguous privacy policy, recent domain registration with concealed ownership, warnings from X/Twitter about the company being fraudulent, and hosting on a shared platform commonly associated with scams."
+                     }
+}

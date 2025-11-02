@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinexbank.finance.blog",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content does not exhibit characteristics of a scam website based on the information provided."
+    }
+}

@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "http://shop.demo.remote.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Multiple unrealistic offers (0.00 free trial, 95% discounts, buy1get4), countdown timers creating urgency — flags for scam.",
+                                        "Financial Promises":  "Referral bonus 20% for referrals—pyramid-like incentive present.",
+                                        "Psychological Tricks":  "Countdown timers, \u0027limited time\u0027, \u0027secret method revealed after purchase\u0027 — clear urgency/FOMO tactics.",
+                                        "Company Legitimacy":  "Domain is new (created 2025-02-10), WHOIS privacy active, address vague, phone obfuscated, \u0027Demo\u0027 subdomain and title indicate non-production site.",
+                                        "Contact Info":  "Uses protonmail support_demo@protonmail.com and no proper business email; no valid MX records; phone/address look suspicious.",
+                                        "Website Quality":  "Broken images, spelling/grammar issues, inconsistent logos, internal links claiming third-party awards and reviews that point back to the same domain.",
+                                        "Credibility Signals":  "Fake awards and self-referential reviews; certificate is recent (Let\u0027s Encrypt) — not necessarily bad but matches new domain creation; no external credible reviews.",
+                                        "Payment methods":  "Requires crypto (Bitcoin/USDT), Western Union, bank transfer — risky/irreversible methods commonly used by scammers.",
+                                        "Presence/History":  "No entries on known review websites or third-party verification; domain is new and hosted on a shared droplet with many low-quality sites."
+                                    }
+                     },
+    "total_tokens":  2415,
+    "prompt_tokens":  945,
+    "completion_tokens":  1470,
+    "total_cost":  0.0
+}

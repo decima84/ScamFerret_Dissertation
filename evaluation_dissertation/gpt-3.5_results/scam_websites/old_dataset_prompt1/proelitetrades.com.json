@@ -1,0 +1,9 @@
+{
+    "target_url": "https://proelitetrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits characteristics of a potential scam, including high profit claims, low prices, and lack of transparency in domain registration information."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.magento.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains multiple subdomains and a mixture of words that are not related. This is a common tactic used by scam websites to deceive users. Additionally, the website may contain text targeting human psychological weaknesses, non-existent company information, and unusual payment methods."
+    }
+}

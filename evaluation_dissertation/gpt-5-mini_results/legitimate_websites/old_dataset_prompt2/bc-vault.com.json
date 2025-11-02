@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bc-vault.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Not applicable (legitimate hardware wallet vendor)",
+                         "reason":  "Official site is reachable and professionally maintained (2018 domain), WHOIS shows company info (BC Security / BC Vault, Slovakia), valid TLS certs, A/DNS records point to normal hosting, open-source code on GitHub, detailed docs and firmware signing described, multiple independent reviews and forum discussions exist. No signs of unrealistic pricing, financial promises, urgency tactics, hidden owner, broken site, or unsafe payment methods. Only notable risk: presence of counterfeit/unauthorized sellers on third-party marketplaces — users should buy from official/authorized channels."
+                     },
+    "total_tokens":  4076,
+    "prompt_tokens":  943,
+    "completion_tokens":  3133,
+    "total_cost":  0.0
+}

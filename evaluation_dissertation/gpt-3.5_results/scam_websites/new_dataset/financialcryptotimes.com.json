@@ -1,0 +1,9 @@
+{
+    "target_url": "https://financialcryptotimes.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No evidence of scam characteristics found in the website content, WHOIS information, SSL certificate, and hyperlinks."
+    }
+}

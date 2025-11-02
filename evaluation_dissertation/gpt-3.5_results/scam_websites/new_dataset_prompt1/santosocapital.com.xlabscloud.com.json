@@ -1,0 +1,9 @@
+{
+    "target_url": "https://santosocapital.com.xlabscloud.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content does not display any of the typical characteristics of a scam website. It provides information about finance services, funds management, and smart contract development, with legitimate hyperlinks to related pages and social media profiles."
+    }
+}

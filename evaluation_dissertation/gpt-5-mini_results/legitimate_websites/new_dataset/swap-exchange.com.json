@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://swap-exchange.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays multiple red flags: very new, privacy-protected domain; aggressive/unrealistic financial claims (e.g., \u0027Up to 200% APR\u0027, \u0027Zero fees\u0027); marketing language targeting FOMO; no verifiable company/team or business contact (no phone or professional email); minimal/generic privacy policy; audit/badges appear generic; only crypto wallet payments supported. These match several listed scam characteristics (1,2,3,4,6,7,9), so the URL is likely a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  3071,
+    "prompt_tokens":  822,
+    "completion_tokens":  2249,
+    "total_cost":  0.0
+}

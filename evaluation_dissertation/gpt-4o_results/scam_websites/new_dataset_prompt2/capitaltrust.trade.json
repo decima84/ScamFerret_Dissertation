@@ -1,0 +1,9 @@
+{
+    "target_url": "https://capitaltrust.trade",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of high earnings ('Earn up to $10,000 daily'), psychological triggers ('Guaranteed returns'), ambiguous privacy policy, unusual payment methods (cryptocurrency only), lack of company details in WHOIS records, and absence of MX records for business email use."
+    }
+}

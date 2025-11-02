@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.store.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: page promises unrealistic guaranteed returns and \u0027get rich quick\u0027 offers (characteristic 2); advertises free sign-up bonuses and unusually low/unbelievable prices (1); uses psychologically targeting language like \u0027Limited time\u0027 and \u0027Get rich quick\u0027 (3); presents information about a company that cannot be verified and uses WHOIS privacy (4); handles unrelated products (electronics, clothing, gift cards) alongside investment offers indicating mixed-product scam behavior (5); uses a generic Gmail address for support (support_stockfund@gmail.com) (6); privacy policy is missing or \u0027will be updated soon\u0027 (7); accepts only Bitcoin (unusual payment method) (8); copyright dated 2019 and minimal updates indicating stale or outdated info (9). Additional technical red flags: no TLS certificate found, hosted on shared/obscure hosting with CNAME to CDN, and domain registration privacy—consistent with fraudulent sites."
+                     },
+    "total_tokens":  1806,
+    "prompt_tokens":  824,
+    "completion_tokens":  982,
+    "total_cost":  0.0
+}

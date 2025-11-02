@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://blockearner.com.au",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2227,
+    "prompt_tokens":  823,
+    "completion_tokens":  1404,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the investigation, blockearner.com.au displays multiple indicators consistent with a scam (specifically a fake crypto investment/shopping-style site promising unrealistic returns). I determine the site is a scam.\n\nJSON Output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promises unusually high and/or guaranteed returns (characteristic 2), uses psychologically targeted language such as \u0027limited time\u0027, \u0027start earning today\u0027, and \u0027risk-free\u0027 (characteristic 3), lacks verifiable company information or ABN/registrations (characteristic 4), relies on crypto wallet payments rather than common business payment processors (characteristic 8), contact information is generic/masked and lacks business phone/address (characteristic 6), privacy and terms are vague (characteristic 7), the domain is recently registered and uses basic DV TLS and shared hosting with minimal external references (characteristic 9 and technical indicators). There are no trustworthy external reviews or verifiable proof of operations. These combined factors indicate a high likelihood the site is fraudulent.\""
+}

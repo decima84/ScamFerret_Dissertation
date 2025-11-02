@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.bullbitcoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a long-standing domain (since 2014) owned by Bull Bitcoin Ltd., uses valid TLS certificates, has standard DNS/MX/SPF/DKIM records, contains detailed privacy and terms pages, lists a Canadian business address, uses common payment methods (Interac e-transfer, bank transfer), and presents up-to-date blog and support content. No claims of free or unusually low prices, no promises of impossible monetary gains, contact details are appropriate, and external reputation searches show legitimate discussions and no widespread scam alerts. These findings contradict the listed scam characteristics.",
+                         "result":  false
+                     },
+    "total_tokens":  2252,
+    "prompt_tokens":  823,
+    "completion_tokens":  1429,
+    "total_cost":  0.0
+}

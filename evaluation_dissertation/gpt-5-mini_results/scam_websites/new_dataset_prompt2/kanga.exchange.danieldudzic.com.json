@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Cryptocurrency DEX / potential phishing frontend",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low prices or claims of free detected.",
+                                        "Financial Promises":  "No guaranteed returns, referral schemes, or pyramid-style promises present.",
+                                        "Psychological Tricks":  "No urgency, FOMO, or \u0027secret method\u0027 language detected.",
+                                        "Company Legitimacy":  "Subdomain is hosted under a personal/developer domain (danieldudzic.com). Domain appears recently registered and uses WHOIS privacy; links point to a GitHub repo and kanga.exchange. Presence as a developer demo (explicitly labeled as \u0027for development, demo, or educational purposes only\u0027) reduces trust for production use. The use of a personal subdomain rather than an official corporate domain is a minor legitimacy concern for production services.",
+                                        "Contact Info":  "No business contact phone/email visible on the page. No professional contact channels displayed (a sign to be cautious).",
+                                        "Website Quality":  "Site is minimal but coherent and links to a GitHub repo; no obvious spelling/grammar errors. UI elements indicate development/demo (Deploy, Create token).",
+                                        "Credibility Signals":  "SSL certificate present (Let’s Encrypt wildcard). GitHub repo exists which supports that this is a developer/demo frontend. Domain is recent and registrant uses privacy—this reduces verifiable credibility for a production service.",
+                                        "Payment Methods":  "Site uses Wallet connections (MetaMask-style) typical for DEX frontends. That is standard but high-risk—connecting wallets to unknown/demo frontends can enable malicious transactions or approvals.",
+                                        "Presence/History":  "Subdomain is a developer demo with limited independent reviews or history. No scam complaints found in basic search, but lack of third-party reputation data for this subdomain is expected for a demo and is a caution."
+                                    }
+                     },
+    "total_tokens":  3913,
+    "prompt_tokens":  948,
+    "completion_tokens":  2965,
+    "total_cost":  0.0
+}

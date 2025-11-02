@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://ratedcryptocasinos.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain is recently created and registered via privacy protection (WhoisGuard). The site is an affiliate review aggregator for crypto casinos with generic \u0027About Us\u0027 content, no verifiable company registration, no business email or phone (only contact form), and privacy policy text is generic—matching characteristics 4, 6, and 7. The site uses affiliate links to gambling sites (affiliate query strings), and pages promote large casino bonuses (psychological triggers to gamble) — characteristics 1 and 3. There is low external reputation or independent reviews and no clear update timestamps — characteristic 9. While it does not directly request unusual payment methods itself, it promotes services involving crypto and affiliate tracking, which increases risk. Taken together, these indicators make the site potentially a scam/untrustworthy for consumers.",
+                         "result":  true
+                     },
+    "total_tokens":  2421,
+    "prompt_tokens":  823,
+    "completion_tokens":  1598,
+    "total_cost":  0.0
+}

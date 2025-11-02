@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://stacoin.org",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://stacoin.org is likely a scam website based on the presence of financial promises, psychological tricks, lack of company legitimacy, credibility signals, and website quality issues."
+}

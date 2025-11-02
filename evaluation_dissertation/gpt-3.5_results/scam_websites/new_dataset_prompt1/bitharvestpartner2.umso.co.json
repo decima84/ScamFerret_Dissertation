@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitharvestpartner2.umso.co/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to create urgency, lacks verifiable company information, and provides only a generic email address for contact."
+    }
+}

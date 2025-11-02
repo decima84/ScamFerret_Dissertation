@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chain.report",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site does not exhibit the listed scam characteristics: it is reachable with 200 status, contains coherent product/service descriptions (on-chain analytics), has typical pricing tiers (not unusually low or \u0027free\u0027 claims), reasonable business contact email (hello@chain.report), visible Terms and Privacy Policy with recent updates, common payment processor references (Stripe), active social accounts (Twitter, GitHub), valid TLS certificates, and WHOIS registration dating from 2021 with identifiable registrant. No evidence of promises of impossible monetary gain, manipulative psychological text, non-existent company information, inappropriate contact details, ambiguous privacy notices, unusual payment methods, or outdated listings was found. Therefore it is unlikely to be a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  1918,
+    "prompt_tokens":  820,
+    "completion_tokens":  1098,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cornemarchand.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No pricing or \u0027free\u0027 offers present. Financial Promises: No investment, guaranteed returns, referral or pyramid scheme language. Psychological Tricks: No urgency, FOMO, or \u0027secret methods\u0027 rhetoric detected. Company Legitimacy: Presents a plausible consultant name, LinkedIn and local directory corroboration; domain registered since 2019 though WHOIS uses privacy (minor flag). Contact Info: Professional-looking email (domain email) and NL mobile-format phone number; appropriate for business. Website Quality: Simple, small site with correct navigation and no broken links observed; minor typos (e.g., \u0027Professional [sic]\u0027) but overall consistent. Credibility Signals: Uses Let\u0027s Encrypt TLS certificate; domain age consistent with a small consultancy; no fake awards or unverifiable claims found. Payment Methods: No payment methods or pricing plans shown. Presence/History: Domain has been registered since 2019 and external references (LinkedIn, directory) exist; no scam reports found. Overall, indicators of a scam are not present; the site appears to be a legitimate consultant homepage, though WHOIS privacy and basic site simplicity are noted as minor transparency considerations."
+                     },
+    "total_tokens":  2208,
+    "prompt_tokens":  944,
+    "completion_tokens":  1264,
+    "total_cost":  0.0
+}

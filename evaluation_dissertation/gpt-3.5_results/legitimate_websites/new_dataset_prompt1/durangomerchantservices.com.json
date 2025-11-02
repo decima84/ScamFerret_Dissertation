@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://durangomerchantservices.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://durangomerchantservices.com is not a scam based on the WHOIS information provided."
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.phpmyadmin.forum.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Promised free tools and resources, guaranteed unrealistic returns up to 500%.",
+            "Financial Promises": "Claims of guaranteed and unrealistic returns, pyramid-like schemes.",
+            "Psychological Tricks": "Use of urgency ('Act fast - spots are filling up!') and 'secret strategies'.",
+            "Company Legitimacy": "No legitimate company information provided; invites to join Telegram group.",
+            "Contact Info": "Odd phone number (+1-800-FAKE-NUMBER) and suspicious email (support@stockfund.co).",
+            "Website Quality": "No hyperlinks, which is unusual for a real platform. Content includes spelling and grammar errors.",
+            "Credibility Signals": "Domain age is recent (2024), indicating lack of history. WHOIS information is redacted, hiding ownership.",
+            "Payment Methods": "No mention of payment methods, which could imply unsafe practices.",
+            "Presence/History": "Website is not reviewed or discussed in major review sites or forums."
+        }
+    }
+}

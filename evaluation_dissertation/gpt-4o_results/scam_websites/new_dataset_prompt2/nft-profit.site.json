@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nft-profit.site",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of earning $10,000 per week, heavily discounted offers (90% off), vague privacy policy, new domain with redacted WHOIS data, basic SSL certificate lacking organizational verification, and user reports of financial loss on Reddit. Additionally, broken external links and lack of credible organizational information further confirm it as a fake shopping site."
+    }
+}

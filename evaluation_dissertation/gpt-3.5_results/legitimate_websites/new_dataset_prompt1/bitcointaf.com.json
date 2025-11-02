@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcointaf.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information gathered from the website https://bitcointaf.com, it does not exhibit any characteristics of a scam website. The website seems to be a legitimate platform offering cryptocurrency training and trading services."
+}

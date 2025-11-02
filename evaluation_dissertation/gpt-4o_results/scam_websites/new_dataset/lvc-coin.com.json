@@ -1,0 +1,9 @@
+{
+    "target_url": "https://lvc-coin.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high earnings claims, lack of transparency in WHOIS information, ambiguous company details, unusual payment methods, and user complaints on X/Twitter and Reddit confirming fraudulent activities."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://afixparamountglobal.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic financial returns and instant approvals, uses urgency and promotional language, lacks verifiable company information, uses privacy-protected WHOIS and a recent registration, uses generic Gmail and a single phone contact, vague privacy/terms, mentions unusual payment methods (crypto/direct transfers), and has typos/inconsistencies — matching multiple scam characteristics.",
+                         "result":  true
+                     },
+    "total_tokens":  2546,
+    "prompt_tokens":  824,
+    "completion_tokens":  1722,
+    "total_cost":  0.0
+}

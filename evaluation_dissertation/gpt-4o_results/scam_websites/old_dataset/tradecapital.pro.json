@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://tradecapital.pro",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment platform",
+                         "reason":  "The website exhibits multiple characteristics of a scam: unrealistic investment claims (up to 12.5% profit in 24 hours), psychological targeting (promises of instant withdrawals and high returns), dubious company registration information (conflicting jurisdiction claims), ambiguous privacy policy, reliance on cryptocurrency as a payment method (untraceable transactions), and use of Telegram/WhatsApp for inquiries (unprofessional for legitimate businesses). Additionally, WHOIS data for the domain is obscured, further raising suspicion."
+                     }
+}

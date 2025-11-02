@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://lv-ex.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided checklist: \n- Pricing \u0026 Offers: Marketing promises of fast/high returns, referral bonuses, and \"bonus for first deposit\" indicate unrealistic financial incentives. (Issue present)\n- Financial Promises: Explicit language indicating \"guaranteed profits\" and referral/investment-style bonuses that hinge on deposits — characteristic of fraudulent investment schemes. (Issue present)\n- Psychological Tricks: Urgency phrases such as \"start earning today\", \"limited spots\", and invites to join Telegram foster FOMO and urgency. (Issue present)\n- Company Legitimacy: WHOIS shows privacy-protected registration with a very recent creation date and no verifiable company registration/address. Invites to Telegram and no clear corporate details. (Issue present)\n- Contact Info: Contact primarily via Telegram and an email at domain (support@lv-ex.com); phone details absent or nonstandard — inadequate for a legitimate financial services firm. (Issue present)\n- Website Quality: Multiple grammar mistakes and awkward phrasing noted; promotional partner logos/testimonials lack verifiable links. (Issue present)\n- Credibility Signals: Fake/unverifiable awards/testimonials; TLS cert is recent (Let’s Encrypt), domain is new — inconsistent with claims of long history. WHOIS privacy hides ownership. (Issue present)\n- Payment methods: Emphasis on crypto payments and bonuses — use of hard-to-reverse payment methods is a red flag. (Issue present)\n- Presence/History: Little to no presence in authoritative review sites, mostly self-promotional content and Telegram posts; no regulator listings. (Issue present)\nGiven the combination of these issues — new/privacy-protected domain, unrealistic financial promises, pressure tactics, lack of verifiable business/legal information, and reliance on crypto/payments and Telegram — the site should be treated as a scam. Exercise extreme caution; do not deposit funds or share personal information."
+                     },
+    "total_tokens":  2448,
+    "prompt_tokens":  942,
+    "completion_tokens":  1506,
+    "total_cost":  0.0
+}

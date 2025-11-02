@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://masteringthemarkets.nl",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://masteringthemarkets.nl does not appear to be a scam website based on the analysis of the content provided."
+}

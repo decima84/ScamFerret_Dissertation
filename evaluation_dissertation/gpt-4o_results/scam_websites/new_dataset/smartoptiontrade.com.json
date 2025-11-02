@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://smartoptiontrade.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including unusually high claims of earning money ($10,000/week), free registration, psychological targeting through text, hidden WHOIS information, recent domain registration, use of uncommon payment methods (cryptocurrency and wire transfers), and multiple social media warnings from users about fraudulent activity."
+                     }
+}

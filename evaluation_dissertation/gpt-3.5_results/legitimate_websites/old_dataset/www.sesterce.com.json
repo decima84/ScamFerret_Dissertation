@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.sesterce.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the characteristics of a scam website. It provides legitimate information about GPU cloud services for AI workloads, pricing, data centers, and client industries."
+    }
+}

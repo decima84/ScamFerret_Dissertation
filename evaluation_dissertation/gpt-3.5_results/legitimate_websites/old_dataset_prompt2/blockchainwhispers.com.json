@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://blockchainwhispers.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://blockchainwhispers.com does not appear to be a scam website based on the content extracted. The website seems to be undergoing a transition or retirement process, and there are no obvious characteristics of a scam website present."
+}

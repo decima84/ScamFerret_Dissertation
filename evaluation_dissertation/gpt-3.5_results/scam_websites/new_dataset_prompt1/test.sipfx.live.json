@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test.sipfx.live",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises unrealistic returns, uses psychological tricks to lure users, lacks company legitimacy details, and has questionable contact information."
+    }
+}

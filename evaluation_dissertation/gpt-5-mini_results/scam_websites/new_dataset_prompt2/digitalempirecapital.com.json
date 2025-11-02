@@ -1,0 +1,13 @@
+{
+    "target_url": "https://digitalempirecapital.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment / tokenized real-world assets scheme",
+        "reason": "Pricing & Offers: marketing claims of high-yield passive income without verifiable performance. Financial Promises: implies outsized returns; no transparent risk disclosures. Psychological Tricks: uses exclusivity and urgency language (limited spots, apply now). Company Legitimacy: recent domain (2023), WHOIS privacy, mail-forwarding address, minimal verifiable team details, and no clear regulatory registration. Contact Info: generic email, no robust phone/contact, reliance on form. Website Quality: professional-looking but marketing-heavy and lacking full disclosures. Credibility Signals: sparse independent presence, no clear regulator listings. Payment Methods: not disclosed. Presence/History: limited online footprint \u2014 overall high risk."
+    },
+    "total_tokens": 3119,
+    "prompt_tokens": 944,
+    "completion_tokens": 2175,
+    "total_cost": 0.0
+}

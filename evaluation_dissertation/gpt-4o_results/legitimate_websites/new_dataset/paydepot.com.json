@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://paydepot.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A",
+                         "reason":  "It seems genuine as its social media links lead to verified accounts."
+                     }
+}

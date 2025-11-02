@@ -1,0 +1,9 @@
+{
+    "target_url": "https://jrecapital.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "The website represents a commercial real estate company with professional content, relevant links, and consistent domain registration details. There is no evidence of scam characteristics such as unusually low prices, unrealistic monetary claims, ambiguous privacy policies, or unusual payment methods."
+    }
+}

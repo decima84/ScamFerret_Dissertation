@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://fginvestmentltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1978,
+    "prompt_tokens":  823,
+    "completion_tokens":  1155,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, fginvestmentltd.com is likely a scam (Fake shopping/investment HYIP site).\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site exhibits multiple common scam indicators: 1) Promises unusually high, \u0027guaranteed\u0027 returns (up to 3% daily) which are unrealistic; 2) Targets investors with psychological triggers (urgent calls to invest, referral bonuses, \u0027start today\u0027 messaging); 3) No verifiable company information or registration despite claiming a London office; 4) Domain is recently registered (2023) and WHOIS is privacy-protected; 5) Hosted on shared DigitalOcean IP with many unrelated domains; 6) Payment methods emphasize cryptocurrencies and nonstandard systems (Perfect Money) rather than regulated card/processors; 7) Privacy and terms are vague and minimal; 8) No external verification, reviews, social media presence, or regulatory listings. These factors together indicate a high likelihood of a scam.\""
+}

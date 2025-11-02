@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.relaypay.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website appears to be a legitimate cryptocurrency payment platform with no obvious signs of being a scam. It offers various services related to cryptocurrencies, has positive customer reviews, and provides clear information about the company's legitimacy."
+    }
+}

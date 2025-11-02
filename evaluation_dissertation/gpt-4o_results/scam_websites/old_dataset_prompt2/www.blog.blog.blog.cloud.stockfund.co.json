@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.blog.cloud.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of high returns and referral bonuses.",
+            "Financial Promises": "Guarantees high returns with no risk; pyramid-like referral schemes.",
+            "Psychological Tricks": "Uses urgency and secrecy to manipulate users.",
+            "Company Legitimacy": "No legitimate company information provided; WHOIS data heavily redacted.",
+            "Contact Info": "No appropriate contact details provided.",
+            "Website Quality": "Contains grammatical errors, inconsistent formatting, and lacks hyperlinks.",
+            "Credibility Signals": "No verifiable licenses or awards; website age does not match credibility claims.",
+            "Payment Methods": "Information on payment methods could not be verified but is likely suspicious.",
+            "Presence/History": "Domain registered recently with no reputation found online."
+        }
+    }
+}

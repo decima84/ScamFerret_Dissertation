@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinvionix.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website shows characteristics of a cryptocurrency investment scam including promises of high returns, psychological tricks, lack of credibility signals, generic contact information, and uncommon payment methods."
+    }
+}

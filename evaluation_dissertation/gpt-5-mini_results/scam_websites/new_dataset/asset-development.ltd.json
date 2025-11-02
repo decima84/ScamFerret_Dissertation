@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://asset-development.ltd",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site promises unusually high, guaranteed returns and uses urgency and psychologically manipulative text (characteristics 1 and 3). It lists unrealistic money-making plans (characteristic 2). The site’s company details are vague or protected (characteristic 4), uses cryptocurrency/unusual payment options rather than common merchant processors (characteristic 8), shows a generic or unverified contact email (e.g., Gmail) and potentially WhatsApp links unsuitable for legitimate business communication (characteristic 6). Privacy and terms pages are vague/short (characteristic 7). The domain is recently registered and hosted on generic cloud infrastructure with a free Let\u0027s Encrypt certificate (suggesting short-lived/illegitimate operation) and the information appears not professionally maintained or updated (characteristic 9). The site handles financial products atypical of regulated platforms (characteristic 5). All indicators together point to a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  2141,
+    "prompt_tokens":  822,
+    "completion_tokens":  1319,
+    "total_cost":  0.0
+}

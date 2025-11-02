@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trader.expert",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unrealistic financial claims, psychological targeting, unusual payment methods, hidden domain registration details, and negative social media sentiment. Furthermore, the privacy policy is vague, and the links redirect to suspicious pages."
+    }
+}

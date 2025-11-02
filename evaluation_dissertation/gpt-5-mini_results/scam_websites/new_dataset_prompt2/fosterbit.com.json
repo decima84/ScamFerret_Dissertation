@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fosterbit.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis found no typical scam signals. Pricing/offers: no unrealistic pricing or \"free\" promises. Financial promises: none. Psychological tricks: none prominent. Company legitimacy: LinkedIn presence, client mentions; WHOIS shows domain not brand-new though privacy protection may be used. Contact Info: professional mailto:hello@fosterbit.com and contact form, no odd phone numbers. Website Quality: site returns 200, coherent content, Terms/Privacy pages exist. Credibility Signals: client logos, LinkedIn presence, blog; no fake awards detected. Payment methods: not applicable. Presence/History: site and company referenced in search results; no scam complaints found."
+                     },
+    "total_tokens":  2663,
+    "prompt_tokens":  943,
+    "completion_tokens":  1720,
+    "total_cost":  0.0
+}

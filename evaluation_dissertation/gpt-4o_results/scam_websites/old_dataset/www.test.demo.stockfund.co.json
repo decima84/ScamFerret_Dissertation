@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.test.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of a scam: (1) The extracted text and hyperlinks were unavailable, which could indicate deliberate obfuscation or minimal content presence. (2) WHOIS information revealed the domain is heavily redacted and lacks a registrant organization. (3) The domain name is structured unusually ('test.demo.stockfund.co'), which is often a characteristic of testing or illegitimate subdomains. (4) No positive reputation or mentions were found on Reddit or Twitter. (5) The DNS records show activity, but no clear business-related services were evident. Combined, these factors suggest the site is suspicious and likely a scam."
+    }
+}

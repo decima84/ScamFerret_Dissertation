@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.nto.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: unrealistic financial claims, ambiguous privacy policy, unrelated product offerings, recent domain registration with hidden registrant information, and technical anomalies in DNS records. These factors collectively indicate it is a fake shopping site."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://londonlink.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam/fake site: (1) The domain is very recently created (2025), matching ©2025 footer — young domain increases risk. (2) WHOIS registrant info is privacy-protected, no verifiable company name or UK Companies House registration is provided despite claiming UK-facing payment gateway services. (Characteristic 4: information on non-existent companies). (3) The site provides minimal About information and no physical address, no company registration number, and no phone number — only a generic contact form and an info@ email — which is inappropriate for a legitimate business handling payments (Characteristic 6). (4) The privacy policy is vague and lacks detailed data handling, retention, or processors (Characteristic 7). (5) There are no product listings or legitimate service details, and no trust signals (no social media, no reviews, no third-party references), plus very few search results — this suggests low legitimacy (Characteristic 9: information not well established/updated). (6) SSL is a domain-validated Let\u0027s Encrypt cert only (normal but not proof of legitimacy). (7) The site lacks pricing or payment methods; the nature of the offering (gateway services) with no clear legal or business disclosures is suspicious. Considering these factors, I assess the site as suspicious and potentially a scam. Recommendations: Do not submit sensitive information or make payments; verify company via Companies House or other official registries; look for established third-party reviews or contacts before trusting."
+                     },
+    "total_tokens":  2195,
+    "prompt_tokens":  822,
+    "completion_tokens":  1373,
+    "total_cost":  0.0
+}

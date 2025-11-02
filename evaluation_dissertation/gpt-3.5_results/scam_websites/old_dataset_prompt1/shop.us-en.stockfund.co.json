@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://shop.us-en.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The website \"shop.us-en.stockfund.co\" displays characteristics of a scam site such as a suspicious domain name",
+                         "reason":  null
+                     }
+}

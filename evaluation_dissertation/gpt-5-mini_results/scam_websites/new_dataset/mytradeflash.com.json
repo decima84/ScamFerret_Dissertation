@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mytradeflash.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site displays multiple red flags: unusually steep discounts and urgency claims, generic/vague company information with WHOIS privacy protection, minimal online reputation, short/generic privacy and refund policies, generic contact email and phone, use of cryptocurrency as a payment option, reused stock images and inconsistent product descriptions, and newly registered domain. These factors align with known characteristics of fake shopping/scam sites."
+                     },
+    "total_tokens":  2439,
+    "prompt_tokens":  822,
+    "completion_tokens":  1617,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://goexme.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://goexme.io provides detailed information about its services, safety measures, customer feedback, popular coins, and frequently asked questions. There are no red flags indicating a scam such as unusually low prices, unrealistic claims, or non-existent company information."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoassetrecovery.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://cryptoassetrecovery.com offers legitimate wallet recovery services for lost cryptocurrencies, providing detailed information about their services, pricing, testimonials, and frequently asked questions. There are no obvious scam characteristics present."
+    }
+}

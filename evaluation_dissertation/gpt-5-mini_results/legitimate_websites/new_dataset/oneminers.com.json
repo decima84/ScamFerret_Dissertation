@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://oneminers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promotes cloud-mining contracts with unrealistic guaranteed returns and urgency, uses mostly cryptocurrency payments, has a recently registered domain with privacy-protected WHOIS, minimal verifiable company/contact information, ambiguous privacy/terms, and hosting patterns common to scam sites. These findings align with multiple provided scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2312,
+    "prompt_tokens":  822,
+    "completion_tokens":  1490,
+    "total_cost":  0.0
+}

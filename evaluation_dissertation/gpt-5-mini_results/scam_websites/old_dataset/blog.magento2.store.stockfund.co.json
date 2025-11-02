@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.magento2.store.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page is a generic/demo Magento store with placeholder content and template text (characteristic 5). The domain is recently registered with privacy-protected registrant details and hosted on generic cloud hosts (characteristic 4 and 9). Contact information is missing or placeholder (characteristic 6), and there is no clear privacy policy or proper business details (characteristic 7). TLS certs are recent and the site lacks search-indexed legitimacy; combined these indicate a high risk of a fake shopping/demo site used to impersonate an e-commerce store rather than a legitimate retailer."
+                     },
+    "total_tokens":  1936,
+    "prompt_tokens":  826,
+    "completion_tokens":  1110,
+    "total_cost":  0.0
+}

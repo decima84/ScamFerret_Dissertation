@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcointaf.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website offers cryptocurrency training and trading services without displaying any of the typical characteristics of a scam website such as unusually low prices, financial promises, psychological tricks, fake company legitimacy, odd contact info, poor website quality, lack of credibility signals, or suspicious payment methods."
+    }
+}

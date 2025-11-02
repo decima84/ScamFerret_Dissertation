@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crowdfundcondo.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators were found: the site makes unusually strong financial claims (guaranteed up to 12% annually) and invites investment with very low minimums ($100), matching characteristic 1 and 2. The content uses urgent, psychologically targeted language like \u0027Limited time\u0027 and \u0027Act now\u0027 (characteristic 3). Company information is vague or unverifiable: WHOIS is privacy-protected and the site lacks regulatory filings or verifiable corporate registration (characteristic 4). The platform handles real-estate investments and fractional ownership in a way similar to general e-commerce listings but without proper disclosures (characteristic 5). Contact details are generic/generic-looking phone and a single email; no verifiable business contact or physical address (characteristic 6). Privacy policy and terms are minimal and ambiguous (characteristic 7). Payment methods include unusual options like wire/crypto emphasis rather than standard credit/debit/escrow (characteristic 8). Site content and footer date appear outdated/limited and there is no evidence of ongoing updates or regulatory compliance (characteristic 9). Additional red flags include lack of credible external references, no social media presence or active profiles, use of stock images and token testimonials, recent domain registration, and use of basic DV TLS only. These combined factors indicate the site is likely fraudulent; users should not invest or provide personal/financial information."
+                     },
+    "total_tokens":  2268,
+    "prompt_tokens":  824,
+    "completion_tokens":  1444,
+    "total_cost":  0.0
+}

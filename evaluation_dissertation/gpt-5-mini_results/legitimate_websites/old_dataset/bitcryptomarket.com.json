@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bitcryptomarket.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2114,
+    "prompt_tokens":  823,
+    "completion_tokens":  1291,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "After evaluating the site content, domain registration, certificate, and external reports, this URL is not a scam (fake shopping/crypto service) based on multiple indicators: new domain with privacy-protected WHOIS, marketing using urgency and “guaranteed profits,” promises/bonuses/high returns, vague company details, unusual payment handling (direct wallet transfers, gift cards), ambiguous privacy policy, and external user reports of fraud.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators present: (1) aggressive marketing claims of guaranteed profits, bonuses, and \u0027free\u0027 sign-up offers (characteristic 1 \u0026 2 \u0026 3); (2) vague/about-us with no verifiable company information and privacy-protected WHOIS (characteristic 4 \u0026 9); (3) handles direct crypto wallet transfers and gift cards rather than standard regulated payment processors (characteristic 8 \u0026 5); (4) contact info is generic and lacks verifiable business addresses (characteristic 6); (5) privacy policy is vague (characteristic 7); (6) domain is recently created and certificate is short-lived (additional technical red flag); and (7) external user reports/complaints alleging withdrawal problems. These factors collectively indicate a likely scam.\""
+}

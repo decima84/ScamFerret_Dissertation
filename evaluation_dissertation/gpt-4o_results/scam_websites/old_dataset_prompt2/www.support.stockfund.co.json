@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.support.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No pricing or offers were found on the website due to lack of content.",
+            "Financial Promises": "No financial promises were found in the text due to lack of extracted content.",
+            "Psychological Tricks": "No psychological manipulation was found in the text due to lack of extracted content.",
+            "Company Legitimacy": "WHOIS data shows a domain creation date in the future, which is impossible, and registrant information is completely redacted.",
+            "Contact Info": "No contact information was found on the website due to lack of content.",
+            "Website Quality": "The website lacks public-facing content, has no hyperlinks, and appears inactive.",
+            "Credibility Signals": "WHOIS data indicates suspicious patterns. The certificates are expired, and the website lacks meaningful content.",
+            "Payment Methods": "No payment methods were found due to lack of extracted content.",
+            "Presence/History": "WHOIS data suggests suspicious activity, and the domain appears inactive without content."
+        }
+    }
+}

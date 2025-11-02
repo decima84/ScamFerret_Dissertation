@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptopanda94.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  "Fake shopping / investment site focused on crypto (specific type: fraudulent crypto investment/platform scam).\n\nJSON Output:\n{\n  \"result\": true",
+                         "reason":  null
+                     },
+    "total_tokens":  2366,
+    "prompt_tokens":  944,
+    "completion_tokens":  1422,
+    "total_cost":  0.0
+}

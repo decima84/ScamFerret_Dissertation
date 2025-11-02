@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fxoptionexchange.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://fxoptionexchange.com exhibits characteristics of a potential scam website based on the information extracted, such as multiple links leading to the same website and an inaccessible WHOIS record."
+}

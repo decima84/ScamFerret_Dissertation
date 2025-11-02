@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.support.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of instant $5000 cash support with no documentation, targeting psychological weaknesses with free offers, anonymous WHOIS registration, non-standard payment methods reported by users on Reddit, and a recent domain creation date. Additionally, the privacy and company information are ambiguous, supporting the conclusion that this is a fake shopping site."
+    }
+}

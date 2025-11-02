@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://proelitetrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promotes guaranteed/high returns and urgent sign-ups (psychological targeting), asks for deposits (including crypto/wire), uses generic contact email (Gmail), provides no verifiable company registration or physical address, has a recent domain with WHOIS privacy, only domain-validated TLS, vague privacy/terms, and lacks independent reviews — these match multiple scam characteristics listed (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2437,
+    "prompt_tokens":  823,
+    "completion_tokens":  1614,
+    "total_cost":  0.0
+}

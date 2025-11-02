@@ -1,0 +1,9 @@
+{
+    "target_url": "https://brexily.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency trading scam",
+        "reason": "The website promotes unrealistic financial promises, lacks transparency in company information, and shows red flags of a potential scam website."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.jira.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators observed or inferred: 1) Company legitimacy: domain uses strange, deeply nested subdomains (www.blog.blog.jira.stockfund.co) — common obfuscation used by scammers. WHOIS shows recent registration and privacy protection, no legitimate organization info. 2) Website quality \u0026 presence: main domain has little or no valid content; subdomain returns 404 or is unreachable; no presence on reputable review sites. 3) Credibility signals: no verifiable contact info or business addresses; owner hidden via WHOIS privacy; site age does not match any claimed legitimacy. 4) Contact info \u0026 Payment methods: no appropriate business contact information found. 5) Psychological/financial promises: though no live content, the domain name (stockfund) suggests financial/investment context — a common vector for guaranteed returns/pyramid schemes. 6) Pricing \u0026 offers: cannot confirm live offers but absence of content and suspicious naming pattern increases risk. 7) DNS/hosting: points to generic hosting or CDN and uses privacy-protected registration. Overall, the combination of a malformed subdomain, lack of legitimate presence, recent/hidden registration, and unreachable or placeholder content indicate a high probability this URL is malicious/fraudulent."
+                     },
+    "total_tokens":  1918,
+    "prompt_tokens":  947,
+    "completion_tokens":  971,
+    "total_cost":  0.0
+}

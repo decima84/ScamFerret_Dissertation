@@ -1,0 +1,9 @@
+{
+    "target_url": "https://daisymining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic monetary claims ('earn up to $100,000 monthly'), ambiguous company information ('Daisy Mining Ltd' has no official records), psychological targeting ('guaranteed profits'), unprofessional contact details (generic email and phone number), vague privacy policy, unusual payment methods (cryptocurrency only), and reports from users on Reddit confirming losses due to scams."
+    }
+}

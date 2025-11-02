@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradebinaryoptions.net",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unusually high return percentages that are unrealistic, offers free accounts with minimal deposits, uses outdated and potentially fabricated company information, targets psychological weaknesses through enticing language, and has ambiguous privacy policies. Additionally, the WHOIS information is privacy-protected, further raising suspicion about its legitimacy."
+    }
+}

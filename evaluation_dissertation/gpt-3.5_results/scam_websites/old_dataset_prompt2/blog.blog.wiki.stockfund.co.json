@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website has no text content, and the WHOIS information reveals that it is registered by an entity with redacted information, which is a common characteristic of scam websites."
+    }
+}

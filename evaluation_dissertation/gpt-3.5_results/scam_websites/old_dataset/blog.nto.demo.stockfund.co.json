@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.nto.demo.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website http://blog.nto.demo.stockfund.co exhibits characteristics of a scam website. The URL is suspicious as it contains multiple subdomains and does not seem to be a legitimate site. Additionally, the content of the website may contain pricing offers that are too good to be true, financial promises of guaranteed returns, and potentially psychological tricks to lure users into making purchases."
+    }
+}

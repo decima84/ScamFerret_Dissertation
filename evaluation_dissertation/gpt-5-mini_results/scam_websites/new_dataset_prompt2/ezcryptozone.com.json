@@ -1,0 +1,13 @@
+{
+    "target_url": "https://ezcryptozone.com/",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Based on an analysis of ezcryptozone.com, multiple red flags consistent with scam websites are present:\n\n- Pricing & Offers: The site markets subscriptions promising 'Low risk & High Profit' and 'up to 10x returns' with recurring subscription plans and 'Buy Signal Pack' CTAs. These unusually strong profit claims are a common lure.\n\n- Financial Promises: The site offers guaranteed high returns and crypto trading signals that imply reliable profits. This is a risky investment promise and aligns with schemes that overpromise financial results.\n\n- Psychological Tricks: The site uses urgency and FOMO language ('Limited seats', 'Don't miss out', 'Join now for exclusive signals', 'secret strategy') designed to push quick, unverified purchases.\n\n- Company Legitimacy: WHOIS shows a recently registered domain with registrant details hidden behind privacy. No company registration, physical address, or verifiable corporate information is provided.\n\n- Contact Info: Only a generic support email (support@ezcryptozone.com) and a Telegram invite are listed. Reliance on instant-messaging platforms instead of verifiable business contact is suspicious.\n\n- Website Quality: While the site loads and uses a valid Let's Encrypt certificate, content contains somewhat generic wording and testimonials are unverified. There are no authoritative trust seals or links to independent verification.\n\n- Credibility Signals: No verifiable third-party reviews, no licenses, and minimal presence in search results or on reputable review sites. New domain age and privacy-protected WHOIS are additional credibility concerns.\n\n- Payment Methods: The site emphasizes crypto payments (e.g., USDT/BTC), which are irreversible and commonly requested by fraudulent operations. Payment appears to be routed through generic external processors or direct crypto transfers.\n\n- Presence/History: Minimal search engine footprint and lack of coverage on established review/scam-watch sites indicate a new or low-transparency operation.\n\nTaken together, the site exhibits many of the listed scam characteristics (financial overpromises, urgency tactics, hidden ownership, reliance on Telegram and crypto payments, lack of independent reviews). Therefore the URL is classified as high risk / likely scam. Exercise extreme caution and avoid sending funds or personal information."
+    },
+    "total_tokens": 2376,
+    "prompt_tokens": 944,
+    "completion_tokens": 1432,
+    "total_cost": 0.0
+}

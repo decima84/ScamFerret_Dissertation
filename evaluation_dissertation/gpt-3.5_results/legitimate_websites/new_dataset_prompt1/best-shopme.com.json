@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://best-shopme.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the characteristics observed in the content of the URL https://best-shopme.com, it is highly likely to be a scam website. The content shows multiple red flags such as promises of free cryptocurrencies, unrealistic returns, and psychological tricks to lure users."
+}

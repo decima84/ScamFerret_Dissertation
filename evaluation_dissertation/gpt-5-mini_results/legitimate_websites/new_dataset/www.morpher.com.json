@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.morpher.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a focused crypto trading platform (not a shopping storefront) with no unusually low/free price claims, no promises of impossible money, no aggressive psychological-targeting content, and it provides corporate references, privacy/terms pages, and standard crypto payment on/off-ramps. Domain WHOIS shows multi-year registration and TLS certificates are valid. Contact/support channels and docs exist and content is updated — therefore it does not meet the listed scam characteristics."
+                     },
+    "total_tokens":  2117,
+    "prompt_tokens":  823,
+    "completion_tokens":  1294,
+    "total_cost":  0.0
+}

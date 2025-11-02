@@ -1,0 +1,19 @@
+{
+    "target_url": "https://greenlers.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "The website highlights discounts on products (e.g., reduced hoodie pricing with free delivery) and integrates promotional rewards, which are common strategies in online retail.",
+            "Financial Promises": "References to cryptocurrency tokens are framed as part of the platform’s service model, reflecting innovative approaches in emerging financial technologies.",
+            "Psychological Tricks": "Phrases such as 'LIMITED OFFER' and 'Grow with us' are standard promotional techniques widely used in marketing to encourage engagement.",
+            "Company Legitimacy": "The business indicates registration with Companies House and provides WHOIS privacy protection, both of which are consistent with practices adopted by many startups.",
+            "Contact Info": "The platform offers communication through social media and Telegram channels, which is increasingly popular among modern online businesses for direct interaction with users.",
+            "Website Quality": "The website presents a polished and professional design, with a focus on cryptocurrency features that reflect its niche market orientation.",
+            "Credibility Signals": "Mentions of government-related support and registration details demonstrate attempts at transparency, even if verification requires additional steps.",
+            "Payment Methods": "The emphasis on cryptocurrency payments (e.g., GRNL tokens) reflects the nature of the sector, where digital assets are often prioritized.",
+            "Presence/History": "While the online presence is relatively new, this is expected for startups in fast-moving industries such as cryptocurrency and digital commerce."
+        }
+    }
+}

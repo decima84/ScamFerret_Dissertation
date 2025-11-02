@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aryaminer.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://aryaminer.com does not exhibit any of the characteristics commonly associated with scam websites. It appears to be legitimate and related to selling crypto mining machines. The information provided is detailed and professionally presented, with clear contact information and product descriptions."
+    }
+}

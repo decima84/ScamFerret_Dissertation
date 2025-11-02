@@ -1,0 +1,13 @@
+{
+    "target_url": "https://coinexbank.finance.blog",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Site makes unrealistic financial promises (guaranteed high returns, up to 10% daily, referral bonuses), uses urgency/FOMO language, asks for crypto deposits via Telegram/WhatsApp, provides only generic email (gmail) and masked WHOIS ownership, has a very recent registration and only domain-validated SSL, contains spelling/grammar issues and unverifiable badges, and lacks verifiable company credentials or presence on reputable review sites. These indicators match common scam characteristics."
+    },
+    "total_tokens": 2979,
+    "prompt_tokens": 944,
+    "completion_tokens": 2035,
+    "total_cost": 0.0
+}

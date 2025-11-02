@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://stacoin.org",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays unrealistic claims of high returns on cryptocurrency investments, targets psychological weaknesses with phrases like \u0027easy money,\u0027 lacks clear company information, uses unusual payment methods such as cryptocurrency, and has multiple online complaints warning users to avoid it."
+                     }
+}

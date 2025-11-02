@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://global247signals.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: Pricing \u0026 Offers - the site advertises low subscription fees and \u0027free trial\u0027 offers which can be bait; Financial Promises - prominent claims of very high win rates/returns and guaranteed signals (unrealistic financial promises); Psychological Tricks - urgency language (\u0027limited spots\u0027, \u0027exclusive\u0027) and FOMO prompts; Company Legitimacy - no verifiable company information or physical address, WHOIS privacy used and domain recently created; Contact Info - only generic email/contact form and Telegram invites rather than proper business contact; Website Quality - some grammar/spelling inconsistencies, testimonial-only evidence, lack of verifiable logos or third-party audit; Credibility Signals - no independent verification (no audited trading account, Myfxbook, or regulatory references), sparse presence on reputable review sites; Payment methods - uses common payment links but payment processing and refund policy are unclear; Presence/History - little to no history or entries on major review sites. These combined indicators strongly suggest the site is untrustworthy and likely a scam."
+                     },
+    "total_tokens":  2566,
+    "prompt_tokens":  943,
+    "completion_tokens":  1623,
+    "total_cost":  0.0
+}

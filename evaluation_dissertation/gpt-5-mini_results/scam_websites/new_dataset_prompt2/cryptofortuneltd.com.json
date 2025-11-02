@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptofortuneltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators consistent with an investment scam and potentially fraudulent site. Pricing \u0026 Offers: promises of guaranteed high returns (e.g., \u00275% daily forever\u0027, \u0027150% after 30 days\u0027) and referral bonuses — unrealistic financial promises. Financial Promises: guarantees, pyramid/referral bonuses and ROI claims based exclusively on deposits. Psychological Tricks: urgency and FOMO language (\u0027Limited time\u0027, \u0027Start now\u0027), \u0027guaranteed profit\u0027 and \u0027secret automated trading\u0027 claims. Company Legitimacy: no verifiable company registration details or physical address; WHOIS shows privacy-protected registrant and recent domain registration. Contact Info: only generic support email (mailto:support@cryptofortuneltd.com) and invites to Telegram/WhatsApp groups rather than verifiable corporate phone numbers. Website Quality: template-like marketing site, grammatical errors, stock/generic testimonials, generic badges/awards. Credibility Signals: no verifiable licenses or regulator listings; TLS cert is recent (Let\u0027s Encrypt) and domain is new; minimal online presence or reviews. Payment methods: primarily cryptocurrency deposits and wallet addresses (often used by scams), lack of reputable merchant/payment processors. Presence/History: scarce presence on trusted review sites and forums raising suspicions. Given the aggregate of these red flags — unrealistic guaranteed returns, referral structure, anonymity of ownership, recent registration, invitation to chat apps, and crypto-only payments — the site is highly likely to be fraudulent and should be treated as a scam."
+                     },
+    "total_tokens":  2554,
+    "prompt_tokens":  945,
+    "completion_tokens":  1609,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptobharat.live",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website exhibits characteristics of a financial scam, including unrealistic promises of guaranteed returns, psychological manipulation through fear tactics, odd contact information, poor website quality, and lack of credibility signals."
+    }
+}

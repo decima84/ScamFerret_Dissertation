@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nexacryptogroup.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam behavior: the site is newly registered and privacy-protected in WHOIS (characteristic 4), uses generic or stock content with vague company details and no verifiable registration (4,9), makes strong financial promises such as guaranteed high returns/passive income (2), uses psychological call-to-action language (3), relies primarily on cryptocurrency payments rather than common regulated payment methods (8,5), has ambiguous and minimal privacy/terms descriptions (7), and limited or no external corroboration in search results or reputable listings (9). Contact details are either generic mailto or hidden behind privacy (6). These factors together indicate a high probability of fraud."
+                     },
+    "total_tokens":  2203,
+    "prompt_tokens":  825,
+    "completion_tokens":  1378,
+    "total_cost":  0.0
+}

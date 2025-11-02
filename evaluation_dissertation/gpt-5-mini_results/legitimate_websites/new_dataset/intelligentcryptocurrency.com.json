@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://intelligentcryptocurrency.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes unrealistic financial claims (guaranteed profits, up to 300% returns), offers ‘$500 free credit’ and uses urgency/limited spots, uses generic Gmail and WhatsApp contact, lacks verifiable company registration (WHOIS privacy, recent creation date), privacy policy is vague, payment method limited to crypto only, social links are placeholders or broken, testimonials look fabricated, and there are no reputable third‑party reviews — all matching multiple listed scam characteristics."
+                     },
+    "total_tokens":  3563,
+    "prompt_tokens":  823,
+    "completion_tokens":  2740,
+    "total_cost":  0.0
+}

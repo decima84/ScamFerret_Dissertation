@@ -1,0 +1,19 @@
+{
+    "target_url": "https://www.remintapp.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unusually low pricing and free mining of points during a limited phase.",
+            "Financial Promises": "Claims of earning rewards through referrals, VIP purchases, and mining without investment.",
+            "Psychological Tricks": "Sense of urgency (limited launch phase), referral bonuses, and VIP options.",
+            "Company Legitimacy": "WHOIS and DNS records are unavailable; transparency issues exist.",
+            "Contact Info": "No clear business contact information, social media links not verified.",
+            "Website Quality": "No evident spelling/grammar errors, but vague details about the functionality.",
+            "Credibility Signals": "Limited online presence; domain transparency issues with WHOIS and DNS.",
+            "Payment Methods": "No specific payment methods observed, focus on free mining instead.",
+            "Presence/History": "No user discussions on Reddit or Twitter; limited visibility raises suspicion."
+        }
+    }
+}

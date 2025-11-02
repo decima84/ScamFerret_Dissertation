@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcointaf.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam indicators: unrealistic financial promises (\"Guaranteed 10% weekly returns\"), free-money bait (\"$200 free\"), urgency and manipulative CTAs, generic/ unverifiable company details (no Companies House listing, WHOIS privacy), very new domain, vague privacy policy, use of risky payment methods (gift cards), and placeholder/low-quality external links — all consistent with scam behavior."
+                     },
+    "total_tokens":  3942,
+    "prompt_tokens":  823,
+    "completion_tokens":  3119,
+    "total_cost":  0.0
+}

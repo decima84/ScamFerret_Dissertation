@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://pkr2dollar.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2586,
+    "prompt_tokens":  945,
+    "completion_tokens":  1641,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Assessment: Not strongly indicative of an active scam, but there are moderate risk factors. The site appears to be a simple PKR-to-USD currency converter with no pricing/offers, no investment or financial promise, and no urgent psychological triggers. However, indicators that raise caution include: very new domain (2024), WHOIS privacy (registrant hidden), minimal contact information (only an email and no phone or physical address), no presence or reviews on third-party sites, and hosting on a generic VPS (DigitalOcean). No evidence of fake awards, questionable payment methods, referral schemes, or phishing content was found in the homepage content. Overall, the site looks like a small simple utility site rather than an outright scam, but lack of transparency and newness warrant caution.\n\nJSON analysis:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusual pricing or free offers found (no issue). Financial Promises: No guaranteed returns, pyramid/referral schemes, or investment promises (no issue). Psychological Tricks: No urgency, FOMO, or \u0027secret methods\u0027 language on the site (no issue). Company Legitimacy: Domain is new (created 2024-02-10) and WHOIS registrant info is privacy-protected; no physical address or phone number is provided (flagged). Contact Info: Only a single email (info@pkr2dollar.com) and a contact form; no business phone or address (flagged). Website Quality: Simple, functional site with minimal content but no obvious spelling/grammar errors or broken links found (minor concern due to minimal content). Credibility Signals: No reviews on major sites, no verifiable licenses, and owner information hidden in WHOIS (flagged). Payment Methods: No payments or pricing on the site (not applicable). Presence/History: Lack of third-party mentions or reviews and recent creation date indicate limited history (flagged). Conclusion: The site appears to be a basic currency converter and not an explicit scam, but limited transparency, new domain age, and absence of external credibility reduce trustworthiness. Recommend caution before submitting personal or sensitive information.\""
+}

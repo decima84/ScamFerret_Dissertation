@@ -1,0 +1,19 @@
+{
+    "target_url": "https://madelonvos.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "Although there are mentions of free consultations and materials, they are presented as part of an educational offering rather than misleading promises.",
+            "Financial Promises": "No unrealistic claims or guarantees of financial returns are evident; the website focuses on empowering financial literacy.",
+            "Psychological Tricks": "There is no evidence of urgency, fear, or psychological manipulation techniques targeting weaknesses.",
+            "Company Legitimacy": "The website provides clear company information, such as KvK and VAT numbers, and a valid address. WHOIS records confirm legitimacy.",
+            "Contact Info": "Contact details, including email and phone numbers, appear professional and appropriate for the business's nature.",
+            "Website Quality": "The website appears well-maintained with functional links, professional design, and no major errors.",
+            "Credibility Signals": "It mentions credible affiliations like NRTO and lists transparency details such as KvK and VAT numbers. The domain's age aligns with its claims.",
+            "Payment Methods": "No unsafe or uncommon payment methods were observed; the content is focused on education rather than direct financial transactions.",
+            "Presence/History": "While the site has limited discussion on platforms such as Reddit, its activity since 2018 and legitimate WHOIS records confirm its presence."
+        }
+    }
+}

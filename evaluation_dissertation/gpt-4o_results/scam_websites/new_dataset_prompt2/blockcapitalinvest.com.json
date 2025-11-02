@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockcapitalinvest.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple characteristics of scam websites: (1) Unusually high claims of returns (e.g., '300% in 24 hours'), (2) emotionally manipulative language targeting psychological weaknesses, (3) lack of verifiable company information, (4) privacy policy details are ambiguous, (5) payment methods limited to cryptocurrency, which is unusual, (6) domain registered anonymously and recently, and (7) user complaints on Reddit confirm it as a scam."
+    }
+}

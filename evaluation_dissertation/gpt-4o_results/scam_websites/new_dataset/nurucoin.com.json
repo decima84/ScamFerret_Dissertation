@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://nurucoin.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits psychological targeting, ambiguous company affiliations, and lack of transparency in its domain and DNS records. Claims of transformative financial solutions are unverified and align with characteristics of scam websites."
+                     }
+}

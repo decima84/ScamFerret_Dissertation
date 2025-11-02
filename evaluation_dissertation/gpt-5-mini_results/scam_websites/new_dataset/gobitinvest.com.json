@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://gobitinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises unusually high/guaranteed returns (up to 300%), offers \u0027free trading credits\u0027, uses urgency tactics (countdown, limited spots), contains vague or missing corporate information (no physical address, registrant privacy), uses generic contact info (admin@ email and an invalid-looking generic phone number), accepts unusual payment methods (gift cards), displays unverified \u0027licensed\u0027 badges without numbers, asks for sensitive info/ID uploads, has a very recent domain registration with privacy protection, uses only a domain-validated free TLS certificate, and lacks independent positive reviews or regulatory listings. These match multiple scam characteristics: 1) unusually large/free promises, 3) psychological pressure, 4) non-existent company details, 6) inappropriate contact info, 7) vague privacy policy, 8) unusual payment methods, and 9) outdated/uncorroborated information."
+                     },
+    "total_tokens":  2172,
+    "prompt_tokens":  823,
+    "completion_tokens":  1349,
+    "total_cost":  0.0
+}

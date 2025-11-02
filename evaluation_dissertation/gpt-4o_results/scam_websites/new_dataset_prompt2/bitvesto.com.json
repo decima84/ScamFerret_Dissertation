@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitvesto.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: (1) Unusual claims of guaranteed 15% daily returns and free bonuses targeting psychological weaknesses, (2) WHOIS data indicates a recent registration date with privacy protection in Panama, (3) User reviews and search results reveal multiple scam complaints, (4) DNS records lack proper configurations for business emails and authentication, and (5) No legitimate company information is available."
+    }
+}

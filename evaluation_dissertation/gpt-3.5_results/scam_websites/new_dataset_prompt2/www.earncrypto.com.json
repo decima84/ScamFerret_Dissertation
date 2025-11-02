@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.earncrypto.com/crypto/free-crypto/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Free cryptocurrency sign-up bonus scam",
+        "reason": "The website exhibits characteristics of a scam website including promises of free cryptocurrency with unrealistic returns, limited company information, and lack of specific contact details."
+    }
+}

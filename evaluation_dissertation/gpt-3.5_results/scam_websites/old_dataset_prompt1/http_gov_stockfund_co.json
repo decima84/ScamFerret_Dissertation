@@ -1,0 +1,9 @@
+{
+    "target_url": "http://gov.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The configuration strongly resembles previously identified scam patterns in phishing campaigns."
+    }
+}

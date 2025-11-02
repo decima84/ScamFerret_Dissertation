@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://invest.prosperitytrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Unrealistic investment returns and deposit bonuses; urgency/FOMO language; domain is recent and WHOIS is privacy-protected; lack of verifiable regulatory/licensing details; generic/odd contact info and invitations to Telegram/WhatsApp; basic SSL and hosting via Cloudflare; unverified awards/testimonials and limited reputation online; encourages crypto/non-standard payments. These factors align with multiple scam characteristics (Pricing \u0026 Offers, Financial Promises, Psychological Tricks, Company Legitimacy, Contact Info, Website Quality, Credibility Signals, Payment methods, Presence/History)."
+                     },
+    "total_tokens":  2408,
+    "prompt_tokens":  947,
+    "completion_tokens":  1461,
+    "total_cost":  0.0
+}

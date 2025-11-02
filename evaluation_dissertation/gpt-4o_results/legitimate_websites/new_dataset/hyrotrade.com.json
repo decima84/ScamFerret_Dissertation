@@ -1,0 +1,9 @@
+{
+    "target_url": "https://hyrotrade.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment website",
+        "reason": "The website claims unusually high monetary returns ($5000 weekly with just $100 investment) that are generally not possible, targeting psychological weaknesses such as greed. It lacks hyperlinks or navigation options, indicating poor functionality. The WHOIS details are privacy-redacted, which is suspicious for a business domain, and the domain is registered recently (2025) with an obscure registrar. No legitimate discussions or complaints about the domain were found online, which aligns with its possible fraudulent nature."
+    }
+}

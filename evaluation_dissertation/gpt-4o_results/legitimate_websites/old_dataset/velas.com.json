@@ -1,0 +1,9 @@
+{
+    "target_url": "https://velas.com/en",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "The website provides extensive information about its blockchain-related services, partnerships, and use cases. It does not exhibit typical scam characteristics, such as unusually low prices, unrealistic claims, or ambiguous privacy policies. WHOIS data indicates the domain has been registered for a long time, and community feedback suggests positive engagement. Additionally, payment methods and communication channels appear appropriate, and there is no indication of outdated or fake information."
+    }
+}

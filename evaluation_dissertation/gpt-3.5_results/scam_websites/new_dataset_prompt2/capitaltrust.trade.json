@@ -1,0 +1,9 @@
+{
+    "target_url": "https://capitaltrust.trade",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website shows unrealistic returns on investment plans, lacks detailed information about the company, uses non-standard contact methods like Telegram, and lacks verifiable credibility signals."
+    }
+}

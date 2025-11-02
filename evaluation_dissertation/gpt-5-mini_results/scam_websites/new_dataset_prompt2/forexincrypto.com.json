@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://forexincrypto.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the provided characteristics: 1) Pricing \u0026 Offers: site advertises unusually low/subscription pricing with \u0027free\u0027 signals and \u0027risk-free trial\u0027 while promising high guaranteed returns; 2) Financial Promises: explicit promises of guaranteed/consistent high returns (e.g., \u0027Earn up to 10% daily\u0027, \u0027Guaranteed high returns\u0027), and referral/community-driven income claims; 3) Psychological Tricks: uses urgency (\u0027Limited spots\u0027), \u0027secret method\u0027, FOMO language and promise of passive income; 4) Company Legitimacy: domain is new and WHOIS uses privacy protection, no verifiable physical address, and invites to join Telegram/WhatsApp communities rather than professional support channels; 5) Contact Info: lists generic email/placeholder phone numbers and relies on Telegram/WhatsApp contacts instead of verifiable corporate contact details; 6) Website Quality: grammatical issues, inconsistent logos, image trust badges that do not link to authoritative sources, and generic testimonials; 7) Credibility Signals: no verifiable licenses, site age (recently created) contradicts claims of long track record, lack of presence on reputable review sites; WHOIS is privacy-protected; 8) Payment Methods: site links to non-standard/opaque payment processors and Telegram-based signups—risky methods; 9) Presence/History: scarce search results, few or no credible third-party reviews, mostly social/Telegram mentions. Collectively these flags indicate a high likelihood of fraudulent activity or a scam site targeting users seeking trading/investment services."
+                     },
+    "total_tokens":  2573,
+    "prompt_tokens":  943,
+    "completion_tokens":  1630,
+    "total_cost":  0.0
+}

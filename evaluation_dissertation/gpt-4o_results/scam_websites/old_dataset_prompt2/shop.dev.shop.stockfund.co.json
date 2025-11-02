@@ -1,0 +1,19 @@
+{
+    "target_url": "http://shop.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to verify due to text extraction issues",
+            "Financial Promises": "No evidence of such claims extracted",
+            "Psychological Tricks": "Unable to verify due to text extraction issues",
+            "Company Legitimacy": "The domain's registrant information is shielded with privacy, which is a tactic often used by scam sites",
+            "Contact Info": "Unable to verify due to text extraction issues",
+            "Website Quality": "The site returned no hyperlinks, had issues in text extraction, and the DNS query returned NXDOMAIN, indicating poor design or misconfiguration",
+            "Credibility Signals": "No credibility signals such as awards, reviews, or licenses were identified, and the domain registration is privacy shielded",
+            "Payment Methods": "Unable to verify due to text extraction issues",
+            "Presence/History": "The domain lacks presence in DNS records and WHOIS shows privacy shielding, indicating suspicious behavior"
+        }
+    }
+}

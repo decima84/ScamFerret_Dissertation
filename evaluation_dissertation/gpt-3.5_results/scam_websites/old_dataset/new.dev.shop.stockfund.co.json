@@ -1,0 +1,9 @@
+{
+    "target_url": "http://new.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL http://new.dev.shop.stockfund.co exhibits characteristics of a scam website. The website has unusually low prices, promises of free items, and offers that seem too good to be true. Additionally, there are spelling errors on the website, and the contact information provided is suspicious. These factors indicate that this website is likely a scam."
+    }
+}

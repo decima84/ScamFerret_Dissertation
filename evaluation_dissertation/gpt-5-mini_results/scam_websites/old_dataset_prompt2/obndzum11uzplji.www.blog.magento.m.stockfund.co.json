@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://obndzum11uzplji.www.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam: (1) Pricing \u0026 Offers — site (root domain) advertises low minimums (\u0027Get started with $10\u0027) and \u0027exclusive bonuses\u0027 (promotional promises). (2) Financial Promises — generic wording promises high returns and bonuses without verifiable details. (3) Psychological Tricks — uses urgency/bonuses and Telegram invite which is typical pressure channel. (4) Company Legitimacy — WHOIS uses privacy protection; domain was created very recently (2024-01-05); no verifiable company address; contact uses generic email. (5) Contact Info — only a generic contact email and Telegram invite, no business phone/address. (6) Website Quality — minimal content, grammar quirks, generic testimonials and stock images. (7) Credibility Signals — no verifiable licenses, no presence on trusted review sites, no certificate entries for the long nested subdomain, and WHOIS privacy. (8) Payment methods — site suggests bonuses and small minimums but no trustworthy payment or escrow information. (9) Presence/History — domain is new and there are no credible reviews; the specific provided long nested hostname does not resolve and is not in certificate logs, indicating either a crafted/phishing-style subdomain or invalid URL. Combined evidence indicates scam risk; treat the URL as malicious and do not enter personal/financial data."
+                     },
+    "total_tokens":  2635,
+    "prompt_tokens":  954,
+    "completion_tokens":  1681,
+    "total_cost":  0.0
+}

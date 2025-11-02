@@ -1,0 +1,9 @@
+{
+    "target_url": "https://swap-exchange.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not show clear signs of being a scam based on initial analysis. Further investigation is recommended."
+    }
+}

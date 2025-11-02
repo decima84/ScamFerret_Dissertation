@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://deltabadger.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site exhibits multiple scam characteristics: (4) information about the company is vague and registrant info is privacy-protected; (7) privacy policy is vague and minimal; (6) contact phone number appears as a generic/placeholder format and email uses generic domain with Mailgun for distribution (not a verified corporate mail hosting); (9) site footer shows an older copyright (© 2023) and few dated news entries suggesting stale updates; (3) marketing language and unsubstantiated claims (e.g., \u0027Revolutionary performance improvements up to 10x\u0027) target psychological persuasion without evidence; (5) while not an e-commerce storefront selling diverse consumer products, the site’s lack of verifiable presence, missing physical address, and minimal social verification are consistent with fraudulent or untrustworthy vendor behavior. No authoritative external references or reviews were found, increasing risk."
+                     },
+    "total_tokens":  2405,
+    "prompt_tokens":  823,
+    "completion_tokens":  1582,
+    "total_cost":  0.0
+}

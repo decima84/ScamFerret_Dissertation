@@ -1,0 +1,19 @@
+{
+    "target_url": "http://markettestqwe.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic investment returns (up to 300%) and promises of free membership.",
+            "Financial Promises": "Guaranteed returns and pyramid scheme-like referral bonuses.",
+            "Psychological Tricks": "Use of urgency ('Limited time offer \u2013 act fast!') and 'secret method'.",
+            "Company Legitimacy": "No verifiable company details; fake awards; invites to Telegram group.",
+            "Contact Info": "Odd and generic email (support@markettestqwe.com); suspicious phone number.",
+            "Website Quality": "Generic claims, unverifiable awards, and inconsistent content.",
+            "Credibility Signals": "Domain created recently (September 2023); owner identity hidden in WHOIS.",
+            "Payment Methods": "Uncommon referral-based payment methods likely used.",
+            "Presence/History": "Negative feedback on social media; absence of credible reviews or history."
+        }
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://freetoncoin.in",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site promises unrealistic free cryptocurrency amounts and guaranteed payouts (characteristic 2), uses urgency and social-pressure language (3), lacks verifiable company information and has a recently registered domain with redacted WHOIS (4 \u0026 9), uses non-business contact methods (generic Gmail and an odd phone number) (6), has vague privacy text (7), asks for wallet connection/possible verification fee and uses external shortened links/Telegram invites (5 \u0026 8), and is hosted on shared low-cost infrastructure with a short-lived certificate — all consistent with a scam airdrop/giveaway site."
+                     },
+    "total_tokens":  2456,
+    "prompt_tokens":  823,
+    "completion_tokens":  1633,
+    "total_cost":  0.0
+}

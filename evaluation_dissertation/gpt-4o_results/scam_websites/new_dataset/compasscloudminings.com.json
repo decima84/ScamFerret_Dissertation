@@ -1,0 +1,9 @@
+{
+    "target_url": "https://compasscloudminings.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unrealistic claims of high profits, free bonuses, ambiguous privacy policies, cryptocurrency-only payments, anonymous domain registration, and multiple warnings on social media about users losing money."
+    }
+}

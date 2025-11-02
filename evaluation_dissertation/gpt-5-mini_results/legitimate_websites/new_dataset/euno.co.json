@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://euno.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: unusually low prices and \u0027free\u0027 offers (e.g., headphones for $15.99, watches for $12.50, free shipping/free gifts) that are unrealistically low (characteristic 1). The site uses urgency psychology (countdown timers, limited first 100 customers) targeting human psychological weaknesses (3). Company information is vague/nonexistent: no verifiable physical address, registrant WHOIS protected, and no legal registration or tax info (4). The site mixes disparate product categories (electronics, shoes, watches) similar to scam e-commerce sites (5). Contact uses a generic Gmail address (euno.shop@gmail.com) and a suspicious generic phone number; no business email or verifiable support lines (6). Privacy policy is brief and ambiguous with no clear data handling practices (7). Payment methods include unusual options like CashApp and direct cryptocurrency payments in addition to card/PayPal, which is common in scam shops to avoid chargebacks (8). Content and blog appear sparsely updated and WHOIS shows the domain is very recently registered (2024-02), indicating short life and possibly disposable site (9). Additional red flags: hosted on shared cloud hosting, certificate is basic domain-validated, social profiles are placeholders or inactive, and online search reveals complaints and lack of reputable listings. Collectively these match a fake shopping/scam website profile."
+                     },
+    "total_tokens":  2212,
+    "prompt_tokens":  821,
+    "completion_tokens":  1391,
+    "total_cost":  0.0
+}

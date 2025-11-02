@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://dotaudiences.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site sells audience/viewer/follower packages with unusually low/guaranteed claims and \u0027free trial\u0027 language; uses urgency and psychological pressure (\u0027limited time\u0027, \u0027instant\u0027, \u0027guaranteed results\u0027); offers unlikely services (buying real human viewers/followers) and handling of services typically abused on common e-commerce sites; contact info is a generic Gmail with no business phone or physical address; privacy and refund information is vague; payment methods include cryptocurrency and gift cards (unusual and non-refundable); domain is recently registered with WHOIS privacy, and there are no credible external references or reviews. These factors align with the provided scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  1898,
+    "prompt_tokens":  823,
+    "completion_tokens":  1075,
+    "total_cost":  0.0
+}

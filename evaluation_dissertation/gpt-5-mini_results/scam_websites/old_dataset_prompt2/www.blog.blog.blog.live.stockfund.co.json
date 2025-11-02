@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.blog.blog.blog.live.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Summary of findings mapped to scam characteristics:\n- Website Quality: The URL could not be reached and the domain appears not to resolve or is unresponsive. No accessible site content; this indicates poor or non-existent website quality. The nested subdomain (blog.blog.blog.live.stockfund.co) is unusually constructed and atypical for legitimate businesses.\n- Presence/History: Web search for the exact URL and the base domain returned no authoritative results, reviews, or presence on known review sites, indicating the site is either brand-new, abandoned, or set up to hide identity \u2014 a strong red flag.\n- Credibility Signals: WHOIS lookup shows no public registrant details (domain unregistered or privacy-protected/minimally registered), meaning the owner is hidden. No credible trust signals found (no reviews, no verifiable licensing, no age/history to match claims).\n- Company Legitimacy & Contact Info: Because the site is unreachable and the domain lacks presence, there is no legitimate company information, contact phone/email, or address to verify; this absence is suspicious.\n- Pricing & Financial Promises: While no content was available to confirm pricing or investment claims, the domain name (stockfund) implies financial/investment offerings; combined with the other issues, this increases risk for financial scams.\n- Payment methods: No information available (another red flag when combined with inaccessibility).\n- Psychological Tricks: No content to analyze, but the overall pattern (complex hidden subdomain, no presence) is consistent with scam infrastructure.\n\nConclusion: The URL is highly suspicious and should be treated as fraudulent or unsafe. Do not provide personal or financial information or interact with the site. If you encountered this link in an email or social message, mark it as malicious and avoid clicking similar links."
+    },
+    "total_tokens": 1984,
+    "prompt_tokens": 947,
+    "completion_tokens": 1037,
+    "total_cost": 0.0
+}

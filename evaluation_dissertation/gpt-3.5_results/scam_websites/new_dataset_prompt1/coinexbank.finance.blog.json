@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://coinexbank.finance.blog",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Cryptocurrency scam website\n- reason: The website exhibits characteristics of a scam website such as promising profits through cryptocurrency trading and being hosted on a free blog platform.",
+                         "reason":  null
+                     }
+}

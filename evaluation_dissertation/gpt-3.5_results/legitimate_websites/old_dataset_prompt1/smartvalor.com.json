@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://smartvalor.com/en",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://smartvalor.com/en appears to be a legitimate site based on the information extracted from the text. There are no obvious signs of a scam based on the characteristics provided."
+}

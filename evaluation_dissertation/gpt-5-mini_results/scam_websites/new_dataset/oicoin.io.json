@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://oicoin.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises unrealistic guaranteed returns and free airdrops, uses urgency and psychological pressure, lacks verifiable company registration, uses a generic Gmail contact, provides vague privacy/terms, instructs unusual payment methods (crypto transfers and prepaid gift cards), hides registrant details (recent WHOIS with privacy), and has minimal independent web presence and warnings on social media — matching multiple scam characteristics."
+                     },
+    "total_tokens":  4689,
+    "prompt_tokens":  1680,
+    "completion_tokens":  3009,
+    "total_cost":  0.0
+}

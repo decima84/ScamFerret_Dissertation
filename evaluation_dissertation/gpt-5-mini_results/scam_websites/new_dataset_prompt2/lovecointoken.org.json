@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://lovecointoken.org/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No explicit unusually low prices or \u0027free\u0027 claims, but it promotes a meme token as an investment opportunity with speculative buy calls (Buy on PancakeSwap). Financial Promises: No explicit guaranteed returns, but the site uses promotional language typical of speculative token launches and roadmap promises (listings, growth) which can imply financial upside. Psychological Tricks: Uses FOMO/urgency and community calls (join Telegram, be part of the next big meme coin) to drive quick purchase decisions. Company Legitimacy: No verifiable company information; WHOIS shows privacy-protected registrant and very recent domain creation. Contact Info: No professional business phone/email — primary contact is via Telegram and social links. Website Quality: Simple site with limited professional detail; tokenomics/roadmap present but no verifiable audit reports linked; design and content are minimal. Credibility Signals: TLS cert and domain are new; audit/logos are unverified; lack of coverage on reputable sites; owner identity hidden. Payment methods: Only decentralized crypto swap links (PancakeSwap) and token contract; this is common for meme tokens but increases risk because buyers trade directly on DEX without protections. Presence/History: Very limited external presence and no authoritative reviews. Overall, the site displays several common indicators of high-risk or scam crypto/token projects (new domain with privacy, social-only contact, unverifiable audit/claims, social-engineering FOMO). Exercise extreme caution and treat as likely scam/high risk."
+                     },
+    "total_tokens":  2533,
+    "prompt_tokens":  944,
+    "completion_tokens":  1589,
+    "total_cost":  0.0
+}

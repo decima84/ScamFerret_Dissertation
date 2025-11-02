@@ -1,0 +1,9 @@
+{
+    "target_url": "https://the-crypto-boom.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website 'https://the-crypto-boom.com/' does not exhibit characteristics of a scam website based on the information extracted. It seems to be a legitimate platform promoting a cryptocurrency trading app with transparent information provided."
+    }
+}

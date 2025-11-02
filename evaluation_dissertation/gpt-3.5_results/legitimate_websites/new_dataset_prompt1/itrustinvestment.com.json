@@ -1,0 +1,9 @@
+{
+    "target_url": "https://itrustinvestment.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "Based on the WHOIS information and website content analysis, there are no clear indications of scam characteristics present. The website appears to be focused on investment services with a transparent approach, making it likely a legitimate website."
+    }
+}

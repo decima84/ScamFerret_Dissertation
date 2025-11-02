@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ezcryptozone.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the common characteristics of a scam website. It provides information about cryptocurrency trading, has transparent practices such as a cookie policy link, and the WHOIS information shows registration by a privacy protection service."
+    }
+}

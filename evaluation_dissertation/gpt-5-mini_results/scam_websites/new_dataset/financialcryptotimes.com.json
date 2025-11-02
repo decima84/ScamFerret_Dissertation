@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://financialcryptotimes.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site uses aggressive promotional language (free token claims, \u0027make 10x returns\u0027), targets psychological triggers with limited-time offers and exclusive claims (characteristic 1 and 3). It links to obscure external claim/affiliate landing pages promising free tokens or unreal returns (characteristic 2 and 5). WHOIS shows recent registration and privacy-protected registrant (characteristic 4 and 9). Contact info is generic email and no verifiable business address or team; privacy policy is short/generic (characteristics 6 and 7). Payment storefront is absent and payment/claim flows point to unusual/obscure third-party domains rather than standard reputable services (characteristic 8). Together these indicators strongly suggest the site is fraudulent or at least heavily involved in potentially scammy affiliate token claims.",
+                         "result":  true
+                     },
+    "total_tokens":  1946,
+    "prompt_tokens":  823,
+    "completion_tokens":  1123,
+    "total_cost":  0.0
+}

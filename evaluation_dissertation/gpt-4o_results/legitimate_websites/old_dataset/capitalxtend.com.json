@@ -1,0 +1,9 @@
+{
+  "target_url": "https://capitalxtend.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Following evaluation of content, ownership, and policies, the site is best treated as legitimate."
+  }
+}

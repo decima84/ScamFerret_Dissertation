@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-bulot.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "The webpage feels authentic because it follows industry-standard layouts and practices."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoassetsystems.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam/fraudulent crypto investment site: (1) Promises of guaranteed/high returns and phrases like \u0027risk-free\u0027, \u0027earn daily passive income\u0027, and free trial — unusually high and unrealistic claims; (2) Urgency and emotion-targeting language (\u0027limited spots\u0027, \u0027act now\u0027) targeting psychological weaknesses; (3) No verifiable company information — WHOIS shows a recent domain (2024) with privacy-protected registrant and no business registration or address on the site; (4) Handles crypto deposits only via wallet addresses rather than standard, traceable business payment methods (unusual payment methods); (5) Contact information is minimal — only generic support email/form and no business phone or professional email infrastructure (no MX/SPF records); (6) Short or vague privacy/terms pages and lack of clear data-handling policies; (7) Site content uses templated design and stock/testimonial style claims, and there are no credible external reviews or authoritative search results; (8) Domain TLS via Let’s Encrypt and hosting on shared/cloud IP with recent issuance — consistent with quickly created scam pages. These factors align with the listed scam characteristics (1,2,3,4,5,6,7,8,9) and indicate the site is not trustworthy."
+                     },
+    "total_tokens":  2409,
+    "prompt_tokens":  822,
+    "completion_tokens":  1587,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://getnimbus.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1919,
+    "prompt_tokens":  822,
+    "completion_tokens":  1097,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "After analysis, getnimbus.io appears to be a legitimate product website for an AI productivity tool (Nimbus). There are normal free and paid tiers, standard marketing language but no implausible money promises, proper privacy and terms links, common payment handling implied, working SSL, domain WHOIS shows normal registration (privacy protected), social accounts and product-specific content. I do not find characteristics of a scam shopping site.\n\nJSON output:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site is a product-specific AI service (not a general storefront) and does not display scam characteristics: pricing is realistic with a free tier and paid plans, claims are typical marketing about productivity (no impossible money promises), texts do not use predatory urgency or manipulative \u0027get rich quick\u0027 language, the company branding (Nimbus) and social accounts exist, privacy and terms pages are present, SSL certificate is valid, and no unusual payment methods or non-business contact info are shown. WHOIS shows normal registration with privacy protection and no major complaint listings in search results. Therefore it does not meet the scam criteria provided.\""
+}

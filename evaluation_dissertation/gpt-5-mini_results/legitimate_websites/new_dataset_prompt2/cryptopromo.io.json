@@ -1,0 +1,13 @@
+{
+  "target_url": "https://cryptopromo.io",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Based on the information reviewed, the website should be considered legitimate."
+  },
+  "total_tokens": 2273,
+  "prompt_tokens": 943,
+  "completion_tokens": 1330,
+  "total_cost": 0.0
+}

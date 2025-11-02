@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://litbit.exchange/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Based on the checklist:\n- Pricing \u0026 Offers: No explicit unusually low prices or \u0027free\u0027 claims observed; however marketing emphasises \u0027low fees\u0027 without specifics (flagged as incomplete transparency).\n- Financial Promises: No explicit guaranteed returns or pyramid/referral promises were seen, but it is a crypto exchange which inherently involves financial risk and the site lacks regulatory disclosures.\n- Psychological Tricks: The site pushes quick onboarding \u0027Start trading in 3 steps\u0027 and has a Telegram invite (common for dubious operators to move users to chat channels), which is a psychological nudge and a communication channel often used by scams.\n- Company Legitimacy: WHOIS shows domain created recently (2024) and uses WHOIS privacy (registrant hidden). No corporate registration, physical address, or verifiable company details presented on site.\n- Contact Info: Only an email support@litbit.exchange and Telegram link found; no phone number or professional contact details. Reliance on Telegram is suspect.\n- Website Quality: The site appears functional with few spelling errors, but content is minimal and generic. Fee detail pages exist but lacked visible clear fee tables in the extracted content. Low quality signals include generic testimonials and limited transparency.\n- Credibility Signals: Uses Let\u0027s Encrypt DV certificate (normal), no regulatory license disclosures, site age is very recent, social profiles are new and low-followed. Testimonials and trust signals are generic and unverifiable.\n- Payment methods: Claimed support for cards and bank transfers but without clear processor names or safeguards; no visible KYC/AML regulatory references.\n- Presence/History: Very limited presence in search results, no reviews on major sites, minimal social proof — indicates a new or obscure service, increasing risk.\nOverall, the combination of a new domain with privacy protection, minimal verifiable company information, reliance on Telegram, sparse external reputation, and generic marketing content aligns with typical scam indicators. Recommend treating as high-risk, avoiding deposits, and seeking regulated, well-reviewed exchanges instead."
+                     },
+    "total_tokens":  2787,
+    "prompt_tokens":  942,
+    "completion_tokens":  1845,
+    "total_cost":  0.0
+}

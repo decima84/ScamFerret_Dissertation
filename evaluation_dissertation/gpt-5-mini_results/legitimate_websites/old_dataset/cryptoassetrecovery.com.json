@@ -1,0 +1,13 @@
+{
+  "target_url": "https://cryptoassetrecovery.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Considering the combined on-site and external signals, the site is best classified as legitimate."
+  },
+  "total_tokens": 2308,
+  "prompt_tokens": 823,
+  "completion_tokens": 1485,
+  "total_cost": 0.0
+}

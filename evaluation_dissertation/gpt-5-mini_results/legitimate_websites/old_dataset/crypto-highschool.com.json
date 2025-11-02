@@ -1,0 +1,13 @@
+{
+  "target_url": "https://crypto-highschool.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Upon re-evaluating all factors, the service does not meet the criteria for a scam and is treated as legitimate."
+  },
+  "total_tokens": 2438,
+  "prompt_tokens": 822,
+  "completion_tokens": 1616,
+  "total_cost": 0.0
+}

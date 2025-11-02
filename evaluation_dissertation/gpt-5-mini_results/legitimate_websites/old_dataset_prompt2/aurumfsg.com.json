@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://aurumfsg.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: \n- Pricing \u0026 Offers: Site advertises bonuses and high-leverage offers (leverage up to 1:500) and promotions that are common in fraudulent trading schemes (flags under Pricing \u0026 Offers).\n- Financial Promises: Implicit promises of easy trading gains with high leverage and welcome bonuses; no verifiable performance or realistic risk explanations (flags under Financial Promises).\n- Psychological Tricks: Uses urgency/FOMO elements (promotions, Telegram invites for updates), and marketing language like \u0027Trade with confidence\u0027 and \u0027competitive spreads\u0027 without verifiable data (flags under Psychological Tricks).\n- Company Legitimacy: Claims to be licensed by an authority named \u0027Aurum Financial Services Group Authority\u0027 which has no record; company address appears generic/placeholder (\u002712 Example Street\u0027) and WHOIS uses privacy protection — domain newly registered in 2024 (flags under Company Legitimacy and Presence/History).\n- Contact Info: Uses a generic contact email (contact@aurumfsg.com), invites to Telegram and WhatsApp for support, and a partial/ambiguous phone number; these are poor business contact practices (flags under Contact Info).\n- Website Quality: Visible grammar/punctuation issues, generic stock images and logos, and possibly fake awards and testimonials (flags under Website Quality and Credibility Signals).\n- Credibility Signals: No presence on established review sites, owner hidden via WHOIS privacy, short-lived Let\u0027s Encrypt certs, and offered \u0027license\u0027 PDF hosted on the site with no external validation (flags under Credibility Signals).\n- Payment methods: Shows crypto and direct transfer methods commonly abused by scammers; no use of reputable escrow or verifiable merchant processors shown (flags under Payment methods).\n- Presence/History: Domain created recently (2024-03-10) and virtually no independent reviews or regulatory listings (flags under Presence/History).\nOverall, the site demonstrates multiple indicators of a fraudulent financial/trading service and should be treated as a scam. Avoid providing personal information or depositing funds."
+                     },
+    "total_tokens":  2639,
+    "prompt_tokens":  944,
+    "completion_tokens":  1695,
+    "total_cost":  0.0
+}

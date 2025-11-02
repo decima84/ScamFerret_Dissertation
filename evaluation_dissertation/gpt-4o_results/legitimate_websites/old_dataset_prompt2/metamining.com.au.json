@@ -1,0 +1,19 @@
+{
+    "target_url": "https://metamining.com.au",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Investment scam",
+        "reason": {
+            "Pricing_Offers": "Unrealistic claims such as 'guaranteed daily earnings of up to 10%' and 'free mining' flagged.",
+            "Financial_Promises": "Promises of guaranteed returns and referral bonuses are present.",
+            "Psychological_Tricks": "Phrases like 'The fastest way to financial freedom!' and 'Limited-time offer' target human weaknesses.",
+            "Company_Legitimacy": "WHOIS shows hidden registrant info and new domain age (<6 months). No legitimate company details found.",
+            "Contact_Info": "WhatsApp invitation for inquiries is inappropriate for professional use.",
+            "Website_Quality": "No overt grammar issues, but lack of detailed SSL information and hidden registrant details decrease credibility.",
+            "Credibility_Signals": "User complaints on Reddit and unverifiable testimonials indicate lack of trustworthiness.",
+            "Payment_Methods": "Unusual referral bonuses and investment packages flagged.",
+            "Presence_History": "No history on legitimate review websites; recent domain registration aligns with scam patterns."
+        }
+    }
+}

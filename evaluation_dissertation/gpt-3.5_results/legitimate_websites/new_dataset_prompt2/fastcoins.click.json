@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fastcoins.click",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website exhibits multiple red flags including unrealistic financial promises, lack of company legitimacy, absence of credible contact information, and questionable payment methods."
+    }
+}

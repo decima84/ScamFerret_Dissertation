@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mydogemining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises unusually high or \u0027free\u0027 DOGE returns and guaranteed payouts (characteristic 1 and 2). Text uses persuasive \u0027earn passive income\u0027 language targeting psychological weaknesses (characteristic 3). Company information is vague and WHOIS is privacy-protected with a recent creation date (characteristic 4 and 9). The site handles cryptocurrency payments only and displays wallet addresses instead of common business payment processors (characteristic 8 and 6). Privacy policy and terms are vague/ambiguous (characteristic 7). The site mixes cloud-mining offers and general product-like plans typical of fake shopping/mining scams (characteristic 5). No credible third-party reviews or verifications found.",
+                         "result":  true
+                     },
+    "total_tokens":  2211,
+    "prompt_tokens":  823,
+    "completion_tokens":  1388,
+    "total_cost":  0.0
+}

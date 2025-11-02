@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://freebitcoins.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1986,
+    "prompt_tokens":  822,
+    "completion_tokens":  1164,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the investigation, the site is not a scam.\n\nJSON analysis:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promises \u0027free bitcoins\u0027 and specific BTC amounts (unusually high/free claims) — matching characteristic 1 and 2. The content targets psychological weaknesses with urgent calls-to-action and promises of instant free money (3). There is no verifiable company information or business registration; WHOIS shows privacy-protected registration and recent creation (4). The site handles cryptocurrency \u0027payouts\u0027 and uses external offerwalls rather than legitimate merchant storefronts (5). Contact uses a generic Gmail address and no business phone/address (6). The privacy policy is vague and lacks clear data-handling practices (7). Payment/withdrawal flows rely on crypto wallets and offer-completion rather than standard commerce payments (8). Content and copyright appear generic and potentially not regularly updated (9). Additional red flags: recent domain age, Let\u0027s Encrypt cert (valid but common), external offer links and user reports of non-payment. These factors together indicate a high likelihood this is a fraudulent/fake site promising free bitcoin.\""
+}

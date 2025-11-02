@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website exhibits financial promises, questionable company legitimacy, and odd contact information, indicating it may be a cryptocurrency investment scam."
+    }
+}

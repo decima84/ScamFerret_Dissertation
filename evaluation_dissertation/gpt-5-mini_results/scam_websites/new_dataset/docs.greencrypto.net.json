@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://docs.greencrypto.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "New, privacy-protected domain with inconsistent documentation dates; placeholder team names and vague bios; unrealistic financial promises (free universal airdrop, up to 25% APR with no lock-up); minimal verifiable external presence; likely copied template — these match multiple scam characteristics (1,2,4,7,9)."
+                     },
+    "total_tokens":  3714,
+    "prompt_tokens":  822,
+    "completion_tokens":  2892,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://swaplyn.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site exhibits multiple scam characteristics: (1) Unusually low prices and aggressive \u0027up to 90% off\u0027 / \u0027limited time\u0027 / \u0027free shipping\u0027 urgency claims. (2) Offers many brand-name products at unrealistic prices (handling different products from common e-commerce sites) without authorization. (3) Uses psychologically targeted urgency/limited-offer text. (4) About/Contact info lacks verifiable company registration; WHOIS shows recent registration with privacy protection. (5) Contact methods are generic (support@swaplyn.com, vague phone) and no proper business address. (6) Privacy policy and terms are generic/ambiguous. (7) Payment options emphasize unusual methods (crypto/bank transfer) rather than standard secure payment processing. (8) No credible external reviews or reputation; search results and link inspection indicate site templates similar to known scam stores. Combined indicators strongly suggest a fake shopping/scam site.",
+                         "result":  false
+                     },
+    "total_tokens":  1917,
+    "prompt_tokens":  821,
+    "completion_tokens":  1096,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elitefxexpert.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam website",
+        "reason": "The website exhibits characteristics of a financial scam website, including unrealistic return promises, questionable company legitimacy, limited contact information, and dubious credibility signals."
+    }
+}

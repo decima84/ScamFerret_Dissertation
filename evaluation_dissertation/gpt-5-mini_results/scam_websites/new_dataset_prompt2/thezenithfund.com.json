@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://thezenithfund.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple red flags consistent with a scam investment website based on the provided criteria: Pricing \u0026 Offers: The site promises unusually high target returns (\"up to 35% annually\") and \u0027guaranteed monthly payouts\u0027 — unrealistic financial promises. Financial Promises: Guarantees and referral bonuses (10% of referred investments) are present, suggestive of pyramid/referral-driven mechanics. Psychological Tricks: Uses urgency/limited spots, \u0027join our Telegram for exclusive deals\u0027 and persuasive CTAs — classic FOMO/urgency social engineering. Company Legitimacy: No named team, no verifiable company registration or legitimate office details (address appears generic); WHOIS uses privacy protection and the domain is very new (created 2024-02-15), inconsistent with claims like awards or long track record. Contact Info: Phone shown is a generic toll-free-style number and email is a general support address (no corporate validation). Website Quality: Some internal links produce 500 errors, minor spelling/grammar issues, missing alt text, and inconsistent badges/logos. Credibility Signals: Fake/unverified badges (e.g., \u0027SEC Registered\u0027 shown as image without verifiable registration number), testimonials are generic and unverifiable; no independent reviews or entries on major review platforms. Payment methods: Site emphasises investing and referral but provides no transparent, reputable custodial or bank partner info. Presence/History: Domain is very new and there are no independent reviews or media coverage. Additional notes: SSL certificate is a basic Let\u0027s Encrypt cert (common but no organizational validation), hosting on DigitalOcean and WHOIS privacy are not themselves definitive but combined with other factors increase suspicion. Given the confluence of unrealistic guarantees, referral incentives, lack of verifiable corporate identity, new domain, absence of external verifiable reviews, and technical site issues, this site matches common patterns of scam investment/fake fund sites and should be treated as fraudulent. Recommended action: Do not provide funds or personal information; report to local authorities/financial regulator and block the site."
+                     },
+    "total_tokens":  3625,
+    "prompt_tokens":  1995,
+    "completion_tokens":  1630,
+    "total_cost":  0.0
+}

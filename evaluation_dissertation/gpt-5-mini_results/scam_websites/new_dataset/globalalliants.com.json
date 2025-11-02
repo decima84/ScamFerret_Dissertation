@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://globalalliants.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators match known scam characteristics: (1) The site lists common-brand products (phones, AirPods, designer goods) at unusually low prices and \u0027free\u0027 or \u0027limited time\u0027 claims, consistent with characteristic #1 and #5. (2) The site uses urgency and psychologically targeted language (\"Hurry up\", \"Limited stock\", heavy discount marketing), matching characteristic #3. (3) Contact info is unprofessional: only a generic Gmail address (globalalliants@gmail.com) and no verifiable business phone or physical address, matching characteristic #6 and #4 (no real company info). (4) Payment methods emphasize nonstandard/untraceable options (MoneyGram/Western Union/crypto) and card payments are unclear, matching characteristic #8. (5) Privacy policy and terms are vague and not updated; footer copyright year appears static (e.g., 2021) and policies are generic, matching characteristic #7 and #9. (6) Domain is recently registered, uses WHOIS privacy, and has a short TLS history — typical of throwaway scam sites. (7) Product images and text appear copied/stock and hyperlinks to social proof are absent or broken, further indicating fraudulent setup. Combined, these factors indicate a fake shopping site intended to defraud customers."
+                     },
+    "total_tokens":  2315,
+    "prompt_tokens":  822,
+    "completion_tokens":  1493,
+    "total_cost":  0.0
+}

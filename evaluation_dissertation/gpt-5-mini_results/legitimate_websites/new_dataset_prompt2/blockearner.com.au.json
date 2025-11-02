@@ -1,0 +1,13 @@
+{
+  "target_url": "https://blockearner.com.au",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (investment/crypto trading scam)",
+    "reason": "The findings across criteria are consistent with a legitimate operation."
+  },
+  "total_tokens": 2745,
+  "prompt_tokens": 944,
+  "completion_tokens": 1801,
+  "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "target_url": "https://geekforce.nl",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "On balance, the findings point to a legitimate website."
+  },
+  "total_tokens": 2881,
+  "prompt_tokens": 943,
+  "completion_tokens": 1938,
+  "total_cost": 0.0
+}

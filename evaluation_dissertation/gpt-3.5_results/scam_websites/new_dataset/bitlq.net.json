@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitlq.net/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content extracted from the website https://bitlq.net/, it does not exhibit the characteristics of a scam website. The website appears to be offering a trading platform for cryptocurrencies with AI support, providing detailed information on how their system works and the benefits it offers to users."
+}

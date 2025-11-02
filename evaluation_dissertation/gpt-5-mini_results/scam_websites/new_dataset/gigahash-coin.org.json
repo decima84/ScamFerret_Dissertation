@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://gigahash-coin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of a scam per the provided characteristics: (1) The site promises unusually high returns (e.g., \u0027Earn up to 250% APY\u0027, \u0027Guaranteed returns\u0027) and \u0027free miner\u0027 offers (unrealistic financial claims). (2) Text uses psychological triggers (\u0027Act fast\u0027, \u0027Limited time\u0027, \u0027Get rich quick\u0027). (3) Contact information is inadequate for a legitimate business (only a generic Gmail address and single phone number; WHOIS shows privacy-protected registrant). (4) Domain was registered recently and with privacy protection; TLS cert is a basic Let\u0027s Encrypt cert issued recently — typical of throw-away scam sites. (5) Payment methods are unusual/crypto-only with direct wallet addresses rather than standard business payment processors. (6) Company information and legal/registration details are absent or ambiguous; privacy/policy pages are thin or missing. (7) Search engine and web reputation checks show no legitimate references and only low-quality reposts or forum warnings. (8) The site handles a cryptocurrency \u0027product\u0027 with unrealistic guarantees and lacks credible verification. These match several of the listed scam characteristics (1,2,3,4,6,7,8,9). Therefore the URL is judged to be a scam."
+                     },
+    "total_tokens":  1983,
+    "prompt_tokens":  824,
+    "completion_tokens":  1159,
+    "total_cost":  0.0
+}

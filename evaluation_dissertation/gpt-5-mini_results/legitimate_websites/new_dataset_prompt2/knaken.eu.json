@@ -1,0 +1,13 @@
+{
+    "target_url": "https://knaken.eu",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple risk factors consistent with a loan-scheme or fake lending site were identified: (1) Pricing & Offers: Promises of fast loans, 'direct geld', and 'geen BKR toets' (no credit check) \u2014 unusually attractive terms that target vulnerable borrowers. (2) Financial Promises: Implicit guaranteed/fast approval messaging ('Aanvraag in 2 minuten', 'Direct geld') and framing that approval is easy, which is common in predatory/fraud lending operations. (3) Psychological Tricks: Urgent call-to-actions and speed-oriented phrasing to induce quick sign-ups ('Snel antwoord', 'Direct geld', 'Aanvragen' buttons). (4) Company Legitimacy: WHOIS shows a very recent registration with privacy-protected registrant details and no verifiable company registration found in official Dutch business registries. (5) Contact Info: Contact uses privacy-focused email (ProtonMail) and a short-format phone link; email and minimal contact are suspicious for regulated lending businesses. (6) Website Quality: Basic/simple template, limited content on terms/privacy pages, and lack of authoritative credibility signals. (7) Credibility Signals: No verifiable licenses, no presence on consumer review sites or KvK; TLS certificate is recent (Let's Encrypt) \u2014 all consistent with a newly created, low-transparency site. (8) Payment methods: Loan application requires personal data and promises of funding, but safe/regulated payment or lending partner info is absent. (9) Presence/History: Minimal external references, no reputable reviews, and recent domain age make it high-risk. Given these factors, the site is likely a fraudulent/predatory loan operation rather than a legitimate, regulated lender."
+    },
+    "total_tokens": 2306,
+    "prompt_tokens": 942,
+    "completion_tokens": 1364,
+    "total_cost": 0.0
+}

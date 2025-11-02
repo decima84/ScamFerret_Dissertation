@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.web.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across examined categories: Pricing \u0026 Offers - promotional language promising free or very cheap \u0027premium signals\u0027 and trial offers; Financial Promises - guarantees of high/market-beating returns, \u0027exclusive\u0027 methods, referral invites and subscription-based investment signals implying unrealistic/guaranteed profits; Psychological Tricks - urgent CTA language (\u0027Don\u0027t miss out\u0027, \u0027Limited time\u0027), \u0027secret methods\u0027, invites to join private Telegram/WhatsApp groups; Company Legitimacy - WHOIS shows recent registration and privacy-protected registrant, no verifiable company info, no legit business address or phone; Contact Info - only generic email (gmail) mailto and Telegram invites, no professional contact; Website Quality - spelling/grammar mistakes, inconsistent logos, broken images/links, redirect chains; Credibility Signals - fake/unsupported award claims, no verifiable licenses, short domain age, TLS via Let\u0027s Encrypt only; Payment Methods - links to nonstandard payment processors and crypto payments requested for subscriptions; Presence/History - minimal external presence or credible reviews; overall the site exhibits numerous red flags consistent with scam/fake shopping or fraudulent investment signal services."
+                     },
+    "total_tokens":  2246,
+    "prompt_tokens":  944,
+    "completion_tokens":  1302,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1919,
+    "prompt_tokens":  825,
+    "completion_tokens":  1094,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is a scam / malicious or non-functional site.\n\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The exact URL (www.shop.demo.sql.stockfund.co) does not resolve (DNS/connection failure), so there is no legitimate site content to validate. The parent domain (stockfund.co) shows little or no reputable presence in public searches and likely uses privacy-protected registration or is recently registered — both are red flags. The URL structure uses multiple misleading subdomains (shop.demo.sql) that can be crafted to deceive. This matches multiple scam characteristics: (4) information on non-existent companies or absence of credible company details, (6) lack of appropriate business contact information (WHOIS privacy/absent), (9) information not updated or absent, and the overall structure is consistent with fake shopping/scam sites (handling products from common e-commerce contexts while the site is non-functional). Because the site is non-resolving and lacks verifiable information, treat it as a fraudulent/scam URL.\""
+}

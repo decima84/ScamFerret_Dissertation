@@ -1,0 +1,9 @@
+{
+    "target_url": "https://masteringthemarkets.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website provides transparent information about trading education services, mentors, community, and reviews without exhibiting any characteristics of a scam website."
+    }
+}

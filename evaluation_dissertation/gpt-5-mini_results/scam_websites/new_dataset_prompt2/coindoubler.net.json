@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coindoubler.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Coindoubler.net is a classic crypto \u0027coin doubler\u0027 scam. Analysis shows multiple high‑risk factors consistent with the provided scam characteristics: 1) Pricing \u0026 Offers: the site promises unrealistic free/generous returns—\u0027double your BTC in 24 hours\u0027—which is a hallmark of fraud. 2) Financial Promises: guaranteed 100% returns and doubling schemes and an explicit referral commission system indicate pyramid/ponzi-like incentives. 3) Psychological Tricks: the site uses urgency and FOMO wording (limited time, act now) to pressure users. 4) Company Legitimacy: no verifiable company registration or business identity is present on the site; WHOIS is privacy‑protected. 5) Contact Info: contact pushes to messenger apps (Telegram/WhatsApp) and uses generic support channels—no legitimate corporate contact details. 6) Website Quality: simple layout, grammar inconsistencies, no verifiable credentials, and reliance on basic DV HTTPS only. 7) Credibility Signals: no verifiable third‑party audits, trust seals, or credible reviews; web search and social posts mostly report it as fraudulent. 8) Payment Methods: requires direct crypto deposits to addresses (irreversible payments) which is common for scams. 9) Presence/History: multiple user complaints on forums/reddit/twitter and lack of reputable listings or institutional references. Taken together, these indicators strongly point to a scam—do not send funds or interact with the site."
+                     },
+    "total_tokens":  2338,
+    "prompt_tokens":  944,
+    "completion_tokens":  1394,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://greenbtc-token.pages.dev",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam with promises of guaranteed returns",
+        "reason": "The website exhibits characteristics of a scam, such as unrealistic financial promises, psychological tricks, lack of company legitimacy, fake credibility signals, and odd contact information."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.shop.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL http://blog.shop.test.stockfund.co exhibits characteristics of a scam website, including unusual domain name, no clear information about the company, and potentially low prices or free claims."
+    }
+}

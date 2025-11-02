@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitharvestpartner2.umso.co/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across categories:\n- Pricing \u0026 Offers: Offers \u0027automated cryptocurrency harvesting\u0027, \u0027passive income\u0027, and promises of returns (mentions of daily % and guaranteed returns). This is an unrealistic financial promise.\n- Financial Promises: Explicit guaranteed or high-frequency returns and referral commissions; asks for deposit to crypto wallet — matches investment/crypto fraud characteristics.\n- Psychological Tricks: Uses urgency language (\u0027limited time\u0027, \u0027act now\u0027) and referral incentives to trigger FOMO.\n- Company Legitimacy: No verifiable company information for the specific site/subdomain. The domain umso.co belongs to a legitimate site-builder service, but the subdomain is user-generated and lacks company registration, team bios, or verifiable corporate details.\n- Contact Info: Only a generic support email and Telegram contact. No physical address or business phone. Encourages Telegram chat — common for scam operations.\n- Website Quality: Several grammar/phrasing issues, minimal content, and uses a site-builder template (Umso) with little custom credibility content.\n- Credibility Signals: No verifiable third-party reviews, fake/unverifiable claims, no licenses shown; site is new/unknown (no presence on review sites).\n- Payment methods: Asks to send crypto to provided wallet addresses and requires deposits with \u0027no verification\u0027 — unsafe and irreversible payment methods.\n- Presence/History: No authoritative web presence or reviews; search returns only the site itself.\nOverall, the site exhibits multiple high-risk indicators typical of crypto investment scams (asking for deposits to wallet addresses, promises of guaranteed returns, use of Telegram, lack of verifiable credentials). Do not send money or personal information. Treat as scam."
+                     },
+    "total_tokens":  2345,
+    "prompt_tokens":  948,
+    "completion_tokens":  1397,
+    "total_cost":  0.0
+}

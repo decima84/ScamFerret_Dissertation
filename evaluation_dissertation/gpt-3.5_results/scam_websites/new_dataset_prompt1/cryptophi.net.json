@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptophi.net/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Potential cryptocurrency scam\n- reason: The website exhibits characteristics of a scam",
+                         "reason":  null
+                     }
+}

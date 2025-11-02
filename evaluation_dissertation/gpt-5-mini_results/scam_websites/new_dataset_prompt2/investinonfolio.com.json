@@ -1,0 +1,13 @@
+{
+    "target_url": "https://investinonfolio.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Pricing & Offers: Promises of high/guaranteed returns (e.g., 3-5% daily, 150% in 7 days), referral bonuses, and urgency offers indicate unrealistic financial claims. Financial Promises: Clear HYIP-style guaranteed returns and profit guarantees; investment returns tied to deposits. Psychological Tricks: Uses urgency (\u201cLimited time offer\u201d), FOMO language, and referral incentives. Company Legitimacy: No verifiable company registration, WHOIS privacy enabled, newly created domain (May 2024), no team bios or legitimate company details. Contact Info: Only a contact form, Telegram/WhatsApp invite links and no proper business phone/address; WhatsApp number is generic. Website Quality: Multiple grammar/phrasing errors, generic logos/awards, broken or circular links. Credibility Signals: Fake awards and testimonials (stock images), no presence on reputable review websites, short-lived Let's Encrypt cert only. Payment methods: Requests cryptocurrencies and gift cards\u2014common unsafe payment methods for scams. Presence/History: Minimal external references; site indexed only in directories listing many HYIP scam sites. Overall, the site exhibits numerous red flags consistent with fraudulent investment/HYIP scams, and should be considered a scam."
+    },
+    "total_tokens": 2706,
+    "prompt_tokens": 943,
+    "completion_tokens": 1763,
+    "total_cost": 0.0
+}

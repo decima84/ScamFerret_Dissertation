@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://tradingacademy.bg",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2282,
+    "prompt_tokens":  822,
+    "completion_tokens":  1460,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site appears legitimate and not a scam.\n\nJSON output:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site returns 200 OK and contains coherent content for a trading education company (courses, about, contact, privacy, terms). WHOIS shows registration to a named organization (Trading Academy EOOD) since 2020. Payment methods listed are common (card, bank transfer, PayPal). No unusually low/free price claims or impossible money guarantees were found; prices start around 299 BGN with discounts. Contact info (local phone, email, physical address) is provided. Privacy and terms pages exist. SSL and DNS records show normal hosting and Let\u0027s Encrypt certificate. Web searches found no scam reports or blacklist entries. Based on the provided scam characteristics, the site does not exhibit the red flags indicating a scam.\""
+}

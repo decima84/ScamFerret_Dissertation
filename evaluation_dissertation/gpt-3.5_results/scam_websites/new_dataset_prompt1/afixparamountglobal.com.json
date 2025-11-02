@@ -1,0 +1,9 @@
+{
+    "target_url": "https://afixparamountglobal.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment website",
+        "reason": "The website makes unrealistic financial promises, lacks transparency in WHOIS information, has odd contact info, and displays generic reviews and unverifiable licenses."
+    }
+}

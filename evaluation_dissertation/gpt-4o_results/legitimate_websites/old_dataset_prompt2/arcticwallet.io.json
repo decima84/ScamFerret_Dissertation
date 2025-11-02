@@ -1,0 +1,9 @@
+{
+    "target_url": "https://arcticwallet.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Potential Cryptocurrency Service",
+        "reason": "The website displays professional design and features, including encryption and social media links. However, privacy protection in WHOIS, reliance on Telegram chat, and absence of user reviews or discussions raise concerns about company legitimacy and presence."
+    }
+}

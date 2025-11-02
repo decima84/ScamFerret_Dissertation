@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bithunter.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bithunter.io does not exhibit characteristics of a scam website. It offers legitimate cryptocurrency exchange services and has publicly available WHOIS information."
+    }
+}

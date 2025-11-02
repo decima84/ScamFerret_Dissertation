@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bancaprofilo.tinaba.it",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The WHOIS information indicates that the domain is registered to a legitimate company, Tinaba S.p.A. based in Milan, Italy. The website is accessible and does not exhibit clear signs of a scam based on the provided characteristics."
+    }
+}

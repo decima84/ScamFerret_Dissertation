@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The website \"http://test.gzrbablog.shop.ru.stockfund.co\" exhibits characteristics of a scam website",
+                         "reason":  null
+                     }
+}

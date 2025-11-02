@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fastmining.fr",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason : The site exhibits multiple scam characteristics: unusually guaranteed high returns (\"0.8% per day\") and limited-time urgency; promises of easy money and guaranteed profitability (characteristics 1 and 2). It uses psychological triggers (\"Offre limitée\"",
+                         "reason":  null
+                     },
+    "total_tokens":  1931,
+    "prompt_tokens":  822,
+    "completion_tokens":  1109,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://smartvalor.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises found. Financial Promises: No guaranteed or unrealistic returns, no pyramid/referral investment schemes present. Psychological Tricks: No strong urgency/FOMO/secret-method messaging observed. Company Legitimacy: Company information, Swiss address, team and press mentions present; WHOIS shows multi-year domain registration and registrant organization (not hidden). Contact Info: Contact form and Swiss address present; no odd phone/email on homepage. Website Quality: Professional design, functioning links, legal pages and blog with recent posts; no obvious spelling/grammar issues. Credibility Signals: Press coverage, LinkedIn presence, regulatory/compliance language and valid TLS certificates; site history predates claims. Payment methods: No uncommon/unsafe payment methods advertised. Presence/History: Multiple external references and news articles found; no major scam reports detected. Overall assessment indicates a legitimate service rather than a scam."
+                     },
+    "total_tokens":  2386,
+    "prompt_tokens":  943,
+    "completion_tokens":  1443,
+    "total_cost":  0.0
+}

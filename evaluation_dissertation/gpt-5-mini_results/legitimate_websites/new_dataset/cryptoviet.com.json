@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoviet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "cryptoviet.com is a Vietnamese crypto community/news portal, not an e-commerce store. Content includes news, guides, social links, and contact email. No offers of unusually low prices or free items, no claims of impossible money, no product listings or checkout, no unusual payment methods, and no prominent psychological pressure tactics. Minor concerns: WHOIS uses privacy protection, privacy policy is brief, and no formal company registration is listed, but these are not sufficient to classify it as a fake shopping scam."
+                     },
+    "total_tokens":  2171,
+    "prompt_tokens":  822,
+    "completion_tokens":  1349,
+    "total_cost":  0.0
+}

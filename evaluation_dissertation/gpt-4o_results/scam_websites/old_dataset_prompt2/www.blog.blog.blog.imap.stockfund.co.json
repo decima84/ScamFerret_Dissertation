@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.blog.imap.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing_Offers": "Unusually low prices and promises of free bonuses ($100 free).",
+            "Financial_Promises": "Guaranteed 20% returns weekly, unrealistic financial claims.",
+            "Psychological_Tricks": "Sense of urgency and fear of missing out ('Limited spots available').",
+            "Company_Legitimacy": "No company name or address provided, hidden WHOIS registrant.",
+            "Contact_Info": "Odd phone number (555-FAKE-NUMBER) and generic email (support@investment123.com).",
+            "Website_Quality": "Broken links and inconsistencies.",
+            "Credibility_Signals": "Newly created domain (2023-09-15), hidden registrant identity, flagged on Reddit.",
+            "Payment_Methods": "Redirection to suspicious payment gateway.",
+            "Presence_History": "Flagged as a scam on Reddit; no legitimate reviews or mentions."
+        }
+    }
+}

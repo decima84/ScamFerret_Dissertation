@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.blog.magento2.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Not reachable; no content to check pricing. However, repeated \u0027magento2.shop\u0027 subdomain suggests imitation of e-commerce platform (Magento) often used in fake shops.",
+                                        "Financial Promises":  "No content to show investment/returns claims, but domain \u0027stockfund\u0027 implies financial/pop-up investment angle which can be used for scams.",
+                                        "Psychological Tricks":  "No page content available due to non-resolution, but the artificially long repetitive subdomain is typical of mass-generated scam URLs meant to mislead or bypass filters.",
+                                        "Company Legitimacy":  "WHOIS shows privacy-protected or minimal registration data and recent creation; no verifiable company information or legitimate contact details.",
+                                        "Contact Info":  "No contact info available because the site is unreachable; absence of business email/phone is a red flag.",
+                                        "Website Quality":  "DNS resolution failed / 404; no site content; malformed long subdomain naming convention (\u0027blog.blog.blog...\u0027) indicates low-quality or automated setup.",
+                                        "Credibility Signals":  "No certificates found, no presence in search results or review sites, and site age is recent — all indicate lack of credibility.",
+                                        "Payment methods":  "No payment information available due to unreachable site; use of \u0027magento2.shop\u0027 subdomain implies an e-commerce façade but no trusted payment signals.",
+                                        "Presence/History":  "No listings on known review sites, searches return no legitimate references — suggests a new/suspicious domain or ephemeral scam page."
+                                    }
+                     },
+    "total_tokens":  1889,
+    "prompt_tokens":  951,
+    "completion_tokens":  938,
+    "total_cost":  0.0
+}

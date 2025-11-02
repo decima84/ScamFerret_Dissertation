@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test.bitclub.group/en/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam related to Bitcoin mining and investments",
+        "reason": "The website promotes guaranteed returns through mining pool purchases and member introductions, uses psychological tricks to emphasize the urgency and potential value of Bitcoin, lacks transparency in company legitimacy and credibility signals."
+    }
+}

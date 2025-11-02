@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.coinstrat.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a business-to-business crypto marketing and advisory agency rather than a shopping site. It does not display the scam characteristics listed: no unusually low prices or \u0027free\u0027 product claims, no promises of impossible monetary returns, no manipulation-focused copy beyond normal marketing language, contact channels (contact form and social profiles) are present, privacy policy and terms are available, TLS certificate is valid, domain registration predates recent creation and is not brand-new, and there are third-party references (social accounts, directories). No clear red flags such as unusual payment methods, anonymous/nonexistent company info, or un-updated stale content were found."
+                     },
+    "total_tokens":  2196,
+    "prompt_tokens":  823,
+    "completion_tokens":  1373,
+    "total_cost":  0.0
+}

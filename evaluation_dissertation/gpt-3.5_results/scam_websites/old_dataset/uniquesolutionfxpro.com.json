@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://uniquesolutionfxpro.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Expired domain scam\n- reason: The website https://uniquesolutionfxpro.com is likely a scam website based on the indication that the domain is expired",
+                         "reason":  null
+                     }
+}

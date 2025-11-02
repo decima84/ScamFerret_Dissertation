@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoberg.io/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake ICO site",
+        "reason": "Unusually high returns promised through ICO, vague team information, and bonus structure for token sale are common characteristics of a scam website."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present:\n- Pricing \u0026 Offers: Homepage marketing (stockfund.co) uses claims of \u0027High Returns\u0027, \u0027Join Now\u0027, referral bonuses and guarantees suggesting unrealistic financial promises.\n- Financial Promises: Promises of guaranteed/high returns and referral incentives are characteristic of investment scams (pyramid-like incentives).\n- Psychological Tricks: Marketing text uses urgency and FOMO language (\u0027Join Now\u0027, \u0027Ultimate\u0027, \u0027Guaranteed returns\u0027).\n- Company Legitimacy: WHOIS shows recent registration (2025-03-12) and privacy-protected registrant; no verifiable company entity. The listed contact/address on the site appears generic and is likely fabricated.\n- Contact Info: Support email (support@stockfund.co) and phone number present on site but WHOIS privacy and lack of third-party validation make them unreliable.\n- Website Quality: The site is newly created, contains marketing copy promising high returns; the presence of a phpmyadmin.* subdomain indicates poor server configuration or exposed admin tooling.\n- Credibility Signals: No entries on reputable review sites, minimal online presence; certificate is newly issued wildcard; owner identity hidden.\n- Payment methods: Not clearly listed on the site; given other red flags, payment flows would be risky.\n- Presence/History: Sparse web footprint, few or no trustworthy reviews; search results include posts flagging it suspicious.\nTechnical notes: Direct access to the phpmyadmin subdomain returned HTTP 403 over plain HTTP and 404 over HTTPS, but the domain has a wildcard certificate covering subdomains. The subdomain name \u0027phpmyadmin\u0027 strongly suggests an exposed administrative interface which represents either a misconfiguration or a honeypot/attack surface — both increase risk.\nOverall, the combination of recent registration, privacy WHOIS, unrealistic financial claims, lack of verifiable reputation, and exposed admin-style subdomain support classification as a scam/suspicious site. Exercise caution and do not provide personal or financial information or attempt transactions. If you manage infrastructure, investigate the exposed phpMyAdmin subdomain as a security issue."
+                     },
+    "total_tokens":  2550,
+    "prompt_tokens":  946,
+    "completion_tokens":  1604,
+    "total_cost":  0.0
+}

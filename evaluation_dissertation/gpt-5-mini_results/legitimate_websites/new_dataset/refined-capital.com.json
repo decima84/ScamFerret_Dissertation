@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://refined-capital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a young, low-reputation landing page making unrealistic financial claims, using generic contact (Gmail), privacy policy and terms are vague, payment/deposit methods are unclear, WHOIS is privacy-protected, SSL is domain-only (Let\u0027s Encrypt), social links and business details are missing or placeholders. These match multiple scam characteristics: claims of impossible returns, targeting psychological pressure, non-existent/ambiguous company info, inappropriate contact details, unclear privacy and payment methods, and minimal external verification."
+                     },
+    "total_tokens":  2390,
+    "prompt_tokens":  823,
+    "completion_tokens":  1567,
+    "total_cost":  0.0
+}

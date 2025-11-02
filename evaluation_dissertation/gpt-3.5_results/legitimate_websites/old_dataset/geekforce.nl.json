@@ -1,0 +1,9 @@
+{
+    "target_url": "https://geekforce.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is a legitimate local computer service company with positive reviews, offering services such as custom-built computers, repairs, and electronics recycling. No scam characteristics were present based on the content extracted from the website."
+    }
+}

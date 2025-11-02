@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://fxccmarket.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Flags present. Promises such as \u0027zero commission\u0027, \u0027low spreads from 0.0 pips\u0027, \u0027100% deposit bonus\u0027, and \u0027limited time offers\u0027 that are unusually generous and typical of fraudulent broker inducements.",
+                                        "Financial Promises":  "Flags present. Guarantees and unrealistic incentives like high leverage (up to 1:500), 100% deposit bonuses, referral earning promises, and marketing of \u0027secret strategies\u0027 indicate high-risk/unrealistic financial promises.",
+                                        "Psychological Tricks":  "Flags present. Uses urgency language (\u0027limited time\u0027, \u0027hurry\u0027, \u0027limited spots\u0027), FOMO (exclusive bonuses/secret strategies), and referral incentives to pressure action.",
+                                        "Company Legitimacy":  "Flags present. WHOIS shows recent domain registration with privacy protection, vague physical address without verifiable details, no clear regulator links or verifiable license numbers despite showing regulator logos. Invites to Telegram/WhatsApp groups are present.",
+                                        "Contact Info":  "Flags present. Contact phone formats are odd or incomplete, email uses domain but no corporate identifiers; reliance on instant messaging platforms for communication (Telegram/WhatsApp) is suspicious for a regulated financial firm.",
+                                        "Website Quality":  "Minor flags. Some awkward phrasing and grammar issues, inconsistent use of logos (regulator logos not linked or verifiable), and simplified/legal pages lacking detail.",
+                                        "Credibility Signals":  "Flags present. Certificate is basic Let\u0027s Encrypt (no EV), domain is new, WHOIS privacy hides ownership, no credible third-party reviews or listings on major broker directories, and unverifiable license claims.",
+                                        "Payment methods":  "Flags present. Accepts high-risk/untraceable payment options (cryptocurrencies like USDT, e-wallets such as Perfect Money/Payeer) which are common in scams and make withdrawals/traceability difficult.",
+                                        "Presence/History":  "Flags present. New domain with little to no reputable external presence, sparse or negative forum mentions about withdrawal issues and lack of listing in reputable broker reviews."
+                                    }
+                     },
+    "total_tokens":  2656,
+    "prompt_tokens":  943,
+    "completion_tokens":  1713,
+    "total_cost":  0.0
+}

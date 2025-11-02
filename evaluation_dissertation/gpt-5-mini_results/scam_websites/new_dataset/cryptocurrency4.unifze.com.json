@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptocurrency4.unifze.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2023,
+    "prompt_tokens":  825,
+    "completion_tokens":  1198,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL https://cryptocurrency4.unifze.com is a scam website.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site exhibits multiple scam characteristics: offers \u0027free crypto\u0027 and \u0027instant payouts\u0027 (unusually free/high-value claims); uses urgent language targeting psychological weaknesses (\u0027Congratulations\u0027, \u0027Hurry! Limited time\u0027); asks for wallet/address and social sharing/referrals to increase rewards (viral scam mechanics); company information is vague/nonexistent and WHOIS uses privacy/proxy with very recent registration; contact info is generic (support@unifze.com, generic phone) and no physical/business details; privacy policy and terms are minimal/generic; payment is via cryptocurrency only (unusual for legitimate vendors) and site uses copied giveaway templates and external images/logos implying endorsements without links; site hosting uses cloud provider and free TLS cert, consistent with throwaway scam pages; web searches show no reputable presence and similar scam templates. Based on these factors, the site is a fraudulent fake shopping/giveaway scam.\""
+}

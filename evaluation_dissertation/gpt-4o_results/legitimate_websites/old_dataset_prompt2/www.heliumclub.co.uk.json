@@ -1,0 +1,19 @@
+{
+    "target_url": "https://www.heliumclub.co.uk",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Pyramid scheme",
+        "reason": {
+            "Pricing & Offers": "The website provides clear information on its services without displaying unusually low prices or misleading offers.",
+            "Financial Promises": "No unrealistic or exaggerated claims of financial returns are made, which aligns with standard business practices.",
+            "Psychological Tricks": "The language used throughout the site is straightforward and professional, avoiding manipulative or deceptive expressions.",
+            "Company Legitimacy": "The company is presented as Eco Power Management Ltd, with references consistent with legitimate business registration details.",
+            "Contact Info": "The website includes appropriate contact options, including social media, which reflects current industry practices for customer engagement.",
+            "Website Quality": "The website is functional and well-maintained, with no major design flaws that would undermine its credibility.",
+            "Credibility Signals": "The domain has been registered for several years, which aligns with the stability expected of a legitimate provider.",
+            "Payment Methods": "The absence of unusual or non-standard payment methods indicates conventional handling of financial transactions.",
+            "Presence/History": "The company maintains a modest online presence, which does not contradict its scale of operations and suggests a genuine business footprint."
+            }
+        }
+    }

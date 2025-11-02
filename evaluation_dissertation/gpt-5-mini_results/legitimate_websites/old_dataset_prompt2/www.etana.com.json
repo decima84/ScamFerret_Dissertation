@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.etana.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After analysis across site content, WHOIS, certificates, DNS and web reputation, the site exhibits no characteristics of a scam. Pricing \u0026 Offers: no unusually low prices or promise of free items found. Financial Promises: no guaranteed/unrealistic returns or pyramid/referral schemes observed; the site describes custody and business services for institutions. Psychological Tricks: no urgency/FOMO or secret method language detected. Company Legitimacy: domain registered since 1997 with organization details matching Etana Trust/Etana Custody; corporate address and legitimate business listings present. Contact Info: professional business phone, contact form and corporate email domains; social links to LinkedIn/Twitter. Website Quality: professional site, working links, legal pages, blog and resources with multi-year updates, no obvious spelling/grammar errors. Credibility Signals: verifiable presence on reputable sites (Crunchbase, Bloomberg), press coverage, client logos, compliance mentions (SOC2/ISO), TLS certificates from trusted CAs. Payment methods: not consumer shopping site; no uncommon/unsafe payment methods. Presence/History: long domain age and established web footprint; no scam reports in top search results. Therefore I determine the URL is not a scam."
+                     },
+    "total_tokens":  2403,
+    "prompt_tokens":  943,
+    "completion_tokens":  1460,
+    "total_cost":  0.0
+}

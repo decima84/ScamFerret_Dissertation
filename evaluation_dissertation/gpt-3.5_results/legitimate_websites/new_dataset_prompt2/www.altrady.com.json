@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.altrady.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://www.altrady.com returned a status code of 200, indicating that it is accessible and active. There are no obvious signs of scam characteristics based on the initial analysis."
+    }
+}

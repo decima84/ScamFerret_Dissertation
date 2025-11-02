@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://litecoin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1882,
+    "prompt_tokens":  821,
+    "completion_tokens":  1061,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site https://litecoin.org is legitimate and not a scam based on the analyzed characteristics.\n\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site is the official project website for Litecoin, a long-established cryptocurrency, with a valid SSL certificate, a domain registered many years ago, links to official wallets, GitHub, documentation, and reputable exchanges. It does not display scam characteristics: no unusually low or \u0027free\u0027 price claims, no impossible money promises, no psychologically manipulative texts, company information and developer resources are present, contact/community channels are appropriate (GitHub, forums, social media), privacy and terms pages exist, payment context is cryptocurrency (expected for a crypto project) and there are no unusual payment methods for purchases, and content is actively maintained. Although crypto-related scams exist in the ecosystem, litecoin.org itself does not exhibit the listed scam indicators.\""
+}

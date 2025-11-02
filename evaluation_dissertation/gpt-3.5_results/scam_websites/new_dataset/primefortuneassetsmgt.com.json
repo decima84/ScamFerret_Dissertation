@@ -1,0 +1,9 @@
+{
+    "target_url": "https://primefortuneassetsmgt.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits characteristics of a scam site such as promising high yield trading, vague company information, psychological targeting texts, non-common payment methods, and lack of clear privacy policy."
+    }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.lympid.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine the legitimacy of the website https://www.lympid.io as the response was invalid or incomplete."
+}

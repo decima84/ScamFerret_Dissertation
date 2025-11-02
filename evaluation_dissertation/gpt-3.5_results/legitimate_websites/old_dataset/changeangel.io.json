@@ -1,0 +1,9 @@
+{
+    "target_url": "https://changeangel.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is related to cryptocurrency exchange services, which is a legitimate business."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitwave.network",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple red flags consistent with scams were found: (1) The site makes unrealistic financial claims (guaranteed returns, up to 300% APY, \u0027get rich fast\u0027) and low-entry prompts (\u0027Invest $10\u0027) which target psychological weaknesses; (2) Payment methods mention gift cards and crypto (unusual and risky for legitimate businesses); (3) Contact information uses a generic Gmail address and Telegram only — no business phone, corporate address, or verifiable company registration; (4) Company details are vague (\u0027BitWave Inc.\u0027 with no registration number or address) and WHOIS is privacy-protected with a recent registration date, indicating likely short-lived fraudulent operation; (5) Privacy/Terms are missing or ambiguous; (6) The site has predominantly promotional content, countdown timers, and CTA buttons with no credible third-party coverage or reviews — only promotional social posts and a few low-volume complaints. These points match the provided scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2541,
+    "prompt_tokens":  821,
+    "completion_tokens":  1720,
+    "total_cost":  0.0
+}

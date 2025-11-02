@@ -1,0 +1,19 @@
+{
+    "target_url": "https://getnimbus.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or promises of free services detected.",
+            "Financial Promises": "No guaranteed or unrealistic returns, pyramid schemes, or referral bonuses found.",
+            "Psychological Tricks": "No sense of urgency or fear-of-missing-out tactics observed.",
+            "Company Legitimacy": "Domain is established since 2017; no fake addresses or odd phone numbers identified.",
+            "Contact Info": "Contact information aligns with standard practices and is not suspicious.",
+            "Website Quality": "No broken links, spelling/grammar errors, or outdated information detected.",
+            "Credibility Signals": "Website age matches claims; credible user reviews found on Reddit.",
+            "Payment Methods": "No mention of unsafe or uncommon payment methods.",
+            "Presence/History": "Service is discussed positively on review platforms; no absence of entries."
+        }
+    }
+}

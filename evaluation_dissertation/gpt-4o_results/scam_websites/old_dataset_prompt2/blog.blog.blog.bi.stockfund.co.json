@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.blog.blog.bi.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing_Offers": "Not applicable due to lack of visible content.",
+            "Financial_Promises": "No explicit promises found, but site structure suggests potential scams.",
+            "Psychological_Tricks": "No specific text observed, but domain structure is suspicious.",
+            "Company_Legitimacy": "Registrant information hidden; domain registered very recently.",
+            "Contact_Info": "No visible contact information found.",
+            "Website_Quality": "No hyperlinks; potential lack of operational content.",
+            "Credibility_Signals": "Hidden registrant identity; short SSL certificate validity; domain age mismatch.",
+            "Payment_Methods": "Not applicable due to lack of visible content.",
+            "Presence_History": "No mentions on X/Twitter or Reddit, indicating obscurity or newness."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://staging2.bitcoinbeast.io/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "N/A\n- reason: The website https://staging2.bitcoinbeast.io/ returned a status code of 200",
+                         "reason":  null
+                     }
+}

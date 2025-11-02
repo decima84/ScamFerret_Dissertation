@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.shop.magento.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the WHOIS information retrieved, the URL \"http://www.blog.blog.blog.shop.magento.stockfund.co\" exhibits characteristics of a scam website."
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://sienscan.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers a crypto market scanner service with various features and a 14-day free trial. The content is informative and does not contain any of the typical characteristics of a scam website."
+    }
+}

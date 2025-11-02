@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coindoubler.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises unrealistic guaranteed returns (\u0027double your Bitcoin\u0027), uses psychologically targeted urgent language, lacks verifiable company information or business contact (WHOIS privacy, no business address or phone), primarily requests cryptocurrency payments (unusual/non-reversible), has vague/ambiguous privacy and terms, and matches known patterns and reports of coin-doubling Ponzi/cloning scams. These findings align with multiple scam characteristics: unusually large claims (2), psychological targeting (3), non-existent/opaque company info (4), unusual payment methods (8), ambiguous privacy notation (7), and stale or cloned content consistent with fraud (9)."
+                     },
+    "total_tokens":  1850,
+    "prompt_tokens":  823,
+    "completion_tokens":  1027,
+    "total_cost":  0.0
+}

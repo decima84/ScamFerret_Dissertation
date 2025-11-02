@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://keychainx.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "(1) The site markets a \u0027free\u0027 wallet with marketing/FOMO language. (2) Download links for critical software (browser extension) point to external third-party domains (.xyz and CDN .crx/.zip files) rather than official browser stores — a common vector for installing malicious/phishing extensions capable of stealing keys/funds. (3) WHOIS is recent (Jan 2024) and privacy-protected, no verifiable company name, address or registration. (4) Contact channel is only an on-site email and Telegram (no business phone/address), and the privacy policy is vague about data handling. (5) Community posts (Reddit/Twitter) warn about non-official downloads and anecdotal reports of stolen funds. (6) The site lacks transparent corporate information and distributes software in insecure ways. Taken together these match several listed scam characteristics: claims of \u0027free\u0027, text targeting user adoption, information on non-existent/opaque company, inappropriate/incomplete contact info, ambiguous privacy notation, unusual distribution/payment behavior (external downloads), and recent unverified registration — supporting a determination that this URL is malicious/likely a scam."
+                     },
+    "total_tokens":  3531,
+    "prompt_tokens":  822,
+    "completion_tokens":  2709,
+    "total_cost":  0.0
+}

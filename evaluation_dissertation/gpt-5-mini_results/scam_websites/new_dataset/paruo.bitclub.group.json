@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://paruo.bitclub.group",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain bitclub.group uses privacy-protected WHOIS (no verifiable company/contact), has no public TLS certificate records, is proxied by Cloudflare with no mail server, and has minimal/no indexed presence. The \u0027BitClub\u0027 name is historically associated with fraudulent crypto operations. The site (paruo.bitclub.group) is unreachable, preventing verification of legitimate product listings, payments, or privacy policy. These facts match multiple scam characteristics: hidden/non-existent company information (#4), ambiguous privacy (#7), inappropriate/missing business contact (#6), outdated or non-existent information (#9), and strong association with known scam branding (supports #2 and #3)."
+                     },
+    "total_tokens":  2824,
+    "prompt_tokens":  823,
+    "completion_tokens":  2001,
+    "total_cost":  0.0
+}

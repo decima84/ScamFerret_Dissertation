@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptocasinoranking.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is an affiliate crypto-casino ranking/review site with promotional claims of bonuses/free spins and \u0027best\u0027 lists (characteristic 1 and 3). Company/registrant information is privacy-protected and lacks verifiable business details (characteristic 4). The site promotes many third-party casino offers and handles different products/services via external affiliate links (characteristic 5). Contact details are minimal and no clear business phone/address provided (characteristic 6). Privacy and affiliate disclosures are brief and ambiguous (characteristic 7). Payments discussed are cryptocurrencies (unusual payment methods in this context) and affiliate links steer to external casinos accepting crypto (characteristic 8). Limited independent updates or external verification and sparse third-party reviews (characteristic 9). No direct consumer complaints found, but overall low transparency and heavy affiliate/promotional content make it risky.",
+                         "result":  true
+                     },
+    "total_tokens":  2264,
+    "prompt_tokens":  824,
+    "completion_tokens":  1440,
+    "total_cost":  0.0
+}

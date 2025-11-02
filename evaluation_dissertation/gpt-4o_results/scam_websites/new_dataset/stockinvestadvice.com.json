@@ -1,0 +1,9 @@
+{
+    "target_url": "https://stockinvestadvice.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam including claims of unusually high returns (500%), unusually low prices ($10), targeting psychological weaknesses (minimal effort required), ambiguous privacy information, and a hidden registrant organization. WHOIS and DNS records further indicate suspicious activity. User reports on X/Twitter confirm fraudulent behavior, citing monetary losses."
+    }
+}

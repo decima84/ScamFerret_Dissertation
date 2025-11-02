@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.magento2.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL does not resolve (HTTP 404/unreachable) and DNS records for the parent domain stockfund.co are missing or NXDOMAIN. WHOIS returned no useful registration data and there are no searchable references or reviews for the domain. These findings match multiple scam indicators: Company Legitimacy (no legitimate registration, no contact info), Presence/History (no entries or reviews), Website Quality (site not accessible), Credibility Signals (no verifiable certificates or awards), and Contact Info (no business contact). Because the site is unreachable and lacks any verifiable online footprint, it should be considered fraudulent or at best a non-existent/placeholder domain and treated as a scam risk."
+                     },
+    "total_tokens":  1711,
+    "prompt_tokens":  948,
+    "completion_tokens":  763,
+    "total_cost":  0.0
+}

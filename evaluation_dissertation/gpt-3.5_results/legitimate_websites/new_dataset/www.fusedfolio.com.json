@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.fusedfolio.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.fusedfolio.com appears to be a legitimate cryptocurrency portfolio tracking service with no signs of a scam based on the content."
+    }
+}

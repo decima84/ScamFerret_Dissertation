@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cointrade-1000.org/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators point to a scam: (Pricing \u0026 Offers) The homepage repeatedly promises \u0027free $1000\u0027 and guaranteed bonuses — an unusually generous and unrealistic offer. (Financial Promises) The site promotes guaranteed profits and referral bonuses and suggests returns are tied to referrals/deposits, matching pyramid-like incentives. (Psychological Tricks) Urgent CTA language (\u0027Limited time offer\u0027, countdowns) pressures quick action, exploiting FOMO. (Company Legitimacy) WHOIS shows a newly created domain with privacy-redacted registrant data and no verifiable company address or legitimate business listings. (Contact Info) Uses generic/free email (Gmail) and invites to Telegram/WhatsApp instead of business contact details — inappropriate for a regulated financial service. (Website Quality) Content includes grammar/phrasing issues, generic images, inconsistent trust badges and minimal corporate info. (Credibility Signals) No verifiable licenses, only a basic DV TLS certificate (Let’s Encrypt), site is new and lacks presence on reputable review sites. (Payment methods) Vague statements about crypto deposits and absent clear, secure payment mechanisms. (Presence/History) Sparse or negative search results and lack of established reputation. All these flagged issues together strongly indicate this is a fraudulent website offering fake \u0027free $1000\u0027 crypto incentives to lure users."
+                     },
+    "total_tokens":  2428,
+    "prompt_tokens":  945,
+    "completion_tokens":  1483,
+    "total_cost":  0.0
+}

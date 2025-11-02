@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://wixtonalgo.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Promises unrealistic financial returns (15% daily) and free lifetime access (unusually low/free claims); vague/company info and WHOIS privacy; generic Gmail contact and incomplete address; only crypto/wire payments; minimal/ambiguous privacy policy; newly registered domain and recent certificate; lack of independent reviews; stock testimonials and urgency language targeting emotions. Combined indicators strongly point to a scam."
+                     },
+    "total_tokens":  2436,
+    "prompt_tokens":  823,
+    "completion_tokens":  1613,
+    "total_cost":  0.0
+}

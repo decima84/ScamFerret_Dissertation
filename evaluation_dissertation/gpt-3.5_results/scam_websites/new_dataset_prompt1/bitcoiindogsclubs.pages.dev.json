@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoiindogsclubs.pages.dev",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website exhibits characteristics of a potential scam, including promises of high returns, limited time offers, psychological tactics, lack of credibility signals, and odd contact information."
+    }
+}

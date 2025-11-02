@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://coinmetroinvest.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://coinmetroinvest.com is a scam website."
+}

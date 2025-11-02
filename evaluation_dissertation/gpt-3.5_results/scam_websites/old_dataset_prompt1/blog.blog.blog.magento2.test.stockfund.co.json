@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.blog.magento2.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Empty or Under Construction Website",
+        "reason": "The domain 'stockfund.co' is not registered, and the website http://blog.blog.blog.magento2.test.stockfund.co is empty with no text or hyperlinks, indicating it could be a scam website."
+    }
+}

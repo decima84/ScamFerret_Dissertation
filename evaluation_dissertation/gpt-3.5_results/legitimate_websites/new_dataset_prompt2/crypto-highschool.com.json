@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-highschool.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers coaching and strategies for cryptocurrency trading, and there are no clear indicators of a scam based on the characteristics provided."
+    }
+}

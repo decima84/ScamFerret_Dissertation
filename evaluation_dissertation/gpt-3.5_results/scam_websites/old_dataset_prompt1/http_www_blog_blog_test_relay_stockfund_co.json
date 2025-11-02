@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The use of unusual naming conventions in the subdomains suggests possible fraudulent activity."
+    }
+}

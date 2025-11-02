@@ -1,0 +1,19 @@
+{
+    "target_url": "http://test.info.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": {
+            "Pricing & Offers": "Unrealistic returns (30% monthly), promises of free bonuses.",
+            "Financial Promises": "Guaranteed returns and referral bonuses.",
+            "Psychological Tricks": "Urgency ('limited-time offer'), secrecy ('secret method').",
+            "Company Legitimacy": "Hidden registrant identity, new domain, invitation to Telegram group.",
+            "Contact Info": "Odd email (support@testfund.com), generic phone number (+1-555-123-4567).",
+            "Website Quality": "Professional design but suspicious claims and links.",
+            "Credibility Signals": "New domain registration, negative Reddit feedback, Let's Encrypt certificate.",
+            "Payment Methods": "No clear payment information found.",
+            "Presence/History": "Negative reviews on Reddit, unknown registrar, hidden ownership."
+        }
+    }
+}

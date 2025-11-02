@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dfex-invest.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website exhibits characteristics of a potential scam, including unrealistic financial promises, lack of transparency in registrant information, and unusually high returns on investments."
+    }
+}

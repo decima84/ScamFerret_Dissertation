@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto.ineverywallet.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks, lacks company legitimacy information, and has odd contact information, indicating it is likely a scam."
+    }
+}

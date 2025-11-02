@@ -1,0 +1,19 @@
+{
+    "target_url": "http://obndzum11uzplji.www.blog.magento.m.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "pricing_offers": "No pricing or offers detected, but the absence of content is suspicious.",
+            "financial_promises": "No evidence of financial promises detected.",
+            "psychological_tricks": "No evidence of psychological tricks detected.",
+            "company_legitimacy": "Registrant information is redacted, and there is no company-related content on the site. WHOIS data raises concerns.",
+            "contact_info": "No contact information detected in the extracted text.",
+            "website_quality": "No extracted hyperlinks or meaningful content; DNS record indicates issues with accessibility.",
+            "credibility_signals": "The domain registration and transparency are questionable; DNS record suggests the site may not be functional.",
+            "payment_methods": "No payment methods detected or described.",
+            "presence_history": "DNS query returned NXDOMAIN, suggesting the site is not properly configured or may not exist in practice."
+        }
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.www.magento.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: \n- Pricing \u0026 Offers: No accessible content (404) to verify offers — absence of legitimate product pages is suspicious. \n- Financial Promises: No verifiable business information; potential for misuse as fake landing for financial claims. \n- Psychological Tricks: The URL structure (magento.demo, repeated blog subdomains) resembles a development/demo site possibly used to stage fraudulent pages or quickly deploy scams; inability to view content prevents direct detection of urgency language but the setup is commonly used for such tactics. \n- Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant (no verifiable company data). The odd, overly long repeated subdomain suggests a nonstandard, test, or obfuscatory setup rather than an established company. \n- Contact Info: DNS lacks proper mail setup (no MX/SPF) and there are no credible contact details discovered — not appropriate for legitimate business. \n- Website Quality: The exact URL returned HTTP 404 (no content). The domain pattern (magento.demo, blog.blog.blog) indicates a misconfigured or demo site rather than a polished business site. \n- Credibility Signals: No entries on mainstream review sites or verifiable licenses; WHOIS privacy and recent creation age mismatch legitimate claims. \n- Payment methods: No payment pages accessible to evaluate — absence of normal commerce infrastructure (no MX/email) is suspicious. \n- Presence/History: Sparse or no presence in search results; lack of reviews or web footprint consistent with new/suspicious domain. \nOverall, the domain and URL exhibit several strong indicators of being untrustworthy or used for scam/testing purposes, so treat it as a scam/suspicious site and avoid interacting with it."
+                     },
+    "total_tokens":  2103,
+    "prompt_tokens":  950,
+    "completion_tokens":  1153,
+    "total_cost":  0.0
+}

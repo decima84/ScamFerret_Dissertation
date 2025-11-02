@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.store.office.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "Office/store/blog mashup suggests misconfigured or staged infrastructure; no traceable corporate registration, yet solicits deposits with guaranteed returns."
+    }
+}

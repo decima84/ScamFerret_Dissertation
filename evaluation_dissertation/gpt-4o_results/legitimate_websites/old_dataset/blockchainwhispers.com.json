@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://blockchainwhispers.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: it uses psychological triggers (\u0027get rich\u0027), promotes impossible financial gains, links to suspicious external platforms, and has been flagged by users as unreliable on social media. Additionally, its WHOIS registration is private, increasing suspicion."
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://asset-vault.online",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided characteristics: Pricing \u0026 Offers: the site offers guaranteed high returns (e.g., \u0027up to 12% APY\u0027) and referral commissions — unrealistic financial promises. Financial Promises: explicit guaranteed yields and referral-based commissions indicate pyramid/referral incentive structures. Psychological Tricks: the site uses urgency/FOMO language (\u0027Limited time offer\u0027, \u0027Only X spots left\u0027) and exclusive wording to push sign-ups. Company Legitimacy: no verifiable company registration or physical address, WHOIS is privacy-protected and the domain is very new. Contact Info: only an email at the site domain and Telegram invites — no business phone or verifiable corporate contact. Website Quality: some spelling/grammar issues and generic boilerplate in Terms/Privacy; trust logos appear generic and unverifiable. Credibility Signals: no independent reviews, no verifiable licenses, certificate is a free Let\u0027s Encrypt cert and WHOIS privacy hides ownership. Payment methods: requires crypto wallet connections and deposit to addresses (unusual/unsafe for regulated custodial services). Presence/History: minimal web presence outside promotional posts; absence of entries on known review sites. Because of the combination of guaranteed returns, referral incentives, urgency messaging, recent domain with privacy-protected WHOIS, lack of verifiable company information, and crypto-only deposit/connect flows, the site matches common scam patterns and should be considered fraudulent. Immediate recommendation: do not connect a wallet, do not deposit funds, do not follow Telegram invites; report to relevant authorities or platforms if you encountered losses."
+                     },
+    "total_tokens":  2583,
+    "prompt_tokens":  943,
+    "completion_tokens":  1640,
+    "total_cost":  0.0
+}

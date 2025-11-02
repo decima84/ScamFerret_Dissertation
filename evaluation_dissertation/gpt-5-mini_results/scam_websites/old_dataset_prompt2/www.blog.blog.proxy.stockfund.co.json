@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.proxy.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is unreachable and domain appears unregistered or DNS does not resolve. Flags: Company Legitimacy - domain does not exist (no WHOIS, no valid DNS), Presence/History - no search engine results or listings, Website Quality - 502/failed connection (no content), Contact Info - none available, Credibility Signals - none present/cannot be verified. Because the hostname is non-existent and cannot be validated, it is unsafe and should be treated as a scam or malicious URL."
+                     },
+    "total_tokens":  1571,
+    "prompt_tokens":  946,
+    "completion_tokens":  625,
+    "total_cost":  0.0
+}

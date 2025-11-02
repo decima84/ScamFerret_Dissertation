@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://metamining.com.au",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "(1) The site offers cryptocurrency cloud mining/investment services promising profitable returns with promotional language and low-information \u0027investment plans\u0027—this resembles unusually favorable financial claims (characteristic 2). (2) Contact details use a generic Gmail address and a single mobile number rather than a corporate email or verifiable business phone (characteristic 6). (3) The site lacks verifiable company information: no ABN, no physical business address, no registered company details, and WHOIS registrant details are privacy-protected (characteristic 4). (4) Privacy policy and terms are minimal/boilerplate and ambiguous about customer data handling (characteristic 7). (5) Domain is recently registered and uses a basic Let\u0027s Encrypt certificate and generic cloud hosting—short age and privacy-protected WHOIS increase risk (characteristic 9). (6) No reputable external reviews, no social proof, and the site uses psychological promotional wording urging users to join for gains (characteristic 3). (7) Payment methods are not listed or tied to common trusted processors, and contact via Gmail suggests informal/non-business handling (characteristic 8). Together these factors match common patterns of fake cloud-mining/investment scams and suggest the site should be treated as fraudulent or high risk."
+                     },
+    "total_tokens":  2274,
+    "prompt_tokens":  823,
+    "completion_tokens":  1451,
+    "total_cost":  0.0
+}

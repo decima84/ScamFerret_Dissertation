@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://euno.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or promises of unrealistic returns — presence of a free tier and modest Pro price (~$9/mo) which is plausible. Financial Promises: No investment or guaranteed return claims found. Psychological Tricks: No aggressive urgency/FOMO language or \u0027secret methods\u0027 detected. Company Legitimacy: Company appears to be a small startup; domain is recent and WHOIS is privacy-protected (common for startups) — no fake address or odd phone number on site. Contact Info: Contact is via email (hello@euno.co) and social links; no odd phone numbers. Website Quality: Clean site with functioning links, Terms/Privacy, blog posts and recent updates; no major spelling/grammar issues observed. Credibility Signals: Social accounts (Twitter/Discord) and blog posts exist; no fake award or generic reviews detected. Payment methods: Standard (likely credit cards / Stripe) — no unsafe payment methods. Presence/History: Domain is new (registered Oct 2023) so limited external reviews exist, but no negative reports or scam flags were found."
+                     },
+    "total_tokens":  2431,
+    "prompt_tokens":  942,
+    "completion_tokens":  1489,
+    "total_cost":  0.0
+}

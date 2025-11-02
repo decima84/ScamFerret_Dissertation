@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.o.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1918,
+    "prompt_tokens":  825,
+    "completion_tokens":  1093,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is very likely a scam (False: not legitimate).\n\nJSON:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Domain stockfund.co is recent and uses WHOIS privacy; there are no A/AAAA DNS records for the domain or the provided subdomain (site does not resolve), no TLS certificates, and no legitimate web presence or business listings. These facts match multiple scam indicators: information about the company is missing/nonexistent (characteristic 4), site content is unreachable (likely not maintained — characteristic 9), and the domain name suggests financial promises without evidence (characteristic 2). Lack of contact details, privacy and payment information cannot be confirmed due to absence of content, which itself is suspicious. Overall, the combination of privacy-protected registration, lack of DNS/certificate and no search presence indicates the URL is not a legitimate site and is very likely associated with scam activity.\""
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoassetsystems.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the defined categories: Pricing \u0026 Offers: unrealistic guaranteed returns of up to 20% monthly and promises of a \u0027free trial\u0027 with referral bonuses (flags 1 and 2). Financial Promises: explicit guaranteed returns and referral bonuses tied to signups (flag 2). Psychological Tricks: \u0027Limited spots — apply now\u0027, \u0027secret strategy\u0027, urgency/FOMO language (flag 3). Company Legitimacy: registrant protected by WHOIS privacy, generic and likely fake business address, invites to join Telegram (flag 4). Contact Info: uses a generic Gmail address and a generic toll-free-looking phone number, unsuitable for a legitimate financial firm (flag 5). Website Quality: broken links (terms/privacy lead to 404), awkward grammar and spelling, inconsistent/unjustified trust badges (flag 6). Credibility Signals: fake/unverifiable awards and testimonials, domain newly created (Feb 2025) which does not support long track record, owner hidden in WHOIS (flag 7). Payment methods: asks for crypto and gift cards only — unsafe and common for scams (flag 8). Presence/History: virtually no independent reviews or entries on reputable sites; only low-quality promotions and Telegram posts (flag 9). Collectively these indicators strongly point to a fraudulent site designed to solicit crypto payments and referrals. Recommendation: do not engage, do not provide funds or personal information, and report to relevant authorities/platforms."
+                     },
+    "total_tokens":  2239,
+    "prompt_tokens":  943,
+    "completion_tokens":  1296,
+    "total_cost":  0.0
+}

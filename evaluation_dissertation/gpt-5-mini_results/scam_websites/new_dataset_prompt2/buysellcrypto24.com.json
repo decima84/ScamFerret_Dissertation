@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://buysellcrypto24.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam) — categorized as a fake/untrustworthy crypto exchange/shopping site. \n\nJSON output:\n{\n  \"result\": true",
+                         "reason":  null
+                     },
+    "total_tokens":  2701,
+    "prompt_tokens":  945,
+    "completion_tokens":  1756,
+    "total_cost":  0.0
+}

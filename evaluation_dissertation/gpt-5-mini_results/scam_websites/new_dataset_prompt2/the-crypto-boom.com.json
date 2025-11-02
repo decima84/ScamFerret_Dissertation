@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://the-crypto-boom.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Promises unrealistic returns (\u0027Turn $250 into $2,000 in minutes\u0027), \u0027guaranteed profits\u0027, and low minimum deposit claims. Financial Promises: Guarantees and unrealistic returns, referral/affiliate promotions present. Psychological Tricks: Uses urgency/FOMO (\u0027Limited spots\u0027, \u0027Exclusive algorithm\u0027), pressured CTAs to deposit quickly. Company Legitimacy: Domain is recent (~2025-01-10) and WHOIS uses privacy/proxy; no verifiable corporate registration or team details; invites to Telegram and social chats. Contact Info: Only generic support email and odd/generic toll-free number format; no verifiable business address. Website Quality: Some awkward wording, inconsistent logos and placeholder links, app store links are inconsistent/placeholder. Credibility Signals: Fake/unverifiable awards and testimonials, absence from major review sites, negative reports on forums/Reddit/Twitter, short certificate history. Payment methods: Requires deposits (card/credit) with unclear processors and reports of account managers demanding extra fees to withdraw. Presence/History: New domain, limited legitimate presence, mixed affiliate promotions, user complaints about withdrawals. Overall, multiple red flags across categories indicate a likely scam site."
+                     },
+    "total_tokens":  2554,
+    "prompt_tokens":  945,
+    "completion_tokens":  1609,
+    "total_cost":  0.0
+}

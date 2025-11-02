@@ -1,0 +1,9 @@
+{
+    "target_url": "https://deltabadger.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website provides detailed information about cryptocurrency investments and dollar-cost averaging strategies, user testimonials, team members, and blog posts related to financial independence and early retirement. No characteristics of a scam website are present."
+    }
+}

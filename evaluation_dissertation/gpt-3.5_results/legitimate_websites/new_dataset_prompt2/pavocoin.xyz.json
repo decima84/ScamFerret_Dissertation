@@ -1,0 +1,9 @@
+{
+    "target_url": "https://pavocoin.xyz/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit clear signs of being a scam based on the WHOIS information and initial content analysis."
+    }
+}

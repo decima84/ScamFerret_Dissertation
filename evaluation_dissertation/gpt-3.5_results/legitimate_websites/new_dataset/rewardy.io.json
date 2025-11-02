@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rewardy.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam website, including unusually low prices, claims of free money, psychological triggers, lack of clear company information, offering uncommon products, ambiguous privacy policy, unusual payment methods, and unverifiable recent payouts."
+    }
+}

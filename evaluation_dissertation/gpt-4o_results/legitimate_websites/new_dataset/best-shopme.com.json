@@ -1,0 +1,9 @@
+{
+    "target_url": "https://best-shopme.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually low prices, unrealistic claims of free shipping and instant cash offers, vague company details, suspicious hyperlinks, newly registered domain with hidden registrant information, user complaints of fraud, and a shared hosting server with no legitimate business infrastructure."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.lympid.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site",
+                         "reason":  "The website exhibits multiple characteristics of a scam: claims of earning large amounts of money quickly, psychological manipulation, suspicious hyperlinks, anonymous WHOIS registration, shared hosting without SSL certification, and warnings from search results about fraudulent activity."
+                     }
+}

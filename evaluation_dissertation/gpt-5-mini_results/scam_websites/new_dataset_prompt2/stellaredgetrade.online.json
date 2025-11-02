@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stellaredgetrade.online",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators identified:\n- Pricing \u0026 Offers: The site promises unrealistic financial returns (e.g., \u00275% daily return\u0027, \u0027Guaranteed returns\u0027), which is an unrealistic financial promise and hallmark of investment scams.\n- Financial Promises: Explicit guaranteed/unrealistic returns and referral bonuses are present (5% daily return, 10% referral), consistent with high-risk/potential Ponzi-style schemes.\n- Psychological Tricks: Urgency and FOMO language present (\u0027Limited spots available\u0027, \u0027Exclusive trading algorithm\u0027, \u0027Start Earning Now\u0027), pushing quick deposits.\n- Company Legitimacy: No verifiable corporate registration or regulatory credentials found; WHOIS shows privacy-protected registration and recent creation (2024-03-12), and the site mentions a vague address and uses cloud hosting — all suspicious.\n- Contact Info: Contact phone number is oddly formatted and generic (+44 7000 000000), email uses the site domain (support@stellaredgetrade.online) without MX or professional mail setup; encourages joining Telegram/WhatsApp for support — common tactic for scamming operations.\n- Website Quality: Multiple grammar and spelling issues, generic testimonials, unverified trust badges, and inconsistent credibility signals observed.\n- Credibility Signals: Uses only domain-validated Let\u0027s Encrypt cert (no OV/EV), recent domain registration, WHOIS privacy, no presence on reputable review sites, and mirrored content found on other suspicious domains.\n- Payment methods: Requests crypto payments to wallet addresses and mobile-money style transfers, no mainstream regulated payment processors — unsafe and hard-to-reverse methods.\n- Presence/History: Little to no presence in trusted review sites or regulatory lists; new domain and lack of verifiable history.\n\nThese factors collectively indicate a high probability that the site is fraudulent and should be avoided. Recommendations: Do not provide personal information or send money/crypto to this site; report to relevant authorities and block the domain."
+                     },
+    "total_tokens":  2765,
+    "prompt_tokens":  944,
+    "completion_tokens":  1821,
+    "total_cost":  0.0
+}

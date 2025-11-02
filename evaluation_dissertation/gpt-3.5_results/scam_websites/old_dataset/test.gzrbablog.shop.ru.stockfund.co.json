@@ -1,0 +1,9 @@
+{
+    "target_url": "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "The lack of extracted text and hyperlinks indicates potential attempts to hide information or avoid detection, common tactics used by scam websites."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://getbittr.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: unusually low prices (e.g., iPhone for $49.99), claims of free items and extreme discounts (characteristic 1), psychological pressure with urgency banners and limited stock notices (characteristic 3), vague About Us with no verifiable company registration or physical address (characteristic 4), handling high-value electronics typical of common e-commerce but at unrealistic prices suggesting product switching (characteristic 5), contact phone is a generic/placeholder number and email uses site domain with no corporate contact details (characteristic 6), privacy policy is minimal and uninformative with no last-updated date (characteristic 7), unusual payment methods promoted (Bitcoin, Western Union, gift cards) alongside requests to send payments externally (characteristic 8), site shows minimal updates and a recent registration date (2024-03) with privacy-protected WHOIS (characteristic 9). Certificate is basic DV from Let\u0027s Encrypt and domain is recently registered and privacy-protected—further risk factors. External searches show user complaints and lack of credible reviews. These collectively indicate a fake shopping site scam."
+                     },
+    "total_tokens":  2261,
+    "prompt_tokens":  822,
+    "completion_tokens":  1439,
+    "total_cost":  0.0
+}

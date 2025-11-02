@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.store.old.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2851,
+    "prompt_tokens":  827,
+    "completion_tokens":  2024,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The analyzed URL is part of a fraudulent/likely scam e-commerce operation. The long nested subdomain failed to resolve, and the registered domain (stockfund.co) hosts a multi-category shopping site with many scam indicators.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The target long nested subdomain did not resolve, but the parent domain (stockfund.co) runs a multi-category online store with many classic scam indicators: (1) unusually low prices and \u0027huge discount\u0027 claims; (3) repeated urgency/psychological pressure text (\u0027limited time\u0027, \u0027only X left\u0027); (5) handling many unrelated product categories like major e-commerce sites (typical of copy/fake shops); (4) no verifiable company information or address in WHOIS or on site; (6) contact email/phone are generic and do not appear business-appropriate; (7) privacy policy is sparse and ambiguous; (8) payment methods emphasize cryptocurrency/bank transfer rather than normal card gateways; (9) site and certificates are very recently created and content appears newly posted. Additional corroboration: user complaints and forum posts report non-delivery and crypto-only payment requests. These factors collectively match multiple listed scam characteristics, so the site should be treated as a scam.\""
+}

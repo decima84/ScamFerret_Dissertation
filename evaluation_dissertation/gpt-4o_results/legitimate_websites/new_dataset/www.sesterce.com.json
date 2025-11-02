@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.sesterce.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website provides GPU cloud services with pricing claims that are plausible within the niche of high-performance computing. WHOIS data indicates a legitimate organization, and there are no unusual claims, ambiguous privacy policies, or inappropriate contact information."
+    }
+}

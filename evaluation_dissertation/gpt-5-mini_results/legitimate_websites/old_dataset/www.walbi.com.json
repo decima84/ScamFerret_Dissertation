@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walbi.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises easy large cash prizes and uses gamified urgency tactics, has a recently registered domain with WHOIS privacy, lacks verifiable business/contact details, redirects via affiliate/tracking links, has a generic privacy policy, and solicits personal information — matching multiple scam characteristics (2,3,4,5,6,7,8,9).",
+                         "result":  false
+                     },
+    "total_tokens":  2204,
+    "prompt_tokens":  823,
+    "completion_tokens":  1381,
+    "total_cost":  0.0
+}

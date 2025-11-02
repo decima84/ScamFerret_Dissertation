@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptocurrency4.unifze.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (1) Pricing \u0026 Offers: uses promises of doubling funds and \"guaranteed\" returns; (2) Financial Promises: guarantees unrealistic returns (up to 10% daily), referral commission (20%) resembling pyramid incentives; (3) Psychological Tricks: \"You have been selected\", \"limited-time exclusive invitation\", urgent CTA to invest now; (4) Company Legitimacy: no verifiable company registration or authoritative presence for \"Unifze/Unifze Capital\"; WHOIS is privacy-protected and domain was created very recently (2025-05-20); (5) Contact Info: only support@unifze.com (Mailgun) and a Telegram link—no corporate phone/address; communication via Telegram is a red flag; (6) Website Quality: minimal content, generic calls-to-action, no verifiable legal or company information; (7) Credibility Signals: fake/unverifiable trust signals—no independent reviews, no regulatory registration, short certificate history (Let\u0027s Encrypt wildcard issued on creation date); (8) Payment Methods: asks for deposits (minimum $50) with no transparent payment processing details—likely unsafe; (9) Presence/History: virtually no independent web presence or reviews, Telegram channel newly created. Based on these points the site is highly likely fraudulent and should be avoided."
+                     },
+    "total_tokens":  2555,
+    "prompt_tokens":  946,
+    "completion_tokens":  1609,
+    "total_cost":  0.0
+}

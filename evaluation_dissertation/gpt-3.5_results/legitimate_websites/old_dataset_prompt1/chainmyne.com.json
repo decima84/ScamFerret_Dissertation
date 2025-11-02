@@ -1,0 +1,9 @@
+{
+    "target_url": "https://chainmyne.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website offers OTC crypto trading services for high-net-worth individuals, emphasizes security, compliance, and personalized service, provides detailed information about services, regulatory compliance, and security measures, and has visible and accessible contact information and company details."
+    }
+}

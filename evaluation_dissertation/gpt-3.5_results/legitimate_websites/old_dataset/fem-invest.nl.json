@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fem-invest.nl",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://fem-invest.nl is likely a legitimate website as it has a status code of 200, active WHOIS information, and no obvious signs of being a scam based on the limited information extracted."
+}

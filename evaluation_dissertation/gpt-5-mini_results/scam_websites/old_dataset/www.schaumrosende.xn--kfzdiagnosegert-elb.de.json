@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.schaumrosende.xn--kfzdiagnosegert-elb.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain (xn--kfzdiagnosegert-elb.de) and its subdomain www.schaumrosende.xn--kfzdiagnosegert-elb.de do not resolve (DNS lookup failed), no WHOIS registration data is available, and there are no TLS certificates in public logs. Because the site is inaccessible, no page content could be inspected for the listed scam characteristics (low prices, impossible money claims, manipulative language, fake company info, odd payment methods, etc.). The domain name uses Punycode (German umlaut handling) and an unusual long subdomain, which can be a red flag for typosquatting or obfuscation, but presently there is no live site to label as a scam. Recommend caution: if you see similar punycode domains or the site becomes active, re-check for the nine scam indicators (contact info, company details, pricing, payment methods, privacy policy, recent updates)."
+                     },
+    "total_tokens":  1883,
+    "prompt_tokens":  836,
+    "completion_tokens":  1047,
+    "total_cost":  0.0
+}

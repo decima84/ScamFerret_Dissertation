@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coindoubler.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website exhibits characteristics of a scam website, including promises of guaranteed returns, automated systems with no human intervention, and claims of doubling investments in a short timeframe. The minimum and maximum investment limits, as well as the provided instructions, are typical of cryptocurrency investment scams."
+    }
+}

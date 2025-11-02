@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.blog.bi.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain is recently registered and privacy-protected; the site uses many subdomains and returned 404 for the long subdomain but the base domain hosts a landing page with multiple product offers at unusually low prices and \u0027free\u0027 claims. The page makes unrealistic financial promises, targets psychological triggers (urgency/free/too-good-to-be-true), lists products resembling common e-commerce items without proper product/company details, uses a generic Gmail contact address and lacks a legitimate business phone/address, has an ambiguous privacy policy, promotes uncommon payment methods (crypto/wire) rather than standard card processors, and shows signs of stale or minimal content. These match multiple scam characteristics provided (1,2,3,5,6,7,8,9)."
+                     },
+    "total_tokens":  1740,
+    "prompt_tokens":  825,
+    "completion_tokens":  915,
+    "total_cost":  0.0
+}

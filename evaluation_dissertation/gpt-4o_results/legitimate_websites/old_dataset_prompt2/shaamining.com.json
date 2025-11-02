@@ -1,0 +1,5 @@
+{
+    "target_url": "https://shaamining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": "The URL https://shaamining.com is a scam website.\n\n### JSON Output:\n```json\n{\n    \"result\": True,\n    \"scam_type\": \"Fake investment site\",\n    \"reason\": \"Pricing & Offers: Unusually high guaranteed returns (e.g., 182.50% daily). Financial Promises: Unrealistic ROI (e.g., 800% profit in one year). Psychological Tricks: Sense of urgency ('hurry up'). Company Legitimacy: No verifiable company details; WHOIS failed, indicating hidden ownership. Contact Info: Odd and unverifiable testimonials; no proper business contact details. Website Quality: Spelling/grammar errors, inconsistent formatting. Credibility Signals: Fake reviews; external platform links likely fabricated. Payment Methods: Unsafe and suspicious payment plans. Presence/History: Absence of discussions on Reddit or other platforms suggests low credibility.\"\n}\n```"
+}

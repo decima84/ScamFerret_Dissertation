@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.new.demo.office.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags: recent/obscured WHOIS registration and short site age; suspicious multi-level subdomain (new.demo.office...) designed to mimic legitimate services; page content promoting guaranteed/ unrealistic investment returns and referral rewards; urgency and \u0027secret\u0027 claims; lack of verifiable company contact info or business phone/address; low-quality copy and inconsistent/broken links; limited or no credible third-party references or reviews; unusual payment methods suggested. These collectively indicate a scam."
+                     },
+    "total_tokens":  3030,
+    "prompt_tokens":  1953,
+    "completion_tokens":  1077,
+    "total_cost":  0.0
+}

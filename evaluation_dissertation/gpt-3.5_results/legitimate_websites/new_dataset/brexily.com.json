@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://brexily.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: The website https://brexily.com does not show any signs of being a scam based on the extracted text and WHOIS information.",
+                         "reason":  null
+                     }
+}

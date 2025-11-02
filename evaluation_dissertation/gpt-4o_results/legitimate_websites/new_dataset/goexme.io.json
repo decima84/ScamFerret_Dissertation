@@ -1,0 +1,9 @@
+{
+    "target_url": "https://goexme.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website GoExme.io claims to provide cryptocurrency exchange services without registration, targeting psychological weaknesses for convenience and anonymity. The inquiry email (admin@goexme.io) is unprofessional, and the use of Telegram as a support channel is unusual for legitimate businesses. WHOIS data shows the domain is new (registered in November 2023) and lacks transparency about its owners, which raises concerns. Additionally, the website mentions favorable terms and minimal fees without substantial proof of operational legitimacy or company registration details, aligning with scam characteristics."
+    }
+}

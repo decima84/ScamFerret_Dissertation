@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.blog.live.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The site has markers consistent with cloned or fake environments rather than a legitimate service."
+    }
+}

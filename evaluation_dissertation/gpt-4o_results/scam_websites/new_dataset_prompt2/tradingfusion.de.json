@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradingfusion.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment and trading site",
+        "reason": "The website makes unrealistic claims of high returns with no risk, emphasizes free consultation, provides generic and inappropriate contact details, lacks functional social media links, has no privacy policy, and was registered recently with private WHOIS details. Furthermore, user reports and reviews indicate it is fraudulent and has caused financial losses."
+    }
+}

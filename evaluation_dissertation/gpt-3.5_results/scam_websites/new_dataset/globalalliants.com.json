@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://globalalliants.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site\n- reason: The website exhibits characteristics such as unrealistically high returns",
+                         "reason":  null
+                     }
+}

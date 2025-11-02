@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://swap-exchange.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: claims of doubling money and unlimited rewards (psychological targeting), unusually low prices or free bonuses, unusual payment methods (CryptoPayments.io), a recently registered domain with hidden registrant details, and user reports on Reddit confirming it as a scam."
+                     }
+}

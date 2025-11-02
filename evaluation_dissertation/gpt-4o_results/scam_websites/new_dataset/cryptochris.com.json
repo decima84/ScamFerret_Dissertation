@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptochris.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits several characteristics of a scam, including unrealistic claims (e.g., guaranteed rewards and 97% success rate), unusually low prices for financial services, psychological manipulation (e.g., promises of life-changing success), lack of detailed company information, ambiguous customer privacy practices, and absence of common business contact methods like a phone number."
+                     }
+}

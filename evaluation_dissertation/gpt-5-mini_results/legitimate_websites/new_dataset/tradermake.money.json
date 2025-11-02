@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradermake.money",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site makes unrealistic financial claims (guaranteed profits, large welcome bonus), targets psychological weaknesses (countdown, urgency, testimonials promising fast large gains), uses inappropriate business contact info (gmail address, generic phone), displays dubious company details (bogus registration number, incomplete address), accepts unusual payment methods for financial services (cryptocurrency, Western Union, gift cards), has an outdated/minimal privacy policy, and the domain is very recently registered with WHOIS privacy and a short-lived Let\u0027s Encrypt certificate — all consistent with a scam site.",
+                         "result":  false
+                     },
+    "total_tokens":  1950,
+    "prompt_tokens":  822,
+    "completion_tokens":  1128,
+    "total_cost":  0.0
+}

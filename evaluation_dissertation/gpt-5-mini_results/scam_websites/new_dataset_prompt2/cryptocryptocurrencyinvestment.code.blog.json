@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptocryptocurrencyinvestment.code.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2278,
+    "prompt_tokens":  946,
+    "completion_tokens":  1332,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the analysis, this URL is a scam website.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators found across the defined categories: 1) Pricing \u0026 Offers: Promises of \u0027free sign-up\u0027 and unrealistic guaranteed high returns (e.g., \u0027earn up to 10% daily\u0027, \u0027double your money in days\u0027). 2) Financial Promises: Explicit guaranteed profits, proprietary algorithm claims, referral bonuses — hallmark investment scam/pyramid-style incentives. 3) Psychological Tricks: Urgency and FOMO language (\u0027Limited slots\u0027, \u0027Only today\u0027, \u0027Don’t miss out\u0027), \u0027secret method\u0027 messaging. 4) Company Legitimacy: No verifiable company information or corporate address — hosted as a subdomain on a blogging platform; mirrored content appears across multiple free blogs. 5) Contact Info: Uses generic Gmail address and messaging app invites (Telegram/WhatsApp) for contact instead of professional channels. 6) Website Quality: Spelling and grammar issues (e.g., \u0027cryptocryptocurrency\u0027), repetitive content, template-like layout. 7) Credibility Signals: Fake/unverifiable awards and generic testimonials, no regulatory or third-party verification; domain/subdomain is new and not established. 8) Payment methods: Requests cryptocurrency transfers (BTC/USDT) and mentions gift cards — unsafe and non-refundable methods. 9) Presence/History: No legitimate reviews or reputation entries; content matches known scam templates replicated elsewhere. All factors point to a fraudulent scheme. Recommended action: do not engage, do not transfer funds or personal data, report to appropriate fraud authorities and platform host.\""
+}

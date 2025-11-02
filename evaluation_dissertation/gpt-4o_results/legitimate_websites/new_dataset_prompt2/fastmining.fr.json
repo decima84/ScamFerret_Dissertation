@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fastmining.fr",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website shows several characteristics of scam websites: 1) It claims exclusivity and high performance products without external validation. 2) WHOIS information is anonymized, which raises transparency concerns. 3) No DNS records were found, which can indicate misconfiguration or illegitimacy. 4) There are no social media or Reddit discussions about the website, suggesting it may not be well-known or trusted."
+    }
+}

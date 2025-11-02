@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://intelligentcryptocurrency.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site aggressively markets free courses and trading strategies promising high/consistent profits (unrealistic money claims and urgency), uses psychological triggers (limited time, \u0027join thousands\u0027, \u0027start earning today\u0027), lacks verifiable company information or physical/business contact details (only a Gmail address and privacy-protected WHOIS), uses recent domain registration (2024) and short-lived TLS certs indicative of a new setup, hosts on cloud infrastructure with no professional MX/phone for business, has an ambiguous privacy policy, and lacks credible outside reviews. These factors combine to strongly indicate a scam or high-risk fraudulent site.",
+                         "result":  false
+                     },
+    "total_tokens":  2264,
+    "prompt_tokens":  823,
+    "completion_tokens":  1441,
+    "total_cost":  0.0
+}

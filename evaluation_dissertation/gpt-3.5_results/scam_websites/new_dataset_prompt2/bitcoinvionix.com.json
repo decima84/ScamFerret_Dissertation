@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinvionix.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Scam",
+        "reason": "The website shows characteristics of a potential scam, such as promises of high returns, psychological trickery, and unclear company information. The WHOIS details also raise concerns about the legitimacy of the website."
+    }
+}

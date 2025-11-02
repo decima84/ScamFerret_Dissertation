@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.capitalta.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Based on the page content, domain data, and external signals, the site shows multiple scam indicators: Pricing \u0026 Offers: promotional bonuses and high-leverage offers (welcome bonus, deposit match) that are commonly used to lure deposits. Financial Promises: aggressive promises like high leverage and promotional returns; referral/bonus offers push more deposits. Psychological Tricks: urgent CTAs such as \u0027Sign up now\u0027, \u0027Limited time offer\u0027, and pushy account manager messaging (as reported) indicate FOMO tactics. Company Legitimacy: ambiguous or conflicting company names (CapitalTA vs CT Markets), claimed registrations in opaque jurisdictions, and privacy-protected WHOIS; physical address and regulatory claims are vague and unverifiable. Contact Info: contact via Telegram/WhatsApp invites and non-standard phone/email handling (contact forms, non-business emails) — typical red flags. Website Quality: content shows grammar/inconsistency, inconsistent logos/names, some broken/placeholder links. Credibility Signals: fake/unverifiable awards and generic testimonials; short certificate history and recently registered domain with WHOIS privacy. Payment methods: emphasis on crypto and instant e-wallets which are hard to trace and commonly used by scammers. Presence/History: minimal legitimate reviews; scattered complaints about withdrawals and aggressive outreach on social platforms. Taken together, these issues strongly indicate a fraudulent site designed to obtain deposits and obstruct withdrawals."
+                     },
+    "total_tokens":  2817,
+    "prompt_tokens":  944,
+    "completion_tokens":  1873,
+    "total_cost":  0.0
+}

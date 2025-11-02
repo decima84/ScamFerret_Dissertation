@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalempirecapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The domain information is privacy protected, which is common for legitimate websites. The website content is related to crypto and blockchain investment, a legitimate industry."
+    }
+}

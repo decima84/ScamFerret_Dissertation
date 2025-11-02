@@ -1,0 +1,19 @@
+{
+    "target_url": "https://aryaminer.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Unrealistic claims of 12% daily returns and signup bonuses; psychological tricks like urgency and limited-time offers.",
+            "Financial Promises": "Guaranteed returns and bonuses based on investments; pyramid-like referral scheme mentioned.",
+            "Psychological Tricks": "Use of urgency ('hurry'), bonus offers, and guaranteed returns.",
+            "Company Legitimacy": "Domain very new (registered in 2023); owner identity hidden; Telegram group invite present.",
+            "Contact Info": "No verifiable contact info; Telegram invite instead of proper business communication channels.",
+            "Website Quality": "No external links to verify credibility; generic claims with no supporting evidence.",
+            "Credibility Signals": "Negative reviews on forums; no positive or credible reviews; WHOIS privacy protection used.",
+            "Payment Methods": "Not explicitly mentioned but likely unsafe given user complaints.",
+            "Presence/History": "New domain with complaints on review sites and social media; no credibility."
+        }
+    }
+}

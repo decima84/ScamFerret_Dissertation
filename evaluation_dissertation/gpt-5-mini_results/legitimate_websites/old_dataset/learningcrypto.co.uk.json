@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://learningcrypto.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site uses guaranteed-profit and \u0027get rich\u0027 claims and urgency language, offers \u0027free\u0027 courses with pressure to upgrade, displays generic testimonials and screenshots, asks contact via personal Gmail and a single phone number, lacks company registration or verifiable address, has a vague privacy policy, pushes crypto payments, is recently registered with WHOIS privacy, and has no credible third-party reviews — consistent with scam characteristics (1,2,3,4,6,7,8,9).",
+                         "result":  false
+                     },
+    "total_tokens":  2444,
+    "prompt_tokens":  822,
+    "completion_tokens":  1622,
+    "total_cost":  0.0
+}

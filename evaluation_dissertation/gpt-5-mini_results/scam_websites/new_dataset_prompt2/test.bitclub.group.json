@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://test.bitclub.group/en/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment / Ponzi (crypto investment scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Issue present — very low entry claims (e.g., $10), marketing of \u0027start earning today\u0027 and promises that minimize perceived risk.",
+                                        "Financial Promises":  "Issue present — explicit or implied \u0027guaranteed returns\u0027, high ROI language, and referral/bonus scheme (pyramidal incentives).",
+                                        "Psychological Tricks":  "Issue present — FOMO language (\u0027Limited spots - Hurry up!\u0027), urgency, \u0027secret methods\u0027 and \u0027proprietary algorithms\u0027 claims.",
+                                        "Company Legitimacy":  "Issue present — no verifiable company registration, WHOIS uses privacy protection, no business address or registration numbers, and reuse of a brand name linked to prior scams.",
+                                        "Contact Info":  "Issue present — only a support email (mail-to) and contact form; no phone, physical address, or verifiable corporate contact; invitation to Telegram for direct recruitment.",
+                                        "Website Quality":  "Issue present — grammatical/phrasing inconsistencies, generic badges and testimonials, and some social links point to uninformative pages.",
+                                        "Credibility Signals":  "Issue present — generic/unverifiable awards and testimonials, TLS via Let\u0027s Encrypt only (no OV/EV), recent certificates/registration, no presence on trustworthy registries or regulator lists.",
+                                        "Payment methods":  "Issue present — emphasis on cryptocurrency payments (Bitcoin/USDT) which are harder to reverse and favored by scams; no reputable payment processors shown.",
+                                        "Presence/History":  "Issue present — limited legitimate reviews, domain WHOIS privacy and recent activity; the \u0027BitClub\u0027 name historically associated with a major Ponzi, suggesting possible impersonation."
+                                    }
+                     },
+    "total_tokens":  3406,
+    "prompt_tokens":  944,
+    "completion_tokens":  2462,
+    "total_cost":  0.0
+}

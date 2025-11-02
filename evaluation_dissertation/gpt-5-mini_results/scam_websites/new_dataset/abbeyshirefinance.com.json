@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://abbeyshirefinance.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: domain is very new (registered Feb 2024) and WHOIS is privacy-protected (characteristic 4); site makes potentially impossible/overly easy money-related claims such as instant approvals regardless of credit, very quick funding, and large loan amounts with no verification (characteristics 1 and 2). The site uses generic stock content and testimonials, lacks verifiable company registration details and regulatory links (characteristic 4), accepts unusual payment/requesting sensitive bank/SSN info upfront via a form pointing to an API subdomain (characteristic 6 and 8), privacy policy is short/generic and vague about data sharing (characteristic 7), contact details are generic (toll-free number and support@ on same domain and no verifiable address) and no social or regulator links (characteristic 6 and 9), and the hosting/certificate are recent and on cloud hosting with Let\u0027s Encrypt (typical of throwaway scam sites). Given this combination of indicators, the site should be treated as fraudulent and not trusted."
+                     },
+    "total_tokens":  2092,
+    "prompt_tokens":  823,
+    "completion_tokens":  1269,
+    "total_cost":  0.0
+}

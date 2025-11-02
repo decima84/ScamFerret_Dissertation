@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.store.old.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: N/A (site unreachable, so cannot verify offers) — but domain structure suggests attempt to appear as content/store. Financial Promises: N/A (no content) Psychological Tricks: The hostname uses repeated subdomains (‘blog.blog.blog.store.old’) which is a common trick to mimic depth and legitimacy and confuse users (suspicious use). Company Legitimacy: Domain stockfund.co is newly registered (2024-03-10), registrant details private, and uses many subdomain levels to spoof familiarity. Contact Info: No site content means no contact info present. Website Quality: No accessible content, no TLS certificate found, HTTPS connection fails, and site returns no pages (broken). Credibility Signals: Domain age is very recent; no certificate history in crt.sh; no presence on known review sites; WHOIS privacy hides owner. Payment methods: N/A (no content). Presence/History: No entries on review databases or search results for the full hostname; very low web presence. Additional technicals: DNS resolves to an Amazon AWS IP but site does not serve content; lack of HTTPS and no certificate are red flags. Overall assessment: high risk — treat as scam and do not interact or provide any personal/financial data."
+                     },
+    "total_tokens":  2272,
+    "prompt_tokens":  948,
+    "completion_tokens":  1324,
+    "total_cost":  0.0
+}

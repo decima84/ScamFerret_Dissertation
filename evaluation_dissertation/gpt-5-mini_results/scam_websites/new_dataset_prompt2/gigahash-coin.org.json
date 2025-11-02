@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://gigahash-coin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided characteristics:\n- Pricing \u0026 Offers: Offers unusually high/guaranteed returns (10%-30% monthly), mining packages with improbable ROI, and \u0027free\u0027 signup bonuses — HIGH RISK.\n- Financial Promises: Explicit guaranteed returns and referral bonuses tied to investment; structure resembles Ponzi/cloud-mining scams — STRONG ISSUE.\n- Psychological Tricks: Uses urgency (limited spots), FOMO language, and \u0027start now\u0027 prompts — PRESENT.\n- Company Legitimacy: No verifiable company registration or physical address; WHOIS privacy-protected and domain recently registered — PROBLEM.\n- Contact Info: Only a generic support email (mailto) and invites to Telegram/WhatsApp chats rather than corporate contact; no reliable phone or corporate email — SUSPICIOUS.\n- Website Quality: Spelling/grammar errors, inconsistent logos, some broken images/links — LOW QUALITY.\n- Credibility Signals: Fake/unverifiable badges, generic testimonials, no verifiable licenses or third-party endorsements; site age (recent) inconsistent with big claims — NOT CREDIBLE.\n- Payment Methods: Requests cryptocurrency payments and direct transfers (hard-to-recover), with no reputable payment processors — UNSAFE.\n- Presence/History: Sparse web presence, few independent reviews, forum warnings — NEW/UNVERIFIED.\nOverall, the combination of guaranteed high returns, urgency tactics, anonymous ownership, poor site quality, unverifiable credentials, crypto-only payment requests, and being newly registered indicates it is a likely scam. Users should avoid investing, sending funds, or joining chats from this site."
+                     },
+    "total_tokens":  2367,
+    "prompt_tokens":  945,
+    "completion_tokens":  1422,
+    "total_cost":  0.0
+}

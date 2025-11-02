@@ -1,0 +1,9 @@
+{
+    "target_url": "http://gov.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake financial site",
+        "reason": "The website http://gov.stockfund.co exhibits characteristics of a scam website, including unusually low prices, promises of guaranteed returns, and financial promises based on investment amount."
+    }
+}

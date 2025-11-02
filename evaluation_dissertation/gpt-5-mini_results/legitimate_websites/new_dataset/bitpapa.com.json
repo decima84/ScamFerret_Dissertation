@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitpapa.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against provided scam characteristics: 1) No unusually low/free prices — site is a P2P crypto exchange (not a marketplace selling consumer goods). 2) No claims promising impossible amounts of money. 3) Some marketing CTAs (\u0027Earn by posting ads\u0027) but not strong psychological pressure tactics. 4) Company information is limited (WHOIS uses privacy protection and site lacks clear corporate address) — moderate red flag. 5) Does not handle unrelated e-commerce products. 6) Contact uses a generic support@bitpapa.com and no phone number — minor concern for business-grade contact. 7) Privacy policy exists and is reasonably detailed — not ambiguous. 8) Payment methods listed are common local options used for P2P trading — not unusual. 9) Content appears updated and domain was created in 2020 — not stale. Overall, indicators point to a legitimate P2P crypto exchange with normal P2P risks rather than an outright scam. Exercise usual caution when trading peer-to-peer (use escrow, verify users, avoid off-platform payments)."
+                     },
+    "total_tokens":  2542,
+    "prompt_tokens":  822,
+    "completion_tokens":  1720,
+    "total_cost":  0.0
+}

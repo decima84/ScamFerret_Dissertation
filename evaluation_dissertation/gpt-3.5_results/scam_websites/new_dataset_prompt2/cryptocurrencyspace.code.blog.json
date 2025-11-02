@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocurrencyspace.code.blog",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website promises guaranteed returns through cryptocurrency mining, includes a Telegram link for investment, and exhibits characteristics of a scam website."
+    }
+}

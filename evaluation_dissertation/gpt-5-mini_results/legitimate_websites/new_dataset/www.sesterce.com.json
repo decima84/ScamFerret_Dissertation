@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.sesterce.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a niche numismatics store and lacks many high-risk scam indicators (no extremely low prices, no exotic payment methods, no pressure tactics), but it has moderate red flags: recent domain registration, WHOIS privacy-protection, and absence of clearly displayed legal registration (SIRET/company details) on prominent pages plus limited external reputation. These factors warrant caution though they do not definitively identify the site as a scam."
+                     },
+    "total_tokens":  4074,
+    "prompt_tokens":  823,
+    "completion_tokens":  3251,
+    "total_cost":  0.0
+}

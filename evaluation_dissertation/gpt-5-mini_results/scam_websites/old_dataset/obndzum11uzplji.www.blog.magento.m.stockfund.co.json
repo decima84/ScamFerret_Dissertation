@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://obndzum11uzplji.www.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses a suspicious chained subdomain pattern and the base domain stockfund.co does not resolve / appears unregistered (DNS NXDOMAIN and WHOIS returned no registration). There is no site content to verify, no business contact or privacy information, and search finds no legitimate references. These indicators (nonexistent domain, malformed subdomain intended to look like ‘blog/magento’, and lack of any valid business information) match characteristics of scam sites: information on non-existent companies (4), handling different product/service keywords without legitimacy (5), and the site is unreachable/unupdated (9). Therefore treat the URL as fraudulent/malicious."
+                     },
+    "total_tokens":  1607,
+    "prompt_tokens":  833,
+    "completion_tokens":  774,
+    "total_cost":  0.0
+}

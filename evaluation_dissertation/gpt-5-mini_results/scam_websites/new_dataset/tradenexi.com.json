@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradenexi.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) The site advertises unusually low prices and aggressive \u0027free delivery\u0027/\u0027lowest price\u0027 claims and countdown timers (psychological pressure). (2) It offers unrealistic deals across a wide range of unrelated product categories (electronics, clothing, appliances) consistent with mass-fake stores. (3) Contact information uses a generic Gmail address and WHOIS shows privacy-protected registrant with a very recent registration date, suggesting lack of legitimate business transparency. (4) Payment flow references unusual methods (external payment handler and preference for crypto/USDT) and bank transfer options, which are high-risk and often used by scammers. (5) The \u0027About\u0027 and policy pages contain vague, generic language and poor detail about customer privacy and refunds. (6) Trust badges are unverified and search engine checks show no credible external reviews or business listings. Together these satisfy multiple listed scam characteristics: unusually low prices/claims of free (1), psychological pressure (3), handling diverse products (5), inappropriate inquiry email and masked WHOIS (6), ambiguous privacy/return policies (7), unusual payment methods (8), and recent/un-updated site info (9)."
+                     },
+    "total_tokens":  2281,
+    "prompt_tokens":  823,
+    "completion_tokens":  1458,
+    "total_cost":  0.0
+}

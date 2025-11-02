@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://greencrypto.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Pricing \u0026 Offers: Prominent welcome bonus and referral promotions, leverage and claims of \u0027high returns with low risk\u0027 indicate unrealistic financial promises and promotional pricing/offers (Issues present).\nFinancial Promises: Phrases implying high returns, referral bonuses and promotions suggest financial promise/red flags (Issues present).\nPsychological Tricks: Calls-to-action with urgency (\u0027Limited time welcome bonus — sign up now!\u0027) and referral incentives exploit FOMO (Issues present).\nCompany Legitimacy: WHOIS shows recent registration and privacy-protected registrant; the site lists a generic company name and a vague address; license page contains unverifiable claims — legitimacy is doubtful (Issues present).\nContact Info: Uses a generic support email (support@greencrypto.net) and a generic/toll-free phone number; encourages joining Telegram/WhatsApp chats (Issues present).\nWebsite Quality: Minor spelling/grammar issues, generic testimonials and badges, and some placeholder or generic social links (Issues present).\nCredibility Signals: No verifiable regulator entries; license claims are not backed by verifiable license numbers or links; domain age is recent and WHOIS is private (Issues present).\nPayment methods: Accepts crypto and direct deposits; references to sending crypto to addresses and unusual deposit flows can be unsafe (Issues present).\nPresence/History: Very few external, independent reviews; mainly self-promotional postings and no presence on reputable exchange/review lists (Issues present)."
+                     },
+    "total_tokens":  2733,
+    "prompt_tokens":  942,
+    "completion_tokens":  1791,
+    "total_cost":  0.0
+}

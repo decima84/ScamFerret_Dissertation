@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.magento2.test.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The host is not publicly reachable and the domain lacks DNS/WHOIS/certificate records. Indicators: Pricing \u0026 Offers: N/A (no content). Financial Promises: N/A. Psychological Tricks: N/A. Company Legitimacy: Domain appears non-existent or test/staging (contains \u0027magento2.test\u0027 and repeated subdomains), suggesting a placeholder or misconfigured development host rather than a legitimate company. Contact Info: No site reachable so none provided. Website Quality: Hostname structure indicates a development/staging environment; inability to access suggests broken/misconfigured site. Credibility Signals: No certificates, no WHOIS, no site age or reviews, no presence in searches. Payment methods: N/A. Presence/History: No search results or reputation entries. Overall: Untrusted and suspicious because it is non-resolving and likely a local/test subdomain; treat as potentially malicious or accidental exposure — do not trust for transactions or data entry."
+                     },
+    "total_tokens":  1858,
+    "prompt_tokens":  948,
+    "completion_tokens":  910,
+    "total_cost":  0.0
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://shop.us-en.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Unusually low prices and guaranteed returns are heavily advertised (e.g., 'Guaranteed returns of up to 300% on your investment within 30 days').",
+            "Financial Promises": "Promises of unrealistic investment returns and secret methods to maximize profits.",
+            "Psychological Tricks": "Employs urgency ('Limited time offer') and exclusivity ('Join our exclusive Telegram group').",
+            "Company Legitimacy": "Claims to be registered in the UK, but company details cannot be verified; privacy redacted in WHOIS data.",
+            "Contact Info": "Odd inquiry email (info@stockfund.co) and generic phone number (+1-800-555-0199).",
+            "Website Quality": "No hyperlinks present; lacks credibility signals; structure seems minimalistic.",
+            "Credibility Signals": "Recent creation date and registrant identity hidden; no awards or licenses mentioned.",
+            "Payment Methods": "Accepts only cryptocurrencies (Bitcoin, Ethereum, USDT), which are untraceable and unsafe for transactions.",
+            "Presence/History": "No hyperlinks or reviews found; the domain appears new and lacks trustworthiness."
+        }
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://durangomerchantservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags: Pricing \u0026 Offers: promotional \u0027Free terminal\u0027 present (psychological lure). Financial Promises: none found. Psychological Tricks: CTAs and Telegram invitation. Company Legitimacy: domain new (created 2024-02-14), WHOIS privacy, no verifiable third-party endorsements, claimed years of experience inconsistent with domain age. Contact Info: phone uses suspicious \u0027555\u0027 prefix and only a generic company email; reliance on Telegram. Website Quality: limited testimonials, minor grammar issues, few credibility logos. Credibility Signals: no listings on major review sites, owner hidden, SSL is Let’s Encrypt and recent. Payment Methods: standard. Presence/History: minimal online footprint and sparse social presence. Overall assessment: high risk / likely scam."
+                     },
+    "total_tokens":  2871,
+    "prompt_tokens":  945,
+    "completion_tokens":  1926,
+    "total_cost":  0.0
+}

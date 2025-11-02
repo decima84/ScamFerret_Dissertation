@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.phpmyadmin.aaa.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential scam website",
+        "reason": "The subdomain 'phpmyadmin.aaa.stockfund.co' appears to be reserved and not actively registered, which may indicate a potential scam."
+    }
+}

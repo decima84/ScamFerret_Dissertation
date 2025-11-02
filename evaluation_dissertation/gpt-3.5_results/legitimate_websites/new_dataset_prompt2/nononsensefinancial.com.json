@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nononsensefinancial.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website promotes trading cryptocurrencies and gift cards at competitive rates, provides options to trade on platforms like Whatsapp and Telegram, and has positive user reviews."
+    }
+}

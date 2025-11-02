@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cashinout.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promotes unrealistically high guaranteed returns (2%-8% daily or up to 8% monthly) and uses urgency/psychological pressure (limited seats, hurry). It lacks verifiable company information (WHOIS shows privacy-protected recent registration), contact details are unprofessional (generic gmail) and no physical/business registration is provided. Privacy and terms are vague; payment methods favor cryptocurrencies with manual bank wires for large amounts. Hosting on cloud with recent domain registration and generic Let\u0027s Encrypt certificate further weakens trust. External searches show only low-quality/forum mentions and no authoritative verification. These align with multiple listed scam characteristics: unusually high/guaranteed returns, targeting psychological weaknesses, nonexistent company info, unusual payment methods, ambiguous privacy notation, and recently created domain."
+                     },
+    "total_tokens":  2057,
+    "prompt_tokens":  822,
+    "completion_tokens":  1235,
+    "total_cost":  0.0
+}

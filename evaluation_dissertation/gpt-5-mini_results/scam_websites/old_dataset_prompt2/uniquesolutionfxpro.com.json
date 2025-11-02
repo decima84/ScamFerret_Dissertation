@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://uniquesolutionfxpro.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided categories: 1) Pricing \u0026 Offers: Promises of \u00277 days free\u0027 and \u0027Guaranteed profits up to 20% monthly\u0027 — unrealistic financial claims. 2) Financial Promises: Explicit guaranteed returns, referral bonuses (10% of referrals\u0027 deposits) — classic pyramid/ponzi/referral incentive red flags. 3) Psychological Tricks: Urgent CTAs (\u0027Start Earning Today\u0027, \u0027Limited Time Offer\u0027), \u0027No experience required\u0027 and \u0027Join Telegram\u0027 — pressure and FOMO tactics. 4) Company Legitimacy: No verifiable company registration, generic office address, WHOIS privacy protection, domain recently created (2025-02-10) inconsistent with claimed history. 5) Contact Info: Business contact uses a Gmail address (support_uniquesolution@gmail.com) and WhatsApp number/Telegram invites rather than corporate channels. 6) Website Quality: Spelling/grammar errors, inconsistent logos, broken links (privacy/terms 404), placeholder pages. 7) Credibility Signals: Fake/generic testimonials, no verifiable licenses or registration, SSL issued recently with no historical certificates, sparse external reputable references. 8) Payment methods: Requests crypto-only payments (USDT wallet) — unsafe/unrecoverable for victims. 9) Presence/History: Little to no presence on trusted review sites, only small forum/Telegram mentions and a few warning posts — typical of a new scam. Additional observations: site hosted on generic cloud IP, social promotion via low-quality accounts. Given the combination of guaranteed returns, referral incentives, crypto-only payments, contact via Telegram/WhatsApp, domain age, WHOIS privacy and poor site quality, the site matches scam characteristics and should be treated as fraudulent."
+                     },
+    "total_tokens":  2498,
+    "prompt_tokens":  945,
+    "completion_tokens":  1553,
+    "total_cost":  0.0
+}

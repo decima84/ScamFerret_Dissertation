@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.info.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site\n- reason: The website exhibits multiple characteristics of a scam website",
+                         "reason":  null
+                     }
+}

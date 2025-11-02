@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcryptomarket.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website exhibits characteristics of a potential scam, such as unusual pricing, financial promises, psychological tricks, limited company legitimacy, website quality, credibility signals, and limited presence/history."
+    }
+}

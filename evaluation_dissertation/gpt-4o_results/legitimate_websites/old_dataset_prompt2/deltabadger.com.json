@@ -1,0 +1,19 @@
+{
+    "target_url": "https://deltabadger.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "Pricing is consistent and does not indicate unusually low prices or unrealistic promises.",
+            "Financial Promises": "The site provides historical returns but does not guarantee future results, which is reasonable.",
+            "Psychological Tricks": "No evidence of urgency-based language or fear-mongering tactics was found.",
+            "Company Legitimacy": "The site provides clear information about its services and team members. WHOIS data shows a valid domain registration since 2019.",
+            "Contact Info": "Contact methods include typical channels like Telegram and email. These are common for tech-related communities.",
+            "Website Quality": "High-quality website design, consistent branding, and no spelling/grammar errors observed.",
+            "Credibility Signals": "User testimonials are present, and the site's age aligns with its claims. The domain registration details do not indicate any suspicious activity.",
+            "Payment Methods": "No uncommon or unsafe payment methods identified.",
+            "Presence/History": "WHOIS data confirms domain age, and hyperlinks suggest legitimate community engagement."
+        }
+    }
+}

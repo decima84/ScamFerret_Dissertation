@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://getbittr.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site advertises unusually low Bitcoin prices and \u0027limited time\u0027 free/discounted offers; requests risky payment methods (gift cards, Western Union, cash deposits), uses pressure/urgency language, lacks verifiable company registration (WHOIS privacy), provides generic contact info, has a brief ambiguous privacy policy, outdated site content, and community reports of users losing funds — matching multiple scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2614,
+    "prompt_tokens":  822,
+    "completion_tokens":  1792,
+    "total_cost":  0.0
+}

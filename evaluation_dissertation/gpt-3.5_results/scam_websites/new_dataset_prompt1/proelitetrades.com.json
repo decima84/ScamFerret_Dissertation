@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://proelitetrades.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content extracted from the website https://proelitetrades.com, it does exhibit some characteristics of a potential scam website. The website makes promises of high returns, uses psychological tricks to lure investors, and provides unrealistic guarantees. Additionally, the contact information provided seems generic and not appropriate for business use. Overall, the website shows red flags that indicate it could be a scam website."
+}

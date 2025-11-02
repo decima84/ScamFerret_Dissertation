@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.blog.magento.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The requested long subdomain does not resolve. The base domain stockfund.co is recently registered, uses privacy-protected WHOIS and shared hosting, contains demo/template strings (including \u0027Magento demo\u0027), minimal content, and makes high-return investment claims without verifiable company or contact information. These match multiple scam indicators: ambiguous company information, unclear privacy policy, unusual/incomplete contact info, demo/template placeholders, and likely targeting with unrealistic claims."
+                     },
+    "total_tokens":  1787,
+    "prompt_tokens":  829,
+    "completion_tokens":  958,
+    "total_cost":  0.0
+}

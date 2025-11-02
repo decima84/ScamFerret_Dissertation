@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://aurumfsg.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promotes high-yield investment guarantees, however, no red flags detected."
+                     },
+    "total_tokens":  2197,
+    "prompt_tokens":  823,
+    "completion_tokens":  1374,
+    "total_cost":  0.0
+}

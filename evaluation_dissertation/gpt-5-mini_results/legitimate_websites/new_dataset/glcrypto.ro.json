@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://glcrypto.ro",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason:\n  - Unusually strong financial claims and promises: the site advertises \"Get free Bitcoin\" and very high staking/return rates (characteristic 1 and 2).\n  - Uses language targeting psychological weaknesses: urgent-sounding bonuses and promotional phrases promising easy profits (characteristic 3).\n  - No legitimate company information: WHOIS shows recent registration and private/insufficient registrant details; \"About Us\" is vague and lacks verifiable company registration or physical address (characteristic 4).\n  - Handles multiple product/service types (wallet",
+                         "reason":  null
+                     },
+    "total_tokens":  2356,
+    "prompt_tokens":  821,
+    "completion_tokens":  1535,
+    "total_cost":  0.0
+}

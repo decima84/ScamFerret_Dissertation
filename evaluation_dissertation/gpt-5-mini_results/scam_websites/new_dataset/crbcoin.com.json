@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crbcoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site is a crypto token presale/promotion that exhibits multiple scam characteristics: (1) Uses strong FOMO marketing language promising unusually high/guaranteed returns and free airdrops (targets psychological weaknesses). (2) The domain is newly created and WHOIS info is privacy-protected (no verifiable company info). (3) Contact methods are limited to generic email and Telegram with no business phone or corporate registration. (4) Privacy/terms pages are vague and boilerplate. (5) The site pushes quick purchase via wallet connections and DEX swap links to a token contract — standard behavior for fraudulent token launches that attempt to get users to send funds or connect wallets. (6) Certificate is recent and site has short history. (7) No verifiable team, address, or third-party audits/links. Altogether these match the provided scam characteristics: targeting psychology, non-existent company info, ambiguous privacy, unusual payment/transaction methods, and outdated/limited trust signals."
+                     },
+    "total_tokens":  1980,
+    "prompt_tokens":  822,
+    "completion_tokens":  1158,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam-like characteristics: (1) Unusually low prices and claims of free gifts, (2) Contact information is inappropriate for business use (support@shop.demo and WhatsApp-only phone number), (3) Payment methods are unusual (Bitcoin, Wire Transfer), (4) WHOIS information lacks owner details, (5) External reviews and mentions confirm scam activity, (6) Text targeting psychological weaknesses such as '90% off' and 'money-back guarantees.'"
+    }
+}

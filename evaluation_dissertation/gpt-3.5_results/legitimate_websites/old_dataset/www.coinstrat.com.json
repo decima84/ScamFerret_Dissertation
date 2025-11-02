@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.coinstrat.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website makes unrealistic financial promises, lacks company legitimacy information, uses psychological tricks to entice users, offers uncommonly high returns, and lacks credibility in its partnerships."
+    }
+}

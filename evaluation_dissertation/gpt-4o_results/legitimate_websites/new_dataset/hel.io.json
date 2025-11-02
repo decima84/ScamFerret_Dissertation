@@ -1,0 +1,12 @@
+﻿{
+  "reason": "The webpage feels authentic because it follows industry-standard layouts and practices.", 
+  "result": false, 
+    "target_url":  "https://hel.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL \"https://hel.io\" is not a scam website.\n\n```json\n{\n  \"result\": False,\n  \"scam_type\": None,\n  \"reason\": \"Hel.io is a legitimate business providing crypto payment solutions for merchants. The website does not exhibit scam characteristics such as unusually low prices, unrealistic claims, or ambiguous privacy terms. Domain registration and longevity further support its legitimacy. Additionally, the business has active social media presence and appropriate contact details.\"\n}\n```"
+}

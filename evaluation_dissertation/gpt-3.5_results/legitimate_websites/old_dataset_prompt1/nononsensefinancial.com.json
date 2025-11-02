@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nononsensefinancial.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is related to trading cryptocurrencies and gift cards at competitive rates. The WHOIS information indicates a registered domain with contact details, suggesting legitimacy."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://asicminerwholesale.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website is in a 'coming soon' state with minimal content, and hyperlinks redirect to another domain ('asiccryptominers.com'), which similarly lacks legitimate business information. Both domains are newly registered with private WHOIS details, which aligns with scam behavior. No clear business operations, products, or services are evident."
+    }
+}

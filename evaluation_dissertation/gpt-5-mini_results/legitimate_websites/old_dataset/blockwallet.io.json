@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://blockwallet.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2379,
+    "prompt_tokens":  821,
+    "completion_tokens":  1558,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, blockwallet.io appears to be a legitimate crypto wallet project rather than a clear scam website. It is reachable (200 OK), hosts consistent product content focused on a single service (crypto wallet), links to official extension stores and app stores, provides privacy policy and terms, uses valid TLS certificates, has a domain a few years old with WHOIS privacy (common), and external references (social accounts, docs) are present. There are no overt scam indicators from the provided list such as unusually low prices/free money claims, promises of impossible gains, mixed unrelated e-commerce listings, odd payment methods, or clearly fake company information. Some content markets privacy and security (which can appeal to psychological concerns), and as with any wallet extension users should be cautious about granting token approvals and interacting with dApps. But overall the site itself does not meet the scam characteristics provided.\n\nJSON result:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site does not show characteristics of a scam per the provided checklist: no unrealistic money claims or giveaways, no unusually low prices or free offers, focused single-product (wallet) content rather than unrelated e-commerce, standard business-like contact (support@blockwallet.io) and presence of privacy policy and terms, valid TLS certificates, links to official app stores and extension pages, domain age of several years. Some marketing language appeals to privacy concerns (psychological targeting) but that is expected for a privacy-first wallet and not by itself evidence of a scam. No major external scam reports or blacklists were found. Proceed with normal crypto-security caution when using wallet extensions.\""
+}

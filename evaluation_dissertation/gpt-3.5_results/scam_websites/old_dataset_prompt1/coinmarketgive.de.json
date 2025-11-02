@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://coinmarketgive.de",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Without clear evidence of scam characteristics based on the WHOIS information and the limited text extracted from the website, it is inconclusive whether https://coinmarketgive.de is a scam website."
+}

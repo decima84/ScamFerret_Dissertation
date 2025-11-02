@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoindynamit.app",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site makes implausible financial claims (guaranteed returns, \u0027double your investment\u0027, very high win rates) and uses urgency and psychological-pressure language. It solicits crypto deposits (unusual payment methods like gift cards and crypto wallet transfers) with no verifiable company information, no physical address or business phone, WHOIS privacy and very recent registration, generic/short privacy policy, testimonials and social links that are unverified, and payment/deposit flow that requests direct crypto transfer — all matching multiple listed scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2100,
+    "prompt_tokens":  824,
+    "completion_tokens":  1276,
+    "total_cost":  0.0
+}

@@ -1,0 +1,12 @@
+{
+    "target_url": "https://coinmarketgive.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake giveaway site",
+        "reason": {
+            "Company Legitimacy": "No information on registrant, status indicates 'connect'",
+            "Website Quality": "Placeholder content, no actual content present"
+        }
+    }
+}

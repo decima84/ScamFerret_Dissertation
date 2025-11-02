@@ -1,0 +1,9 @@
+{
+    "target_url": "https://stellaredgetrade.online",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of earning large sums of money, texts targeting psychological weaknesses, unusual payment methods (cryptocurrency-only), WHOIS data indicating domain anonymity and recent registration, and numerous online warnings about its fraudulent nature."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bithunter.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment against listed scam characteristics: (1) No unusually low prices or \u0027free\u0027 big claims — pricing tiers (Free/Pro) are typical. (2) No claims of impossible money gains — site offers whale/transaction alerts and analysis, not guaranteed profit. (3) Some marketing urgency language exists but not heavy psychological manipulation. (4) WHOIS uses privacy protection and About page lacks a physical company address — partial concern for \"information on non-existent companies.\" (5) The site sells a specialized SaaS product (crypto tracker), not a mix of unrelated marketplace products. (6) Contact is a generic support@ email and no phone — common for small SaaS but noted. (7) Privacy policy exists (concise), not ambiguous. (8) Payment methods include common options (Stripe) and crypto — crypto payments carry more risk but are not inherently unusual for this niche. (9) Content (blog) shows recent updates. Overall, indicators of legitimacy outweigh the concerns: site is accessible (200 OK), uses valid LetsEncrypt certificates, hosted behind Cloudflare, has social accounts, and no web complaints or scam reports were found. Therefore result=false (not a scam), with caveats about limited public reputation and privacy-protected WHOIS.",
+                         "result":  false
+                     },
+    "total_tokens":  2394,
+    "prompt_tokens":  822,
+    "completion_tokens":  1572,
+    "total_cost":  0.0
+}

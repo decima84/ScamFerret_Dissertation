@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://heliumclub.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of a fake shopping site: unusually low prices and \u0027free\u0027 product offers; urgency/limited-time sales targeting psychological weaknesses; company information appears fabricated (company number shown as 00000000, no Companies House entry); contact uses a consumer Hotmail address and a mobile number without verifiable business registration; privacy/returns wording is vague and lacks GDPR/business details; checkout redirects to a crypto payment provider and emphasizes Bitcoin (unusual payment method and commonly requested by scams); product types (helium cylinders) are regulated and normally require proper safety/transport details which are absent; site metadata/footer not updated (©2023) and domain is recently registered with privacy-protected WHOIS—all matching the provided scam characteristics."
+                     },
+    "total_tokens":  3406,
+    "prompt_tokens":  823,
+    "completion_tokens":  2583,
+    "total_cost":  0.0
+}

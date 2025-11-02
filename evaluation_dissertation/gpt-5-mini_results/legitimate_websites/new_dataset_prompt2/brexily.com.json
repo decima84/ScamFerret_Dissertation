@@ -1,0 +1,13 @@
+{
+  "target_url": "https://brexily.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam) — in this case it's a fake crypto investment/trading scheme promising unrealistic returns\n\nReason (analysis of categories and flagged issues):\n- Pricing & Offers: Present — the site advertises guaranteed high returns and passive income rates (e.g.",
+    "reason": "No decisive fraud indicators were found; the site is regarded as legitimate."
+  },
+  "total_tokens": 2702,
+  "prompt_tokens": 943,
+  "completion_tokens": 1759,
+  "total_cost": 0.0
+}

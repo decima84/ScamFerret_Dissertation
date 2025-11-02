@@ -1,0 +1,19 @@
+{
+    "target_url": "http://phpmyadmin.shop.blog.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "pricing_and_offers": "Unrealistic promises of guaranteed returns and free bonuses.",
+            "financial_promises": "Guaranteed 300% returns within 30 days using 'secret investment strategies'.",
+            "psychological_tricks": "Sense of urgency with 'limited time offer' and fear of missing out.",
+            "company_legitimacy": "References to vague 'global financial leaders' and invites to Telegram/WhatsApp groups.",
+            "contact_info": "Odd WhatsApp number and generic email address (invest@moneygrowth.com).",
+            "website_quality": "No hyperlinks, poor content quality, and suspicious structure.",
+            "credibility_signals": "Recently registered domain with hidden registrant details.",
+            "payment_methods": "No visible payment methods, possible omission for scrutiny avoidance.",
+            "presence_or_history": "No presence detected on social media or review platforms."
+        }
+    }
+}

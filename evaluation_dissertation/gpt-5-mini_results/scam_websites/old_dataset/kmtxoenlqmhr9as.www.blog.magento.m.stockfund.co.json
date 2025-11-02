@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "\\\\http://kmtxoenlqmhr9as.www.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3185,
+    "prompt_tokens":  836,
+    "completion_tokens":  2349,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This URL is a scam.\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple strong scam indicators found: (1) Domain is very new (registered Mar 2024) and WHOIS is privacy-protected; (2) The original long nested subdomain does not resolve (likely an attempt to obfuscate or phish); (3) Site content makes unrealistic guaranteed high returns (e.g., \u0027up to 30% monthly guaranteed\u0027) and impossible money claims; (4) Text uses urgency and referral rewards to exploit psychological weaknesses (limited spots, immediate CTA); (5) No legitimate company information (no address, no phone, no verifiable registration); (6) Contact methods are inappropriate for business (generic Gmail and Telegram only); (7) Payment methods are unusual/risky for a legitimate business (cryptocurrency/wire transfer only); (8) Privacy policy is minimal/generic; (9) No credible third-party reviews or reputation. These match the provided scam characteristics, so the site should be treated as fraudulent.\""
+}

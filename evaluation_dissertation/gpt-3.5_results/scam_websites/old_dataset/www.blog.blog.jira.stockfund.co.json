@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.blog.jira.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious\n    - reason: The URL is associated with inactive domains",
+                         "reason":  null
+                     }
+}

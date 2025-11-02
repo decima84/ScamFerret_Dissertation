@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.satoshideals.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: unusually low prices and explicit \"free\" BTC claims; urgent/pressure language and psychological triggers (limited time, thousands claimed, risk-free); product mix (crypto gift cards at heavy discounts) that is unlikely; business information is minimal and contains suspicious placeholder registration number; contact is only a generic support email and contact form with no phone or address; privacy and terms are brief/ambiguous; payment options include unusual/off-platform methods (Western Union, bank transfer) favoring irrecoverable payments; domain is recently registered (2023) with WHOIS privacy masking registrant; SSL is generic Let\u0027s Encrypt with no organization; no credible third-party reviews or social proof (social links dead). These factors strongly indicate a fake shopping scam."
+                     },
+    "total_tokens":  2324,
+    "prompt_tokens":  824,
+    "completion_tokens":  1500,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://keychainx.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency recovery service",
+        "reason": "The website exhibits multiple scam characteristics: claims of recovering lost cryptocurrency wallets (generally not possible), mixed reviews with skepticism on Reddit, vague privacy statement, and unusual payment methods (direct cryptocurrency payments)."
+    }
+}

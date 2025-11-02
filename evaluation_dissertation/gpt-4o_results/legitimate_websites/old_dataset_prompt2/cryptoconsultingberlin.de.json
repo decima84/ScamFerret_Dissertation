@@ -1,0 +1,19 @@
+{
+    "target_url": "https://cryptoconsultingberlin.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake consulting site",
+        "reason": {
+            "pricing_and_offers": "No explicit pricing or offers were found, but the focus on cryptocurrency consulting without clear cost details raises concerns about transparency.",
+            "financial_promises": "While no direct guarantees or unrealistic returns were mentioned, the lack of detailed services and emphasis on consulting for cryptocurrencies could target individuals with limited knowledge.",
+            "psychological_tricks": "The website uses tailored phrasing like 'ma\u00dfgeschneiderte L\u00f6sungen' (customized solutions) to appeal to psychological weaknesses, but lacks urgency or fear-based language.",
+            "company_legitimacy": "The company name 'Crypto Consulting Berlin UG' lacks verifiable details such as a physical address or professional contact information. The WHOIS query did not reveal any registrant details.",
+            "contact_info": "The website only provides links to an Instagram profile, which is unprofessional. No phone number or business email is listed.",
+            "website_quality": "The website appears minimalistic and lacks professional design elements. Multiple Instagram links and absence of diverse resources suggest poor quality.",
+            "credibility_signals": "The domain's WHOIS information is highly limited, and no external reviews or mentions of the company could be retrieved.",
+            "payment_methods": "No payment methods were listed, which is unusual for a consulting service website.",
+            "presence_history": "The website's absence from known review websites and failure to appear in search engine results raises concerns about its legitimacy."
+        }
+    }
+}

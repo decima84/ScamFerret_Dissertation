@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cornemarchand.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is not flagged as a scam based on the legitimate registration information retrieved from the WHOIS lookup."
+    }
+}

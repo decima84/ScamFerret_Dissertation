@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fxinstitution.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website makes unrealistic financial promises, lacks company legitimacy information, does not provide appropriate contact info, and lacks verifiable credibility signals."
+    }
+}

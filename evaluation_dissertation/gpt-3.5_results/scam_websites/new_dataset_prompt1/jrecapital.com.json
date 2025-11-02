@@ -1,0 +1,9 @@
+{
+    "target_url": "https://jrecapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The WHOIS information indicates a legitimate company registered with a known registrar and valid contact details. There are no red flags in the domain registration details."
+    }
+}

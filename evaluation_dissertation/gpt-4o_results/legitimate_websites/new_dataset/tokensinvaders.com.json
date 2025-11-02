@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://tokensinvaders.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "This webpage looks authentic because the navigation and content follow normal patterns."
+                     }
+}

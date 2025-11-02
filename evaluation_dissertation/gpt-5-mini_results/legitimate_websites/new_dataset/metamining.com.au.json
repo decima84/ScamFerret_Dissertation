@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://metamining.com.au",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2501,
+    "prompt_tokens":  823,
+    "completion_tokens":  1678,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is likely a scam (fake shopping site).\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags: domain is new (2023) and uses registrar privacy; no ABN/ACN or verifiable business registration; minimal company details and no team or verifiable address; privacy policy is generic and sparse; payment methods insist on bank transfers/crypto rather than trusted gateways; urgency language (\u0027limited stock, order now\u0027) and sparse/no customer reviews; WHOIS/proxy contact differs from on-site contact; TLS is only Let\u0027s Encrypt; limited social presence and no authoritative third-party reviews. These factors match the provided scam characteristics (3,4,6,7,8,9 and possibly 1), indicating a high risk of a fake shopping site.\""
+}

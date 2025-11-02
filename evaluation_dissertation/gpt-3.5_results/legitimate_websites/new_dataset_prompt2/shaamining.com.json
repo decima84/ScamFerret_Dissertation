@@ -1,0 +1,9 @@
+{
+    "target_url": "https://shaamining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Mining Scam",
+        "reason": "The website promises unrealistically high daily profits through cryptocurrency mining, lacks detailed company information, shows generic reviews, and does not provide specific contact information for business inquiries."
+    }
+}

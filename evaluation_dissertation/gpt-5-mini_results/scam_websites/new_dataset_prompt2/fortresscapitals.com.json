@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fortresscapitals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: site advertises \u0027target returns: 6%-18%+\u0027 which are investment return promises that are broad and promotional (flagged as unrealistic financial promises). Financial Promises: the site markets investment returns on private credit and loans to \u0027accredited investors\u0027 with prominent target return figures and calls-to-action to invest/apply — these are financial promises and may be unrealistic/unspecified; while not explicitly guaranteeing returns, the promotional tone and numeric return targets are a red flag. Psychological Tricks: marketing language uses \u0027Institutional access\u0027, \u0027Target returns\u0027, and scarcity/urgency calls-to-action (apply/invest) to create FOMO. Company Legitimacy: WHOIS privacy masks registrant; domain is recently registered (young age), and the site uses generic cloud hosting — mismatch between claims of institutional history and domain age. Contact Info: phone number and address are present, but WHOIS privacy and minimal corporate verifiable information raise concerns; the email is a generic contact@fortresscapitals.com. Website Quality: site is reachable and superficially polished with team photos and press links, but many press items are self-published/syndicated; lack of independent media coverage. Credibility Signals: TLS/SSL is basic Let\u0027s Encrypt, no extended validation; domain age and masked WHOIS are suspicious; limited third-party corroboration and lack of entries on trusted review sites. Payment methods: not publicly detailed on site — investment onboarding likely requires wire/ACH or custodial onboarding; absence of transparent regulated custodian/licensing info is a significant concern. Presence/History: scarce independent reviews and new domain suggest high risk. Overall: multiple categories flagged — proceed with extreme caution; treat the site as potentially fraudulent until independent verification (company registration, regulatory filings, audited track record, verifiable team identities and third-party press) is provided."
+                     },
+    "total_tokens":  2621,
+    "prompt_tokens":  944,
+    "completion_tokens":  1677,
+    "total_cost":  0.0
+}

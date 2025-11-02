@@ -1,0 +1,13 @@
+{
+  "target_url": "https://fem-invest.nl",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Inspection across all criteria supports classifying the website as legitimate."
+  },
+  "total_tokens": 2486,
+  "prompt_tokens": 822,
+  "completion_tokens": 1664,
+  "total_cost": 0.0
+}

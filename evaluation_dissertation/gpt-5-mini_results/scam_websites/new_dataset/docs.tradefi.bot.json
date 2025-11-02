@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://docs.tradefi.bot",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis did not reveal common scam characteristics: pricing is realistic (includes a free tier and reasonable paid tiers), no claims of impossible monetary gains, no psychological pressure or urgent \u0027act now\u0027 language, domain points to an active GitHub project and cloud hosting (DigitalOcean), contact via support@tradefi.bot and GitHub issues is appropriate, TLS certificates and WHOIS are consistent with a recently-registered legitimate service, and there are no external reports or listings marking the site as fraudulent. The site is new (registered 2024) which warrants normal caution, but current evidence does not indicate a scam."
+                     },
+    "total_tokens":  2464,
+    "prompt_tokens":  822,
+    "completion_tokens":  1642,
+    "total_cost":  0.0
+}

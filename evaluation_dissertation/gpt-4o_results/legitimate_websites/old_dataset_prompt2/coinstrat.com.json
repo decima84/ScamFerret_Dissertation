@@ -1,0 +1,19 @@
+{
+    "target_url": "https://coinstrat.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promises of free rewards and referral bonuses, unusually high APY rates.",
+            "Financial Promises": "Claims of guaranteed returns and daily interest earnings.",
+            "Psychological Tricks": "Use of urgency and high rewards to entice users.",
+            "Company Legitimacy": "Hidden WHOIS identity and invitation to join Telegram chat groups.",
+            "Contact Info": "No odd contact info directly found, but reliance on Telegram raises concerns.",
+            "Website Quality": "No broken links, but content indicative of scams.",
+            "Credibility Signals": "No strong credibility signals, hidden WHOIS identity.",
+            "Payment Methods": "Unclear payment methods from extracted data, potentially unsafe.",
+            "Presence/History": "Negative mentions and warnings on Reddit; allegations of Ponzi scheme operations."
+        }
+    }
+}

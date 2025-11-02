@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bodsbitcoinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: unrealistic guaranteed daily returns (5–12% daily). Financial Promises: guarantees and referral bonuses—typical Ponzi/pyramid signals. Psychological Tricks: urgency/FOMO and unverified glowing testimonials. Company Legitimacy: no verifiable registration, generic address, WHOIS privacy, recent domain. Contact Info: only Gmail and Telegram/WhatsApp invites, no corporate phone. Website Quality: grammar issues, stock images, broken links, inconsistent logos. Credibility Signals: fake awards, unverifiable testimonials, no reputable mentions. Payment Methods: crypto-only deposits (irreversible). Presence/History: newly created domain, minimal third-party references."
+                     },
+    "total_tokens":  2460,
+    "prompt_tokens":  945,
+    "completion_tokens":  1515,
+    "total_cost":  0.0
+}

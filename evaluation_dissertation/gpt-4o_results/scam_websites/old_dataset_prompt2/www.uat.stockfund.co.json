@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.uat.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Unrealistic offers such as guaranteed 10% weekly returns and $50 referral bonus.",
+            "financial_promises": "Promotes guaranteed returns and secret methods targeting psychological weaknesses.",
+            "psychological_tricks": "Urgency phrases like 'limited time offer' and 'secret methods' are used.",
+            "company_legitimacy": "Claims global recognition without verifiable evidence. Contact details are odd and potentially fake.",
+            "contact_info": "Email address and phone number appear suspicious and unfit for business use.",
+            "website_quality": "No hyperlinks detected, indicating poor design or intentional avoidance of credibility verification.",
+            "credibility_signals": "Domain ownership is redacted in WHOIS, raising questions about transparency.",
+            "payment_methods": "Only accepts cryptocurrency payments, which are non-refundable and often used in scams.",
+            "presence_history": "Website's WHOIS data indicates a newly registered domain with no public history or reviews."
+        }
+    }
+}

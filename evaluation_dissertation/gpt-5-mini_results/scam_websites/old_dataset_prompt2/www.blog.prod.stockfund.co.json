@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.prod.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Investment / Fake fund site\n- reason:\n  - Pricing \u0026 Offers: Claims of very high or guaranteed returns and low minimums — flagged (unrealistic financial promises).\n  - Financial Promises: Explicit guaranteed/unrealistic returns and referral incentives — flagged (classic investment scam signals).\n  - Psychological Tricks: Uses urgency/FOMO language (\"limited-time\"",
+                         "reason":  null
+                     },
+    "total_tokens":  3212,
+    "prompt_tokens":  945,
+    "completion_tokens":  2267,
+    "total_cost":  0.0
+}

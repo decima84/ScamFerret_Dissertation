@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinmarketgive.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site exhibits multiple scam indicators: unrealistic \u0027free\u0027 and guaranteed returns (Pricing \u0026 Offers; Financial Promises), referral bonuses and urgency language (Psychological Tricks), no verifiable company or contact details and WHOIS privacy + recent domain registration (Company Legitimacy; Contact Info), reliance on Telegram and crypto payments (Contact Info; Payment methods), low credibility signals and poor external presence (Website Quality; Credibility Signals; Presence/History). These factors together indicate the site is a scam."
+                     },
+    "total_tokens":  2274,
+    "prompt_tokens":  943,
+    "completion_tokens":  1331,
+    "total_cost":  0.0
+}

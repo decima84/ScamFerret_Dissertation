@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.www2.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain is not registered, no text on the website, vague domain information, and does not seem to belong to a legitimate company."
+    }
+}

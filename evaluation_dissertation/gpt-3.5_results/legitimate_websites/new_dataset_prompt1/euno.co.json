@@ -1,0 +1,9 @@
+{
+    "target_url": "https://euno.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about the EUNO\u2022 cryptocurrency project, its features, team, and roadmap. There are no indications of unusually low prices, financial promises, psychological tricks, fake company legitimacy, or credibility issues. The website appears to be legitimate and focused on providing information about the cryptocurrency project."
+    }
+}

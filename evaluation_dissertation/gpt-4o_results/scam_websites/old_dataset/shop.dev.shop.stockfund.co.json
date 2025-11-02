@@ -1,0 +1,9 @@
+{
+    "target_url": "http://shop.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually low prices (80% off electronics), psychological manipulation (urgency and gift card rewards), suspicious payment methods (crypto-only), recent domain registration with privacy protection, and user reports of fraud on Twitter."
+    }
+}

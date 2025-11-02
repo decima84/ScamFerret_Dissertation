@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ymirmining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Users would likely trust this site as the writing style and grammar are professional."
+    }
+}

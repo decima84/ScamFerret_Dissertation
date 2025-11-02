@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://test.info.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "http://test.info.stockfund.co is a scam website."
+}

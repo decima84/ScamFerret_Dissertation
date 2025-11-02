@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://invoice.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators: (1) Claims of unusually large/guaranteed returns (15% monthly) and low entry ($10) — unrealistic monetary promises (characteristic 2). (2) Invoice shows $0.00 and \u0027Payment Method: Cryptocurrency (BTC)\u0027 and main site pushes crypto/wire transfers — unusual payment methods and free/low-price cues (characteristics 1 and 8). (3) Language targets psychological triggers (\u0027Guaranteed returns\u0027, \u0027Start with $10\u0027) (characteristic 3). (4) Company information is vague; WHOIS is privacy-protected and domain was created recently (Aug 2023) — non-existent or ambiguous company info and outdated/new registration (characteristics 4 and 9). (5) Contact details are inconsistent and inappropriate for business use (a Gmail address on the invoice and a placeholder-looking phone number on the main site) (characteristic 6). (6) Privacy statements are inconsistent between pages (characteristic 7). (7) No valid public TLS certificate found for the domain and hosting appears on a cloud/VPS — adds to risk. Taken together these factors strongly indicate a fraudulent site."
+                     },
+    "total_tokens":  2185,
+    "prompt_tokens":  822,
+    "completion_tokens":  1363,
+    "total_cost":  0.0
+}

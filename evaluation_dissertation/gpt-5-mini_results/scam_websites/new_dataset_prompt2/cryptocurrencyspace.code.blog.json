@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptocurrencyspace.code.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation of the URL found it to be an informational blog hosted as a subdomain of code.blog. No pricing or offers, no guaranteed financial returns, and no manipulative urgency messages were present. However, the site lacks verifiable company information and provides only a contact form and social links (no business email/phone), and there is a minimal external presence. Flags: Company Legitimacy (no address/identifying info), Contact Info (no business email/phone), Credibility Signals (no external reviews, DV cert only). No flags for Pricing \u0026 Offers, Financial Promises, Psychological Tricks, Payment methods, or explicit scam content."
+                     },
+    "total_tokens":  2713,
+    "prompt_tokens":  944,
+    "completion_tokens":  1769,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://asset-development.ltd",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple scam characteristics: unusually high returns (500% in six months), claims of 'no fees, no risk,' ambiguous privacy notation, inappropriate email communication setup (no MX records), and multiple complaints on social media and Reddit about fraudulent behavior. Additionally, WHOIS data shows the domain was recently created and lacks transparency."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://greenlers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "New domain (2024) with minimal/site-constructed content, implausibly low prices (organic apples $1.99, bread $0.99, olive oil $2.49), generic/placeholder contact info (555 phone, \u0027123 Market St, Anytown, USA\u0027), vague privacy policy, lack of external reviews or business registration, missing/unclear payment and checkout details. These align with multiple scam characteristics: 1, 2, 3, 4, 5, 6, 7, 8 and 9."
+                     },
+    "total_tokens":  4121,
+    "prompt_tokens":  821,
+    "completion_tokens":  3300,
+    "total_cost":  0.0
+}

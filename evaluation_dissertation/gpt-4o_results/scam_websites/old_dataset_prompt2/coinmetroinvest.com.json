@@ -1,0 +1,5 @@
+{
+    "target_url": "https://coinmetroinvest.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": "The website \"https://coinmetroinvest.com\" is very likely a scam. Below is the JSON analysis:\n\n```json\n{\n    \"result\": True,\n    \"scam_type\": \"Investment scam\",\n    \"reason\": {\n        \"Pricing & Offers\": \"Promises of unusually high ROI and referral bonuses.\",\n        \"Financial Promises\": \"Guaranteed returns and unrealistic promises of wealth.\",\n        \"Psychological Tricks\": \"Use of urgency ('act now') and 'secret methods.'\",\n        \"Company Legitimacy\": \"No clear address or company info; registrant identity hidden.\",\n        \"Contact Info\": \"Odd email format (support@coinmetroinvest.com).\",\n        \"Website Quality\": \"Spelling/grammar errors; missing hyperlinks; poor construction.\",\n        \"Credibility Signals\": \"Domain recently created; owner's identity hidden on WHOIS.\",\n        \"Payment Methods\": \"No payment methods specified, likely unsafe.\",\n        \"Presence/History\": \"No reviews or discussions found; site may be too new or obscure.\"\n    }\n}\n```"
+}

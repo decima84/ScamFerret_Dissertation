@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bostontrading.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers high returns on investments, claims to have a proven track record."
+    }
+}

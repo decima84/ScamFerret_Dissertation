@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.live.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The target host is unreachable and returns a service/unavailable state, DNS records and SSL certificate information are missing, WHOIS data is scarce or private, and there are no search engine results or reputation reports. The hostname uses an unusual, repeated subdomain pattern (\"blog.blog.blog.live\"), which is atypical for legitimate businesses. These factors match scam characteristics: ambiguous or missing business information (4), information not updated or not available (9), and suspicious domain/hosting setup often used in fraudulent e-commerce/fake shopping schemes (5). Given the lack of valid contact, certificate, DNS, and web presence, this URL should be treated as a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  1512,
+    "prompt_tokens":  826,
+    "completion_tokens":  686,
+    "total_cost":  0.0
+}

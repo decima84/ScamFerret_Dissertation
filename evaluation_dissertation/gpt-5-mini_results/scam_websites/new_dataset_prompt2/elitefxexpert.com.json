@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://elitefxexpert.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Site advertises unusually low subscription prices and \u0027free trial\u0027 offers and guarantees high win rates and \u002730% monthly returns\u0027 — unrealistic financial promises (flags 1 and 2). Financial Promises: Promises of consistent profits, high win rates and specific monthly returns are guaranteed-sounding investment claims (flag 2). Psychological Tricks: Uses urgency/limited-time free trials and ‘start making profit today’ language and Telegram invites (FOMO/urgency) (flag 3). Company Legitimacy: No verifiable company registration, no physical address, WHOIS privacy-protected, domain created recently (2023), DNS on cloud provider — suggests anonymity and new presence (flag 4 \u0026 7). Contact Info: Uses a generic Gmail address and Telegram handle, no professional business phone or verifiable corporate email (flag 5). Website Quality: Multiple grammar/phrasing issues, some broken links, inconsistent credibility badges and minimal legal detail (flag 6). Credibility Signals: Testimonials are generic/unverifiable, claimed awards lack verifiable sources, and the site is new with private WHOIS (flag 7). Payment Methods: Heavy push for crypto payments and third-party checkout, which are harder to dispute (flag 8). Presence/History: Little to no coverage on reputable review sites, sparse forum mentions and some user complaints about refunds and poor service (flag 9). Overall these combined issues make the site highly suspicious and likely a scam. Recommended action: avoid payments, do not join Telegram offers, and if funds were transferred seek chargeback or report to appropriate authorities."
+                     },
+    "total_tokens":  2259,
+    "prompt_tokens":  943,
+    "completion_tokens":  1316,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.store.dev.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (investment scam)",
+                         "reason":  "Pricing \u0026 Offers: Promises unrealistic guaranteed returns (10% daily), referral bonuses and \u0027limited spots\u0027—unrealistic financial promises. Financial Promises: Explicit guarantee of returns and referral-based rewards—classic Ponzi/MLM signals. Psychological Tricks: Urgent CTAs, \u0027exclusive\u0027 language and FOMO. Company Legitimacy: Uses generic or likely fake company name and address (221B Baker St), unverifiable license number, and invites to Telegram group. Contact Info: Uses generic Gmail address and placeholder/invalid phone number. Website Quality: Broken links (404s), minimal content, likely copied award images, and a development-style nested subdomain that returned 503. Credibility Signals: Very new domain (created 2024-06-03) with WHOIS privacy, sparse web presence and no authoritative reviews. Payment methods: Crypto-only wallet addresses requested—untraceable and risky. Presence/History: Almost no entries on credible review sites; only promotional posts and weak warnings. Overall assessment: High risk of scam; avoid engaging, do not send funds, and report to authorities if funds were sent."
+                     },
+    "total_tokens":  2605,
+    "prompt_tokens":  946,
+    "completion_tokens":  1659,
+    "total_cost":  0.0
+}

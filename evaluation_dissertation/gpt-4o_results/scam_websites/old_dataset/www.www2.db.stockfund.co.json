@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.www2.db.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic financial claims (earn $10,000 in 7 days), targeting psychological weaknesses (free and guaranteed profit), ambiguous privacy policy, unverified WHOIS data, recent domain registration, suspicious outbound links, negative social media reports, and unusual DNS records. These factors collectively confirm it as a scam site."
+    }
+}

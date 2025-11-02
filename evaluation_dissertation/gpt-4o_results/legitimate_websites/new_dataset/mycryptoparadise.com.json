@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://mycryptoparadise.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including: high claims of guaranteed satisfaction and exclusive market insights, lack of transparency in registrant information, emphasis on psychological triggers like \u0027VIP memberships\u0027 and \u0027guaranteed results,\u0027 and undisclosed business information. The payment and privacy policies are unclear, further reinforcing suspicions."
+                     }
+}

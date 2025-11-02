@@ -1,0 +1,13 @@
+{
+    "target_url": "https://bitcoiindogsclubs.pages.dev",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake crypto token / meme token (potential rug-pull)",
+        "reason": "Invalid placeholder contract address (0x000...000); no verifiable PancakeSwap/contract link; single-page generic site hosted on pages.dev; recent domain registration with WHOIS privacy; absence from reputable token lists; reliance on Telegram/Twitter as sole contact; minimal social presence and no third-party credibility signals; tokenomics and roadmap used to create FOMO \u2014 all consistent with typical crypto rug-pull/scam indicators."
+    },
+    "total_tokens": 4052,
+    "prompt_tokens": 947,
+    "completion_tokens": 3105,
+    "total_cost": 0.0
+}

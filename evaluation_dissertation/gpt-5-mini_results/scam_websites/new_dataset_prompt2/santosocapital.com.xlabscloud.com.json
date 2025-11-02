@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://santosocapital.com.xlabscloud.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Pricing \u0026 Offers: site promises \u0027Guaranteed returns\u0027, \u0027Daily profits\u0027, \u0027Risk-free returns\u0027 and \u0027Limited time offer\u0027 — unrealistic financial promises and urgency. Financial Promises: explicit guaranteed high yields, referral bonuses and investment returns tied to deposits — hallmark of HYIP/ponzi schemes. Psychological Tricks: \u0027Limited time offer\u0027, \u0027Invest now\u0027, \u0027Join our Telegram\u0027 and urgency/ FOMO language. Company Legitimacy: the brand \u0027SANTOSO CAPITAL\u0027 has no verifiable company registration or records; the domain is a subdomain of a recently-created hosting domain (xlabscloud.com); santosocapital.com domain does not exist. Contact Info: phone is a generic/placeholder-looking +1-800-555-0199 and email uses the site domain (support@santosocapital.com) — not strong business verification; invite to Telegram chat. Website Quality: awkward grammar, generic testimonials, inconsistent credibility images and badges. Credibility Signals: fake/unverifiable awards and testimonials, WHOIS privacy for host, hosting domain recently created. Payment methods: asks for crypto and gift cards (unsafe/unusual for regulated investments). Presence/History: no entries on reputable review or regulator sites; minimal web presence. Combined, these indicators match known scam patterns (high-yield investment scam/ponzi)."
+                     },
+    "total_tokens":  2614,
+    "prompt_tokens":  948,
+    "completion_tokens":  1666,
+    "total_cost":  0.0
+}

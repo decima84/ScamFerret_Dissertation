@@ -1,0 +1,14 @@
+{
+    "target_url": "https://fem-invest.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": {
+            "Company Legitimacy": "The WHOIS information does not provide clear details about the registrant, admin, tech, or billing contacts, which is suspicious.",
+            "Contact Info": "The lack of specific contact information on the website and the generic text extracted raise concerns about the legitimacy of the website.",
+            "Website Quality": "The website lacks hyperlinks, which is unusual and could indicate a lack of credibility or transparency.",
+            "Presence/History": "The domain was registered in 2020, which is relatively recent, and there is limited information available about the website's history or reputation."
+        }
+    }
+}

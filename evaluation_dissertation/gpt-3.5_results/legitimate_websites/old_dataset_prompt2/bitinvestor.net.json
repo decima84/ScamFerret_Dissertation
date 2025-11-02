@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitinvestor.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://bitinvestor.net appears to be a legitimate cryptocurrency exchange platform called Swapped.com. It offers to buy cryptocurrencies with various payment methods and boasts low fees. The website does not exhibit the characteristics of a scam website."
+    }
+}

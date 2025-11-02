@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.etana.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  "The website appears to be a legitimate financial services platform specializing in digital asset custody and trade solutions. It does not exhibit any scam-related characteristics such as unusually low prices, claims targeting psychological weaknesses, ambiguous privacy notations, or unusual payment methods. The domain has been registered since 1996, and the WHOIS data shows no red flags. Hyperlinks and content extracted from the page further support its legitimacy."
+                     }
+}

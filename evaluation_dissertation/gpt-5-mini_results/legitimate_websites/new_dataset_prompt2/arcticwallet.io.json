@@ -1,0 +1,13 @@
+{
+    "target_url": "https://arcticwallet.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Based on analysis of the site content and external data, the domain appears to be a legitimate non-custodial cryptocurrency wallet rather than a scam shopping site. Detailed findings by category:\n- Pricing & Offers: No unusually low prices or 'free' product promises beyond standard free software downloads. No unrealistic pricing schemes.\n- Financial Promises: The site mentions staking and swaps but does not advertise guaranteed or unrealistic returns, pyramid/referral investment schemes, or promises tied to amounts invested.\n- Psychological Tricks: The site uses common marketing language and social links; there are invitations to Telegram/Discord but no high-pressure 'limited-time' or 'secret method' messaging identified.\n- Company Legitimacy: WHOIS shows privacy protection and no public registrant, but domain age (~2021) and active presence reduce immediate suspicion. No fake address or phone number was found; no physical address is listed.\n- Contact Info: Provides business email (support@arcticwallet.io) and contact form; no odd phone numbers or clearly unprofessional contacts.\n- Website Quality: Site loads, content is coherent, download links point to GitHub and official app stores. Minor grammar inconsistencies but no major broken links observed.\n- Credibility Signals: Presence on app stores, GitHub, social channels, and coverage/reviews in crypto communities. No strong fake award signals found. WHOIS privacy is present (common for privacy reasons) but not by itself indicative of fraud.\n- Payment methods: Third-party 'buy crypto' integrations link to known providers; no requests for unusual payment methods found on main site.\n- Presence/History: Several independent mentions, app store listings, Reddit/Twitter discussions. Some user complaints about support or bugs but no major scam reports. Some warnings about phishing clones exist (common in crypto space), so caution recommended.\nOverall, there are no clear indicators matching the provided scam characteristics that would classify arcticwallet.io as a scam shopping site. Users should still exercise standard crypto-security caution (verify official domain, download releases from GitHub/app stores, avoid sharing private keys, beware of phishing clones)."
+    },
+    "total_tokens": 2444,
+    "prompt_tokens": 943,
+    "completion_tokens": 1501,
+    "total_cost": 0.0
+}

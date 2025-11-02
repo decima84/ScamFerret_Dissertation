@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://primefortuneassetsmgt.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) Very recent domain registration (created Mar 2024) with WHOIS privacy—common in fraudulent sites. (2) No credible external footprint or regulatory/industry listings found via search; contact info appears generic (info@primefortuneassetsmgt.com, a Miami address that maps to virtual office listings) suggesting information on a possibly non-existent company. (3) Site content is minimal and generic (stock-like \u0027About Us\u0027 and service listings) and lacks verifiable details, updates, or regulatory disclosures. (4) Hosted on Namecheap shared hosting with a basic Let\u0027s Encrypt certificate—no organizational validation. (5) No customer reviews or third-party validation found. These factors match the provided scam characteristics: information on non-existent companies, ambiguous privacy/verification, and signs of inauthentic business presence. Exercise caution and avoid providing funds or personal data."
+                     },
+    "total_tokens":  2411,
+    "prompt_tokens":  824,
+    "completion_tokens":  1587,
+    "total_cost":  0.0
+}

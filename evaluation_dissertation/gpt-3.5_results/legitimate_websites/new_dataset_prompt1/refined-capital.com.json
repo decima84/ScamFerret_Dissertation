@@ -1,0 +1,9 @@
+{
+    "target_url": "https://refined-capital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The WHOIS information indicates a legitimate domain registration with a known registrar, and the website content is related to the business niche without any obvious red flags."
+    }
+}

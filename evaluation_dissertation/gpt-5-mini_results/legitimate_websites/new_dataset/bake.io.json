@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bake.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a legitimate SaaS provider for building and deploying private LLMs: accessible (200 OK), clear product/service descriptions, links to docs, privacy policy, terms, security info, GitHub and Twitter presence, valid TLS certificate, and WHOIS shows a recent registration with privacy protections typical for startups. The site does not show common scam indicators listed: no unusually low/free offers for physical goods, no claims of getting impossible money, no pressuring psychological text, no fake company info (company details, GitHub, and social accounts present), no mixed ecommerce product listings, contact methods are appropriate (email/contact form), privacy and terms pages exist, payment/pricing appears standard, and content appears maintained and current. No evidence of scam activity was found."
+                     },
+    "total_tokens":  2024,
+    "prompt_tokens":  821,
+    "completion_tokens":  1203,
+    "total_cost":  0.0
+}

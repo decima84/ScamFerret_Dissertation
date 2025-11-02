@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walbi.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading platform",
+        "reason": "The website claims unrealistic leverage (500x), targets psychological weaknesses through promises of high returns and ease of trading, and lacks transparent company information despite a domain age of over ten years. These attributes align with common scam site characteristics."
+    }
+}

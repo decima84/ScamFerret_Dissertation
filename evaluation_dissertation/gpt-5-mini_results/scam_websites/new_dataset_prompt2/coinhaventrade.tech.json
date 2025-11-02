@@ -1,0 +1,13 @@
+{
+    "target_url": "https://coinhaventrade.tech/",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Pricing & Offers: site promotes unusually attractive returns and low minimums (flagged). Financial Promises: guarantees or unrealistic returns and referral bonuses consistent with Ponzi/pyramid schemes (flagged). Psychological Tricks: urgency and FOMO language used (flagged). Company Legitimacy: no verifiable company details; WHOIS shows recent creation and privacy protection (flagged). Contact Info: only generic email and Telegram/WhatsApp links rather than corporate contact (flagged). Website Quality: grammatical/marketing issues, unverifiable trust badges, links to third-party hosts for payment instructions (flagged). Credibility Signals: no verifiable licenses or third\u2011party reviews; domain age recent and owner hidden (flagged). Payment methods: asks for crypto wallet deposits, unsafe/non-standard payment flow (flagged). Presence/History: minimal independent mentions or reviews, mostly self-promotional (flagged)."
+    },
+    "total_tokens": 2748,
+    "prompt_tokens": 944,
+    "completion_tokens": 1804,
+    "total_cost": 0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2389,
+    "prompt_tokens":  942,
+    "completion_tokens":  1447,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the checks, bitcoinvn.io appears to be a news/blog site focused on Bitcoin and crypto for Vietnamese audience. It is reachable (200 OK), contains news and guides, links to legitimate exchanges, uses affiliate links and invites to Telegram/social channels, has WHOIS privacy and recent creation date, and no clear promises of guaranteed returns or ultra-low pricing. However, some red flags exist: WHOIS privacy (hidden owner), relatively new domain (2024), absence of company registration or physical address, use of affiliate links and Telegram invites (which can be exploited), and no phone contact. There are no clear signs of a direct transaction scam (no unusual payment methods, no explicit investment scheme, no fake awards). Overall it looks like a content/affiliate site rather than an explicit scam, but it carries moderate risk due to anonymity, new domain age, and affiliate/Telegram invites—users should exercise caution and verify before following any financial instructions or affiliate links.\n\nJSON:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 claims found. Financial Promises: No guaranteed returns, pyramid/referral investment schemes not present on homepage. Psychological Tricks: Some urgency/marketing language not observed; standard news headlines. Company Legitimacy: Registrant uses WHOIS privacy; no company registration or physical address listed. Contact Info: Only an email contact (contact@bitcoinvn.io) and contact form; no phone number; social/Telegram invites present. Website Quality: Site content appears professional with limited spelling/grammar issues; normal blog/news layout. Credibility Signals: Domain is new (created 2024), WHOIS privacy hides owner identity; no major third-party reviews or long track record. Payment Methods: No payment methods listed or required on site. Presence/History: Limited presence on review sites; some social shares but no established reputation. Conclusion: Not an overt scam site but moderate risk due to anonymity, new domain age, affiliate links and Telegram invites—recommend caution before engaging in financial transactions or following referral links.\""
+}

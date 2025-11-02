@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://digimining.tech",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake cryptocurrency mining site\n- reason: The website shows characteristics of a scam site including unrealistic financial promises",
+                         "reason":  null
+                     }
+}

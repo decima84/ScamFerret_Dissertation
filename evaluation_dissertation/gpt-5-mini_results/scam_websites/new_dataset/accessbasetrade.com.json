@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://accessbasetrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site uses unusually low \u0027factory\u0027 prices and \u0027free sample\u0027 claims; lists many unrelated consumer product categories (electronics, cosmetics, fashion) consistent with fake multi-product storefronts; lacks verifiable company registration or full contact details (generic address, privacy-protected WHOIS, personal Gmail contact), uses nonstandard payment methods (wire transfer, Western Union, MoneyGram, cryptocurrency) rather than common card/PayPal processors, privacy policy is vague, site content contains grammar errors and outdated copyright, TLS certificate is basic Let\u0027s Encrypt and domain was registered recently. Search yields no reputable reviews and some forum warnings. These factors match multiple scam characteristics (1,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  1991,
+    "prompt_tokens":  823,
+    "completion_tokens":  1168,
+    "total_cost":  0.0
+}

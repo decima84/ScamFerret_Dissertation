@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradebinaryoptions.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promotes binary options trading (high-risk scam niche); WHOIS shows recent/ obscured registration; contact and company information is missing or non-business; page content uses pressure tactics and promises quick/high returns; privacy/terms are vague; payment methods nonstandard; external search yields little legitimate information and complaint signals."
+                     },
+    "total_tokens":  2406,
+    "prompt_tokens":  1708,
+    "completion_tokens":  698,
+    "total_cost":  0.0
+}

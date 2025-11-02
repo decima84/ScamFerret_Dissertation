@@ -1,0 +1,13 @@
+{
+    "target_url": "https://mydogemining.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with a scam: Pricing & Offers - site advertises unrealistic/guaranteed returns and high daily payouts for small deposits, with urgent limited-time language. Financial Promises - guaranteed returns and referral commissions suggest Ponzi/pyramid mechanics. Psychological Tricks - heavy urgency, FOMO wording and 'limited slots' prompts. Company Legitimacy - WHOIS shows recent registration and privacy-protected registrant with no verifiable company address; no legitimate company details. Contact Info - only generic/odd contact methods and invitation to Telegram; no professional business phone/email. Website Quality - grammatical issues, limited content, and missing verifiable policies or business registrations. Credibility Signals - fake/unverifiable badges and lack of third-party reviews or verifiable licenses; TLS is basic Let's Encrypt with no organizational validation. Payment Methods - accepts direct cryptocurrency deposits and referral/deposit schemes which are high-risk and commonly used in scams. Presence/History - minimal external presence or reviews. Taken together these indicators strongly suggest the site is fraudulent and should be treated as a scam."
+    },
+    "total_tokens": 2014,
+    "prompt_tokens": 944,
+    "completion_tokens": 1070,
+    "total_cost": 0.0
+}

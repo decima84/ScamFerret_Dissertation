@@ -1,0 +1,9 @@
+{
+    "target_url": "https://chainbrooklimited.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic money-making claims (earning $10,000 monthly guaranteed), psychological targeting (zero-risk investment opportunities), vague company information, an unprofessional email address, unusual payment methods (cryptocurrency and prepaid gift cards), and recent domain registration with privacy-protected WHOIS information. Additionally, social media posts and Reddit threads warn users about this site being a scam."
+    }
+}

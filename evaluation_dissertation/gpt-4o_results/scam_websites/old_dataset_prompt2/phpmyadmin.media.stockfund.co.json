@@ -1,0 +1,19 @@
+{
+    "target_url": "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No pricing or offers are present, but the website appears misconfigured, which is unusual.",
+            "Financial Promises": "No evidence of financial promises, but the domain setup is suspicious.",
+            "Psychological Tricks": "No psychological tricks detected in the minimal content.",
+            "Company Legitimacy": "Registrant identity is hidden; no company information is provided.",
+            "Contact Info": "No contact information is listed.",
+            "Website Quality": "Website is misconfigured ('You should not be here' message), lacks functional content.",
+            "Credibility Signals": "WHOIS information shows hidden registrant identity; DNS settings indicate potential misuse.",
+            "Payment Methods": "No payment methods listed, but the website setup is suspicious.",
+            "Presence/History": "Relatively new domain (registered in 2022) and no presence on Reddit or review platforms."
+        }
+    }
+}

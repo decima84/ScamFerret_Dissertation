@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.sesterce.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website specializes in cryptocurrency mining equipment. It does not exhibit characteristics of a scam such as unusually low prices, claims of free offers, ambiguous privacy notations, or fake companies. WHOIS data confirms the domain has been active since 2018, and searches on social media and Reddit yield no scam complaints."
+    }
+}

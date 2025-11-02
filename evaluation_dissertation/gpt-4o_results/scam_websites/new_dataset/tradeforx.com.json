@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradeforx.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unusually high earnings claims ($10,000 per week), free promotions, and guaranteed profits (criterion 1, 2, and 3). The email address and DNS setup are unprofessional (criterion 6). The privacy policy is ambiguous (criterion 7). WHOIS data shows the domain was recently created with hidden registrant information (criterion 4). User feedback on Reddit confirms it is a scam (criterion 3 and 9)."
+    }
+}

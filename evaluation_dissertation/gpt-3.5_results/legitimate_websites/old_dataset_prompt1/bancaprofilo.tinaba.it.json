@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bancaprofilo.tinaba.it",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bancaprofilo.tinaba.it is related to banking services and financial products, and the domain is registered to a legitimate organization, Tinaba S.p.A. It does not exhibit any characteristics of a scam website."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptonest.co.uk",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit major scam indicators. Pricing, financial promises, psychological tricks, contact info, website quality, and payment methods are all appropriate. While WHOIS registrant data is obscured and external reviews could not be confirmed, these issues alone are insufficient to label the site as a scam."
+    }
+}

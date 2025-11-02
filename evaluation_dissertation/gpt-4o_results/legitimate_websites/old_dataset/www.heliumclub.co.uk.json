@@ -1,0 +1,9 @@
+{
+  "target_url": "https://www.heliumclub.co.uk",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The website was considered legitimate after a thorough review of all available factors."
+  }
+}

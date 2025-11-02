@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://forexincrypto.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site makes unrealistic guaranteed returns (10% daily, “100% daily profit”) and strong psychological pressure (urgent calls to act now, limited slots). It uses unusually low-minimum investment with promises of large payouts (characteristics 1 and 2). Contact information uses generic/free email (gmail) and lacks verifiable business phone/address; WHOIS is privacy-protected and domain is very recently registered (characteristics 4 and 6). Payment methods rely on cryptocurrency wallet transfers rather than industry-standard processors, which is unusual and risky (characteristic 8). Privacy/terms are vague and templated (characteristic 7). Content appears templated, with grammatical issues and no verifiable third-party reviews; search returned no authoritative business records (characteristics 3, 4, 9). DNS and certificate data show a standard auto-issued cert and hosting on cloud/VPS with no corporate infrastructure. Overall, the combination of guarantees of impossible returns, ambiguous company information, crypto-only payment, and new/obfuscated domain shows strong indicators of a scam (likely a fraudulent investment/crypto Ponzi/ HYIP)."
+                     },
+    "total_tokens":  2272,
+    "prompt_tokens":  822,
+    "completion_tokens":  1450,
+    "total_cost":  0.0
+}

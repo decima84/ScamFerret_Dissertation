@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://smartvalor.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is HTTP 200 and serves a professional crypto-exchange/custody platform (Smart Valor / Smart Valor AG) with clear company information (Swiss address, commercial registry/UID), legal and privacy pages, contact info including business emails and phone numbers, links to social profiles and press coverage, and valid TLS certificates. WHOIS and certificate data align with a Swiss organization rather than anonymous registration. There are no signs of scam characteristics listed: no unrealistic free or unusually low-price claims, no impossible money promises, no heavy psychological pressure text, clear company existence, focused product offering (digital assets rather than generic e‑commerce), appropriate business contact details, explicit privacy and legal pages, standard payment methods implied (bank transfer / crypto), and content appears updated. While no service is immune to user complaints, the evidence indicates this is a legitimate service rather than a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  1868,
+    "prompt_tokens":  822,
+    "completion_tokens":  1046,
+    "total_cost":  0.0
+}

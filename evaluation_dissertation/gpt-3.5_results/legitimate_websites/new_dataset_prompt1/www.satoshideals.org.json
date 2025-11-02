@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.satoshideals.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "The website https://www.satoshideals.org returned a status code 404, indicating that the page was not found. This could be a sign of a scam website."
+    }
+}

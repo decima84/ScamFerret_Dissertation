@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://21bitcoin.app/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2030,
+    "prompt_tokens":  822,
+    "completion_tokens":  1208,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the page content, domain information, and certificate, this website seems legitimate."
+}

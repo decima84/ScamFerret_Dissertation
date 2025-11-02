@@ -1,0 +1,9 @@
+{
+    "target_url": "https://investpca.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of scam websites: it makes unrealistic financial claims (20% ROI and 28% YTD asset appreciation), employs psychological targeting with phrases like 'generational wealth' and 'passive income freedom,' lacks external validation or credible references, uses vague and unprofessional contact details, and avoids transparent payment methods."
+    }
+}

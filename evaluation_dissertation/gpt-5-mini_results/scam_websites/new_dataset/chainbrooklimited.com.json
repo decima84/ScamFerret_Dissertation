@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chainbrooklimited.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain is recently created with WHOIS privacy and a short-lived TLS certificate; the site promotes crypto token sales and high returns (unrealistic financial claims), lacks verifiable company registration or contact details, uses generic contact forms and crypto payment methods, has ambiguous or missing privacy/terms, and has almost no independent web presence — all matching the supplied scam characteristics (1,2,3,4,6,7,8,9).",
+                         "result":  true
+                     },
+    "total_tokens":  2061,
+    "prompt_tokens":  822,
+    "completion_tokens":  1239,
+    "total_cost":  0.0
+}

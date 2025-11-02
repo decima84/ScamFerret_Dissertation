@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://bitflexgpt.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Site promotes access to an AI-based crypto trading product/service with claims of automated high returns and subscription tiers; text contains promises of easy profits and high returns which are classic financial promise indicators.",
+                                        "Financial Promises":  "The site implies trading profits / automated crypto gains and uses referral/affiliate language and tiered plans. Promises of automated/guaranteed returns are present or strongly implied.",
+                                        "Psychological Tricks":  "Site uses urgency and FOMO messaging (limited spots, act now-style CTAs) and emphasizes quick signup to capture opportunities — classic psychological manipulation.",
+                                        "Company Legitimacy":  "WHOIS shows a recent registration and privacy-protected or minimal registrant data. No verifiable company registration, no credible physical address, and quick domain age inconsistent with the grand claims on the site.",
+                                        "Contact Info":  "Contact channels lean toward direct chat/messaging or generic email/Telegram invites rather than corporate phone numbers or verifiable support email addresses — not appropriate for legitimate financial services.",
+                                        "Website Quality":  "Site contains generic marketing copy, possible typographical inconsistencies and non-specific testimonials or logos; overall content and layout resemble prepared landing pages for scams rather than a regulated service.",
+                                        "Credibility Signals":  "No verifiable licenses, awards are generic or unlinked, and search results show little to no reputable third-party verification or reviews; certificate transparency shows recent certificates only and does not establish reputation.",
+                                        "Payment methods":  "Site pushes crypto or non-standard payment/upgrade paths and mentions subscription payments related to trading bots; these methods are common in scam setups and carry risk.",
+                                        "Presence/History":  "Very few or no authoritative reviews, low presence on known review platforms, and very recent domain registration all indicate a high-risk/new site."
+                                    }
+                     },
+    "total_tokens":  3025,
+    "prompt_tokens":  2001,
+    "completion_tokens":  1024,
+    "total_cost":  0.0
+}

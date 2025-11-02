@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-ai.money",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (fraudulent crypto signals/service)",
+                         "reason":  "Site makes unrealistic guaranteed-profit claims and high-return testimonials; uses urgency countdown and pressure tactics; asks for crypto payments (BTC/USDT) which are irreversible; domain is recently registered with privacy protection; contact and company information are vague or missing; privacy and terms are ambiguous and hide recurring payments; public complaints/forums report users losing funds after paying. These map directly to multiple scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  3995,
+    "prompt_tokens":  821,
+    "completion_tokens":  3174,
+    "total_cost":  0.0
+}

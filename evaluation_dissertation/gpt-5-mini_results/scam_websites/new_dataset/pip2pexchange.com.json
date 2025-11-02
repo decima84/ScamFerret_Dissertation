@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://pip2pexchange.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site is newly created with privacy-protected WHOIS, uses promotional \u0027free 10 PIP\u0027 and high referral rewards, vague About/Team, generic support contact and placeholder social links, vague privacy policy, accepts irreversible crypto and manual bank transfers, hosted on a cloud droplet, and lacks independent verification or reputable presence — matching multiple scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2811,
+    "prompt_tokens":  823,
+    "completion_tokens":  1988,
+    "total_cost":  0.0
+}

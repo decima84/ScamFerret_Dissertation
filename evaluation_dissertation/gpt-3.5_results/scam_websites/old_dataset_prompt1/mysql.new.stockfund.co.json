@@ -1,0 +1,9 @@
+{
+    "target_url": "http://mysql.new.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website has no visible text content, the domain is registered with potentially redacted information, and the URL structure is suspicious."
+    }
+}

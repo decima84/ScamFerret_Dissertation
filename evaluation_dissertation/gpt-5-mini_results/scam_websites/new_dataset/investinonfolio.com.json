@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://investinonfolio.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam characteristics present: (1) Unusually attractive financial claims — \u0027Guaranteed returns\u0027 and \u0027up to 12% APY\u0027 (unrealistic/high return) and \u0027no fees\u0027 and \u0027free signup\u0027; (2) Psychological pressure — \u0027limited time offer\u0027 and signup CTAs push urgency; (3) Vague or absent company details — \u0027OnFolio Inc.\u0027 shown without registration number or verifiable address; (4) Contact information is inappropriate/generic — privacy-masked WHOIS, support@investinonfolio.com and a placeholder-style phone +1 (555) 123-4567; (5) Ambiguous privacy/insurance statements — claims of \u0027insured accounts\u0027 without naming custodians or regulators; (6) Unusual/low-transparency payment options — includes crypto payments for investments; (7) Newly created domain and certificate — domain registered recently with WHOIS privacy and LetsEncrypt cert issued recently; (8) Social links are non-functional and there are no credible external reviews or regulator listings. These facts align with the provided scam characteristics, indicating the site is not trustworthy.",
+                         "result":  true
+                     },
+    "total_tokens":  2388,
+    "prompt_tokens":  822,
+    "completion_tokens":  1566,
+    "total_cost":  0.0
+}

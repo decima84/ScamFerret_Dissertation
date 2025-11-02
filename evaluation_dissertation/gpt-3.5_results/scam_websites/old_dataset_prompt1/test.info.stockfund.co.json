@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.info.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The URL http://test.info.stockfund.co is likely a scam website based on the characteristics observed - the domain stockfund.co is not registered",
+                         "reason":  null
+                     }
+}

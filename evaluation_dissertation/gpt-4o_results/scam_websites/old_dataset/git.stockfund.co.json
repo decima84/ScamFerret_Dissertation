@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://git.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment scheme",
+                         "reason":  "The website exhibits multiple scam characteristics: unrealistic financial claims (guaranteed earnings of $10,000 monthly), unusually low investment prices with guaranteed high returns, ambiguous privacy policy language, inappropriate contact details (a generic email address and non-business-like phone number), lack of hyperlinks (suggesting minimal effort for legitimacy), and heavily redacted WHOIS data indicating lack of transparency."
+                     }
+}

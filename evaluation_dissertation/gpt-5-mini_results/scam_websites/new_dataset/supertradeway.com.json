@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://supertradeway.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays multiple high-value branded products at implausibly low prices and aggressive \u0027limited time\u0027 marketing; uses generic Gmail contact, privacy-protected WHOIS, recent domain registration, cloud/VPS hosting, vague privacy/terms, unusual payment methods listed (Western Union/crypto), lacks verifiable company registration or reputable reviews. Content and behavior match multiple scam characteristics provided.",
+                         "result":  true
+                     },
+    "total_tokens":  2549,
+    "prompt_tokens":  822,
+    "completion_tokens":  1727,
+    "total_cost":  0.0
+}

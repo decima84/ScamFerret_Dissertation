@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fortressassetmanagers.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The domain is registered with a privacy protection service, lacks presence on review websites, and returns a 403 status code, indicating potential suspicious activity."
+    }
+}

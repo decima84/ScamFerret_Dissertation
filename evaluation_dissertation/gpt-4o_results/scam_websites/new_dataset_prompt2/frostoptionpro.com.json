@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://frostoptionpro.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site",
+                         "reason":  "The website makes unrealistic claims of earning large sums of money quickly, guarantees profitability, promotes risk-free investments, links to cryptocurrency wallets instead of reputable payment methods, has anonymized WHOIS details, and is widely reported as fraudulent in user forums and reviews."
+                     }
+}

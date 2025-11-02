@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitinvestor.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site makes unrealistic guaranteed high-return investment claims, uses urgency/scarcity language, lacks verifiable company registration or regulatory disclosures, uses privacy-protected WHOIS and generic contact info, accepts direct crypto wallet payments, has vague privacy/terms, recent domain registration and short TLS history, and lacks credible external reviews — collectively matching multiple listed scam characteristics (2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2283,
+    "prompt_tokens":  822,
+    "completion_tokens":  1461,
+    "total_cost":  0.0
+}

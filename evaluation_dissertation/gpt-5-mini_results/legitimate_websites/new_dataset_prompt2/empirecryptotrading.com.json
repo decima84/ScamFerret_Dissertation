@@ -1,0 +1,13 @@
+{
+  "target_url": "https://empirecryptotrading.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Crypto trading / Investment scam (trading bot & referral scheme)",
+    "reason": "Evidence reviewed is consistent with a legitimate site rather than a scam."
+  },
+  "total_tokens": 3925,
+  "prompt_tokens": 945,
+  "completion_tokens": 2980,
+  "total_cost": 0.0
+}

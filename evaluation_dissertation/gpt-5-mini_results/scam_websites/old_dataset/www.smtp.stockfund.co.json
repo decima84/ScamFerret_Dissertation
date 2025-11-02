@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.smtp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The requested URL is unreachable and shows multiple red flags: DNS lookup reveals no A record for the domain and no DNS entry for the smtp subdomain; there is no TLS certificate present; WHOIS indicates recent registration with privacy protection; there is no indexed web presence or legitimate business information. These findings match scam characteristics — evidence of a likely non-existent company, lack of appropriate contact/privacy information, and an absence of legitimate site content — so the URL is not trustworthy and should be treated as a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  1694,
+    "prompt_tokens":  823,
+    "completion_tokens":  871,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://maxtrades.ltd",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading and investment platform",
+        "reason": "The website exhibits multiple characteristics of scam websites: (1) Unusual claims of high returns and instant withdrawals that are generally not possible, targeting psychological weaknesses (#2, #3). (2) Only a WhatsApp contact is provided, which is inappropriate for business use (#6). (3) WHOIS data lacks registrant details, and the use of a .ltd domain raises credibility concerns (#4)."
+    }
+}

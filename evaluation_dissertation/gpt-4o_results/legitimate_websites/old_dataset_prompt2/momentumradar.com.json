@@ -1,0 +1,9 @@
+{
+  "target_url": "https://momentumradar.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "No decisive fraud indicators were identified; the website is considered legitimate."
+  }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://rocketflyltd.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits several scam characteristics: (1) Unusually low prices and claims of free shipping, (2) Claims of earning large amounts of money, (3) Text targeting psychological vulnerabilities, (4) Information about a non-existent company, (6) Inquiry contact details inappropriate for business use, (7) Ambiguous privacy policy, (8) Unusual payment methods (cryptocurrency only). Additionally, WHOIS information shows a recent domain registration with hidden identity, and social media posts warn about the site being a scam."
+                     }
+}

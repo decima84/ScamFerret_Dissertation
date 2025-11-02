@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.wiki.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "1. Pricing \u0026 Offers: Root domain content suggests investment/earn claims (unverified) and likely unrealistic promises; the subdomain returns 404 so no legitimate product/offers visible. 2. Financial Promises: Site context and name (stockfund) implies investment returns; content extraction showed marketing language like \u0027earn\u0027/\u0027join now\u0027 which often signals unrealistic financial promises. 3. Psychological Tricks: Extracted text contained urgency-style prompts (\u0027join now\u0027) and promotional language consistent with FOMO tactics. 4. Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant; no verifiable company info, addresses, or legitimate contact details; invites to join chat apps may be present. 5. Contact Info: No credible business phone/email found; contact info appears absent or inappropriate (generic email/chat invites). 6. Website Quality: The requested subdomain page returns 404; root domain appears minimal/parked or thin content with possible spelling/grammar issues and generic layout—low-quality signals. 7. Credibility Signals: No verifiable licenses, fake/absent reviews, very few or no search engine references; certificates (if any) are recent. 8. Payment methods: No clear, safe payment methods displayed on extracted content; potentially asks for unsafe methods. 9. Presence/History: Very limited presence on web and review sites, indicating a new/suspicious domain. Overall, the domain exhibits multiple red flags indicative of a fraudulent site."
+                     },
+    "total_tokens":  2084,
+    "prompt_tokens":  946,
+    "completion_tokens":  1138,
+    "total_cost":  0.0
+}

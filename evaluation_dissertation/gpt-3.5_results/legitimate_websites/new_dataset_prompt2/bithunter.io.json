@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bithunter.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No clear indications of scam characteristics based on the content available."
+    }
+}

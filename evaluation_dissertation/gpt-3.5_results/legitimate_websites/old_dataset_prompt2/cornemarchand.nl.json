@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cornemarchand.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website primarily focuses on cryptocurrency trading education and signals, and the WHOIS information does not raise any red flags."
+    }
+}

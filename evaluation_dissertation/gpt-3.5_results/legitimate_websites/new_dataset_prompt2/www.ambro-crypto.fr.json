@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.ambro-crypto.fr",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about investing in cryptocurrencies, offers personalized portfolios, and mentions being regulated by the French financial authority AMF. There are no red flags indicating it is a scam website."
+    }
+}

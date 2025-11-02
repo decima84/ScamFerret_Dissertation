@@ -1,0 +1,9 @@
+{
+    "target_url": "https://builderfxsignals.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of a scam: it is under construction with vague warnings about fake entities, lacks active DNS records (indicating potential abandonment or fraudulent intent), uses privacy-protected WHOIS registration details that obscure the registrant's identity, and redirects to another domain without clarity of intent. These factors collectively suggest it is not a legitimate operation."
+    }
+}

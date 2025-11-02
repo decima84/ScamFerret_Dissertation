@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rewardy.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Guaranteed earning scam",
+        "reason": "The website contains promises of free gift cards, guaranteed earnings, psychological tricks, and unusual payment methods, indicating it may be a scam site."
+    }
+}

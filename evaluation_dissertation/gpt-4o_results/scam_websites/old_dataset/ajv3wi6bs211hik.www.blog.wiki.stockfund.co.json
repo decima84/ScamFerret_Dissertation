@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: unusually high claims of earning $10,000 from a $100 investment, mentions of free services, ambiguous privacy policy, unusual payment methods (gift cards and cryptocurrency), newly registered domain with hidden registrant details, suspicious DNS records, and multiple user reports of fraud on social media platforms."
+                     }
+}

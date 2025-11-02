@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptocointalk.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a cryptocurrency blog/forum without product listings, pricing, or payment mechanisms associated with fake shopping scams. Key red flags present are limited registrant/business details, contact via form only (no business phone/email), and a brief/ambiguous privacy policy, but there are no signs of unusually low prices, free offers, unrealistic money promises, or unusual payment methods. WHOIS and certificate show a valid recent registration and HTTPS, and there are no scam reports in search results; therefore it does not meet the criteria for a fake shopping scam."
+                     },
+    "total_tokens":  2353,
+    "prompt_tokens":  823,
+    "completion_tokens":  1530,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fxpig.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website FXPIG™ provides detailed information about its trading services, platforms, and registered company details. While the high leverage offerings and relatively low deposit could attract inexperienced traders, these features are common in legitimate trading platforms. The company is registered, and the privacy policy is available, although some aspects of its claims and company details might warrant further scrutiny. There is insufficient evidence to classify this as a scam website."
+                     }
+}

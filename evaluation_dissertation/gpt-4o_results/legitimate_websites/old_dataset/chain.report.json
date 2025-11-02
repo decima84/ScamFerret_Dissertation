@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://chain.report",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://chain.report is not a scam website.  \n\n```json  \n{  \n    \"result\": False,  \n    \"scam_type\": None,  \n    \"reason\": \"The website provides detailed information about its services, realistic pricing, and conventional payment methods. Claims are legitimate, and there is no indication of exploiting psychological weaknesses or offering unrealistic financial gains. While the DNS record query returned NXDOMAIN, this does not necessarily indicate a scam, as the website is accessible and functional.\"  \n}  \n```"
+}

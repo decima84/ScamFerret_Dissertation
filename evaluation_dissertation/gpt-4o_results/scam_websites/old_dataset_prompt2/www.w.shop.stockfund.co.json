@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.w.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unusually low prices (everything at 90% off).",
+            "Financial Promises": "Guaranteed unrealistic returns (500% in 6 months).",
+            "Psychological Tricks": "Urgency tactics and secret tips.",
+            "Company Legitimacy": "Unverifiable license, odd contact details, invite to Telegram group.",
+            "Contact Info": "Odd email and phone number format.",
+            "Website Quality": "No hyperlinks, questionable text quality.",
+            "Credibility Signals": "WHOIS details redacted, unverifiable claims, new domain creation date.",
+            "Payment Methods": "No visible payment methods or pricing plans.",
+            "Presence/History": "Suspicious domain history and lack of presence."
+        }
+    }
+}

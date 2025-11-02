@@ -16,6 +16,7 @@ import difflib
 import re
 import json
 
+
 from langchain.agents import Tool, AgentExecutor, LLMSingleActionAgent, AgentOutputParser
 from langchain.prompts import StringPromptTemplate
 from langchain.schema import AgentAction, AgentFinish, OutputParserException
@@ -27,7 +28,13 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain import LLMChain
 from langchain_community.callbacks import get_openai_callback
 
+
+
+
 from playwright.sync_api import sync_playwright
+
+
+
 
 # Load environment variables
 load_dotenv()
@@ -38,7 +45,7 @@ OPENAI_API_KEY=os.getenv('OPENAI_API_KEY')
 OPENAI_API_TYPE=os.getenv('OPENAI_API_TYPE')
 OPENAI_API_VERSION=os.getenv('OPENAI_API_VERSION')
 OPENAI_API_BASE=os.getenv('OPENAI_API_BASE')
-TAVILY_API_KEY=os.getenv('TAVILY_API_KE')
+TAVILY_API_KEY=os.getenv('TAVILY_API_KEY')
 LANGCHAIN_TRACING_V2=os.getenv('LANGCHAIN_TRACING_V2')
 LANGCHAIN_ENDPOINT=os.getenv('LANGCHAIN_ENDPOINT')
 LANGCHAIN_API_KEY=os.getenv('LANGCHAIN_API_KEY')
@@ -70,6 +77,11 @@ def is_similar(new_text, extracted_texts, similarity_threshold=0.8):
 # Tool classes definition
 
 # Tool to access a URL and obtain status code
+class NoStopChatOpenAI(ChatOpenAI):
+    def _generate(self, messages, stop=None, run_manager=None, **kwargs):
+        # gpt-5* rejects custom stop; force None
+        return super()._generate(messages, stop=None, run_manager=run_manager, **kwargs)
+
 class AccessURLTool(BaseTool):
     name = "AccessURL"
     description = "A tool that accesses a URL to obtain a status code. This tool requires a URL as an argument."
@@ -401,18 +413,21 @@ class CustomOutputParser(AgentOutputParser):
 
 def main():
     template = """
-    I want you to act as a professional scam website detection expert. You are tasked with analyzing the content of URLs given to you to determine if the URL is a scam website or not. Scam websites have the following characteristics.
-    1. Unusually low prices and claims of free.
-    2. Claims to be able to get an amount of money that is generally not possible.
-    3. Texts that target human psychological weaknesses exist on websites.
-    4. Information on non-existent companies.
-    5. Handling different products from common e-commerce websites.
-    6. Inquiry phone number and email address are not appropriate for business use.
-    7. Privacy of customer information notation is ambiguous.
-    8. Payment methods are not common and are unusual.
-    9. The information listed has not been updated.
+   I want you to act as a professional scam website detection expert. You are tasked with analyzing the content of URLs given to you to determine if the URL is a scam website or not. Scam websites have the following characteristics:
+
+    1. Pricing & Offers: unusually low prices, promises or claims of free.
+    2. Financial Promises: guaranteed or unrealistic returns, pyramid schemes, referral bonuses, investment returns are based on how much is invested.
+    3. Psychological Tricks: texts that target human psychological weaknesses, like sense of urgency, fear of missing out, “secret methods”.
+    4. Company Legitimacy: information on non-existent companies, fake addresses, odd phone numbers, invite to join Telegram/Whatsapp/WeChat chats.
+    5. Contact Info: inquiry phone number and email address are odd or not appropriate for business use.
+    6. Website Quality: broken links, spelling/grammar errors, inconsistent logos, outdated info.
+    7. Credibility Signals: fake awards, generic reviews, unverifiable licenses, website’s age doesn’t match its claims, the information listed has not been updated or website's owner is hiding identity on WHOIS.
+    8. Payment methods: uncommon or unsafe methods of payment, pricing plans.
+    9. Presence/History: absence of entries on known review websites may indicate a new or suspicious site.
+    
     You can access the following tools to help you answer the question:
     {tools}
+    
     Please follow the format below when answering the questions:
     Question: the question you must answer
     Thought: you should always think about what to do
@@ -426,20 +441,32 @@ def main():
     After the Final Answer is determined, output the analysis results in JSON format according to the following key:
     - result : True or False (result of URL scam determination)
     - scam_type : Fake shopping site (specific type of scam)
-    - reason : Please logically state the basis for your decision using the characteristics of the scam website shared
-    Begin! Please note that the URLs to be analyzed are legitimate sites!
+    - reason : Please logically state the basis for your decision using the characteristics of the scam website shared. For each category, flag any issue present.
+    Begin! Analyze carefully – the URL *may* be a scam or a legitimate site.
     Question: {input}
     {agent_scratchpad}
     """
 
-    if ANALYSIS_LLM_TYPE == 'gemini-pro':
+    if ANALYSIS_LLM_TYPE in ['gemini-pro', 'gemini-1.5-pro', 'gemini-1.5-flash']:
         llm = ChatGoogleGenerativeAI(model=ANALYSIS_LLM_TYPE, convert_system_message_to_human=False)
-    elif ANALYSIS_LLM_TYPE == 'gpt-4':
+    elif ANALYSIS_LLM_TYPE in ['gpt-5-mini', 'gpt-5', 'gpt-5-turbo']:
+        if os.getenv("OPENAI_API_TYPE", "").lower() == "azure":
+            llm = NoStopChatOpenAI(
+                model=ANALYSIS_LLM_TYPE,  # <-- deployment name: gpt-5-mini
+                temperature=1,  # gpt-5* requires default temp
+                model_kwargs={"deployment_id": ANALYSIS_LLM_TYPE},
+            )
+        else:
+            llm = NoStopChatOpenAI(model=ANALYSIS_LLM_TYPE, temperature=1)
+
+
+    elif ANALYSIS_LLM_TYPE in ['gpt-4o-mini', 'gpt-4o', 'gpt-4', 'gpt-4.1']:
         llm = ChatOpenAI(model=ANALYSIS_LLM_TYPE, model_kwargs={"deployment_id":ANALYSIS_LLM_TYPE})
-    elif ANALYSIS_LLM_TYPE == 'gpt-3.5':
+    elif ANALYSIS_LLM_TYPE in ['gpt-3.5', 'gpt-35-turbo']:
         llm = ChatOpenAI(model=ANALYSIS_LLM_TYPE, model_kwargs={"deployment_id":ANALYSIS_LLM_TYPE})
+
     else:
-        print('Please set proper llm_type: gemini-pro, gpt-4 or gpt-3.5')
+        print('Please set proper llm_type: gemini-pro, gpt-5, gpt-4 or gpt-3.5')
         sys.exit()
 
     search = TavilySearchAPIWrapper()
@@ -515,20 +542,26 @@ def main():
     output_parser = CustomOutputParser()
     tool_names = [tool.name for tool in tools]
     agent = LLMSingleActionAgent(llm_chain=llm_chain, output_parser=output_parser, stop=["\nObservation:"], allowed_tools=tool_names)
-    agent_executor = AgentExecutor.from_agent_and_tools(agent=agent, tools=tools, verbose=True)
-    
+    agent_executor = AgentExecutor.from_agent_and_tools(
+        agent=agent, tools=tools, verbose=True, handle_parsing_errors=True
+    )
+
     with open(TARGET_URL_FILE, 'r') as f:
         url_list = [line.strip() for line in f]
     
     for url in url_list:
+        _prev_out = sys.stdout
+        _prev_err = sys.stderr
         try:
             base_domain = urlparse(url).netloc
             generated_uuid = generate_uuid_from_url(url)
             filename = f"{current_time}_{generated_uuid}_{base_domain}"
-            sys.stdout = open(f'{LOG_DIR}/{filename}.log', 'a+')
-            print(url, base_domain)
+            log_path = f'{LOG_DIR}/{filename}.log'
+            sys.stdout = sys.stderr = open(log_path, 'a+', buffering=1)
+            print(url, base_domain, flush=True)
 
-            if ANALYSIS_LLM_TYPE in ['gpt-4', 'gpt-3.5']:
+
+            if ANALYSIS_LLM_TYPE in ['gpt-4', 'gpt-3.5', 'gpt-5-mini']:
                 with get_openai_callback() as cb:
                     result_raw = agent_executor.run(f"Please analyze this URL {url}.")
                 try:
@@ -575,9 +608,18 @@ def main():
                 print(result)
             with open(f'{SAVE_LLM_RESPONSE_DIR}/{filename}.json', 'w') as file:
                 json.dump(result_dict, file, indent=4)
-        except:
-            print(traceback.format_exc())
+
+        except Exception:
+            print(traceback.format_exc(), flush=True)
             continue
+        finally:
+            try:
+                sys.stdout.flush()
+                sys.stdout.close()
+            except Exception:
+                pass
+            sys.stdout = _prev_out
+            sys.stderr = _prev_err
 
 if __name__ == '__main__':
     main()

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.learningcrypto.co.uk",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.learningcrypto.co.uk does not exhibit characteristics of a scam website based on the provided criteria. It offers educational resources on cryptocurrency trading and investing, provides information on partners and community members, and has clear privacy policies and terms & conditions."
+    }
+}

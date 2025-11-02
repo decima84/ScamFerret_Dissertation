@@ -1,0 +1,9 @@
+{
+    "target_url": "https://intelligentcryptocurrency.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Financial scam (Crypto Investment)",
+        "reason": "The website doesn't exhibit scam indicators."
+    }
+}

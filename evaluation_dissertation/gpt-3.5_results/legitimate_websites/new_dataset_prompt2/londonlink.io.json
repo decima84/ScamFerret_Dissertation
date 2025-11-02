@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://londonlink.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://londonlink.io does not appear to be a scam based on the information provided."
+}

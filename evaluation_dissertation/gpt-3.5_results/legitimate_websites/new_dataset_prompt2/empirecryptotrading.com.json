@@ -1,0 +1,9 @@
+{
+    "target_url": "https://empirecryptotrading.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit characteristics of a scam website based on the provided criteria. It provides information about the company, contact details, and credibility signals such as copyright and legal policies."
+    }
+}

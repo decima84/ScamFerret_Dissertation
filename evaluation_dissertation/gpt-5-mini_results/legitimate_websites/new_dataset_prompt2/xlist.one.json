@@ -1,0 +1,13 @@
+{
+  "target_url": "https://xlist.one",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The overall review supports a legitimate determination."
+  },
+  "total_tokens": 2201,
+  "prompt_tokens": 942,
+  "completion_tokens": 1259,
+  "total_cost": 0.0
+}

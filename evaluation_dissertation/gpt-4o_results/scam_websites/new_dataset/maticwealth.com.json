@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://maticwealth.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website shows multiple scam characteristics: unrealistic claims targeting psychological weaknesses (\u0027help at least 1 million people to become millionaires\u0027), ambiguous or missing privacy policy, and questionable company existence (Fresh Look, Inc.). Additionally, the domain is registered under a proxy organization, which raises suspicion."
+                     }
+}

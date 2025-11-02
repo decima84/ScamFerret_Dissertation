@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://obmenat24.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The absence of errors and natural flow of text suggests legitimacy."
+                     }
+}

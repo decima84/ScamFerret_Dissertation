@@ -1,0 +1,13 @@
+{
+    "target_url": "https://madhedgetrader.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators found across the defined categories:\n- Pricing & Offers: Claims of a 30-day free trial combined with 'guaranteed winning signals' and large purported discounts; pricing/claims seem designed to entice sign-ups.\n- Financial Promises: Messaging promises consistent/high returns and 'guaranteed winning signals' \u2014 unrealistic financial guarantees and referral/affiliate-style promotions present.\n- Psychological Tricks: Uses urgency and FOMO language ('Limited spots', 'Join now before price increases', 'secret strategy') and heavily promotional CTAs.\n- Company Legitimacy: No verifiable company registration or physical address; domain is recent (~6 months) and WHOIS privacy-protected, which hides ownership.\n- Contact Info: Only a generic Gmail-style contact and contact form; no professional business contact information.\n- Website Quality: Broken image placeholders, generic/uncorroborated 'as seen on' logos and award badges, short generic blog posts, minimal legal content; overall low content quality.\n- Credibility Signals: Testimonials are unverified and generic; no coverage on established review sites; social accounts are new and mostly promotional. SSL is from Let's Encrypt and was issued recently (no historical credibility). WHOIS privacy hides owner.\n- Payment methods: Accepts crypto payments and PayPal/Stripe images; crypto acceptance for subscriptions increases risk and reduces buyer protection.\n- Presence/History: Sparse presence in search results and review platforms; few independent user reports and mostly promotional material.\nCollectively these factors indicate a high risk of scam. Recommended action: do not subscribe or send payment; avoid providing personal/financial details; if already subscribed, seek chargebacks via PayPal or bank (if used), and report to relevant authorities/consumer protection and platform hosts."
+    },
+    "total_tokens": 2596,
+    "prompt_tokens": 945,
+    "completion_tokens": 1651,
+    "total_cost": 0.0
+}

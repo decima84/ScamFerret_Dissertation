@@ -1,0 +1,9 @@
+{
+    "target_url": "https://stacoin.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website makes unrealistic claims of returns on investment, lacks transparency about the team and product/service, and focuses more on investment returns rather than providing clear information."
+    }
+}

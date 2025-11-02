@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://falconfxinvest.finance.blog",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n    - reason: The website does not exhibit any obvious signs of being a scam based on the content provided.",
+                         "reason":  null
+                     }
+}

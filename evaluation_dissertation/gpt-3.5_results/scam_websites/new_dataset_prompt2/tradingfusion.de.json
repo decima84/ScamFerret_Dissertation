@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradingfusion.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about cryptocurrency trading and financial education services. No clear indicators of a scam website were found based on the content analysis."
+    }
+}

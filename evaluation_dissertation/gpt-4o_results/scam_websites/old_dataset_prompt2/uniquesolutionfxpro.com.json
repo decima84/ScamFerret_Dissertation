@@ -1,0 +1,19 @@
+{
+    "target_url": "https://uniquesolutionfxpro.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to assess due to expired domain status.",
+            "Financial Promises": "No information available due to expired domain status.",
+            "Psychological Tricks": "No information available due to expired domain status.",
+            "Company Legitimacy": "Suspicious WHOIS data, hidden registrant identity, generic Bahamas address.",
+            "Contact Info": "Odd email addresses for domain owner (e.g., customers.whoisprivacycorp.com).",
+            "Website Quality": "Domain is expired; no functional website exists.",
+            "Credibility Signals": "Recent domain creation date (2023), expired domain status.",
+            "Payment Methods": "Unable to assess due to expired domain status.",
+            "Presence/History": "No mentions or reviews found on Reddit, indicating low visibility or newness."
+        }
+    }
+}

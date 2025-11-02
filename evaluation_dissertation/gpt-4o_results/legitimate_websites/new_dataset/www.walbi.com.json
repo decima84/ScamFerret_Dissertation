@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walbi.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually low prices and promotions (up to 90% off, buy one get one free), vague privacy policy, unusual payment methods (cryptocurrency, gift cards), lack of transparency in WHOIS data, basic SSL certificate, and recent user complaints on X/Twitter about undelivered orders and unresponsive customer service."
+    }
+}

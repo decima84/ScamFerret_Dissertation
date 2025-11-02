@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://pkr2dollar.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information available, the URL https://pkr2dollar.com does not appear to be a scam website."
+}

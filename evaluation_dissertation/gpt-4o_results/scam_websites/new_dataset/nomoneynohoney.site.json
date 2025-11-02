@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nomoneynohoney.site",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unusually high earnings claims ('Get rich quick with zero effort'), provides no identifiable company information, uses unusual payment methods like cryptocurrency, targets psychological weaknesses with urgency-based language ('limited-time offer'), lacks privacy policy and terms of service, and has been flagged as a scam by multiple users on Reddit."
+    }
+}

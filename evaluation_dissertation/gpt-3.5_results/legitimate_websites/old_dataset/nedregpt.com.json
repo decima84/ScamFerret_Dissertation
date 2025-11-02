@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nedregpt.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential investment scam",
+        "reason": "The website exhibits characteristics of unrealistic financial promises, lack of company legitimacy, absence of verifiable contact information, and potential psychological tricks to lure users into investing."
+    }
+}

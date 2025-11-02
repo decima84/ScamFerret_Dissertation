@@ -1,0 +1,9 @@
+{
+    "target_url": "https://asset-vault.online",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the characteristics commonly associated with scam websites. The content and hyperlinks on the site lead to legitimate services related to domain registration and hosting."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.etana.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not display characteristics of a scam website. It provides specialized services for digital asset custody and trade support. It is registered with a reputable domain registrar, has a professional presentation, and has been active since 1996. While there are user complaints about service inefficiencies, these do not necessarily indicate the site is fraudulent."
+    }
+}

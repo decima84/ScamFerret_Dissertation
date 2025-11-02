@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinexbank.finance.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic guaranteed returns (e.g., 300% APY), free bonuses, and \u0027guaranteed\u0027 money; uses urgency and psychological pressure; provides vague About Us with no company registration or address; contact uses a generic Gmail and questionable phone; accepts non-business payment methods (Western Union, MoneyGram, prepaid vouchers); privacy policy is vague; domain and certificate are recently created and WHOIS obscured; site mixes unrelated products and copies partner logos — all matching scam indicators.",
+                         "result":  true
+                     },
+    "total_tokens":  2991,
+    "prompt_tokens":  823,
+    "completion_tokens":  2168,
+    "total_cost":  0.0
+}

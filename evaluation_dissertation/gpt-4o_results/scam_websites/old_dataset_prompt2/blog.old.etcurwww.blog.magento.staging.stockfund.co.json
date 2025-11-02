@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.old.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of high returns (300% in a month), low investment amounts ($50).",
+            "Financial Promises": "Guaranteed returns, pyramid-like schemes targeting investments.",
+            "Psychological Tricks": "Sense of urgency ('Sign up now'), 'secret methods' promoted via Telegram.",
+            "Company Legitimacy": "Hidden WHOIS ownership, Telegram group invite, no physical address.",
+            "Contact Info": "Odd email (info@fastmoneyinvestments.com), generic phone number (+123-4567-890).",
+            "Website Quality": "No broken links but suspicious hyperlinks promoting Telegram group.",
+            "Credibility Signals": "Fake award ('Best Investment Platform 2023'), domain registered recently (2023-09-15).",
+            "Payment Methods": "No payment methods explicitly listed, but pyramid scheme-like investment model.",
+            "Presence/History": "Negative reviews on Reddit, flagged as a scam by users."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://eternalyst.ai",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the scam characteristics such as unusually low prices, financial promises, psychological tricks, company legitimacy issues, credibility signals, or inappropriate contact information. The website appears to offer legitimate services related to digital art and blockchain technology."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.shop.test.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website demonstrates multiple scam characteristics: unusually low investment amounts with claims of high returns, unrealistic promises of earning large sums daily, psychological targeting through 'limited time offers,' ambiguous privacy statements, inappropriate email and payment methods (gift cards and cryptocurrency only), and WHOIS information indicating fraudulent or suspicious registration details (future creation date)."
+    }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fxpig.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://fxpig.com does not appear to be a scam website based on the information available on the homepage."
+}

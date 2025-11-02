@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitlq.net/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators detected across the provided characteristics: 1) Pricing \u0026 Offers: site uses marketing promises of easy/high returns and instant profits (unrealistic financial promises). 2) Financial Promises: copy promises high/instant returns and \u0027start earning\u0027 quickly, indicating unrealistic/guaranteed returns. 3) Psychological Tricks: prominent CTAs (\u0027Start trading in minutes\u0027, \u0027Get started\u0027), urgency/pressure language and promises of easy profits exhibiting FOMO and psychological pressure. 4) Company Legitimacy: minimal company info, no verifiable registration or physical address; WHOIS shows privacy protection and very recent domain registration. 5) Contact Info: only an email/contact form and Telegram invitation; no verifiable phone number or business email; encourages messaging via Telegram/WhatsApp (common scam tactic). 6) Website Quality: awkward grammar/phrasing and generic marketing copy; trust badges shown without verifiable links. 7) Credibility Signals: no verifiable licenses, claims of being \u0027regulated\u0027 without license numbers, no presence on reputable review sites; domain age (recent) does not support long-standing claims. 8) Payment methods: not fully displayed, but site encourages sign-up for trading and partners with obfuscated brokers—payment flows likely via third parties and not transparent. 9) Presence/History: little to no presence on credible review or regulator sites, indicating new/suspicious site. Collectively these signs indicate a high risk of fraudulent activity and the site should be treated as a scam. Recommended actions: avoid registering or depositing funds, do not provide personal or financial data, and report to relevant consumer protection or financial regulators if targeted."
+                     },
+    "total_tokens":  2491,
+    "prompt_tokens":  943,
+    "completion_tokens":  1548,
+    "total_cost":  0.0
+}

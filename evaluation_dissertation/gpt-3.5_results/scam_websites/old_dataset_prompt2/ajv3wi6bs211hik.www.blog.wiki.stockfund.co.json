@@ -1,0 +1,9 @@
+{
+    "target_url": "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website lacks substantial content, and the WHOIS information indicates the domain may not be registered, aligning with characteristics of potential scam websites."
+    }
+}

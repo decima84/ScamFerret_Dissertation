@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://kefu.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators detected across the provided criteria: 1) Pricing \u0026 Offers: site promises \u0027免费赠送\u0027 and \u0027VIP\u0027 signals and \u0027高收益\u0027 with \u0027guaranteed profit\u0027 language (unrealistic and promotional). 2) Financial Promises: explicit guaranteed/quick returns, \u0027稳赚不赔\u0027, referral/VIP payments tied to promised returns. 3) Psychological Tricks: urgency phrases \u0027名额有限\u0027, \u0027仅限今日\u0027, \u0027先到先得\u0027 and \u0027secret methods\u0027 language to pressure users. 4) Company Legitimacy: no verifiable company registration or physical address; WHOIS privacy enabled and recent domain creation inconsistent with claimed trust; invites to join WeChat/QQ groups for further contact (common scam channel). 5) Contact Info: contact presented as personal phone numbers and invites to messaging apps (WeChat/QQ) rather than official business channels. 6) Website Quality: mixed formatting, inconsistent logos, generic testimonials, and many external QR links; content indicates amateurish or templated construction. 7) Credibility Signals: unverifiable testimonials and awards, domain recent with short certificate history, no authoritative reviews or regulatory listings. 8) Payment methods: asks for Alipay/WeChat/USDT payments and referral fees — use of crypto/peer payments is typical scam pattern. 9) Presence/History: limited or no credible third-party references or reviews; search results and social posts suggest similar operations are scams. Overall, combining these flags (especially guaranteed returns, urgent persuasion, messaging-app contact, anonymous WHOIS, and crypto payments) strongly indicates a fraudulent scheme."
+                     },
+    "total_tokens":  2503,
+    "prompt_tokens":  944,
+    "completion_tokens":  1559,
+    "total_cost":  0.0
+}

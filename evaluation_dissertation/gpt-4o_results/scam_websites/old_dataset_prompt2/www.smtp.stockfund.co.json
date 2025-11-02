@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.smtp.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unusually low investment plans starting at $10, promises of referral bonuses.",
+            "Financial Promises": "Claims of guaranteed high investment returns and secret strategies.",
+            "Psychological Tricks": "Creates urgency with limited-time offers and exclusive Telegram group.",
+            "Company Legitimacy": "No identifiable company details; invites users to join messaging platforms like Telegram.",
+            "Contact Info": "No proper contact information provided; external links are suspicious.",
+            "Website Quality": "Grammar errors and inconsistent formatting.",
+            "Credibility Signals": "WHOIS information is entirely redacted, domain registered recently (2024).",
+            "Payment Methods": "Not explicitly stated but implied unsafe methods via messaging platforms.",
+            "Presence/History": "No reviews or mentions found externally; domain has no historical credibility."
+        }
+    }
+}

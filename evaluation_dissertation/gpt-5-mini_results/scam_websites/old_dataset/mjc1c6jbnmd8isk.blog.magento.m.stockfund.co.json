@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://mjc1c6jbnmd8isk.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1831,
+    "prompt_tokens":  835,
+    "completion_tokens":  996,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is likely a scam (fake shopping site).\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The target URL returns 404 but belongs to a recently registered domain with WHOIS privacy, uses wildcard certificates covering many generated subdomains, and the hostname uses a long random prefix combined with \u0027blog.magento.m\u0027, a pattern commonly used by phishing/scam kits mimicking e-commerce platforms. There is no verifiable company/business information, public contact data, or reputation in search results. These factors match multiple scam indicators: (4) non-existent company info, (5) use of e-commerce platform naming to impersonate shopping sites, (6) no appropriate business contact (WHOIS privacy), and (9) recently created/likely not updated content. Combined with the suspicious subdomain structure and lack of real content, this strongly suggests a fake shopping/scam site.\""
+}

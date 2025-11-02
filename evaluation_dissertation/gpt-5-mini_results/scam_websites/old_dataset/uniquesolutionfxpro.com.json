@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://uniquesolutionfxpro.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2262,
+    "prompt_tokens":  824,
+    "completion_tokens":  1438,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "- Determination: This URL is a scam website (result True).\n- Rationale summary: The site contains multiple scam indicators: unrealistic guaranteed returns (\"guaranteed 10% daily\", \"100% success rate\", \"Earn $1000+ per week\"); uses persuasive psychological triggers (\"risk-free\", \"no experience required\"); contact uses generic free email and phone without verifiable business contact; company claims with no registration number and WHOIS privacy; payment methods include cryptocurrency and gift cards and redirects to suspicious external payment processors; privacy policy is vague and not detailed; domain is very new and uses a standard Let’s Encrypt cert with no organization validation; content appears templated and reused; external searches reveal forum warnings and no reputable reviews. These match the provided scam characteristics 1, 2, 3, 4, 5, 6, 7, 8, and 9.\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site offers unrealistic guaranteed financial returns and low-cost subscriptions with psychological persuasion; contact uses generic free email and a vague phone number; no verifiable company registration; accepts unusual payment methods (crypto, gift cards) and redirects to questionable payment processors; privacy policy is vague and not updated; WHOIS shows a very recent domain with privacy protection and a basic Let\u0027s Encrypt certificate; content is templated and no reputable external reviews found. These match multiple scam indicators listed.\""
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.shop.db.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2720,
+    "prompt_tokens":  824,
+    "completion_tokens":  1896,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is very likely a scam / fake shopping site (or an abandoned/misconfigured scam-type domain). It demonstrates multiple red flags associated with scam shopping sites: newly registered domain with privacy WHOIS, no public company information or web content (404), unusual deep subdomain naming (shop.db...), no search engine presence or reviews, and no visible contact or business details. These factors match several of the provided scam characteristics (4, 6, 7, 9) and are strongly suggestive that this is not a legitimate online shop.\n\nJSON:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators: (1) Domain is newly registered (2024-01-02) and WHOIS is privacy-protected (characteristic 4). (2) The site and subdomain return HTTP 404 — no storefront content, company info, contact details or product pages accessible (characteristics 4, 6, 7, 9). (3) DNS shows an unusual deep subdomain (shop.db.stockfund.co) and single hosting IP on DigitalOcean, which is atypical for legitimate retailers and suggests a throwaway/misconfigured site (characteristic 5). (4) No indexed pages, reviews, or social proof found in search results (characteristic 3 and 9). (5) TLS certs exist but only indicate the domain owner enabled HTTPS; they do not indicate legitimacy. Given these combined signs, treat the URL as a likely fake shopping/scam site and avoid providing any payment or personal information.\""
+}

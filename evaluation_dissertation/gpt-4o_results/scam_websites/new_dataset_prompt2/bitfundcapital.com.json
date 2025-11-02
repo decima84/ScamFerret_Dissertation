@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitfundcapital.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment fraud site",
+        "reason": "The website exhibits multiple scam characteristics, including unrealistic financial claims, targeting psychological vulnerabilities, anonymized WHOIS details, cryptocurrency-only payment options, and numerous user complaints identifying it as fraudulent."
+    }
+}

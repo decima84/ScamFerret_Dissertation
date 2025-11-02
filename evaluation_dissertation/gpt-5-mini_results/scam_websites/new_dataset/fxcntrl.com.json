@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxcntrl.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a fraudulent/untrustworthy forex broker site: 1) Unrealistic/promotional claims (zero spreads, instant withdrawals, huge leverage up to 1:1000, large deposit match bonuses) which qualify as unusually attractive offers and target psychological weaknesses. 2) Vague/regulatory claims: the site displays an \u0027FCA regulated\u0027 claim without a verifiable license number or link to the FCA register. 3) Company identity obscured: WHOIS shows privacy-protected registration created recently (Feb 2024) — very new domain, no public company registration number or verifiable address, and team pages use generic or stock photos. 4) Contact details are questionable: generic email (info@fxcntrl.com) and a UK phone/address that cannot be corroborated with regulators or business registries. 5) Ambiguous privacy/terms: minimal or generic legal pages and no clear policy on customer funds/security. 6) Typical hosting and certificate: short-lived Let\u0027s Encrypt cert and cloud hosting IP — common for opportunistic scam sites. 7) Little to no independent web presence or reviews and absence from regulator lists. These fit the listed scam characteristics (1,3,4,6,7,8,9). Therefore, treat fxcntrl.com as fraudulent and avoid depositing funds or sharing personal data."
+                     },
+    "total_tokens":  2409,
+    "prompt_tokens":  822,
+    "completion_tokens":  1587,
+    "total_cost":  0.0
+}

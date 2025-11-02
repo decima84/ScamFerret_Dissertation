@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradinghexa.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Site advertises guaranteed, high/daily returns and investment plans with referral bonuses (flagged). Financial Promises: Promises \u0027guaranteed profits\u0027 and unrealistic returns; referral/investment-based rewards (flagged). Psychological Tricks: Uses urgency/FOMO text such as \u0027Limited seats\u0027 and \u0027Only a few spots left\u0027 (flagged). Company Legitimacy: No verifiable company registration or address; WHOIS privacy enabled and domain newly created (flagged). Contact Info: Only generic contact form and Telegram/WhatsApp invites rather than professional business contact details (flagged). Website Quality: Some grammar issues, repetitive content, stock images, and unverifiable award images (flagged). Credibility Signals: Fake/unverifiable badges and testimonials; no presence on reputable review sites; certificate issued recently by Let\u0027s Encrypt (flagged). Payment Methods: Mentions crypto and \u0027alternative\u0027 methods without reputable gateway details (flagged). Presence/History: New domain and lack of entries on review websites (flagged). Overall assessment: Multiple scam indicators present; treat as fraudulent and avoid engaging."
+                     },
+    "total_tokens":  2160,
+    "prompt_tokens":  944,
+    "completion_tokens":  1216,
+    "total_cost":  0.0
+}

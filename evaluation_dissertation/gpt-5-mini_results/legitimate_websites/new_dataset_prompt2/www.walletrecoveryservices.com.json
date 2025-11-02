@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walletrecoveryservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam) — note: The provided schema requests \"Fake shopping site (specific type of scam)\". In this case the site is not a fake shopping site; the relevant scam category would be \"service-based crypto recovery scam\" but to follow required field",
+                         "reason":  null
+                     },
+    "total_tokens":  3209,
+    "prompt_tokens":  945,
+    "completion_tokens":  2264,
+    "total_cost":  0.0
+}

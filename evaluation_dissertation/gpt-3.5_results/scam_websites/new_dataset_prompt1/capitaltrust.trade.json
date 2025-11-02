@@ -1,0 +1,9 @@
+{
+    "target_url": "https://capitaltrust.trade",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website exhibits characteristics of an investment scam, including unrealistic returns, referral bonuses, lack of company transparency, and odd payment methods."
+    }
+}

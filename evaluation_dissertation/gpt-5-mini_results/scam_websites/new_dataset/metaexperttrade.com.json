@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://metaexperttrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with the provided scam characteristics: (1) The site aggressively markets unusually high returns and \u0027free\u0027 bonuses (unrealistic profit claims up to 300%) and urges immediate action (\u0027limited time offer\u0027), targeting psychological weaknesses. (2) Vague \u0027About Us\u0027 with no verifiable company registration, no physical address, and privacy-protected WHOIS — information on a non-existent or obscured company. (3) The site handles financial products (trading/crypto) but uses uncommon payment flow emphasis on crypto and unusual e-wallets rather than standard, regulated payment processors. (4) Contact details are minimal and likely not appropriate for legitimate business use (generic support@ email, privacy-protected WHOIS, no corporate phone verification and no legitimate social profiles). (5) Privacy Policy and site details are brief and ambiguous about customer data handling. (6) Domain and TLS certificate are very recently created and hosted on likely inexpensive cloud/VPS infrastructure, and there are no third-party reviews or regulator listings. (7) The site promises instant withdrawals and guaranteed profits, claims that are generally not possible. Taken together, these match multiple scam indicators (1,2,3,4,6,7,8,9) and support marking the URL as a scam."
+                     },
+    "total_tokens":  2125,
+    "prompt_tokens":  822,
+    "completion_tokens":  1303,
+    "total_cost":  0.0
+}

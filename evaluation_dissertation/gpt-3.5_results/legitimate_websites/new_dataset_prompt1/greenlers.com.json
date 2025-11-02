@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://greenlers.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The website exhibits multiple characteristics of a scam website",
+                         "reason":  null
+                     }
+}

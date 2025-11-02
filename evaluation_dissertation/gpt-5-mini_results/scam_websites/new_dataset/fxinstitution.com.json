@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxinstitution.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promotes trading signals and courses with claims of high accuracy/guaranteed profits and urgency, offers free trials and unusually low/discounted pricing, requests crypto payments and uses Gmail and messaging apps for contact, has minimal company information and WHOIS privacy with recent domain registration, ambiguous privacy/terms, and user reports of losses and inability to obtain refunds. These align with the provided scam characteristics (1, 3, 4, 6, 7, 8, 9)."
+                     },
+    "total_tokens":  2132,
+    "prompt_tokens":  821,
+    "completion_tokens":  1311,
+    "total_cost":  0.0
+}

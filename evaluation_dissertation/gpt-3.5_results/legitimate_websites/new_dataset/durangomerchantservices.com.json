@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://durangomerchantservices.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None\n- reason: The website does not display any of the typical characteristics of a scam website",
+                         "reason":  null
+                     }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.heliumclub.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://www.heliumclub.co.uk is not a scam."
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitwave.network",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://bitwave.network provides detailed information about their cryptocurrency investment services, investment plans, and company mission. There are no red flags such as unusually low prices, unrealistic returns, psychological tricks, fake company information, odd contact info, poor website quality, lack of credibility signals, suspicious payment methods, or absence of presence/history."
+    }
+}

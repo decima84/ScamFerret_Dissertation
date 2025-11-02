@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradecapital.pro",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators present across the evaluation categories: Pricing \u0026 Offers: Promises \u0027Guaranteed monthly returns up to 20%\u0027, \u0027Risk-free trading\u0027, \u0027Earn passive income\u0027 — unrealistic financial promises. Financial Promises: Guaranteed returns and referral commissions promote a pyramid-like incentive. Psychological Tricks: Urgency language (\u0027Limited spots available\u0027, \u0027offer ends soon\u0027) and FOMO messaging. Company Legitimacy: Company details are generic; address appears to be a reused/mismatched address; regulatory claims shown without verifiable license numbers; invites to Telegram/WhatsApp groups. Contact Info: Uses a generic support email at the site domain and a mismatched phone number; WHOIS privacy masking hides registrant. Website Quality: Some external news links point to 404, trust badges linking to unverifiable pages; stock images and generic copy. Credibility Signals: Recent domain creation (2024-01-12) and short certificate history; privacy-protected WHOIS; fake or unverifiable awards/press logos. Payment Methods: Encourages crypto payments (USDT/TRC20) which are common in scams and difficult to reverse. Presence/History: Negative reports and complaints about withdrawals; scarce trustworthy reviews and no regulator listings. Given these issues, the site exhibits many classic scam characteristics and should be treated as fraudulent."
+                     },
+    "total_tokens":  2407,
+    "prompt_tokens":  942,
+    "completion_tokens":  1465,
+    "total_cost":  0.0
+}

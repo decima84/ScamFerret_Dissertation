@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.blog.live.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple scam indicators: (1) Claims of guaranteed returns and doubling investments within a week. (2) Targeting psychological weaknesses by offering 'no risk' and 'free signup'. (3) Vague company information with no legitimate registration details. (4) Unusual payment methods, including only cryptocurrency and wire transfers. (5) Reports on social media (Twitter/X, Reddit) flagging it as a scam."
+    }
+}

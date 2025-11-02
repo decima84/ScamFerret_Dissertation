@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: (1) Unusual domain structure with subdomains indicating a lack of credibility, (2) Privacy-protected WHOIS data combined with obfuscated website content, (3) No extracted text or hyperlinks, which is suspicious for an active site, and (4) Certificate information shows several issued SSL certificates, but this does not substantiate the website\u0027s legitimacy."
+                     }
+}

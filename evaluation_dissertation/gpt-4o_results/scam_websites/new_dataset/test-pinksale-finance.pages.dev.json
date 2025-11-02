@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test-pinksale-finance.pages.dev",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits characteristics of scam websites such as targeting psychological weaknesses with claims of 'fast, simple, and cheap' token creation, uncommon payment methods (cryptocurrency), ambiguous privacy notation, and restricted WHOIS information. Additionally, the domain appears to be experimental, hosted on Google's Pages.dev platform, which raises questions about the legitimacy of the website."
+    }
+}

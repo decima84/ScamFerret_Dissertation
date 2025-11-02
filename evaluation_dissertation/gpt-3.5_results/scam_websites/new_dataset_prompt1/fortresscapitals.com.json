@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fortresscapitals.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://fortresscapitals.com appears to be legitimate and not a scam based on the analysis conducted."
+}

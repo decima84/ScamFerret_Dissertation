@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mildwest-trade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises high returns on investments, lacks specific company details, has an ambiguous privacy policy, and offers unrealistic profit margins."
+    }
+}

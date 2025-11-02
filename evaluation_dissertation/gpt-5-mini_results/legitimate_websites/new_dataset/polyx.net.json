@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://polyx.net/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a B2B polymer additives supplier with technical product descriptions, datasheets, corporate contact (domain emails and phone), privacy policy, valid TLS, multi-year domain registration, and external listings (LinkedIn, supplier directories). It lacks scam indicators: no unrealistic pricing or free claims, no pressure or get-rich claims, appropriate business contact info, and no unusual payment schemes or unrelated consumer product listings. Therefore it does not match the provided scam characteristics.",
+                         "result":  false
+                     },
+    "total_tokens":  3473,
+    "prompt_tokens":  822,
+    "completion_tokens":  2651,
+    "total_cost":  0.0
+}

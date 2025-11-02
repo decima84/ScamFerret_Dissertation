@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-bankapp.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information on cryptocurrency trading, features, benefits, security measures, and customer assistance. There are no claims of unrealistically high returns or free offers typical of scam websites. The website offers a demo account for users to test the software before committing real funds, which is a standard practice in the industry."
+    }
+}

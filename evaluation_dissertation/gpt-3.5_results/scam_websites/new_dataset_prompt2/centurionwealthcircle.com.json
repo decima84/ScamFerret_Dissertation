@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://centurionwealthcircle.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://centurionwealthcircle.com exhibits clear scam characteristics based on the content observed. The website seems to be related to finance and wealth management."
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://rockettrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against listed scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 money claims. Pricing page lists $29/month and trial offers; \u0027free trial\u0027 is a normal SaaS practice (FLAG: \u0027no credit card required\u0027 common for trials, not itself a scam).\n- Financial Promises: No guaranteed returns, pyramid/referral schemes, or investment promises detected on the site.\n- Psychological Tricks: Marketing language emphasizes speed and features but lacks high-pressure urgency or \u0027secret methods\u0027.\n- Company Legitimacy: Company details are limited; footer lists an address in San Francisco but WHOIS uses privacy protection (Registrant: Domains By Proxy). This is a flag for less transparency but common for small companies. Social links and LinkedIn present.\n- Contact Info: Contact method is a professional support email (support@rockettrades.com) and contact form; no odd phone numbers. Physical address is generic and lacks ZIP; moderate flag.\n- Website Quality: Site is well-structured, HTTPS enabled, functioning links to legal pages and blog; content appears professional with no major spelling/grammar errors. Trust badges are generic and not verifiable as formal licenses (FLAG: missing verifiable accreditation).\n- Credibility Signals: Domain created in 2021 (not brand new), certificates issued by Let\u0027s Encrypt (normal), sparse third-party reviews and no presence on major review sites (FLAG: limited presence/history). WHOIS privacy hides owner identity (FLAG).\n- Payment methods: Pricing page lists subscription and enterprise contact; no unusual payment methods visible.\n- Presence/History: Limited external reviews and community discussion; no reported scams found. This is a moderate concern but not evidence of fraudulent activity.\nConclusion: No strong indicators of an outright scam site were found. Notable concerns are privacy-protected WHOIS, limited third-party reputation, and minimal verifiable company registration information. These suggest caution (perform due diligence before purchasing or entering sensitive financial details), but do not constitute proof of a scam."
+                     },
+    "total_tokens":  2583,
+    "prompt_tokens":  943,
+    "completion_tokens":  1640,
+    "total_cost":  0.0
+}

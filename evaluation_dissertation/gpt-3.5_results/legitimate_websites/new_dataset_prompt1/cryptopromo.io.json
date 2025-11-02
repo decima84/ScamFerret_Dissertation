@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptopromo.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content does not exhibit any of the scam characteristics mentioned, such as unusually low prices, financial promises, psychological tricks, fake company legitimacy, suspicious contact info, poor website quality, lack of credibility signals, questionable payment methods, or absence of presence/history."
+    }
+}

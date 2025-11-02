@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://dotaudiences.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: unusually low prices and unrealistic claims of earning money, targeting psychological weaknesses, anonymous WHOIS registration, broken hyperlinks, ambiguous privacy notations, lack of organizational information, shared hosting with unrelated domains, and user warnings on Reddit about scams."
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.morpher.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a cryptocurrency/synthetic asset trading platform rather than an e-commerce storefront. It does not display the typical indicators of a scam shopping site from the provided list: no unusually low prices or \u0027free\u0027 product claims; no promises of unrealistic guaranteed money; contact/support channels and legal/privacy pages are present; TLS certificate is valid; domain is multi-year old (not newly created). Some marketing language targets trader interest (e.g., \u00270% commission\u0027, \u0027trade instantly\u0027), which is normal for trading platforms and may be high-risk but not inherently a scam. No major external reports or regulatory enforcement actions were found in searches, though community discussions note typical crypto risks and user questions. Because the site handles crypto trading, users should still exercise caution, review Terms/Privacy, audit smart contracts, and avoid depositing funds without due diligence."
+                     },
+    "total_tokens":  2457,
+    "prompt_tokens":  823,
+    "completion_tokens":  1634,
+    "total_cost":  0.0
+}

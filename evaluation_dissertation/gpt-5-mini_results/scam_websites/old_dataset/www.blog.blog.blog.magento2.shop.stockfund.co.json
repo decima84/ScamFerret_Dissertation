@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.magento2.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses an abnormal, deeply nested subdomain structure containing e-commerce keywords (magento2.shop) under an obscure root domain (stockfund.co). The host returns no usable content (404/unreachable), the domain WHOIS shows recent registration with privacy protection and no legitimate company details, certificate records are minimal, and there are no indexed/searchable results or credible business presence. These factors match multiple scam characteristics: information on non-existent companies (4), handling different products via misleading e-commerce labels (5), inquiry/contact/business information absent or inappropriate (6), ambiguous privacy/payment information due to lack of content (7/8), and possibly newly created/unstable site (9). Therefore it is likely a fake shopping/scam website."
+                     },
+    "total_tokens":  1675,
+    "prompt_tokens":  829,
+    "completion_tokens":  846,
+    "total_cost":  0.0
+}

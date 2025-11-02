@@ -1,0 +1,14 @@
+{
+    "target_url": "http://www.new.demo.office.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": "Fake addresses, non-existent companies",
+            "Contact Info": "Odd or inappropriate phone numbers and email addresses",
+            "Website Quality": "No content extracted, potentially outdated information",
+            "Credibility Signals": "Unverifiable information, hiding owner's identity on WHOIS"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradermake.money",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers a free plan, provides detailed information about services, features positive user reviews, has clear policies, contact information, and emphasizes security."
+    }
+}

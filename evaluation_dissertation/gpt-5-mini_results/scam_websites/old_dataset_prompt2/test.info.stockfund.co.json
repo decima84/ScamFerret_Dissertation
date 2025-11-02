@@ -1,0 +1,13 @@
+{
+    "target_url": "http://test.info.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The target subdomain returned no content. The parent domain (stockfund.co) is recently registered and privacy-protected in WHOIS, which is a red flag (Company Legitimacy & Credibility Signals). There are no presence or review entries on known review sites (Presence/History). TLS certificates are recent and limited (Credibility Signals). Contact information is privacy protected and thus not verifiable (Contact Info/Company Legitimacy). The site shows none of the normal credibility signals and may be a placeholder or staging subdomain; this pattern is commonly used by scam operations to create ephemeral pages. Flags by category: Pricing & Offers: no content to evaluate (unknown); Financial Promises: domain name suggests investment/stock fund but no legitimate company info found (flag); Psychological Tricks: no content to evaluate; Company Legitimacy: PRIVACY WHOIS, recent registration (flag); Contact Info: redacted/absent (flag); Website Quality: subdomain returns 404/no content (flag); Credibility Signals: no verifiable licenses, awards, or reviews and hiding ownership (flag); Payment Methods: no content to evaluate; Presence/History: absent from reputable sources (flag). Overall assessment: suspicious and likely malicious or at least untrustworthy \u2014 do not interact or provide personal/financial information."
+    },
+    "total_tokens": 1803,
+    "prompt_tokens": 944,
+    "completion_tokens": 859,
+    "total_cost": 0.0
+}

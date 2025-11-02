@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocharged.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any of the typical characteristics of a scam website as outlined in the provided criteria. The content is informative, transparent, and does not raise any red flags."
+    }
+}

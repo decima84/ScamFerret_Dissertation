@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.phpmyadmin.aaa.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Phishing scam",
+        "reason": "The URL http://www.phpmyadmin.aaa.stockfund.co is likely a phishing scam website. The domain does not seem to be related to the legitimate website phpMyAdmin, and accessing the website returned a status code of 200, indicating that it is active. This could be a fraudulent attempt to gather sensitive information from users by impersonating a trusted entity."
+    }
+}

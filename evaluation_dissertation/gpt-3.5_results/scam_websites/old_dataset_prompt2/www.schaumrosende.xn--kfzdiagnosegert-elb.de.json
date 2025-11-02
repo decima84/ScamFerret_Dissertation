@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.schaumrosende.xn--kfzdiagnosegert-elb.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake giveaway site",
+        "reason": "The website contains text promoting a fake giveaway event claiming to give away large amounts of money (BTC, ETH) which is not possible. This is a common characteristic of scam websites."
+    }
+}

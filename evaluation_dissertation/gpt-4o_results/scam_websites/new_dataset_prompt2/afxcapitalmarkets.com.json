@@ -1,0 +1,8 @@
+﻿{
+    "target_url":  "https://afxcapitalmarkets.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "None"
+                     }
+}

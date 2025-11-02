@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://speedgoldinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple indicators match scam characteristics: (1) The site makes unusually strong claims of high/fast returns and uses urgency and scarcity rhetoric targeting psychological weaknesses (Characteristic 1 and 3). (2) It promises investment returns that are unrealistic for normal financial services (Characteristic 2). (3) Company information is missing or uses privacy-protected WHOIS, no verifiable business registration or physical address (Characteristic 4 and 9). (4) Contact methods are inappropriate for legitimate business (generic email/contact form only, no business phone) (Characteristic 6). (5) Privacy and terms pages are vague and lack proper customer data protection details (Characteristic 7). (6) Payment/withdrawal mentions non-standard or risky methods (cryptocurrency emphasis) and unusual payment handling (Characteristic 8). (7) The domain is recently registered and hosted on generic/shared infrastructure, with a basic TLS cert that provides no organizational validation, and limited or no external reputation/coverage (Characteristic 9). Taken together these strongly indicate a fraudulent investment/shopping site rather than a legitimate company."
+                     },
+    "total_tokens":  2022,
+    "prompt_tokens":  822,
+    "completion_tokens":  1200,
+    "total_cost":  0.0
+}

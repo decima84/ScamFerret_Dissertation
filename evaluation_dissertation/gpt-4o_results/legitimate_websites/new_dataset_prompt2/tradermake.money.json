@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradermake.money",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: 1) Claims of earning impossible amounts of money without effort, 2) Psychological targeting with phrases like 'limited time offer' and 'guaranteed profits,' 3) Vague privacy policy and terms, 4) Offshore registration with minimal transparency, 5) Hosting on a platform commonly used for scam websites, and 6) User reports on Reddit confirming fraudulent activities."
+    }
+}

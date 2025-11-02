@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://ww1.cryptslice.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) Promises unrealistic returns and large \u0027earn up to $5,000 daily\u0027 and \u0027guaranteed 20% weekly\u0027 returns and pressure offers — matches characteristic 2 and 3. (2) Site uses psychological pressure (\u0027Limited Time Offer\u0027, \u0027Sign up within 24 hours\u0027) — characteristic 3. (3) Shop lists unrelated products (miners, T-shirts, gift cards, random key codes) alongside trading service — characteristic 5. (4) Contact info is vague/inappropriate (generic info@ email, phone looks like placeholder, no verifiable company registration or full address) and WHOIS is privacy-masked/expired — characteristics 4 and 6. (5) Privacy policy is vague and terms lack registration details — characteristic 7 and 9. (6) Payment methods include Western Union and gift cards — unusual and common in scams — characteristic 8. (7) Site served only over HTTP with no valid TLS certificate and hosted on generic/reseller DNS and likely low-quality hosting — additional red flags. Based on these, classify as scam (fake shopping/crypto trading site).",
+                         "result":  false
+                     },
+    "total_tokens":  2434,
+    "prompt_tokens":  824,
+    "completion_tokens":  1610,
+    "total_cost":  0.0
+}

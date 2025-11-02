@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://stockinvestadvice.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2094,
+    "prompt_tokens":  823,
+    "completion_tokens":  1271,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence collected, this site exhibits multiple red flags consistent with a scam (fake shopping/financial advice site). I assess the site as a scam.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promises unrealistic financial returns and uses urgency and psychological triggers (characteristics 1 and 3). WHOIS shows recent registration with privacy-protected registrant and short term (characteristic 9 and 4). Contact information is minimal and generic (characteristic 6), privacy policy is vague (characteristic 7), payment details are not transparently listed and mention non-specific methods (characteristic 8), and the site aggregates investment products/advice similar to common marketplaces without verifiable company data (characteristic 5). Additionally, lack of external reputable references or regulator listings and use of a free TLS certificate are further indicators of a potentially fraudulent operation.\""
+}

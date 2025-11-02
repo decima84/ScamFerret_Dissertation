@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://trader.expert",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam characteristics: (1) marketing uses \u0027free trial\u0027, \u0027limited time\u0027 and unrealistic earnings language targeting psychological triggers; (2) offers multiple downloadable products and signal subscriptions resembling e-commerce but without verifiable company details; (3) contact information is inadequate (only admin@trader.expert and a web form; no business phone or address); (4) privacy policy content is minimal/ambiguous; (5) payment methods referenced include crypto and bank transfers without known payment processors or trust logos; (6) domain is very recently registered and WHOIS data is privacy-protected; (7) TLS is only a standard DV certificate and hosting is on general cloud servers; (8) no credible third-party reviews or verifications found; (9) site content uses urgency/psychological language. These factors together strongly indicate this is a scam/fake shopping site."
+                     },
+    "total_tokens":  2207,
+    "prompt_tokens":  822,
+    "completion_tokens":  1385,
+    "total_cost":  0.0
+}

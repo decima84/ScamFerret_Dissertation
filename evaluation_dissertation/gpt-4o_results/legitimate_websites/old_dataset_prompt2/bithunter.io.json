@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bithunter.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "The site promises guaranteed returns, daily profits, and referral bonuses.",
+            "Financial Promises": "Unrealistic claims of high-yield investment programs and guaranteed earnings.",
+            "Psychological Tricks": "Sense of urgency in 'sign up now' and exclusivity claims, along with 'secure trading' promises.",
+            "Company Legitimacy": "No physical address provided, Telegram used as the main contact method, and WHOIS data is privacy-protected.",
+            "Contact Info": "Generic email and no phone number listed.",
+            "Website Quality": "No broken links, but content is generic and lacks depth.",
+            "Credibility Signals": "Domain is newly registered, and ownership is hidden.",
+            "Payment Methods": "Not explicitly analyzed, but users report deposit issues.",
+            "Presence/History": "Reddit feedback indicates fraudulent activity, and the website is newly created."
+        }
+    }
+}

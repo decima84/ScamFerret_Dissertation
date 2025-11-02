@@ -1,0 +1,19 @@
+{
+    "target_url": "http://invoice.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic offers such as 'Earn up to 200% ROI in less than 30 days.'",
+            "Financial Promises": "Guaranteed returns and pyramid schemes via referral bonuses.",
+            "Psychological Tricks": "Urgency tactics like 'Join now before it's too late.'",
+            "Company Legitimacy": "No legitimate company information; domain registrant identity hidden.",
+            "Contact Info": "Telegram/WhatsApp used for inquiries instead of professional contact methods.",
+            "Website Quality": "Grammatical errors and inconsistent text formatting.",
+            "Credibility Signals": "Domain registered less than six months ago; no MX records for business communication.",
+            "Payment Methods": "Unsafe payments via cryptocurrency wallets.",
+            "Presence/History": "Warnings on Reddit about scams associated with the website."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://phpmyadmin.shop.blog.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unregistered subdomain",
+        "reason": "The subdomain 'phpmyadmin.shop.blog.stockfund.co' is not registered, yet the website is live, indicating a potential scam."
+    }
+}

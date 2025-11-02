@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bc-vault.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site does not match scam characteristics: domain is multi-year and WHOIS registrant aligns with company, TLS certificates valid, product pricing and checkout are typical for hardware wallets (not unusually low/free), company info and privacy policy present, support email and common payment processors (PayPal/credit card) are used, and external reputable links (GitHub, Twitter, Reddit) and independent reviews exist. No claims of impossible money, no inappropriate inquiry contacts, no ambiguity in privacy notes, and no unusual payment methods. Community search shows legitimate reviews and discussion rather than scam reports."
+                     },
+    "total_tokens":  2247,
+    "prompt_tokens":  822,
+    "completion_tokens":  1425,
+    "total_cost":  0.0
+}

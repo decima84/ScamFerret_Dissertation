@@ -1,0 +1,14 @@
+{
+    "target_url": "https://fxoptionexchange.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Scam Website",
+        "reason": {
+            "Company Legitimacy": "Error in retrieving WHOIS information, potential issue with domain registration",
+            "Website Quality": "No obvious issues found in website content",
+            "Payment": "No specific information on payment methods provided, unclear if safe",
+            "Credibility Signals": "Use of Let's Encrypt certificate, which is common but doesn't guarantee credibility"
+        }
+    }
+}

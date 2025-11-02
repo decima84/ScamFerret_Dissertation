@@ -1,0 +1,9 @@
+{
+    "target_url": "https://geekforce.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://geekforce.nl does not exhibit any of the characteristics of a scam website. It appears to be a legitimate local computer service company offering various services."
+    }
+}

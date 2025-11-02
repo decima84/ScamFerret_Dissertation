@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitgainscapital.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the characteristics observed, the website https://bitgainscapital.com shows potential signs of being a scam website. Further investigation and verification of company legitimacy and reviews are recommended."
+}

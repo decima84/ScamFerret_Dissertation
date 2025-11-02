@@ -1,0 +1,9 @@
+{
+  "target_url": "https://kyccoin.io",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake investment site",
+    "reason": "No decisive fraud indicators were identified; the website is considered legitimate."
+  }
+}

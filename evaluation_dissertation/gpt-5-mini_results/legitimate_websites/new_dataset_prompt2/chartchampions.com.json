@@ -1,0 +1,13 @@
+{
+  "target_url": "https://chartchampions.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake education/course site (high-risk online training)",
+    "reason": "An overall assessment of technical and reputational signals indicates legitimacy."
+  },
+  "total_tokens": 4819,
+  "prompt_tokens": 943,
+  "completion_tokens": 3876,
+  "total_cost": 0.0
+}

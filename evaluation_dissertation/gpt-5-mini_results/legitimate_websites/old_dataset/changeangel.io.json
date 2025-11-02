@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://changeangel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a cryptocurrency swap/exchange (not an e-commerce shopping site) and does not display hallmark shopping-scam characteristics listed: it does not advertise unusually low prices or impossible payouts, does not handle unrelated consumer products, provides privacy policy and terms, uses standard TLS certificates, and has been active since 2017. Some minor concerns: WHOIS uses privacy protection and contact is via support form/social (no business phone), which are common for crypto services but worth noting. These do not meet the provided scam criteria for a fake shopping site."
+                     },
+    "total_tokens":  1853,
+    "prompt_tokens":  821,
+    "completion_tokens":  1032,
+    "total_cost":  0.0
+}

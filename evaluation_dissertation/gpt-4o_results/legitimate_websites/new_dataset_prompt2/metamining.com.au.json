@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://metamining.com.au",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays characteristics such as emphasizing profitability and financial independence, which target psychological weaknesses. Claims of renewable energy-powered mining farms are difficult to verify. However, the presence of valid SSL certificates, WHOIS registration details, and appropriate business contact information suggests a lower likelihood of being a scam. On balance, it does not conclusively meet the criteria for a scam website."
+                     }
+}

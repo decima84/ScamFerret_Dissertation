@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://microcryptosofts.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://microcryptosofts.com is likely a scam website, specifically a fake crypto mining site."
+}

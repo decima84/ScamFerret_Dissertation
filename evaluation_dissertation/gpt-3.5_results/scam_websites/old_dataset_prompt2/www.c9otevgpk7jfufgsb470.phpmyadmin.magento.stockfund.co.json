@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.c9otevgpk7jfufgsb470.phpmyadmin.magento.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The URL contains a long and unusual domain name",
+                         "reason":  null
+                     }
+}

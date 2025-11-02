@@ -1,0 +1,9 @@
+{
+    "target_url": "https://21bitcoin.app/en",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website focuses exclusively on Bitcoin trading and investment, emphasizes regulation in Austria, and provides professional contact details. It does not exhibit traits such as unusually low prices, unrealistic financial claims, or handling unrelated e-commerce products. However, external verification of its claims is limited due to errors in accessing WHOIS, search results, and social media mentions."
+    }
+}

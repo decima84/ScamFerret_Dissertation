@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://bitcoin-for-everyone.landing.wp-network.cloud appears to be a scam website based on the analysis conducted. The website promotes Bitcoin investments with promises of high returns and easy trading, and there are signs of a scam based on the content and WHOIS information."
+}

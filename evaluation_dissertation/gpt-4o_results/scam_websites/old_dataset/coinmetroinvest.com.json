@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinmetroinvest.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high returns (10% daily), targeting psychological weaknesses through 'guaranteed profits' and 'limited-time offers,' lack of privacy terms, anonymous domain registration, suspicious DNS records, and negative user feedback on Reddit claiming financial losses."
+    }
+}

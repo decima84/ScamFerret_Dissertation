@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://rockettrades.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information obtained from the website https://rockettrades.com and the WHOIS lookup, the website does not exhibit characteristics of a scam website. The website provides detailed information about their services, registration details are available, and they have a clear disclosure policy, which indicates transparency and legitimacy."
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://tradenexi.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the website https://tradenexi.com, it exhibits signs of being a scam website. The content on the website focuses on blockchain solutions for eCommerce."
+}

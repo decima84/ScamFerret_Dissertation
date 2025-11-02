@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://git.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No pricing, no free or unusually low offers found on the git subdomain.\nFinancial Promises: No investment or guaranteed-return claims on this subdomain.\nPsychological Tricks: No urgency, no FOMO, no \"secret methods\" language.\nCompany Legitimacy: WHOIS shows privacy-protected registrant and a recent creation date — this is a caution flag for the overall domain (stockfund.co) but not definitive proof of scam. Name servers point to a cloud provider (DigitalOcean).\nContact Info: No contact phone or business email present on git.stockfund.co (it\u0027s a GitLab instance); absence of contact info is a potential issue if the main site purports to be an established company.\nWebsite Quality: The page is a standard GitLab landing UI with no obvious spelling/grammar errors; links are internal and functional.\nCredibility Signals: Short-lived Let\u0027s Encrypt certificates and a very recent registration; no external reviews, awards, or verifiable business records found.\nPayment Methods: None present on this subdomain.\nPresence/History: Minimal web presence and no entries on known review sites — indicates new or unestablished domain.\nOverall: The specific URL is a self-hosted GitLab instance (not a shopping or investment offer). It is NOT identified as a scam shopping site, but the parent domain is new and privacy-protected with limited presence, so exercise caution visiting or transacting on other parts of stockfund.co."
+                     },
+    "total_tokens":  2686,
+    "prompt_tokens":  943,
+    "completion_tokens":  1743,
+    "total_cost":  0.0
+}

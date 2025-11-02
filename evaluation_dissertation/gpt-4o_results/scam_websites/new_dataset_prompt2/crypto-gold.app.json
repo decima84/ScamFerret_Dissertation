@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://crypto-gold.app",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site",
+                         "reason":  "The website promises unrealistic returns (10x profits within a month), has ambiguous privacy policies, lacks reputable company information, exclusively uses cryptocurrency wallets for payments, and has an anonymously registered domain created recently. Additionally, Reddit reports confirm user losses and label it a scam."
+                     }
+}

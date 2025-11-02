@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://invest.prosperitytrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (investment/financial scam)",
+                         "reason":  "Multiple scam characteristics present: (2) The site promises unrealistic guaranteed returns (e.g., \u0027up to 20% monthly returns\u0027 and \u0027Guaranteed Returns\u0027). (3) Uses psychological triggers—countdown timer, \u0027limited slots\u0027, VIP bonuses—creating urgency and FOMO. (4) Company information is vague: \u0027Prosperity Trades Ltd\u0027 is named but no registration number or physical address; WHOIS shows recent registration with privacy protection. (6) Contact details are minimal and generic (toll-free number and domain email) with no verifiable corporate contact. (7) Privacy and terms pages are minimal/boilerplate and lack clear data-protection details. (8) Payment methods emphasize wire transfers, crypto, and prepaid vouchers rather than standard regulated payment processors—common in scams. (9) Domain and certificate are very recent (registered/issued 2025-01-03), with no established presence or independent reviews, indicating likely newly created fraudulent site. Together these factors strongly indicate a scam investment website."
+                     },
+    "total_tokens":  3181,
+    "prompt_tokens":  826,
+    "completion_tokens":  2355,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcointaf.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims about earning money, targeting human psychological weaknesses such as offering 'free courses,' inappropriate contact information, cryptocurrency-only payment methods, and negative user feedback from Reddit and Twitter."
+    }
+}

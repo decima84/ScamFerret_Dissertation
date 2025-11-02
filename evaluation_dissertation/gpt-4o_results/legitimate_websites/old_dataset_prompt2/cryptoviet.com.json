@@ -1,0 +1,19 @@
+{
+    "target_url": "https://cryptoviet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not a scam website",
+        "reason": {
+            "Pricing & Offers": "No evidence of unusually low prices or unrealistic promises.",
+            "Financial Promises": "No guarantees of unrealistic investment returns or pyramid schemes observed.",
+            "Psychological Tricks": "No urgency, fear of missing out, or secret methods were found.",
+            "Company Legitimacy": "Domain registered via proxy, but no fake company information detected.",
+            "Contact Info": "No odd or inappropriate contact information observed.",
+            "Website Quality": "Content appears professional with relevant crypto topics; no broken links or major errors.",
+            "Credibility Signals": "No fake awards, unverifiable licenses, or hidden identity issues beyond domain proxy registration.",
+            "Payment Methods": "No unsafe or uncommon payment methods observed.",
+            "Presence/History": "WHOIS data shows a domain age of over 5 years, indicating stability."
+        }
+    }
+}

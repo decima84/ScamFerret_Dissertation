@@ -1,0 +1,13 @@
+{
+    "target_url": "https://www.heliumclub.co.uk",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Pricing & Offers: Prices appear normal for party supplies; there is a standard promotion 'Free delivery over \u00a350' (flag: urgency phrasing 'Limited stock - order today'). Financial Promises: None detected (no investment claims). Psychological Tricks: Some urgency language ('Limited stock - order today'), mild FOMO. Company Legitimacy: Weak \u2014 about section vague, no full physical address, domain recently registered (2024-03-10), WHOIS privacy enabled. Contact Info: Email is a generic business email (info@heliumclub.co.uk) and a mobile-style phone number without full details \u2014 acceptable but minimal for a UK retailer. Website Quality: Site is functional, 200 OK, has shop pages and terms/privacy but content is sparse and contains minor grammar/spelling issues. Credibility Signals: No company registration number, no VAT number, no verifiable trust seals or third-party reviews, site is new \u2014 credibility weak. Payment methods: Shows common methods (cards, PayPal) \u2014 acceptable. Presence/History: Minimal external presence; few or no entries on major review sites. Overall: The site may be a small legitimate new retailer but exhibits multiple red flags typical of scam/fly-by-night shops (new domain, privacy-protected WHOIS, lack of verifiable company details, no third-party reviews). Proceed with caution; if making purchases prefer buyer-protected payment methods and verify social profiles/contact before ordering."
+    },
+    "total_tokens": 2246,
+    "prompt_tokens": 946,
+    "completion_tokens": 1300,
+    "total_cost": 0.0
+}

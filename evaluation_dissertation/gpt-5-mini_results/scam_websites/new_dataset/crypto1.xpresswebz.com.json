@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto1.xpresswebz.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators are present: (1) The page advertises unusually generous \u0027free\u0027 crypto giveaways and \u0027guaranteed\u0027 high returns—an unusually enticing claim and unrealistic monetary promises. (2) It uses urgency/scarcity language (\u0027Limited Offer\u0027, \u0027Only First 100 Users\u0027, \u0027Hurry\u0027) that targets psychological weaknesses. (3) The site asks users to connect wallets and make small ‘verification’ transactions (0.001 ETH) or fees to unlock tokens — common scam technique to steal crypto. (4) Contact uses a free Gmail address and no verifiable business registration or physical address; WHOIS shows recent domain registration (2025-04-10) with privacy protection. (5) Hosting is on a cloud droplet (DigitalOcean) with a freshly issued Let’s Encrypt certificate — short-lived infrastructure typical of scam operations. (6) Privacy policy and terms are minimal/generic and customer-data privacy is ambiguous. (7) External payment/submit endpoints and tracking on related subdomains (payments.xpresswebz.com, tracker.xpresswebz.com) and newly created social profiles with no reputation add further risk. (8) No independent search results or reputation information found. Taken together these satisfy many of the listed scam characteristics (1,2,3,4,6,7,8,9) indicating a fraudulent site."
+                     },
+    "total_tokens":  2311,
+    "prompt_tokens":  825,
+    "completion_tokens":  1486,
+    "total_cost":  0.0
+}

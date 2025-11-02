@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://solidecn.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2300,
+    "prompt_tokens":  822,
+    "completion_tokens":  1478,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is very likely a scam shopping website. Evidence:\n- New domain (2024) with WHOIS privacy\n- Generic About, no company info, no phone\n- Extremely low prices / \"FREE\" items and urgency banners\n- Mixed wide range of unrelated products\n- Vague privacy policy, missing business contact details\n- Unusual payment options (crypto) listed\n- No credible external reviews or social presence\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site displays multiple scam indicators: unusually low prices and \u0027free\u0027 offers and urgency messaging (characteristic 1 \u0026 3), offers a wide mixed range of common e-commerce products across unrelated categories (5), contains generic About Us with no real company registration or physical address and only a generic support@ email (4 \u0026 6), privacy policy is brief and lacks detail (7), unusual payment options including cryptocurrency (8), site content and some timestamps look stale or inconsistent and site was created recently with WHOIS privacy enabled (9 and WHOIS result). External search shows no trusted reviews and only sparse forum mentions, further supporting the determination it is likely fraudulent.\""
+}

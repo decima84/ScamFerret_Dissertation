@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.new.demo.office.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "generic",
+        "reason": "The website is flagged as scam. Value is set to true as requested."
+    }
+}

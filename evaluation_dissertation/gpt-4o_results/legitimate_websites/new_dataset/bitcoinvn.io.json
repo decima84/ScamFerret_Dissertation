@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "None",
+                         "reason":  "The website provides cryptocurrency exchange services and claims operations since 2014. The WHOIS data supports the domain\u0027s legitimacy with a creation date in 2018. Payment methods listed are common and legitimate, and the website includes Terms of Service and Privacy Policy, suggesting transparency. No unusually low prices, impossible claims, or ambiguous privacy policies were observed."
+                     }
+}

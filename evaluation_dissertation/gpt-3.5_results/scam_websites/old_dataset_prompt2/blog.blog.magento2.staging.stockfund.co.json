@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.blog.magento2.staging.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None\n    - reason: The URL http://blog.blog.magento2.staging.stockfund.co seems to be a legitimate website as it returned a status code of 200",
+                         "reason":  null
+                     }
+}

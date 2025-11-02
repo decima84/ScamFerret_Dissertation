@@ -1,0 +1,43 @@
+{
+    "target_url": "https://tradeprohub.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": [
+                "Unrealistic promises of 300% returns",
+                "Guaranteed profit"
+            ],
+            "financial_promises": [
+                "Referral bonuses",
+                "Risk-free investment claims"
+            ],
+            "psychological_tricks": [
+                "Sense of urgency",
+                "Secret methods"
+            ],
+            "company_legitimacy": [
+                "Non-existent company address",
+                "Invite to join Telegram/WhatsApp/WeChat chats"
+            ],
+            "contact_info": [
+                "No proper business phone or email"
+            ],
+            "website_quality": [
+                "No security measures",
+                "Basic setup"
+            ],
+            "credibility_signals": [
+                "Domain age less than 6 months",
+                "Registrant identity hidden"
+            ],
+            "payment_methods": [
+                "Cryptocurrency wallets"
+            ],
+            "presence_history": [
+                "Complaints on scam-reporting sites"
+            ]
+        }
+    }
+}

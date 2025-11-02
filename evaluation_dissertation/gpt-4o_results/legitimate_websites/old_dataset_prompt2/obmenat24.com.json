@@ -1,0 +1,19 @@
+{
+    "target_url": "https://obmenat24.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency exchange",
+        "reason": {
+            "Pricing & Offers": "No clear pricing displayed, but mentions of 'favorable rates' and promotional programs suggest psychological tricks targeting users.",
+            "Financial Promises": "Referral program is mentioned, indicating incentives tied to participation, which is common in pyramid-like schemes.",
+            "Psychological Tricks": "Mentions of 'profitable reality' and 'secret methods' are designed to exploit users' psychological weaknesses.",
+            "Company Legitimacy": "Registrant information is obfuscated, and the listed address and phone number appear generic and questionable.",
+            "Contact Info": "No business-appropriate contact information is clearly provided; reliance on Telegram for updates raises flags.",
+            "Website Quality": "Limited functionality with only one hyperlink, which is unusual for a cryptocurrency exchange site.",
+            "Credibility Signals": "No reviews or mentions found online. Domain owner uses privacy services to hide identity, and site credibility is questionable.",
+            "Payment Methods": "No specific payment methods disclosed; the absence of details raises concerns.",
+            "Presence/History": "No user reviews or discussions found on Reddit or other platforms, indicating low credibility or newness."
+        }
+    }
+}

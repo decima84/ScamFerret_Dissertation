@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-lucroapp.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://bitcoin-lucroapp.com/ does not exhibit characteristics of a scam website based on the information obtained from the WHOIS lookup. The domain is registered, and the details provided seem legitimate. Additionally, the website provides extensive information about cryptocurrency trading without displaying any red flags typically associated with scam websites."
+    }
+}

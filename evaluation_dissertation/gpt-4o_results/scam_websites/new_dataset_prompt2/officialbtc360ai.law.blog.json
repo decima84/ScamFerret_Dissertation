@@ -1,0 +1,9 @@
+{
+    "target_url": "https://officialbtc360ai.law.blog",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of scam websites: vague and manipulative text targeting psychological weaknesses, WHOIS data with privacy redactions and suspicious domain creation details, disconnected hyperlinks leading to unrelated content, and absence of legitimate payment methods or updated information. These factors strongly indicate fraudulent activity."
+    }
+}

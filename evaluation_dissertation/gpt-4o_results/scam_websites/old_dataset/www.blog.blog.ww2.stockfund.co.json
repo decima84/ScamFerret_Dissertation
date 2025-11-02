@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) unrealistic claims of earning $10,000 weekly without investment, (2) psychological targeting with phrases such as 'once-in-a-lifetime opportunity,' (3) ambiguous privacy policy, (4) suspicious hyperlinks to domains like 'winbigmoney.net,' (5) inappropriate contact information (generic email and phone), (6) hidden WHOIS registrant details, and (7) social media warnings about the website being fraudulent."
+    }
+}

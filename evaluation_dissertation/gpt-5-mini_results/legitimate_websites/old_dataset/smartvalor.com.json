@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://smartvalor.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is accessible and professionally presented with proper legal pages (Terms, Privacy, AML/KYC), a clear company name and Swiss address (SMART VALOR AG), valid TLS certificate, standard DNS/hosting, established WHOIS registration, legitimate payment/transaction methods (bank transfers, crypto) and no claims of free/unusually low prices or unrealistic guaranteed returns. Contact email and phone formats are appropriate for business use. Privacy and security pages exist and content is maintained and updated. No strong indicators from search results or social sources of scam activity. Therefore it does not meet the listed scam characteristics."
+                     },
+    "total_tokens":  2090,
+    "prompt_tokens":  822,
+    "completion_tokens":  1268,
+    "total_cost":  0.0
+}

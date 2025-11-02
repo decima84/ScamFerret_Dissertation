@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.uat.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1797,
+    "prompt_tokens":  824,
+    "completion_tokens":  973,
+    "total_cost":  0.0
+}

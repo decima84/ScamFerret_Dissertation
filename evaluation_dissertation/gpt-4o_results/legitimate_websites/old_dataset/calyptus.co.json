@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://calyptus.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None",
+                         "reason":  "The website offers services related to hiring talent skilled in AI and automation, which aligns with its claims. The WHOIS information verifies its legitimacy, and there are no indications of unusually low prices, unrealistic monetary claims, ambiguous privacy policies, or unusual payment methods. The structure and content of the website align with professional standards."
+                     }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rockettrades.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of high returns (e.g., earning $1,000 daily from $10), payment methods limited to cryptocurrency and PayPal (uncommon for legitimate trading platforms), ambiguous privacy policy, lack of clear business information, anonymous domain registration, recent creation date, frequent scam reports on Reddit, and DNS records showing absence of proper email infrastructure."
+    }
+}

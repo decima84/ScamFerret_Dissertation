@@ -1,0 +1,9 @@
+{
+    "target_url": "https://jarocoin.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics, including unusually high claims of guaranteed returns (characteristic #2), psychological manipulation through 'limited-time offers' (characteristic #3), ambiguous privacy policy (characteristic #7), and non-legitimate contact information (characteristic #6). Additionally, WHOIS data shows the domain is recently registered and public sentiment on Reddit and X/Twitter confirms fraudulent activity."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://usdtportal.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake financial website",
+        "reason": "The website contains financial promises and offers that are unrealistic, such as 'Your true value is determined by how much more you give in value than you take in payment'. This falls under the financial promises characteristic of scam websites."
+    }
+}

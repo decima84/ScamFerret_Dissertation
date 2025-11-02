@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.swiftpromining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: unusually low prices and promises of \u0027free\u0027 or guaranteed profits (characteristic 1 and 2); text targeting urgency and guaranteed ROI (3); company information is vague and likely non-existent/hidden via WHOIS privacy (4); sells mining hardware from known brands at too-low prices and appears to aggregate products (5); contact email is a free mail.com address and phone number generic (6); privacy policy is vague and last-updated date is outdated (7 and 9); payment methods include Bitcoin, Western Union and direct bank transfer rather than standard card processors (8); plus forum/reddit complaints about non-delivery — collectively supporting classification as a fake shopping/scam site."
+                     },
+    "total_tokens":  2385,
+    "prompt_tokens":  823,
+    "completion_tokens":  1562,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://wixtonalgo.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment Scam",
+        "reason": "The website shows characteristics of a scam website, including unrealistic financial promises, psychological tricks, lack of contact information, website quality issues, credibility signals, and absence of entries on known review websites."
+    }
+}

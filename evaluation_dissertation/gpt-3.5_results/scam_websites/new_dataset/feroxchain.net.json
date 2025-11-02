@@ -1,0 +1,9 @@
+{
+    "target_url": "https://feroxchain.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website makes unrealistic claims of over 2000% ROI in 6 months, offers investment plans with extremely high returns, provides non-existent company information, and lacks credibility in its investment approach."
+    }
+}

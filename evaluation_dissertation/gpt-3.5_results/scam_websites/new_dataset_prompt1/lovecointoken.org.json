@@ -1,0 +1,9 @@
+{
+    "target_url": "https://lovecointoken.org/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency scheme",
+        "reason": "The website makes financial promises of free tokens, uses psychological tricks to lure users, lacks transparency about company legitimacy and contact information, and includes potential fake credibility signals."
+    }
+}

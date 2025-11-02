@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://best-trading-signals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes unrealistic guarantee of profits (95% accurate, $500+/day), uses urgency and psychological pressure (limited spots, countdown), offers low/free trial pricing, lacks verifiable company registration or address, uses generic Gmail and private WHOIS, accepts unusual/opaque payments (crypto), has vague privacy/refund policies, and is recently registered and hosted on shared infrastructure — consistent with scam indicators."
+                     },
+    "total_tokens":  2623,
+    "prompt_tokens":  824,
+    "completion_tokens":  1799,
+    "total_cost":  0.0
+}

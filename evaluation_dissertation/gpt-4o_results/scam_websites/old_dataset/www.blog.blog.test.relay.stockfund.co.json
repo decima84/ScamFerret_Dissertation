@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits characteristics of a scam. It promotes improbable financial returns ('get rich quick' schemes), targets psychological weaknesses, has anonymized WHOIS data, redirects to suspicious hyperlinks, and is hosted alongside flagged scam/phishing domains. Additionally, user feedback confirms fraudulent activity."
+    }
+}

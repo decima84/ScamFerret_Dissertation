@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://primefortuneassetsmgt.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam indicators: financial promises (guaranteed/high returns), psychological pressure (limited spots, urgent CTAs), vague/possibly fake company details, privacy-protected WHOIS and very recent domain creation, contact via Telegram/WhatsApp rather than established corporate channels, limited website quality and unverifiable licensing, encouragement of crypto/bank transfers, and near-zero external reputation or reviews. These factors together strongly indicate the site is likely a scam."
+                     },
+    "total_tokens":  2373,
+    "prompt_tokens":  945,
+    "completion_tokens":  1428,
+    "total_cost":  0.0
+}

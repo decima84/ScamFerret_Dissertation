@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://application.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page solicits investments with implausible guaranteed returns (30% monthly) and urgency language (limited slots, free bonus), uses unusual payment methods (gift cards, cryptocurrency), lacks verifiable company registration (vague \u0027StockFund Ltd.\u0027 address, no company number), has minimal privacy policy, contact details appear generic/placeholder, domain is newly created with WHOIS privacy and hosted on a generic cloud VPS, and there are early user reports warning about bitcoin payment requests. These characteristics match multiple listed scam indicators (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2090,
+    "prompt_tokens":  822,
+    "completion_tokens":  1268,
+    "total_cost":  0.0
+}

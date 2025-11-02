@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://tradinggene.net",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: (1) Unrealistic claims of financial profitability and guaranteed returns; (2) Psychological targeting through promises of financial freedom and passive income; (3) Contact methods are suspicious, including incomplete WhatsApp links; (4) The domain is registered under privacy protection, obscuring ownership details; (5) Hyperlinks are irrelevant or suspicious; (6) Domain creation date is recent, which is common for scam sites; and (7) DNS configuration issues indicate a poorly set-up or potentially fake site."
+                     }
+}

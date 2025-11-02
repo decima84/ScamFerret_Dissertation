@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://momentumradar.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators found: (1) Strong, unrealistic money claims (\"guaranteed profits\", \"90% win rate\", \"make $10,000 per month\") which promise unlikely returns; (2) Psychological targeting with urgent trial offers (\"7-day trial for $1\") and high-pressure marketing; (3) Company information is minimal or absent — no legal/business address, owner name redacted via WHOIS privacy; (4) Short domain age (created 2023) with WHOIS privacy and Cloudflare protection — common for fly-by-night sites; (5) Testimonials are generic/first-name-only and appear stock-photo-like; (6) Privacy policy and terms are vague and lack clear data/privacy practices; (7) Contact channels are limited to an email and Telegram handle (no business phone), which is suspicious; (8) Payment flow appears to redirect to a non-transparent checkout (no clear reputable merchant disclosures). These factors align with the provided scam characteristics and indicate a fake shopping/service site targeting users for payments/subscriptions."
+                     },
+    "total_tokens":  2104,
+    "prompt_tokens":  823,
+    "completion_tokens":  1281,
+    "total_cost":  0.0
+}

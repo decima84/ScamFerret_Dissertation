@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://getnimbus.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against scam characteristics:\n1. Pricing \u0026 Offers: No unusually low prices or free-giveaway promises beyond a standard Free tier for SaaS — OK.\n2. Financial Promises: No guaranteed returns, investment schemes or referral pyramids — OK.\n3. Psychological Tricks: No urgent \u0027act now\u0027 pressure, no secret method claims or fear-based CTAs — OK.\n4. Company Legitimacy: Professional product copy, working features pages, blog, careers, and social profiles. No obvious fake company claims. Domain has been registered since ~2019; WHOIS uses privacy protection (common for businesses) — minor flag but common practice.\n5. Contact Info: Contact form and business email (hello@getnimbus.io) present; no odd phone numbers or exclusively messaging-app contact — OK.\n6. Website Quality: Modern design, working links, readable copy, legal pages present — OK.\n7. Credibility Signals: Presence on Product Hunt/other review platforms, social accounts, customer logos. No fake awards or unverifiable claims found. Certificate valid and site uses standard providers — OK.\n8. Payment methods: Typical SaaS subscription model (card/Stripe implied), not uncommon or unsafe methods — OK.\n9. Presence/History: Domain age several years and presence in search results and reviews; not absent from review sites — OK.\nOverall conclusion: No significant indicators of a scam. The use of WHOIS privacy is noted but not sufficient to classify as fraudulent. Recommended next steps: if planning to purchase/subcribe, verify payment flow is via standard processors (Stripe/PayPal), check Terms/Privacy for billing/refund policy, and confirm company details on LinkedIn or business registries."
+                     },
+    "total_tokens":  2380,
+    "prompt_tokens":  943,
+    "completion_tokens":  1437,
+    "total_cost":  0.0
+}

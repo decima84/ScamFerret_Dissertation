@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockwallet.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website promotes a privacy-focused Web3 crypto wallet. It does not exhibit scam characteristics, such as fake claims, ambiguous privacy policies, unusual payment methods, or fake company information. WHOIS, DNS, SSL certificates, and user feedback confirm its legitimacy."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://invest.prosperitytrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks like urgency, and the legitimacy of the company is questionable."
+    }
+}

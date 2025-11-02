@@ -1,0 +1,9 @@
+{
+    "target_url": "https://glcrypto.ro",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on WHOIS information, the domain is registered with a legitimate registrar and the website is accessible with a status code of 200. Further analysis is needed to confirm legitimacy."
+    }
+}

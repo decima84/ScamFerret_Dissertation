@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-bulot.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Unknown",
+        "reason": "Company legitimacy and credibility signals seem legitimate."
+    }
+}

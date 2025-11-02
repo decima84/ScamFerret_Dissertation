@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptonest.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: The website https://cryptonest.co.uk seems to be a legitimate online store selling cryptocurrency hardware products and does not exhibit characteristics typical of a scam website.",
+                         "reason":  null
+                     }
+}

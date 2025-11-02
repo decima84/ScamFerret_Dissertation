@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://asset-vault.online",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://asset-vault.online is a scam based on the information obtained."
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://pure-profit-point.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2097,
+    "prompt_tokens":  822,
+    "completion_tokens":  1275,
+    "total_cost":  0.0
+}

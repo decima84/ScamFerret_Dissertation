@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.blog.blog.magento2.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unusually low prices and significant discounts are present.",
+            "Financial Promises": "Claims of guaranteed returns and secret methods are present.",
+            "Psychological Tricks": "Text targets urgency and fear of missing out.",
+            "Company Legitimacy": "WHOIS data reveals a recently registered domain with hidden ownership.",
+            "Contact Info": "Hyperlinks lead to Telegram and WhatsApp groups, not appropriate for business use.",
+            "Website Quality": "Broken links and grammar errors are present.",
+            "Credibility Signals": "Domain age and certificate history are inconsistent with legitimacy.",
+            "Payment Methods": "Not analyzed due to lack of specific payment data.",
+            "Presence/History": "Negative reviews on Reddit label the site as a scam."
+        }
+    }
+}

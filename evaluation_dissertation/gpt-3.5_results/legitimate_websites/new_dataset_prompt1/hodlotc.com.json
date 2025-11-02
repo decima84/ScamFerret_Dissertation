@@ -1,0 +1,9 @@
+{
+    "target_url": "https://hodlotc.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about their services, partners, and regulatory compliance. There are no unrealistic promises or claims of guaranteed returns, and the contact information seems legitimate. The website also mentions being a registered Financial Services Provider (FSP) with the Financial Services Conduct Authority (FSCA), which adds credibility to their legitimacy."
+    }
+}

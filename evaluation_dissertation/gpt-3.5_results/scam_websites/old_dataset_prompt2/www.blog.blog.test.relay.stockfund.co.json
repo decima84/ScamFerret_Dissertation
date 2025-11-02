@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake website",
+        "reason": "The website http://www.blog.blog.test.relay.stockfund.co has no visible content or links, which is a common characteristic of scam websites that aim to deceive visitors."
+    }
+}

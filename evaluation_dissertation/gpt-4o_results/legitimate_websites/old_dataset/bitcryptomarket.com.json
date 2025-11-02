@@ -1,0 +1,9 @@
+{
+  "target_url": "https://bitcryptomarket.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The evidence base aligns with a determination of legitimacy for this domain."
+  }
+}

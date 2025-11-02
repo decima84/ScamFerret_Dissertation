@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoassetrecovery.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information on its services, has endorsements from reputable media outlets, transparent pricing, and a professional online presence. The domain is registered and maintained through a legitimate registrar (GoDaddy), and the WHOIS details align with standard business practices. There are no signs of unusually low prices, false claims, or ambiguous privacy notations."
+    }
+}

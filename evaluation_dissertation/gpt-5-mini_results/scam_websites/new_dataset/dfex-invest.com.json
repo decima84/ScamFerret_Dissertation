@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://dfex-invest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site behaves like a fraudulent broker: unusually high leverage claims, newly registered domain with WHOIS privacy, generic TLS cert, hosted on cloud VPS, claimed UK company/address is unverified (virtual office) and not found in Companies House or FCA register, lack of credible third-party reviews, ambiguous privacy/business info, and contact details likely virtual/placeholder. These match multiple scam indicators: information on non-existent company, ambiguous privacy, unusual claims (high leverage), and inappropriate business contact details."
+                     },
+    "total_tokens":  3259,
+    "prompt_tokens":  1721,
+    "completion_tokens":  1538,
+    "total_cost":  0.0
+}

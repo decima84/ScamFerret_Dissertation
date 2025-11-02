@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.test.demo.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The status code 403 indicates restricted access, and the WHOIS information shows details like a private registrant, lack of available registrant information, and unusual registrar contact details. These are common characteristics of scam websites."
+    }
+}

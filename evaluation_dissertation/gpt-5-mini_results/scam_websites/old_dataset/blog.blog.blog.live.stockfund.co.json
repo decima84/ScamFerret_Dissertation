@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.blog.live.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) The site promises unusually high / guaranteed returns and uses urgent \u0027limited offer\u0027 language (psychological targeting). (2) Contact details are generic (a Gmail address and a generic phone/WhatsApp), with no verifiable company registration or address; WHOIS is privacy-protected and domain is very new. (3) Privacy policy is vague and underspecified. (4) Payment methods include cryptocurrency and Western Union (unusual for legitimate investment businesses) and external suspicious payment links. (5) Site mixes unrelated products/pages and links to suspicious external domains, a common trait of fake sites. (6) Certificate and hosting are recent and on generic cloud hosting, and there are forum reports warning of scams. These factors match multiple listed scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2111,
+    "prompt_tokens":  825,
+    "completion_tokens":  1286,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://auto-mining.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency mining scam",
+        "reason": "The website exhibits characteristics of a scam website, including financial promises, lack of company legitimacy, inappropriate contact information, and absence of credibility signals."
+    }
+}

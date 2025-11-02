@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://nhash.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2222,
+    "prompt_tokens":  821,
+    "completion_tokens":  1401,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on inspection, nhash.net appears to be a legitimate project website (software/crypto/hash/miner) rather than a shopping scam. It does not show shopping pages, offers of free or unusually low-priced goods, requests for unusual payments, or contact details that are inappropriate. The domain is reachable, uses a valid TLS certificate, links to a code repository (GitHub), and has privacy/terms pages. WHOIS is privacy-protected (common for developers) and DNS uses standard hosting/CDN (Cloudflare). There are no obvious scam indicators from the provided list.\n\nJSON result:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site is a software/cryptography project landing page (not a shopping site). It lacks characteristics of scam shopping sites: no unusually low prices or \u0027free\u0027 consumer offers, no claims to generate impossible amounts of money, no psychological pressure text, no listings of non-existent companies or mixed consumer products, contact is via form (no suspicious consumer phone/email), privacy and terms links exist, TLS certificate is valid, and search results show legitimate repository mentions rather than scam reports. WHOIS privacy protection is present but common for software projects. Therefore it is not a fake shopping scam according to the provided criteria.\""
+}

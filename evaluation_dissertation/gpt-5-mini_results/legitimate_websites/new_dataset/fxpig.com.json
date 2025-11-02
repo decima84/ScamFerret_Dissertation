@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://fxpig.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2590,
+    "prompt_tokens":  821,
+    "completion_tokens":  1769,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "- Determination: The site fxpig.com appears to be a legitimate forex brokerage website rather than a classic scam website that sells goods or promises impossible payouts. It shows professional broker features, legal pages, contact information, valid TLS certificate, long-registered domain, DNS and hosting on reputable infrastructure, and presence in public broker review communities. However, it is an offshore broker (Vanuatu), and there are mixed user reports (some complaints about withdrawal delays and customer service); offshore regulation is less protective than top-tier regulators. I do not classify this as a retail \"fake shopping site\" scam. It is a forex broker (possible risks due to offshore regulation), not an obvious fraudulent shopping scam.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"fxpig.com is an offshore forex broker website with standard broker claims (low spreads, institutional liquidity) and typical pages (About, Accounts, Legal, Privacy). The domain is long-registered, TLS certificate is valid, DNS and hosting are on reputable providers, and contact information (phone numbers, domain emails, physical/Vanuatu address) and legal notices are present. Search results show the site is known in forex communities with mixed reviews (some user complaints about withdrawals/customer service), but no strong indicators of a classic scam shopping site: there are no unusually low/free product claims, no impossible money claims, contact info and privacy policy exist, and payment methods are standard for brokers. The site’s offshore (Vanuatu) regulation and some user complaints create risk but do not meet the provided scam characteristics for a fake shopping website.\""
+}

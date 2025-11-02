@@ -1,0 +1,9 @@
+{
+    "target_url": "https://gobitinvest.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises high returns on investment, offers unrealistic daily returns, uses psychological tricks to lure investors, provides questionable company legitimacy with potentially fake addresses, and offers odd payment methods and pricing plans."
+    }
+}

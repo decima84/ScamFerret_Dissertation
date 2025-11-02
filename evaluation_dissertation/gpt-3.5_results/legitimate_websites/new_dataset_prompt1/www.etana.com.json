@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.etana.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.etana.com appears to be a legitimate website offering custody and trade solutions for digital assets. There are no clear signs of a scam based on the characteristics provided for scam websites."
+    }
+}

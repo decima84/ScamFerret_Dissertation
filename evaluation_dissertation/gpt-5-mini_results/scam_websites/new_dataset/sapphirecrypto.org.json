@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://sapphirecrypto.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic guaranteed returns (e.g., 300% in 7 days) and uses urgent, psychological marketing language. Domain was created recently (2024-03-12) with WHOIS privacy protection and no verifiable company registration. Contact details are generic and no physical address or proper business communication channels provided. Privacy policy and terms are vague/outdated (footer © 2021), payment is by direct cryptocurrency wallets (unusual and irreversible), and there are no reliable third-party reviews or regulatory registrations. All these match multiple scam characteristics (1,2,3,4,6,7,8,9) indicating a fraudulent investment/HYIP site."
+                     },
+    "total_tokens":  2322,
+    "prompt_tokens":  822,
+    "completion_tokens":  1500,
+    "total_cost":  0.0
+}

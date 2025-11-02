@@ -1,0 +1,9 @@
+{
+    "target_url": "https://greenbtc-token.pages.dev",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": "The website exhibits financial promises of unrealistic returns, uses psychological tricks to entice users, lacks transparency in company information and contact details, promotes potentially unsafe payment methods, and lacks verifiable credibility signals."
+    }
+}

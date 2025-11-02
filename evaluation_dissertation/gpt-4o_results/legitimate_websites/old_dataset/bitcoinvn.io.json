@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website is a cryptocurrency service platform with a long-established domain (active since 2014). WHOIS data confirms registration details, and Reddit feedback indicates positive user experiences. Payment methods are aligned with cryptocurrency trading norms. SSL certificate is valid, and there are no claims of unusually low prices or unrealistic money gains. The site does not exhibit characteristics of a scam website."
+                     }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://gobitinvest.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: unrealistic claims of high daily returns (20-35%), psychological targeting through affiliate programs and promises of easy earnings, vague company information claiming to operate in multiple countries without verification, handling diverse and unrelated products (real estate, agriculture, forex, crypto trading, etc.), generic and unprofessional contact email, ambiguous privacy information, unusual payment methods reliant on cryptocurrencies, outdated reviews suggesting limited activity, and redacted WHOIS registrant details indicating lack of transparency."
+                     }
+}

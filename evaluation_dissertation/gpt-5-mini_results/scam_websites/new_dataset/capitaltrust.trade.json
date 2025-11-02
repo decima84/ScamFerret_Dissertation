@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://capitaltrust.trade",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam: 1) Promises of guaranteed/high returns and \u0027start earning today\u0027 (characteristic 2 and 3). 2) Unusually promotional bonuses and unrealistic returns (characteristic 1). 3) Vague About Us, no company registration details, WHOIS privacy (characteristic 4). 4) Handles financial products without verifiable regulation or license and lists unusual payment methods like Western Union (characteristics 5 and 8). 5) Privacy policy is generic and minimal; contact uses a generic domain email and WHOIS is privacy-protected (characteristics 6 and 7). 6) Domain is very recent and certificate history is short; hosting shares IP with other suspicious domains (characteristic 9). 7) No credible external reviews or regulator listings found (supports scam determination).",
+                         "result":  true
+                     },
+    "total_tokens":  2278,
+    "prompt_tokens":  821,
+    "completion_tokens":  1457,
+    "total_cost":  0.0
+}

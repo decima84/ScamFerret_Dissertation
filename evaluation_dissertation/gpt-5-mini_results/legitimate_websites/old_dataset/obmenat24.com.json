@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://obmenat24.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1945,
+    "prompt_tokens":  823,
+    "completion_tokens":  1122,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The website obmenat24.com exhibits multiple red flags consistent with a scam (fake/rogue currency exchange). I determine it is likely a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site presents as a currency exchange service but shows multiple scam indicators: (1) Claims of \u0027exchange without commission\u0027 and \u0027guarantee of best rate\u0027 — unusually attractive financial claims; (2) Uses psychological triggers like \u0027fast exchange\u0027, guarantees and prominent call-to-action buttons to push users to act quickly; (3) Contact information uses mobile phone numbers and webmail/Telegram contacts rather than verifiable corporate emails or registered company phone lines; (4) WHOIS shows recent domain registration and registrant privacy protection (no verifiable company info); (5) Hosting on generic VPS and lack of corporate DNS/MX records; (6) Payment methods include direct crypto and e-wallets (unusual/non-reversible payment channels favored by scammers); (7) Sparse or ambiguous privacy/terms and few legitimate third-party references or company registration details; (8) Few real independent reviews and some possibly fake testimonials. These points match multiple scam characteristics provided (1,2,3,4,6,7,9). Therefore the site is likely fraudulent and should be treated as a scam.\""
+}

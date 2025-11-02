@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cardanos.ai",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam promising unrealistic returns",
+        "reason": "The website promises unrealistic returns of up to 10% monthly, lacks detailed company information, uses psychological tricks to create urgency, and lacks credibility signals or verifiable reviews."
+    }
+}

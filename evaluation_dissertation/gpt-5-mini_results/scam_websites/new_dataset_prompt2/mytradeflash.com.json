@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mytradeflash.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: \n- Pricing \u0026 Offers: The site emphasizes subscriptions, \u0027special launch price\u0027, \u0027limited-time discounts\u0027, and \u0027try for free/3-day trial\u0027 offers which create urgency. Promises of \u0027high accuracy\u0027 and \u0027profit every day\u0027 are unrealistic. (Flagged)\n- Financial Promises: The site markets trading signals with claims of guaranteed profits, \u0027winning signals\u0027, and high accuracy — these are financial promises that are unrealistic and cannot be verified. (Flagged)\n- Psychological Tricks: The copy uses urgency and FOMO language (\u0027limited spots\u0027, \u0027join before it\u0027s full\u0027, \u0027secret strategy\u0027) to push signups and channels. (Flagged)\n- Company Legitimacy: No clear company registration, no physical address, no verifiable corporate info; domain WHOIS is privacy-protected and newly created, which contradicts claims of long-term expertise. Social links push users to Telegram/WhatsApp groups rather than verifiable company profiles. (Flagged)\n- Contact Info: Contact methods primarily through Telegram/WhatsApp; no professional business email or reliable phone number. (Flagged)\n- Website Quality: Some grammar/phrasing issues, generic testimonials, minimal legal detail; site uses Cloudflare and new TLS cert — typical of newly assembled marketing sites. (Flagged)\n- Credibility Signals: Testimonials are generic and unverified; no presence on reputable review sites; WHOIS privacy and recent creation hide ownership and history. (Flagged)\n- Payment methods: Encouraging contact via Telegram/WhatsApp for onboarding and mentioning crypto payments supports potential use of hard-to-recover payment methods. (Flagged)\n- Presence/History: Lack of independent reviews or credible third-party mentions. (Flagged)\nOverall, the site matches multiple scam indicators: unrealistic guaranteed returns, urgency tactics, anonymous/new domain, reliance on messaging apps for contact, and weak credibility signals. Recommend avoiding signing up, providing payment details, or communicating via unverified channels; if funds were given, seek chargeback via bank/processor and report to consumer protection authorities."
+                     },
+    "total_tokens":  2486,
+    "prompt_tokens":  943,
+    "completion_tokens":  1543,
+    "total_cost":  0.0
+}

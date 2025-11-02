@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinvn.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the analysis of the website content, there are no clear indicators of a scam website present. The website appears to be a legitimate cryptocurrency exchange platform operating in Vietnam since 2014."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bt-miners.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bt-miners.com is related to cryptocurrency mining hardware and provides detailed information about products, profitability estimates, firmware updates, and support services. There are no obvious signs of a scam based on the provided characteristics."
+    }
+}

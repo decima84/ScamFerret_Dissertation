@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptochris.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2423,
+    "prompt_tokens":  822,
+    "completion_tokens":  1601,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "After analyzing https://cryptochris.com using site content, WHOIS, certificate, and external search, my determination is that this site appears to be a small personal/services/education website rather than a classic ecommerce scam site. It shows some risk factors (education-focused crypto coach promising \"consistent profits\" and \"exclusive strategies\" which target psychological desires for easy money; domain is recently registered and WHOIS uses privacy protection; privacy policy is generic; social proof is limited), but it does not exhibit the strongest scam indicators such as unrealistic free offers, claims of impossible sums, inappropriate contact info, unusual payment methods, fake company information, or clear complaints/blacklistings. Payment processing appears to use legitimate third-party processors (Stripe/PayPal). Therefore it is likely legitimate but high-risk as an unproven small operator in a high-scam industry. I recommend caution: do due diligence before purchasing services (ask for verifiable client references, use payment methods with buyer protection, and verify trainer credentials).\n\nJSON Output:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site is a personal crypto education/consulting site that does not display classic scam shop traits (no unbelievably low prices, no free giveaways promising impossible returns, no unusual payment methods, uses standard payment processors, and no major complaint reports). However, it has some red flags consistent with high-risk operators: marketing language promising consistent profits and \u0027exclusive strategies\u0027 (targets psychological desire for quick gains), WHOIS privacy (no transparent company registration), brief/generic privacy policy, recently created domain, and limited external reputation or customer verification. Based on the given scam characteristics, it is not clearly a scam shopping site but should be treated with caution.\""
+}

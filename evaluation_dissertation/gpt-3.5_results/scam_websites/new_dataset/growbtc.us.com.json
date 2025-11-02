@@ -1,0 +1,9 @@
+{
+    "target_url": "https://growbtc.us.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "Unrealistic claims, psychological targeting, and questionable domain registration information suggest possible scam activity."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://gobitinvest.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://gobitinvest.com does not exhibit clear signs of being a scam site based on the provided characteristics. The information provided on the website seems detailed, there are no unusually low prices or claims of free, there are no claims of getting unrealistic amounts of money, there are no texts targeting human psychological weaknesses, the company information is available, the products offered are in line with common e-commerce websites, the contact information seems appropriate, the privacy of customer information is mentioned, the payment methods are common, and the information on the website appears to be regularly updated."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://markettestqwe.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis flagged multiple risk signals consistent with scam websites: 1) Website Quality: The site returns a 502 Bad Gateway — no live content to verify, indicating poor or unstable hosting. 2) Presence/History: There are no indexed search results or reviews for the domain or subdomain on known review sites or forums, suggesting a new or obscure site with no trustworthy presence. 3) Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant details, no verifiable company information or legitimate contact details. 4) Credibility Signals: Certificate data shows only recently issued certs matching the new domain; lack of historical certificates or reputation is suspicious. 5) Contact Info \u0026 Payment Methods: Unable to access page content to verify contact info or payment methods due to the site being unreachable. 6) Psychological/Financial Promises \u0026 Pricing: Unable to inspect for unrealistic offers or urgency messaging because content is not available. Additional red flags: the subdomain name (markettestqwe) looks like a temporary/test host rather than a professional production site. Given the domain\u0027s recent registration, privacy protection, lack of online presence, and unreachable site, treat the URL as suspicious and do not provide personal or financial information or make payments if prompted. Recommended actions: avoid interacting with the site, run it through security tools (browser isolation, URL scanners), and report to relevant cybersecurity/anti-fraud services if you encountered solicitations from it."
+                     },
+    "total_tokens":  1943,
+    "prompt_tokens":  946,
+    "completion_tokens":  997,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.bullbitcoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After review, bullbitcoin.com does not exhibit typical scam characteristics. Analysis by category:\n- Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 claims; market rates and transparent buy/sell spreads present.\n- Financial Promises: No guaranteed returns, pyramid/referral investment schemes, or unrealistic earnings claims.\n- Psychological Tricks: No urgent \u0027limited-time\u0027 pressure, no \u0027secret methods\u0027 or FOMO tactics in site text.\n- Company Legitimacy: Company name (Bull Bitcoin Inc.), physical address in Vancouver, legal pages, and long domain history are present; no fake address or chat invite-only recruitment.\n- Contact Info: Support contact via email/form and standard channels; no odd phone numbers or informal business contacts.\n- Website Quality: Professional content, consistent branding, FAQs, blog, legal pages; no major spelling/grammar issues or broken links observed.\n- Credibility Signals: Domain age, WHOIS info, valid TLS certificates, external press and community references, and no evidence of hidden ownership are present.\n- Payment methods: Standard payment methods for Canadian market (Interac e-Transfer, bank transfer, cash deposits); no unsafe or uncommon payment requirements.\n- Presence/History: Multiple independent reviews, Reddit and forum discussions, and news mentions indicate established presence.\nCaveats: As with any crypto service, users should perform their own due diligence (check regulatory notices in their jurisdiction, verify account KYC steps, and start with small transactions). No indicators of a scam were found in this review."
+                     },
+    "total_tokens":  2531,
+    "prompt_tokens":  944,
+    "completion_tokens":  1587,
+    "total_cost":  0.0
+}

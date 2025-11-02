@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://exchanger101.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is an informational crypto exchange review/compare site that uses affiliate links and does not sell products or ask for unusual payments. It does not exhibit scam red flags such as promises of free or impossible money, psychologically coercive urgency tactics, unusual payment methods, or clear false company details. Some concerns: WHOIS is privacy-protected, affiliate redirects and occasional outdated review dates, and a minimal privacy policy — these match Characteristics 4, 5, 6, 7, 8, 9 partially (limited business info, affiliate handling, no phone, privacy minimal, affiliate redirects). Overall, no direct scam indicators (no false claims of gains, no low-price product offers), so judged not to be a scam."
+                     },
+    "total_tokens":  2337,
+    "prompt_tokens":  822,
+    "completion_tokens":  1515,
+    "total_cost":  0.0
+}

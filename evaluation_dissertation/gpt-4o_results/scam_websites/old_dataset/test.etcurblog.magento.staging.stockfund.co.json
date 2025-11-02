@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple characteristics of a scam: (1) No extractable text or hyperlinks, indicating poor or intentionally blank design; (2) WHOIS data is highly redacted, with no transparency about the registrant; (3) Domain registration is recent (2024), which aligns with scam websites that are quickly registered and abandoned; (4) No evidence of legitimate business operations or community discussions about the domain. These factors strongly suggest the website is a fake shopping site."
+                     }
+}

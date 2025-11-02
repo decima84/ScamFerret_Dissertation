@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://bake.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A (Enterprise SaaS) ",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low prices or ‘free’ promises found. Pricing page says “Contact us for pricing” — typical for B2B SaaS.",
+                                        "Financial Promises":  "No investment, guaranteed returns, referral or pyramid-scheme type language detected.",
+                                        "Psychological Tricks":  "No urgency/FOMO/’secret method’ copy detected on main pages examined.",
+                                        "Company Legitimacy":  "Professional product copy, About/Careers/Blog pages present, social links (LinkedIn, X), and third-party mentions in search results (LinkedIn/press). Domain registration is recent (2022) but that is consistent with a young startup; WHOIS shows privacy protection which is common but is a minor flag for identity hiding.",
+                                        "Contact Info":  "Professional contact emails (hello@bake.io, careers@bake.io) and contact form present; no odd consumer phone numbers or messaging-app invites were found.",
+                                        "Website Quality":  "Pages returned 200 OK, content and nav are coherent (Solutions, Pricing, Contact, Terms, Privacy). No obvious broken-links or major spelling/grammar errors observed in extracted content.",
+                                        "Credibility Signals":  "Valid TLS certificate from known CA; public social accounts; external search results mention company pages — positive signals. Minor flag: WHOIS privacy used and domain is relatively new (2022), which reduces but does not negate credibility.",
+                                        "Payment methods":  "No consumer payment methods shown (site is B2B and requires quoting), no unsafe payment options found.",
+                                        "Presence/History":  "Search results show LinkedIn and other references; not completely unknown. Presence on GitHub and social channels was observed, supporting legitimacy."
+                                    }
+                     },
+    "total_tokens":  3111,
+    "prompt_tokens":  942,
+    "completion_tokens":  2169,
+    "total_cost":  0.0
+}

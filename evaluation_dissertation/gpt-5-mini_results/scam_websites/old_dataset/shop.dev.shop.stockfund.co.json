@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://shop.dev.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators were found: the site advertises unusually low prices and \u0027free\u0027 claims (e.g., iPhone for $29.99, large discounts, \u0027free gifts\u0027), uses urgency/scarcity psychological triggers (\u0027Hurry! Low stock\u0027, \u0027Only 5 left\u0027), and mixes unrelated product categories (electronics, designer clothes, gift cards). Contact information is inappropriate for business use (generic Gmail address and placeholder-like phone number), company information is vague or non-existent (no physical address, no business registration), and privacy/terms pages are minimal and outdated (dated 2021). The site redirects checkout to a different non-matching domain (payfast-checkout.xyz), and payment instructions include unusual methods (crypto/untrusted external checkout). WHOIS shows domain privacy and possible expiration, DNS resolves to generic cloud/bulletproof hosting, and there is minimal legitimate web presence or verifiable business reputation. These align with the listed scam characteristics: 1, 3, 4, 5, 6, 7, 8, and 9."
+                     },
+    "total_tokens":  2540,
+    "prompt_tokens":  824,
+    "completion_tokens":  1716,
+    "total_cost":  0.0
+}

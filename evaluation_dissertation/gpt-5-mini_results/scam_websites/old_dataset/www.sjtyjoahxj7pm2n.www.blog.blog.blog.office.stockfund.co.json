@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.sjtyjoahxj7pm2n.www.blog.blog.blog.office.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The hostname is an implausible, multi-level subdomain and DNS lookup failed (NXDOMAIN), so the site has no accessible content, contact info, or payment/privacy details. The base domain has low/parked reputation. These factors indicate the URL is a fraudulent/spoofed fake shopping site (non-existent company info, missing business contact, and overall suspicious domain construction).",
+                         "result":  true
+                     },
+    "total_tokens":  1757,
+    "prompt_tokens":  838,
+    "completion_tokens":  919,
+    "total_cost":  0.0
+}

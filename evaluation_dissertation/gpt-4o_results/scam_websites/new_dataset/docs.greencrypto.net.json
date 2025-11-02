@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://docs.greencrypto.net",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None",
+                         "reason":  "The website does not display clear indicators of being a scam. It focuses on cryptocurrency trading tools and provides links to legitimate platforms like TradingView and Binance. While the privacy of the registrant is masked and cashback claims exist, they are not unusual enough to conclude the site is a scam."
+                     }
+}

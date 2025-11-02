@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ymirmining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website claims unrealistic ROI (500%), targets psychological weaknesses with 'Sign Up Now for Free', has ambiguous privacy and contact information, is newly registered, and has user reports on Reddit confirming fraudulent activity."
+    }
+}

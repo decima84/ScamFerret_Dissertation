@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://digitalcurrencyacademy.be",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://digitalcurrencyacademy.be is most likely legitimate as it offers courses and information related to cryptocurrency and blockchain, and the domain is registered with valid information."
+}

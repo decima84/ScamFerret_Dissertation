@@ -1,0 +1,9 @@
+{
+    "target_url": "https://metamining.com.au",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information on cryptocurrency mining products and services without displaying any red flags typically associated with scam websites. It appears to be a legitimate site."
+    }
+}

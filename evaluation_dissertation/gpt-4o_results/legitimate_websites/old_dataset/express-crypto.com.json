@@ -1,0 +1,9 @@
+{
+    "target_url": "https://express-crypto.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unusually low prices ('Earn free cryptocurrency instantly'), claims of getting large amounts of money ('Join us to earn $500 instantly'), psychological targeting ('No fees, no hidden costs'), and lack of external links to reputable services. Additionally, the domain is newly registered (2023-01-12) with hidden ownership, and the SSL certificate lacks business validation."
+    }
+}

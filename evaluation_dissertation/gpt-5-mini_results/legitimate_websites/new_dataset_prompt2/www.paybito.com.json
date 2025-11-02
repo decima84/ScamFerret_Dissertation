@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://www.paybito.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Some promotional offers (zero fees on some pairs, referral bonuses, staking APYs). These are typical marketing offers for exchanges; not unusually low prices or outright \u0027free\u0027 product promises. Flag: promotional/marketing offers present but within expected exchange norms.",
+                                        "Financial Promises":  "Staking/earn pages advertise APY rates, which are normal for crypto products. No guarantees of unrealistic guaranteed returns or pyramid scheme language detected. Flag: APY/promotional yields present — monitor for overly aggressive rates on specific pages.",
+                                        "Psychological Tricks":  "Standard CTAs and limited-offer wording appears but no aggressive high-pressure countdowns or FOMO scripts detected on the main page. Flag: marketing language exists but not overtly predatory.",
+                                        "Company Legitimacy":  "WHOIS date 2016, registrar record present, lists PayBito PTE. LTD and a Singapore address in footer. Name servers/DNS consistent with cloud hosting. Flag: company info present and domain age supports legitimacy.",
+                                        "Contact Info":  "Business email (support@paybito.com), phone numbers, ticketing support and live chat present. Social links include Telegram and Twitter. Flag: contact info appears business-appropriate; Telegram group is normal for crypto businesses but can be used by scammers elsewhere — presence alone not disqualifying.",
+                                        "Website Quality":  "Content is professional; legal pages (TOS, Privacy, Risk Disclosure) present. No obvious broken links or major grammar issues in main content. Flag: site quality appears good.",
+                                        "Credibility Signals":  "Listed on crypto aggregators, social presence, valid TLS certs, domain age ~2016, and legal pages provide credibility. Some user reviews/complaints exist on Trustpilot/Reddit but no widespread authoritative evidence of fraud. Flag: mixed reviews (customer service/withdrawal complaints) — worth caution.",
+                                        "Payment methods":  "Supports crypto deposits; fiat via third-party providers/credit card/bank may be offered. No requirement for obscure/unsafe payment channels found on main pages. Flag: normal payment methods for an exchange.",
+                                        "Presence/History":  "Domain established ~2016; presence on CoinMarketCap/CoinGecko and social media; reviews exist though mixed. Flag: established presence reduces likelihood of simple scam but user complaints warrant caution."
+                                    }
+                     },
+    "total_tokens":  3894,
+    "prompt_tokens":  943,
+    "completion_tokens":  2951,
+    "total_cost":  0.0
+}

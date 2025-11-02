@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptovelley.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam: (1) Unrealistic and unusually high guaranteed returns and \u0027free\u0027 sign-up with claims like \u0027Earn $500 daily\u0027 and \u0027Turn $100 into $10,000 in 7 days\u0027, which promise amounts generally not possible. (2) Language targeting psychological weaknesses: urgency (\u0027Limited time offer\u0027), guarantees, and \u0027risk-free\u0027 claims. (3) Vague or missing company information: registrant WHOIS protected, no verifiable company registration number, minimal address with missing details. (4) Handling of financial/investment products (not typical e-commerce items) and asking for deposits to activate — aligned with fake shopping/investment scams. (5) Contact info looks unprofessional (generic phone +1 (555) 000-0000 and support@cryptovelley.com), and mail/tel links are generic. (6) Privacy policy is vague about data sharing. (7) Payment methods are unusual/unreliable (gift cards, crypto-only, external unknown payment processor). (8) Site is newly registered (recent creation date) and uses privacy protection and a basic Let\u0027s Encrypt cert, typical of scam sites. (9) Content has typos and outdated/limited blog posts; no regulatory or AML/KYC disclosures. Combined, these satisfy multiple listed scam characteristics and indicate the URL is a scam."
+                     },
+    "total_tokens":  2179,
+    "prompt_tokens":  822,
+    "completion_tokens":  1357,
+    "total_cost":  0.0
+}

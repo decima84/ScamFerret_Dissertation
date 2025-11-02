@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.mote.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain (stockfund.co and subdomain blog.mote.stockfund.co) does not resolve and has no WHOIS or certificate records, and no indexed search results — indicating the site is non-existent or inactive (characteristic 4: information on non-existent companies). An inaccessible/non-registered domain is consistent with fake or fraudulent links used in scams. Because the site cannot be reached, we cannot verify legitimate business contact info, privacy policy, or payment methods (characteristics 6 and 7); absence of these is suspicious. The malformed subdomain and lack of any presence also matches tactics used by fake shopping/sales sites. Therefore treat the URL as a scam/fraudulent site.",
+                         "result":  true
+                     },
+    "total_tokens":  1474,
+    "prompt_tokens":  825,
+    "completion_tokens":  649,
+    "total_cost":  0.0
+}

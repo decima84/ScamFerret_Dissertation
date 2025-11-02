@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocurrents.io/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website promotes a crypto wealth education community, the domain is registered, and contact details are provided. No characteristics of a scam website were identified."
+    }
+}

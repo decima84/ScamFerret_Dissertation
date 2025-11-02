@@ -1,0 +1,9 @@
+{
+    "target_url": "https://onlytrust.devtomaster.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is a crypto-NFT marketplace with information on regulatory reviews and supported countries for transactions. It mentions KYC and AML processes, as well as restrictions on certain countries."
+    }
+}

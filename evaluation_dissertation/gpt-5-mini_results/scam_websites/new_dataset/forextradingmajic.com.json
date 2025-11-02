@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://forextradingmajic.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises unrealistic returns and bonuses (guaranteed daily returns, 100% deposit bonus), uses pressure tactics (limited time, free trial), shows vague testimonials, lists unverifiable company information (Majic Trading Ltd. with no registration details), uses generic contact methods (gmail address), accepts unusual payment methods (crypto and gift cards), has minimal privacy/terms details and a very recent domain with WHOIS privacy and hosting on generic VPS. No independent reviews or regulatory registration were found. These match multiple scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2682,
+    "prompt_tokens":  825,
+    "completion_tokens":  1857,
+    "total_cost":  0.0
+}

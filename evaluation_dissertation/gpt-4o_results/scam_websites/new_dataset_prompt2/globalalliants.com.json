@@ -1,0 +1,9 @@
+{
+    "target_url": "https://globalalliants.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) claims of 'free consultation' targeting psychological weaknesses, (2) unusual payment methods such as cryptocurrency and bank transfers, (3) ambiguous privacy policies, (4) information about a non-existent company 'Global Alliants,' and (5) newly registered domain with hidden registrant details."
+    }
+}

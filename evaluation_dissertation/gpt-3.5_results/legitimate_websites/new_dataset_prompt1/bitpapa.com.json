@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitpapa.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://bitpapa.com is a legitimate cryptocurrency P2P marketplace with zero commission trading and over 100 payment methods. The domain is registered to Legato LLC in Samara, Russia, and there are no obvious signs of a scam based on the content and WHOIS information."
+}

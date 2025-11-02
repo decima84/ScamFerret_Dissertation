@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cashinout.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Recent domain with WHOIS privacy, recent Let\u0027s Encrypt cert, and minimal DNS/email setup; site offers unusually high payout rates and \u0027No KYC\u0027 for gift card-to-crypto exchanges, uses pressure language (\u0027Limited time\u0027, \u0027Guaranteed best rate\u0027), lacks verifiable company information or phone, provides only a support email, vague privacy policy, relies on direct crypto wallet payments, and has user reports on Reddit of losing funds."
+                     },
+    "total_tokens":  2580,
+    "prompt_tokens":  822,
+    "completion_tokens":  1758,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madelonvos.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://madelonvos.nl does not exhibit any of the characteristics of a scam website. The content is related to financial education and investment advice, indicating legitimacy."
+    }
+}

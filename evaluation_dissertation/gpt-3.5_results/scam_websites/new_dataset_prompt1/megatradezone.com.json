@@ -1,0 +1,9 @@
+{
+    "target_url": "https://megatradezone.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers cloud mining services with clear pricing plans and an affiliate program. There are no clear signs of scam based on the characteristics provided."
+    }
+}

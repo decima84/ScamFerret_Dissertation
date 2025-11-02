@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.blog.live.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the provided checklist: Pricing \u0026 Offers - promises of \u0027free sign-ups\u0027, \u0027no fees\u0027 and unrealistic returns (up to 20% weekly) and \u0027double your money\u0027. Financial Promises - explicit guaranteed returns and referral commissions typical of pyramid schemes. Psychological Tricks - uses urgency (\u0027limited time offer\u0027), \u0027secret trading method\u0027, and FOMO to push users. Company Legitimacy - no verifiable company information or physical address; WHOIS privacy hides registrant; domain created recently (2025-01-10) inconsistent with claimed history. Contact Info - only a generic Gmail address and Telegram invite rather than professional business contacts. Website Quality - grammatical errors, inconsistent logos, broken images, placeholders, and inline redirect scripts. Credibility Signals - fake award badges and unverifiable testimonials; no authoritative third-party mentions except sparse forum complaints. Payment Methods - requests crypto payments and odd bank account details (unsafe methods). Presence/History - virtually no legitimate reviews or presence on trusted review sites. Technical signals - hosted on cloud VPS with privacy-protected WHOIS and freshly issued TLS cert. All categories flagged as suspicious, indicating a scam site."
+                     },
+    "total_tokens":  2207,
+    "prompt_tokens":  946,
+    "completion_tokens":  1261,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paruo.bitclub.group",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple scam indicators: (1) It makes exaggerated claims about profits from Bitcoin mining and commissions from recruiting new members, targeting human psychological weaknesses. (2) The business structure resembles a pyramid scheme, which is a common type of scam. (3) Payment methods are unusual, involving upfront fees and incentivized recruitment. (4) WHOIS information lacks transparency, as no registrant or administrative details are provided. (5) The website's content does not align with standard operations of legitimate businesses, further confirming its fraudulent nature."
+    }
+}

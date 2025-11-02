@@ -1,0 +1,9 @@
+{
+    "target_url": "http://passport.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "Passport-style subdomain requesting sensitive info without clear regulatory disclosures or verified entity ownership; typical of credential-harvesting fronts tied to investment schemes."
+    }
+}

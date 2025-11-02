@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aryaminer.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://aryaminer.com provides clear information about legitimate products and services related to crypto mining. It mentions a physical address in Dubai and offers various payment methods, which adds to its credibility."
+    }
+}

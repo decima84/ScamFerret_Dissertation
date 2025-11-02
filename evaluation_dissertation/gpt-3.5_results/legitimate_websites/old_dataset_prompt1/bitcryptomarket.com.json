@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcryptomarket.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the characteristics of a scam website. It offers a variety of products, accepts popular cryptocurrencies, provides free shipping, has a 30-day refund policy, and has publicly available domain registration information."
+    }
+}

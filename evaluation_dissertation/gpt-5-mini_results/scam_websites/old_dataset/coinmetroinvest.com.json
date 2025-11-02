@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinmetroinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators found: site promises unusually high guaranteed returns and \u0027free\u0027 registration with \u0027limited time\u0027 pressure tactics (psychological targeting); uses free generic email (mailto) and privacy-protected WHOIS with recent domain registration; ambiguous company information and no verifiable corporate address; attempts to mimic a known brand (CoinMetro) using a confusing domain name; payment methods prominently request cryptocurrency deposits (unusual and irreversible payment), and lack common merchant payment processors; privacy/terms content is generic and vague; social proof and partner logos are not verifiable; external search and social results show user reports and warnings. These match characteristics 1, 2, 3, 4, 5, 6, 7, 8 and 9 of the provided scam indicators."
+                     },
+    "total_tokens":  2285,
+    "prompt_tokens":  822,
+    "completion_tokens":  1463,
+    "total_cost":  0.0
+}

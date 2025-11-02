@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitgainscapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The combination of unusually high returns, non-transparent ownership details, and claims of easy profits indicate that 'bitgainscapital.com' is likely a scam website."
+    }
+}

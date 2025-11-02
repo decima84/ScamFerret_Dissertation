@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://madelonvos.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation across the provided scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 product promises for goods; services listed with realistic hourly/package rates. (No issue)\n- Financial Promises: No investment, pyramid schemes, referral bonuses, or guaranteed unrealistic returns. (No issue)\n- Psychological Tricks: Content is professional; no high-pressure urgency, fear tactics, or \u0027secret methods\u0027. (No issue)\n- Company Legitimacy: Includes About page, photo, qualifications, and references to professional associations and KvK info; matches WHOIS registration in the Netherlands. No fake address or invite-only chat groups. (No issue)\n- Contact Info: Business email (info@), Dutch-format phone number, contact form present. Appropriate for business. (No issue)\n- Website Quality: Site is well-structured in Dutch, with privacy policy, terms, blog updates, few/no spelling or grammar errors. (No issue)\n- Credibility Signals: Domain registered in 2018 (established), valid SSL certificate, presence on LinkedIn and directories, no evidence of fake awards or hidden WHOIS. (No issue)\n- Payment methods: No uncommon or unsafe payment methods; standard invoicing implied. (No issue)\n- Presence/History: Listed in professional directories and search results; no absence indicating a suspicious new site.\nOverall assessment: No scam indicators found. The site appears to be a legitimate service provider (career coach)."
+                     },
+    "total_tokens":  2382,
+    "prompt_tokens":  944,
+    "completion_tokens":  1438,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockwallet.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://blockwallet.io is related to legitimate cryptocurrency services, emphasizing self-custody and privacy. SSL certificates are issued by trusted entities like Let's Encrypt and Google Trust Services."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://metamining.com.au",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information on ASIC mining and cryptocurrency-related services, and the WHOIS information confirms that the domain is registered to a legitimate entity, indicating that it is not a scam website."
+    }
+}

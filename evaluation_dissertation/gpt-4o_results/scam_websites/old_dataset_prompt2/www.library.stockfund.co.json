@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.library.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to verify due to unclear text content.",
+            "Financial Promises": "No clear evidence extracted from text.",
+            "Psychological Tricks": "Unable to confirm due to text content limitations.",
+            "Company Legitimacy": "WHOIS retrieval failed; potential domain owner hiding identity. No hyperlinks or company information provided.",
+            "Contact Info": "No contact information provided on the site.",
+            "Website Quality": "No hyperlinks, outdated certificate (last valid in 2022), unclear content.",
+            "Credibility Signals": "Domain certificates expired; no evidence of reviews or online presence.",
+            "Payment Methods": "Unable to verify due to text limitations.",
+            "Presence/History": "Failed to retrieve search results; appears suspiciously absent online."
+        }
+    }
+}

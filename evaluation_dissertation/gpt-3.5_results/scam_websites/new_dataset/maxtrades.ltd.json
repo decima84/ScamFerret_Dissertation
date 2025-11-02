@@ -1,0 +1,9 @@
+{
+    "target_url": "https://maxtrades.ltd",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about cryptocurrency investment, different investment plans, testimonials, SSL security, a referral program, 24/7 customer support, contact information, privacy policy, and terms of service."
+    }
+}

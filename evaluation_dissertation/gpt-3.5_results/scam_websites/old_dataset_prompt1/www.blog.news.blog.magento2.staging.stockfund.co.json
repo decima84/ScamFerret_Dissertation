@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.news.blog.magento2.staging.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain is not registered, which is a common characteristic of scam websites."
+    }
+}

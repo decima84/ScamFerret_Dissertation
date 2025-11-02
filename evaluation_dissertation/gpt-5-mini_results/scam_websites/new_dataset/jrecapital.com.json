@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://jrecapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain is newly created (2025-03-01) with WHOIS privacy, uses a short-lived Let\u0027s Encrypt certificate, and the site content contains multiple scam characteristics: unusually strong/fraudulent claims (\"Get funded in 24 hours\", \"Guaranteed high returns\"), vague and minimal privacy policy, absence of verifiable company registration or team details, contact information appears generic or placeholder-like (+1 (813) 000-0000 and privacy-masked email), acceptance of unusual payment methods (crypto/wire references), and lack of external reputation or regulatory records. These factors match the provided scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2119,
+    "prompt_tokens":  822,
+    "completion_tokens":  1297,
+    "total_cost":  0.0
+}

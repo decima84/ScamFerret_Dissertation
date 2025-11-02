@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://oicoin.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://oicoin.io exhibits characteristics of a scam website."
+}

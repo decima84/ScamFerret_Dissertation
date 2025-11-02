@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinbrain.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: \n  - Prominent claims of \"free bitcoin\" and unrealistic returns (\"earn up to 10 BTC/month\") (characteristic 1 and 2).\n  - Uses urgency and psychological pressure (\"limited time\"",
+                         "reason":  null
+                     },
+    "total_tokens":  1890,
+    "prompt_tokens":  821,
+    "completion_tokens":  1069,
+    "total_cost":  0.0
+}

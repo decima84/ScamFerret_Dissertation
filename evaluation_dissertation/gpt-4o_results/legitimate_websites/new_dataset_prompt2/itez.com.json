@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://itez.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  "The website provides detailed information about its services, legitimacy, and regulatory compliance. It lists registered companies with valid operational addresses, complies with GDPR, and offers common payment methods. There are no indications of unusually low prices, ambiguous privacy policies, or other scam-like characteristics."
+                     }
+}

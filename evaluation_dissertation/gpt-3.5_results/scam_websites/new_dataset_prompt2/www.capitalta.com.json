@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.capitalta.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Crypto Trading Signals",
+        "reason": "The website shows signs of using psychological tricks to lure users, makes unrealistic financial promises, lacks company legitimacy, and uses a Telegram group for contact, which may not be professional."
+    }
+}

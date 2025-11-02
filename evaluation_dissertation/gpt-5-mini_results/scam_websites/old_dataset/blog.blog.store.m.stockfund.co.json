@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.store.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL\u0027s host/subdomain does not resolve (HTTP 404 or host unreachable), DNS records for stockfund.co are absent or point to nothing, and WHOIS returned no useful registration data. There are no search results or legitimate references to the domain. The deeply nested subdomain pattern (blog.blog.store.m.stockfund.co) and lack of any contact, company, or updated information match characteristic #4 (non-existent company) and #9 (information not updated). Because the site is not accessible and lacks verifiable business details, it should be considered a potential scam (fake shopping/marketing/phishing) and avoided."
+                     },
+    "total_tokens":  1588,
+    "prompt_tokens":  825,
+    "completion_tokens":  763,
+    "total_cost":  0.0
+}

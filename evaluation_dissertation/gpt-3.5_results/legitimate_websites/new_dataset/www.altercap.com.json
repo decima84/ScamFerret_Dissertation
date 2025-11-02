@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.altercap.com/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.altercap.com/en does not exhibit any of the typical characteristics of a scam website based on the extracted text. It appears to be a legitimate cryptocurrency platform offering services to individuals and businesses."
+    }
+}

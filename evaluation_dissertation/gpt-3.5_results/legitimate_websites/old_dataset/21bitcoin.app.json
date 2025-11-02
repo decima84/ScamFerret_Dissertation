@@ -1,0 +1,9 @@
+{
+    "target_url": "https://21bitcoin.app/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not display any characteristics of a scam website based on the provided content. It appears to offer legitimate services related to buying and holding Bitcoin with transparent information provided."
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "target_url": "https://www.altercap.com/en",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Financial scam site",
+    "reason": "Review of structural and contextual factors suggests legitimacy."
+  }
+}

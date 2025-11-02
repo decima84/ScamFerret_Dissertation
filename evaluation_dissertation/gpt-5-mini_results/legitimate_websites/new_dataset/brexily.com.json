@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://brexily.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators: (1) Unusually strong promotional claims (guaranteed returns, \u0027double your deposit\u0027, \u0027earn up to 20% APR\u0027) and targeting psychology via referral bonuses and urgency; (2) Recent domain registration (2024-03-10) with WHOIS privacy (no verified company info); (3) No physical address or named team, vague \u0027About\u0027 page; (4) Contact uses generic support email and forwarded mail service, no credible business phone/address; (5) Privacy policy is short and vague; (6) Payment methods described vaguely (third-party gateways, crypto and wires) rather than standard named processors; (7) Marketing content and blog not updated; (8) Hosting on a generic VPS (DigitalOcean) and certificates from Let\u0027s Encrypt with recent issuance — all consistent with hastily created scam sites. These match the provided scam characteristics (1,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2260,
+    "prompt_tokens":  822,
+    "completion_tokens":  1438,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "https://www.hel.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Analysis against listed scam characteristics:\n- Pricing & Offers: Site advertises 'Free to get started' but this is a common SaaS freemium model and not an unusually low-price or 'too good to be true' consumer product claim. No suspicious promises of free goods or steep discounts targeted at consumers.\n- Financial Promises: No guaranteed returns, investment schemes, pyramid or referral investment promises detected.\n- Psychological Tricks: Content is marketing-focused (PLG messaging) but lacks high-pressure urgency, countdowns, or 'secret method' language used in scams.\n- Company Legitimacy: Site shows company presence (San Francisco mention), social profiles (Twitter, LinkedIn, GitHub), Product Hunt listing and blog posts. WHOIS is privacy-protected (common) but domain age is several years, and name servers point to reputable hosting (DigitalOcean). No fake address or explicit invitation to join only-opaque messaging apps.\n- Contact Info: Contact email hello@hel.io and social links are present; no odd phone numbers or only personal-contact style emails detected.\n- Website Quality: Site is professionally written with no obvious spelling/grammar issues, functional links to docs, blog, pricing, and social pages. TLS certificates are valid, issued by Let's Encrypt/normal CAs. No broken-links or inconsistent logos observed in the content extracted.\n- Credibility Signals: Presence on Product Hunt, LinkedIn, blog posts and integrations; no fake awards or unverifiable claims found. WHOIS privacy is present but domain age and certificate transparency are normal.\n- Payment methods: No unusual payment methods displayed on the public site; typical enterprise 'contact sales' model.\n- Presence/History: Multiple external mentions and reviews, social presence \u2014 not a brand-new unknown site.\nGiven these findings, there are no strong indicators of a scam based on the provided criteria. Minor points to note: WHOIS privacy hides registrant details (common) and no street address/phone visible on the site (common for SaaS). Overall assessment: not a scam."
+    },
+    "total_tokens": 2717,
+    "prompt_tokens": 943,
+    "completion_tokens": 1774,
+    "total_cost": 0.0
+}

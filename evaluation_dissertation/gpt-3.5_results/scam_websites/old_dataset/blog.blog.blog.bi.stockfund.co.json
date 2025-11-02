@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.blog.blog.bi.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n    - reason: The website exhibits characteristics of a potential scam site",
+                         "reason":  null
+                     }
+}

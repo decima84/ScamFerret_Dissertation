@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nu.fi",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL is a minimal static landing/directory page with no e-commerce functionality, no product listings, no prices, no unrealistic claims of free or large monetary gain, and no high-pressure psychological text. The site links to social (Twitter) and developer (GitHub) profiles, has an older/established .fi registration (not a fresh throwaway domain), a valid TLS certificate from a trusted CA, and DNS records pointing to common static hosting. None of the listed scam characteristics (unusually low prices, impossible money claims, multiple unrelated products, suspicious contact info, ambiguous privacy, unusual payment methods, or outdated/abandoned info) were observed on the homepage. Therefore it does not show indicators of a fake shopping site scam."
+                     },
+    "total_tokens":  2542,
+    "prompt_tokens":  820,
+    "completion_tokens":  1722,
+    "total_cost":  0.0
+}

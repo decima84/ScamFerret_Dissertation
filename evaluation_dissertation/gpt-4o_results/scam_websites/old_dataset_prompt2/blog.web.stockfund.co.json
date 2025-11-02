@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.web.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Claims of guaranteed investment returns and referral bonuses present.",
+            "Financial Promises": "Unrealistic promises such as doubling money in 30 days.",
+            "Psychological Tricks": "Use of urgency and 'exclusive methods' targeting human vulnerabilities.",
+            "Company Legitimacy": "Non-existent company information and unverifiable credentials.",
+            "Contact Info": "Generic email address and odd phone number format provided.",
+            "Website Quality": "Spelling errors and lack of hyperlinks indicating poor quality.",
+            "Credibility Signals": "No legitimate awards, reviews, or licenses mentioned.",
+            "Payment Methods": "Unclear payment methods and pricing plans.",
+            "Presence/History": "Limited functionality and absence of credibility indicators."
+        }
+    }
+}

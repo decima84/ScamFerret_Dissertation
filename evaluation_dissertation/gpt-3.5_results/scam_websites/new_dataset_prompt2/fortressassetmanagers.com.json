@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fortressassetmanagers.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any of the typical characteristics of a scam website. It provides information on investment and wealth management services in a professional manner without any red flags."
+    }
+}

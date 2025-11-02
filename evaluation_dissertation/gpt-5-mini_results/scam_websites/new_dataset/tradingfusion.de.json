@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradingfusion.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam characteristics identified: unusually high/guaranteed returns and \u0027limited time\u0027 psychological triggers (1,3); vague company information and no registered business/address/phone (4,6); emphasis on crypto payments and missing common payment methods (8); privacy policy and terms are minimal/ambiguous (7); newly registered domain with registrant privacy and generic hosting/SSL (9 and WHOIS/DNS evidence); no trustworthy external reviews or verification (5). These factors strongly indicate a fraudulent site posing as a trading service."
+                     },
+    "total_tokens":  2137,
+    "prompt_tokens":  822,
+    "completion_tokens":  1315,
+    "total_cost":  0.0
+}

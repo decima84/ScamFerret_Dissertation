@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.moonpay.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "It looks trustworthy as it uses a secure HTTPS connection with a valid certificate."
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://gov.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (Government payout / phishing scheme)",
+                         "reason":  "Site promises an unrealistic free government payout ($12,450) with urgent pressure, requests sensitive PII including SSN and bank account, uses a generic Gmail contact and a recently-registered privacy-protected domain hosted on a cloud droplet, lacks verifiable affiliation with any government or legitimate company, shows outdated/ambiguous privacy/terms, and uses unusual direct-bank transfer requests — all classic indicators of a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  4043,
+    "prompt_tokens":  822,
+    "completion_tokens":  3221,
+    "total_cost":  0.0
+}

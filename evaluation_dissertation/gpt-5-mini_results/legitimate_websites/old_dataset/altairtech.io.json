@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://altairtech.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site does not exhibit the listed scam characteristics: no unrealistic pricing or impossible money claims; no psychological-pressure text; privacy policy present; payment via Stripe referenced; contact uses a professional domain email; technical docs and GitHub/Twitter/LinkedIn presence exist. Domain is recent and WHOIS uses privacy protection, which warrants normal caution, but overall evidence points to a legitimate small SaaS/devtools site rather than a scam."
+                     },
+    "total_tokens":  4274,
+    "prompt_tokens":  822,
+    "completion_tokens":  3452,
+    "total_cost":  0.0
+}

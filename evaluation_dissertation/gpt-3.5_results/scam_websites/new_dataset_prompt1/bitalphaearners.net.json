@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitalphaearners.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises unrealistic returns through trading with leverage, provides a non-existent address, and uses psychological tricks to entice users."
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.support.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators found: 1) Pricing & Offers/Financial Promises: The site advertises unrealistic high investment returns (target returns of 10-25% per month) and a referral bonus (8% on deposits). These are classic financial-promise and pyramid/referral-scheme signals. 2) Psychological Tricks: Promises of high returns and referral bonuses create urgency/greed. 3) Company Legitimacy: The site claims regulation with a license number (IF-589321) that cannot be verified; the company name 'StockFund' is generic and the domain is newly created (2025-06-01) which conflicts with any implied track record. 4) Contact Info: Contact phone and address appear generic and likely fabricated (Wilmington virtual-office style), email is a generic support@stockfund.co; registration details are privacy-protected. 5) Website Quality & Credibility: The site is new, lacks third-party verification (no crt.sh entries, questionable TLS evidence), has no presence on major review sites, and outbound regulator link points to a suspicious/nonexistent regulator URL. 6) Payment methods: Accepts cryptocurrency and referral bonuses\u2014common in scams and makes funds hard to recover. 7) Presence/History: Almost no legitimate reviews or history and few social mentions from low-credibility sources. Taken together these flags indicate the site is likely fraudulent and should be treated as a scam."
+    },
+    "total_tokens": 2463,
+    "prompt_tokens": 944,
+    "completion_tokens": 1519,
+    "total_cost": 0.0
+}

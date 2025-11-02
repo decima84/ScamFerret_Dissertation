@@ -1,0 +1,9 @@
+{
+    "target_url": "https://miningfarmltd.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website offers a wide range of investment options without explicitly mentioning guaranteed returns. Further verification of company registration and address is needed."
+    }
+}

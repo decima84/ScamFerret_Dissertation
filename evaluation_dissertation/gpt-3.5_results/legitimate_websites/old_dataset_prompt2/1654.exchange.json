@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://1654.exchange",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Inconclusive. The analysis of https://1654.exchange did not provide clear evidence to determine if it is a scam website or not. Further analysis may be required to confirm its legitimacy."
+}

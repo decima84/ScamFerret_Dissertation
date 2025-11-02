@@ -1,0 +1,9 @@
+{
+    "target_url": "https://maxtrades.ltd",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website shows characteristics of a potential scam, including financial promises, psychological tricks, lack of professional contact info, credibility issues, and misleading payment claims."
+    }
+}

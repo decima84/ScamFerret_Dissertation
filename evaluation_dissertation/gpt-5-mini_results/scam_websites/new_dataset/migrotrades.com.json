@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://migrotrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of a fraudulent online shop: (1) Extremely low prices and \u0027MEGA SALE\u0027 style claims (characteristic 1). (2) Urgency/limited stock messaging targeting psychological pressure to buy quickly (characteristic 3). (3) Vague About Us and no verifiable business registration; WHOIS shows recent registration with privacy protection (characteristic 4 and 9). (4) Handles many unrelated consumer products with stock images and minimal specs like common scam aggregator shops (characteristic 5). (5) Contact details are generic (a Gmail support address) and no verifiable business phone/address (characteristic 6). (6) Privacy policy is short/generic and lacks detail (characteristic 7). (7) Payment methods include unusual methods (crypto, Western Union/bank transfer) which are common scam red flags (characteristic 8). (8) Site uses stock images hosted externally and lacks verifiable trust seals; few or no independent reviews found (supports overall assessment). Taken together these match multiple listed scam characteristics, so the site should be treated as fraudulent."
+                     },
+    "total_tokens":  2109,
+    "prompt_tokens":  823,
+    "completion_tokens":  1286,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://effortelinvestment.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website exhibits characteristics of a potential scam, including financial promises, company legitimacy concerns, psychological tricks, credibility signals, and unrealistic payment methods."
+    }
+}

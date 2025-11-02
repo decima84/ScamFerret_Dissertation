@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://lvc-coin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promotes a crypto token presale with unusually low presale prices and promises of large gains (characteristic 1 and 2). Its copy uses psychological triggers (FOMO, urgency, bonuses) to target human weaknesses (3). The site provides no verifiable company information or business contact phone/email and uses WHOIS privacy (4 and 6). It handles cryptocurrency purchases directly (not common payment methods) and connects to wallet/swap routers (8, 5). The privacy policy is brief/generic (7), content lacks authoritative external references and shows no verifiable updates or official listings (9). Additionally, the domain is newly registered and hosted on generic name servers, which increases risk."
+                     },
+    "total_tokens":  2419,
+    "prompt_tokens":  823,
+    "completion_tokens":  1596,
+    "total_cost":  0.0
+}

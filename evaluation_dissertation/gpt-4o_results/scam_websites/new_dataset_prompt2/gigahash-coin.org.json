@@ -1,0 +1,9 @@
+{
+    "target_url": "https://gigahash-coin.org",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits characteristics consistent with scam sites, including unrealistic profit guarantees (15%-70% returns in 24 hours), ambiguous company information, unprofessional inquiry contacts, exclusive use of cryptocurrencies for payments, and psychological targeting of users. Additionally, its privacy policy and operational legitimacy are questionable."
+    }
+}

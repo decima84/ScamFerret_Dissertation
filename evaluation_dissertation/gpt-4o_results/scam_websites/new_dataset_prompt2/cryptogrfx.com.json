@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptogrfx.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high and unrealistic claims of returns (300% guaranteed in 24 hours), psychological targeting with free bonuses, lack of legitimate company information, cryptocurrency-only payment methods, ambiguous privacy notation, anonymous domain registration, and warnings on public forums (Reddit)."
+    }
+}

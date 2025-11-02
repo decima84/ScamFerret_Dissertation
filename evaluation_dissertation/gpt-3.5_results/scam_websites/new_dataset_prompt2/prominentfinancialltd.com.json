@@ -1,0 +1,9 @@
+{
+    "target_url": "https://prominentfinancialltd.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Investment Scam",
+        "reason": "The website shows characteristics of a potential scam website, including unrealistic financial promises, psychological tricks in language use, lack of verifiable credibility signals in testimonials, and the need for further verification of company legitimacy."
+    }
+}

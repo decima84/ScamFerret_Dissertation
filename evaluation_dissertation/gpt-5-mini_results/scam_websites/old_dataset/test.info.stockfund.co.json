@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://test.info.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2121,
+    "prompt_tokens":  823,
+    "completion_tokens":  1298,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL http://test.info.stockfund.co is NOT a scam website.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The page is explicitly a staging/test environment (header and body state \u0027test server\u0027 and \u0027do not enter real personal data\u0027), contains no shopping or pricing content, no unusual claims of free or impossible financial gains, no consumer-targeted psychological triggers, and no payment methods. Contact info uses test addresses (test@stockfund.co, test phone) and privacy note clarifies it is not for real data. Domain WHOIS shows multi-year registration with privacy protection; TLS certificate includes wildcard and is valid. DNS includes placeholder/test IPs consistent with staging. These facts indicate it is a test/staging subdomain rather than a scam shopping site based on the provided scam characteristics.\""
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://maxitradefx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2155,
+    "prompt_tokens":  823,
+    "completion_tokens":  1332,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, this site appears to be a scam/fake trading site.\n\nJSON Analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators present: domain is very new (created 2024-02-10) and WHOIS is privacy-protected; TLS uses a free Let\u0027s Encrypt cert (no trust indicators); homepage makes high-return/profit claims and marketing targeting psychological triggers (e.g., \u0027maximize profits\u0027, \u002790% success rate\u0027); contact/company information is vague (no verifiable company registration number or physical address) and uses a generic support email; payment methods include cryptocurrencies and bank transfers with no mainstream processors indicated; privacy policy is brief and non-specific; site content and social profiles are sparse and mainly self-referential with few independent mentions or regulatory listings. These align with the listed scam characteristics: unusually high/too-good claims, targeting psychological weaknesses, ambiguous privacy, inappropriate/insufficient business contact info, unusual payment methods, and a newly created domain—supporting a conclusion that the URL is likely a scam.\""
+}

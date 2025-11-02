@@ -1,0 +1,9 @@
+{
+    "target_url": "https://greenlers.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website https://greenlers.com exhibits characteristics of a potential scam website, including unusually low prices, promises of free items, psychological tricks, and misleading information about a cryptocurrency. The claim of winning a UK government funding competition in the future is not credible."
+    }
+}

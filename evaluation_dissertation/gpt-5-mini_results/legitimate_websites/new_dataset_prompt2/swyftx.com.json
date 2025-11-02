@@ -1,0 +1,13 @@
+{
+    "target_url": "https://swyftx.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not a scam (Cryptocurrency exchange)",
+        "reason": "Evaluation against scam characteristics:\n1. Pricing & Offers: No unusually low-price/promises of free products found. The site mentions competitive fees and spreads but not unrealistic discounts or 'free' claims. (No issue)\n2. Financial Promises: No guaranteed or unrealistic returns, pyramid/referral investment scheme claims found. It is a trading platform with standard trading disclaimers. (No issue)\n3. Psychological Tricks: No strong use of urgency/FOMO/secret methods; standard marketing language for a fintech product. (No issue)\n4. Company Legitimacy: Company information, legal pages, and Australian presence are present; WHOIS shows multi-year registration consistent with a registered company. Contact addresses/phone formats match Australian norms. (No issue)\n5. Contact Info: Support center, help/contact form, and an Australian phone format are provided\u2014appropriate for business use. (No issue)\n6. Website Quality: Site loads with professional design, coherent content, legal pages, app links, and no pervasive spelling/grammar errors or broken-links evident in extracted text. (No issue)\n7. Credibility Signals: Presence on review sites (Trustpilot, ProductReview), press coverage, and valid TLS certificates. Domain age (since ~2019) matches operational claims. WHOIS has reasonable entries; some privacy protection is normal. (No issue)\n8. Payment methods: Standard crypto deposit/withdrawal and fiat on/off ramp methods typical for exchanges; no requests for uncommon/unsecure payment methods detected. (No issue)\n9. Presence/History: Multiple external references, reviews, and community discussions exist; not absent from review sites. (No issue)\nMinor notes: Community threads occasionally note customer support or verification delays\u2014common for crypto exchanges\u2014but these are operational issues, not clear indicators of fraud. No evidence of fake awards, unverifiable licenses, or malicious behavior was found in the inspected sources.\nConclusion: swyftx.com is not identified as a scam based on the reviewed indicators and available public information."
+    },
+    "total_tokens": 2568,
+    "prompt_tokens": 944,
+    "completion_tokens": 1624,
+    "total_cost": 0.0
+}

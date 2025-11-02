@@ -1,0 +1,13 @@
+{
+    "target_url": "http://blog.old.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple strong red flags found from the URL and domain structure: (Company Legitimacy) The hostname contains a long chain of subdomains including 'blog.old.etcurwww.blog.magento.staging' which is characteristic of exposed staging, development, or copied e\u2011commerce installations rather than a legitimate public site \u2014 this suggests a misconfigured or cloned site used for phishing or fraud. (Website Quality) The use of 'magento' and 'staging' in subdomains indicates leftover development artifacts and likely broken/outdated pages and templates. (Presence/History & Credibility Signals) The root domain 'stockfund.co' implies financial services; combined with nested subdomains, this may be used to impersonate services or host fake shopping/payment pages; absence of accessible WHOIS/HTTPS content here increases suspicion. (Payment methods / Pricing & Offers / Financial Promises) Content not reachable, but the domain name suggests potential for fraudulent financial promises. Overall, the unusual, concatenated subdomain structure, implication of staging/development remnants, and financial-themed base domain make this URL high risk and likely part of a scam (fake shopping/financial phishing)."
+    },
+    "total_tokens": 1771,
+    "prompt_tokens": 952,
+    "completion_tokens": 819,
+    "total_cost": 0.0
+}

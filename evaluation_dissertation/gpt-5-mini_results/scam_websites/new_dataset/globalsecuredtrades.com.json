@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://globalsecuredtrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (1) Promises of unusually high/guaranteed returns and a free $500 bonus (unrealistic money claims). (2) Urgent/psychological pressure language (\u0027Limited time offer\u0027, \u0027Limited spots\u0027). (3) Contact email is a generic Gmail address and phone number is generic, no verifiable business contact. (4) No verifiable company registration or physical address; WHOIS uses privacy service and domain is recently created. (5) Payment methods focused on cryptocurrencies and bank transfers (unusual and riskier) rather than standard merchant processors. (6) Privacy policy wording is vague. (7) Content uses stock photos and generic marketing copy, with no verifiable social or third-party references. (8) No reputable search results or reviews; site mirrors language common to known scam sites. These factors together indicate the site is fraudulent."
+                     },
+    "total_tokens":  2008,
+    "prompt_tokens":  825,
+    "completion_tokens":  1183,
+    "total_cost":  0.0
+}

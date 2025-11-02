@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalhedge.capital",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Several risk factors consistent with scam websites are present:\n- Pricing \u0026 Offers: No explicit retail pricing found, but marketing language promises \"high yield\", \"consistent alpha\", and \"institutional returns\" which are strong financial promise indicators (Characteristic 1 \u0026 2).\n- Financial Promises: The site markets managed investment strategies and \"high yield\" opportunities without verifiable performance data or audited track records; such vague but attractive return claims are a red flag (Characteristic 2).\n- Psychological Tricks: Calls-to-action like \"Apply for access\" and \"exclusive access\" create exclusivity/urgency pressure to sign up (Characteristic 3).\n- Company Legitimacy: WHOIS shows a domain created recently (2024-04-10) and WHOIS privacy enabled, which hides owner identity; team bios are sparse and lack verifiable LinkedIn/professional links; partner logos are generic and not fully verifiable (Characteristic 4 \u0026 7).\n- Contact Info: Only a generic contact email (contact@digitalhedge.capital) and form are present, with no business phone number or physical address visible — not sufficient for an institutional investment firm (Characteristic 5).\n- Website Quality: Site appears professionally styled but has minimal, non-verifiable team information and relies on generic marketing buzzwords; limited third-party verification (Characteristic 6 \u0026 7).\n- Credibility Signals: No presence on reputable review sites, privacy-protected WHOIS, short-lived Let’s Encrypt certs, and sparse external verification indicate low credibility (Characteristic 7 \u0026 9).\n- Payment methods: Onboarding implies investment wiring but no clear secure/regulated payment procedures or escrow mechanisms listed (Characteristic 8).\n- Presence/History: Very limited web footprint and absent from major review or regulatory lists; new domain age increases risk (Characteristic 9).\nGiven these factors, the site is high risk and should be treated as likely fraudulent or at best unverified. Users should not send funds or sensitive KYC documents and should seek independently verified, regulated providers instead."
+                     },
+    "total_tokens":  2468,
+    "prompt_tokens":  944,
+    "completion_tokens":  1524,
+    "total_cost":  0.0
+}

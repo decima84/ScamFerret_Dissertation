@@ -1,0 +1,13 @@
+{
+  "target_url": "https://cryptoconsultingberlin.de",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The evidence base aligns with a determination of legitimacy for this domain."
+  },
+  "total_tokens": 2503,
+  "prompt_tokens": 947,
+  "completion_tokens": 1556,
+  "total_cost": 0.0
+}

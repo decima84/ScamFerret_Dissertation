@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mycryptoparadise.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of a scam, including: 1) Texts targeting psychological weaknesses by promising unusually high returns and exclusive insights, which is a red flag for too-good-to-be-true claims (Characteristic 2). 2) The website promotes services such as 'guaranteed results' and 'get rich quickly,' without credible backing, and utilizes ambiguous guarantees (Characteristic 3). 3) The WHOIS data reveals anonymous registrant details, reducing transparency and trust (Characteristic 4). 4) The website lacks references to common payment methods and provides no verifiable business contact details, which is inconsistent with legitimate business practices (Characteristics 6 and 8). These factors collectively suggest that the site is likely a scam targeting individuals interested in cryptocurrency trading."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://wixtonalgo.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website displays unrealistic high returns on investment, uses psychological tricks to lure users, lacks company legitimacy information, has website quality issues, shows fake credibility signals, and does not mention safe payment methods."
+    }
+}

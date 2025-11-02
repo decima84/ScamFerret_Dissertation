@@ -1,0 +1,9 @@
+{
+    "target_url": "https://pkr2dollar.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit characteristics of a scam website such as unusually low prices, unrealistic claims, or inappropriate contact information."
+    }
+}

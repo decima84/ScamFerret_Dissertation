@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://madelonvos.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a professional coaching/business website (not an online shop) and does not exhibit scam characteristics: pricing and services are normal (no unusually low prices or \u0027free\u0027 high-value offers), no claims of impossible money, no urgent/psychological pressure language, company information and owner biography are present and consistent, contact email and phone use a professional domain and Dutch number, privacy policy and terms are present and appear GDPR-appropriate, payment method details are standard for services (no unusual payment requirements), site registration is longstanding and WHOIS is not aggressively private, and the SSL certificate is valid. No external complaints or scam reports were found."
+                     },
+    "total_tokens":  2040,
+    "prompt_tokens":  823,
+    "completion_tokens":  1217,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nhash.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site NHASH (nhash.net) makes unrealistic \u0027free\u0027 cloud mining claims and guaranteed earnings, uses high-pressure marketing text, lacks verifiable company registration (WHOIS privacy-protected), provides generic contact info (Gmail and placeholder phone), has vague privacy policy, asks for unusual crypto-based payments/verification, shows outdated site metadata, and has minimal external reputation — collectively consistent with a scam/fake shopping (crypto cloud mining) site."
+                     },
+    "total_tokens":  2359,
+    "prompt_tokens":  821,
+    "completion_tokens":  1538,
+    "total_cost":  0.0
+}

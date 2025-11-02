@@ -1,0 +1,9 @@
+{
+    "target_url": "http://pma.app.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "The website http://pma.app.stockfund.co returned a status code of 200, indicating that it is live and accessible. However, further analysis is needed to determine if it exhibits any characteristics of a scam website."
+    }
+}

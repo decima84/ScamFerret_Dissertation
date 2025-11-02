@@ -1,0 +1,9 @@
+{
+    "target_url": "https://futurebitpro.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website shows characteristics of a potential scam site, including unrealistic financial promises, lack of company legitimacy information, use of psychological tricks, and unclear payment methods."
+    }
+}

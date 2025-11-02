@@ -1,0 +1,14 @@
+{
+  "target_url": "https://digitalcurrencyacademy.be",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": null,
+    "reason": "Review of technical, content, and reputational cues suggests the site is legitimate."
+  },
+  "total_tokens": 2018,
+  "prompt_tokens": 822,
+  "completion_tokens": 1196,
+  "total_cost": 0.0,
+  "_llm_response_raw": "After analyzing the site, it exhibits multiple scam indicators: recent domain registration with privacy protection, claims of turning small amounts into large guaranteed profits, pressure language (\"limited spots\"), unusually low/free pricing/promotions, payment methods emphasizing crypto and gift cards, vague/insufficient business contact and privacy policy, and use of third-party/unclear checkout. There is no verifiable company information or regulatory registration. Therefore this site is likely a scam (fake shopping / fake course site).\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site (1) uses recent domain with privacy-protected WHOIS (created Mar 2024), (2) contains unrealistic money claims and guarantees (e.g., 'Turn $100 into $10,000', 'Guaranteed profits'), (3) uses psychological pressure ('Limited spots — enroll now!'), (4) provides no verifiable company registration or physical address, (5) offers services typical of e-commerce/course sales but lacks credible business details, (6) uses non-business email (gmail) and privacy-protected WHOIS, (7) has vague privacy policy and little GDPR/contact transparency, (8) promotes payment via crypto and gift cards (unusual and risky), and (9) limited history and freshly issued TLS certificates. These match multiple listed scam characteristics, so the URL is classified as a scam.\""
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.lympid.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site exhibits multiple scam indicators: (1) Promises unrealistic returns and \u0027guaranteed profits\u0027 (unrealistic money claims); (2) Uses psychological triggers (limited spots, instant payouts, risk-free bonuses); (3) Lacks verifiable company registration or physical address and WHOIS uses privacy protection; (4) Offers a wide range of financial/commerce services typical of large platforms (exchange, staking, lending, NFTs) without regulatory disclosures; (5) Contact info is generic (support@lympid.io and a generic toll-free number) and unsuitable for legitimate business verification; (6) Privacy policy is vague and customer data handling is ambiguous; (7) Emphasizes crypto payments and non-standard payment methods; (8) New domain and recent TLS certs, with minimal independent reputation or reviews. These collectively indicate a high likelihood the site is a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  2341,
+    "prompt_tokens":  823,
+    "completion_tokens":  1518,
+    "total_cost":  0.0
+}

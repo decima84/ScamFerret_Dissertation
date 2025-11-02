@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://test.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain and URL indicate a non-public development/staging environment (contains \u0027test\u0027, \u0027magento\u0027, \u0027staging\u0027) which is a red flag for company legitimacy and website quality. Access to the exact URL failed (no HTTP response), so content, pricing, and payment methods could not be verified. WHOIS shows privacy-protected registration and recent creation (no verifiable company info). DNS/certificate records show minimal or recent activity and certificates issued for subdomains (typical of test hosts). Web searches return no business listings, reviews, or trustworthy references (absence on review sites). Combined indicators: (4) Company Legitimacy - privacy WHOIS and staging subdomain; (6) Website Quality - exposed staging/test environment and inaccessible production content; (7) Credibility Signals - no reviews, privacy-protected WHOIS, recent registration; (9) Presence/History - no entries on known review sites. Because the site is either a misconfigured staging site or a setup intended to mimic a storefront without legitimate company/contact or verified presence, it should be treated as fraudulent / unsafe for transactions."
+                     },
+    "total_tokens":  2106,
+    "prompt_tokens":  950,
+    "completion_tokens":  1156,
+    "total_cost":  0.0
+}

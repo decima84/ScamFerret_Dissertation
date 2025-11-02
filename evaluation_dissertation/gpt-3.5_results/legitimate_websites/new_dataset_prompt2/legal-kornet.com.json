@@ -1,0 +1,9 @@
+{
+    "target_url": "https://legal-kornet.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about legal services, mentions the licenses of their lawyers, has a professional layout, and no signs of typical scam characteristics."
+    }
+}

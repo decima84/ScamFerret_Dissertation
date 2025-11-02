@@ -1,0 +1,9 @@
+{
+    "target_url": "https://chainbrooklimited.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website promotes unrealistic guaranteed returns, referral bonuses, and investment plans with high returns. The mention of a 24/7 live support team and lack of verifiable company information are red flags indicating a potential scam."
+    }
+}

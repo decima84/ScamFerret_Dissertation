@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://gov.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Inconclusive. The lack of text content and hyperlinks on http://gov.stockfund.co prevents a definitive determination of whether it is a scam website."
+}

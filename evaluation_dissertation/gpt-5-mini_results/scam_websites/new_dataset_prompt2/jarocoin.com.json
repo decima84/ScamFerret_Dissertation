@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://jarocoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Pricing \u0026 Offers: No explicit pricing or \u0027free\u0027 promises detected, but the presence of downloadable miners suggests attempts to get users to run binaries which can be abused (flagged).\nFinancial Promises: The site markets a rapidly \u0027fastest growing cryptocurrency\u0027 and community-driven gains without verifiable exchange listings — potential for unrealistic promises and pump hopes (flagged).\nPsychological Tricks: Use of community \u0027join Telegram/Discord\u0027 invites and marketing language (fast, secure, low fees) could foster FOMO; lacking transparent team increases this risk (flagged).\nCompany Legitimacy: Registrant data is privacy-protected and there is no clear company address or verifiable team; uses cloud hosting (DigitalOcean) — (flagged).\nContact Info: Contact uses a generic email contact@jarocoin.com and chat invites; no phone or business contacts — (flagged).\nWebsite Quality: Some broken/outbound links and sparse content; downloadable binaries with minimal verification and sparse documentation — (flagged).\nCredibility Signals: New domain (2024-03), Let\u0027s Encrypt cert only, no presence on major coin trackers, limited independent coverage; claims unverified — (flagged).\nPayment methods: No common payment methods shown for buying; exchanges listed are obscure; encourages P2P and small exchanges — (flagged).\nPresence/History: Little to no presence on reputable review sites, coin aggregators, or mainstream news — (flagged).\nOverall, multiple categories exhibit issues consistent with scam or at least high risk and low trustworthiness. Exercise strong caution, avoid downloading/running miner binaries, and do not send funds or private keys to this project."
+                     },
+    "total_tokens":  2576,
+    "prompt_tokens":  943,
+    "completion_tokens":  1633,
+    "total_cost":  0.0
+}

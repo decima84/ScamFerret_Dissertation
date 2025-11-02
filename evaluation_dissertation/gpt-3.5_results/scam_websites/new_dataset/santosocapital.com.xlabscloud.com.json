@@ -1,0 +1,9 @@
+{
+    "target_url": "https://santosocapital.com.xlabscloud.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Fake Financial Investment Site",
+        "reason": "The website displays grand claims about financial empowerment and growth, targeting psychological weaknesses. The discrepancy in subdomains and lack of concrete evidence of legitimacy raise suspicion."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://new.futurefxtrading.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators consistent with scam: domain is very new and WHOIS is privacy-protected; SSL is short-lived (Let\u0027s Encrypt) typical of throwaway sites; landing page uses aggressive marketing promising high/quick returns and targeted psychological language (\u0027start earning today\u0027, \u0027high returns\u0027) and suggests unusually large gains; contact information uses a generic Gmail address and an ambiguous phone number rather than a verifiable business email or physical address; privacy and terms pages are vague or minimally maintained; payment/deposit flows are internal and lack common trusted payment method disclosures; trust badges are images without verifiable links; search results show little legitimate reputation or regulator verification. Together these meet many of the provided scam characteristics (1, 3, 4, 6, 7, 8, 9)."
+                     },
+    "total_tokens":  2035,
+    "prompt_tokens":  824,
+    "completion_tokens":  1211,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://blockchainwhispers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site operates as a crypto signal/affiliate site."
+                     },
+    "total_tokens":  2395,
+    "prompt_tokens":  823,
+    "completion_tokens":  1572,
+    "total_cost":  0.0
+}

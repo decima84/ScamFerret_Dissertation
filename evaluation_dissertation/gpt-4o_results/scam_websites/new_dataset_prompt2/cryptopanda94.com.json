@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptopanda94.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website makes exaggerated claims about financial gains, uses motivational language targeting psychological weaknesses, lacks transparency on its methods, provides ambiguous customer information privacy policies, and has vague contact methods."
+                     }
+}

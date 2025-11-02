@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://mydogemining.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information provided, the website https://mydogemining.com does not exhibit characteristics of a scam website. It appears to be a legitimate platform offering Dogecoin mining services."
+}

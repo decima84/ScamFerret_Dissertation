@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paruo.bitclub.group",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promotes unrealistic returns through mining and referral bonuses, lacks credibility signals, and has characteristics typical of scam websites."
+    }
+}

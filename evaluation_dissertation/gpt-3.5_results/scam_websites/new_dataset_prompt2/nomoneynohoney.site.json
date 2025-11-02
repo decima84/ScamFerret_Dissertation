@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nomoneynohoney.site",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site promoting meme token",
+        "reason": "The website exhibits characteristics of a scam website, including promises of high returns, lack of company information, use of psychological tricks, and disclaimer about the speculative nature of the investment."
+    }
+}

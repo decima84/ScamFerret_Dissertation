@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradeforx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site claims a registered company and Hong Kong address but no registry match; domain is very new; contact phone looks like a generic placeholder; emails use basic mail provider; privacy/AML/terms are vague; social links are non-existent and there is no third-party verification (CoinMarketCap/CoinGecko/press). These factors match several scam indicators (4, 6, 7, 9) and point to a likely fraudulent crypto exchange."
+                     },
+    "total_tokens":  4968,
+    "prompt_tokens":  822,
+    "completion_tokens":  4146,
+    "total_cost":  0.0
+}

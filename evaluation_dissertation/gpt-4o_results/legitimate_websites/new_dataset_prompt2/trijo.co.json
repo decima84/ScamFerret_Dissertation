@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://trijo.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A",
+                         "reason":  "It looks trustworthy as it uses a secure HTTPS connection with a valid certificate."
+                     }
+}

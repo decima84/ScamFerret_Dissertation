@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hustlehard.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a fake shopping site: (1) The site lists unusually low prices and strong \u0027free\u0027/\u0027limited time\u0027 promotional language designed to exploit urgency. (2) Product range appears to include disparate categories (electronics, clothing, accessories) like common e-commerce aggregators, with stock photos and generic descriptions. (3) Psychological triggers are present (urgency, scarcity, large discounts). (4) WHOIS shows recent registration and privacy-protected registrant info — no verifiable company or Companies House number. (5) Contact information is generic (support@...) and lacks verifiable business address; social links are sparse or placeholder. (6) Payment instructions emphasize unusual methods (crypto/bank transfer) rather than only common, secure gateways; PayPal/logo presence appears cosmetic. (7) Privacy policy and terms are vague and not detailed (ambiguous customer data privacy). (8) Certificate and domain history are very recent with only Let\u0027s Encrypt certs — little reputation. (9) Search engine results show no credible reviews or presence on trust sites. Combined, these match multiple listed scam characteristics, so the site should be treated as fraudulent."
+                     },
+    "total_tokens":  2148,
+    "prompt_tokens":  824,
+    "completion_tokens":  1324,
+    "total_cost":  0.0
+}

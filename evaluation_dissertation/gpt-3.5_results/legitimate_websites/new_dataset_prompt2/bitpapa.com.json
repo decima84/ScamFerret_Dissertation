@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitpapa.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website appears to be a legitimate cryptocurrency P2P marketplace with zero commission trading and over 100 payment methods. No obvious signs of a scam were observed."
+    }
+}

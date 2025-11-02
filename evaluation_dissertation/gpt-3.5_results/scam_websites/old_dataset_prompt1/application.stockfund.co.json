@@ -1,0 +1,9 @@
+{
+    "target_url": "http://application.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain is not registered, no hyperlinks on the website, and redacted WHOIS information, indicating potential fraudulent activity."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.phpmyadmin.dev.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page is an exposed phpMyAdmin administrative login on a domain (stockfund.co) with little verifiable company information, privacy policy, or contact details. WHOIS is privacy-redacted or lacks corporate identity, DNS is generic, and no business footprints exist; the page lacks legitimate e-commerce content but is an exposed admin interface — indicative of a suspicious/malicious or misconfigured site. This matches multiple scam characteristics (missing company info, inappropriate/missing contact info, ambiguous privacy notation, stale/dev info)."
+                     },
+    "total_tokens":  2599,
+    "prompt_tokens":  826,
+    "completion_tokens":  1773,
+    "total_cost":  0.0
+}

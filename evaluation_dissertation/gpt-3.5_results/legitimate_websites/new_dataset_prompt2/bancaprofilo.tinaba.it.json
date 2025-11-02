@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bancaprofilo.tinaba.it",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://bancaprofilo.tinaba.it does not show clear indicators of being a scam website based on the provided information."
+}

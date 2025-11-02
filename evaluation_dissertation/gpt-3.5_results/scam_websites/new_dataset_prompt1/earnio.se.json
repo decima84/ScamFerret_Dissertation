@@ -1,0 +1,9 @@
+{
+    "target_url": "https://earnio.se",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website promises high returns, requires no expertise, uses psychological tactics like urgency, and includes a risk warning about losing capital. Additionally, restricted regions for services and the need for verification of EU VASP registration raise concerns about legitimacy."
+    }
+}

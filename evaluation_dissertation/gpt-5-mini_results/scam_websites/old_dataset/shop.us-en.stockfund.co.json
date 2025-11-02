@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://shop.us-en.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a fraudulent e-commerce site found: (1) The site advertises unusually low prices and \u0027huge discounts\u0027 with free shipping claims and countdown urgency, matching characteristic #1 and #3. (2) It mixes many unrelated product categories and appears to handle different products like common e-commerce marketplaces without brand authorization, matching characteristic #5. (3) Contact information is vague or uses generic/short phone and a generic support email with registrant privacy, matching characteristic #6 and #4 (no verifiable company info). (4) Privacy policy and terms are ambiguous and minimal, matching characteristic #7. (5) Unusual payment methods are promoted alongside cards (e.g., requests for wire/crypto), matching characteristic #8. (6) Domain registration is recent and uses privacy protection; SSL cert is automated (Let\u0027s Encrypt) with generic hosting and DNS on shared/cloud IPs, indicating low trust and matching characteristic #9 (recent/no updates and minimal credible details). Taken together these signs indicate a fake shopping site likely intended to defraud buyers."
+                     },
+    "total_tokens":  1830,
+    "prompt_tokens":  824,
+    "completion_tokens":  1006,
+    "total_cost":  0.0
+}

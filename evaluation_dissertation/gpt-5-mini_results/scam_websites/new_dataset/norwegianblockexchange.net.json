@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://norwegianblockexchange.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site displays multiple scam indicators: unrealistic promises (free BTC, 100% bonus, guaranteed profits), urgent psychological pushes, unverifiable or false regulatory/license claims, mismatched/outdated privacy info, WHOIS privacy with a very recent domain, vague/insufficient contact details, and no corroboration from Norway\u0027s financial regulator or company register."
+                     },
+    "total_tokens":  4039,
+    "prompt_tokens":  823,
+    "completion_tokens":  3216,
+    "total_cost":  0.0
+}

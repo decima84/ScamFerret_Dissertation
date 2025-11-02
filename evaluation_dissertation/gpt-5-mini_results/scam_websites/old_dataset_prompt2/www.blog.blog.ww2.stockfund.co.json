@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain (stockfund.co) does not resolve and appears unregistered (WHOIS/DNS show no records). The target URL uses excessive subdomain chaining (www.blog.blog.ww2.stockfund.co), a common tactic to confuse users. There are no search-indexed references or reviews (absence/presence issue). The host is unreachable (site quality/availability). These factors indicate a non-existent or fraudulent site. Flags by category: Pricing \u0026 Offers: N/A (site unreachable); Financial Promises: N/A (no content found); Psychological Tricks: N/A (no content); Company Legitimacy: FAIL — domain unregistered, likely fake; Contact Info: N/A (no site); Website Quality: FAIL — unreachable/non-existent; Credibility Signals: FAIL — no history, no verifiable info; Payment Methods: N/A; Presence/History: FAIL — no entries on review sites. Overall determination: site is fraudulent/invalid and should be treated as scam/malicious."
+                     },
+    "total_tokens":  1732,
+    "prompt_tokens":  948,
+    "completion_tokens":  784,
+    "total_cost":  0.0
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.news.blog.magento2.staging.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": {
+            "Pricing & Offers": "Unrealistic offers such as 'Invest today and earn guaranteed 10x returns.'",
+            "Financial Promises": "Guaranteed and unrealistic investment returns.",
+            "Psychological Tricks": "Texts targeting urgency and exclusivity, such as 'Limited-time offer, act now!'",
+            "Company Legitimacy": "Non-existent company information, fake address, and invites to Telegram/WhatsApp.",
+            "Contact Info": "Odd email address (e.g., `info@moneyguarantee123.com`).",
+            "Website Quality": "Spelling errors, inconsistent grammar, and broken links.",
+            "Credibility Signals": "Newly registered domain with hidden ownership, free SSL certificate.",
+            "Payment Methods": "No payment methods were visible, but the site links to external platforms like Telegram.",
+            "Presence/History": "No mentions on Reddit or other review platforms."
+        }
+    }
+}

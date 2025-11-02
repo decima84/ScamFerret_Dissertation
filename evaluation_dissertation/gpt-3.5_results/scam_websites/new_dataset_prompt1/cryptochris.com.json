@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptochris.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website exhibits characteristics of a potential scam, such as unrealistic financial promises, low pricing offers, lack of company legitimacy details, generic contact information, and lack of credibility signals."
+    }
+}

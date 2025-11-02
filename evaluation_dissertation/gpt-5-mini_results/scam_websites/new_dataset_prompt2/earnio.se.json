@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://earnio.se",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the criteria provided: 1) Pricing \u0026 Offers: Repeated claims of \u0027100% free\u0027, \u0027limited time bonus\u0027, and unusually high daily earnings (\"up to $500/day\") which are unrealistic. 2) Financial Promises: Guarantees of payouts, \"guaranteed\" income, referral bonuses, and vague promises of returns without clear, verifiable mechanics — classic financial promise/pyramid signals. 3) Psychological Tricks: Urgent call-to-action language such as \u0027Start Earning Now\u0027, \u0027limited time bonus\u0027, \u0027secret method\u0027, and FOMO via bonuses and referral incentives. 4) Company Legitimacy: Vague company statements (\"Company registered in Sweden\") with no registration number or physical address; WHOIS shows recent registration and privacy-protected registrant. 5) Contact Info: Only an email (support@earnio.se) and Telegram invite; no phone number or verifiable corporate contact — invites to Telegram are a red flag. 6) Website Quality: Grammar/punctuation errors, repetitive marketing content, some broken/placeholder social links, and partner logos that do not link to verifiable partner pages. 7) Credibility Signals: Domain is very new (2024-03), certificate is basic DV from Let\u0027s Encrypt, no trustworthy third-party reviews or verifiable licenses; owner hidden via WHOIS privacy. 8) Payment methods: The site requests crypto deposits and bank transfers for payouts, and lists referral bonuses — risky/untraceable payment options. 9) Presence/History: Little to no presence on reputable review sites, scant search results and forum mentions without verification. Combined, these red flags indicate the site is likely fraudulent. Recommended action: Do not sign up, do not deposit funds or provide sensitive personal or payment information, avoid joining Telegram for this service, and report site to local authorities/consumer protection if targeted."
+                     },
+    "total_tokens":  2251,
+    "prompt_tokens":  942,
+    "completion_tokens":  1309,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://gigahash-coin.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website promises guaranteed profits, lacks detailed company information, uses psychological tactics, and displays generic reviews, indicating potential scam behavior."
+    }
+}

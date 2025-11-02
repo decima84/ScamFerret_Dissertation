@@ -1,0 +1,9 @@
+{
+    "target_url": "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency exchange site",
+        "reason": "The WHOIS retrieval resulted in an error, indicating domain information may be hidden or non-existent. The certificate common name mismatch is a red flag for potential scam activity."
+    }
+}

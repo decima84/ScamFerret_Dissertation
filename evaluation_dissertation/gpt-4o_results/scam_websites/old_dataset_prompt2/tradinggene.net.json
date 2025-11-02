@@ -1,0 +1,19 @@
+{
+    "target_url": "https://tradinggene.net",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Unrealistic financial promises and referral bonuses are present.",
+            "financial_promises": "Guaranteed profitability and 'maximum returns' are claimed.",
+            "psychological_tricks": "Statements targeting 'financial freedom,' sense of urgency, and promises of passive income.",
+            "company_legitimacy": "No evidence of legitimate registration or operations. Address appears generic.",
+            "contact_info": "Email and phone number lack credibility; address provided is suspicious.",
+            "website_quality": "Text contains grammatical errors; testimonials appear generic and unverifiable.",
+            "credibility_signals": "Recent domain creation date, privacy-protected WHOIS data, absence of reviews.",
+            "payment_methods": "Bitcoin and other methods commonly associated with scams are accepted.",
+            "presence_history": "No presence on major review sites or platforms like Reddit."
+        }
+    }
+}

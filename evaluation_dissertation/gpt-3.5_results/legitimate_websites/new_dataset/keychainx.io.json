@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://keychainx.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if the URL https://keychainx.io is a scam website or not due to invalid or incomplete response."
+}

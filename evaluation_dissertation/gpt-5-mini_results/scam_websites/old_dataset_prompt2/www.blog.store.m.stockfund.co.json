@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.store.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: \n- Pricing \u0026 Offers: Unable to load the page so no direct pricing seen, but domain uses \u0027stockfund\u0027 suggesting financial offers; absence of content prevents verification of legitimate offers (flagged). \n- Financial Promises: Domain implies financial/investment service; combined with recent registration and privacy WHOIS, this is consistent with high-risk financial scam domains (flagged). \n- Psychological Tricks: Could not retrieve page content to check for urgency/FOMO wording, but typical for throwaway investment domains (suspect). \n- Company Legitimacy: WHOIS shows recent registration and registrant privacy/generic details; domain structure (www.blog.store.m...) is unusual and likely intended to mimic legitimate multi-level subdomains to confuse users (flagged). \n- Contact Info: Page unreachable so contact info couldn\u0027t be validated; absence of reachable site is itself suspicious (flagged). \n- Website Quality: Site did not resolve / timed out, indicating non-existent or transient site—common in scam operations that spin up and down (flagged). \n- Credibility Signals: No presence on known review sites; no verifiable history; likely no legitimate certificates or trusted seals (flagged). \n- Payment Methods: Could not verify due to unreachable site; transient domains often use unsafe/uncommon payment methods (suspect). \n- Presence/History: Sparse or no search results and recent domain registration indicate new/suspicious site (flagged). \nOverall assessment: The domain is high risk and should be treated as a scam. Avoid interacting with it, do not provide personal or financial information, and block the domain."
+                     },
+    "total_tokens":  1946,
+    "prompt_tokens":  946,
+    "completion_tokens":  1000,
+    "total_cost":  0.0
+}

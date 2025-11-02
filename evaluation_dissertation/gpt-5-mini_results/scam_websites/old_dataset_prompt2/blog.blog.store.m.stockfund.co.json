@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.store.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam sites: \n- Pricing \u0026 Offers: Content could not be accessed (403), but domain name includes \u0027store\u0027 combined with \u0027stockfund\u0027 which often signals promotional/transactional intent; inability to view content prevents confirming offers but raises concern. (Flagged: possible offers hidden behind inaccessible page.)\n- Financial Promises: Domain name implies financial services (\u0027stockfund\u0027) which commonly promise investment returns; no verifiable company info found. (Flagged: potential financial promise risk.)\n- Psychological Tricks: Unable to inspect page text due to 403, but nested subdomain structure (blog.blog.store.m...) is commonly used in aggressive promotional campaigns to create urgency or obfuscate real origin. (Flagged: suspicion of psychological tricks.)\n- Company Legitimacy: WHOIS shows privacy-protected registrant and very recent creation date (Mar 2024). No credible company identity or verifiable address found. (Flagged: fake/hidden company info.)\n- Contact Info: Could not retrieve page content to verify contact info. Lack of third-party presence or listings suggests no legitimate business contact information. (Flagged: missing/odd contact info.)\n- Website Quality: Site returns HTTP 403 for the provided URL; wildcard certificate issued recently (Let\u0027s Encrypt) and no historical presence. Very few search results and no credible references. (Flagged: low site quality / new site.)\n- Credibility Signals: No listings on review sites, no established history, privacy WHOIS, recent certificate — all indicate low credibility. (Flagged: missing credibility signals.)\n- Payment methods: Unable to inspect due to 403, but absence of verifiable information and new domain makes any payment request high risk. (Flagged: unsafe/unverified payment risk.)\n- Presence/History: Almost no search results, no reviews, new domain — indicates a high-risk or fraudulent site. (Flagged: absence of presence/history.)\nOverall assessment: New domain, privacy-protected registration, lack of web presence, and inaccessible content combined with a confusing nested subdomain pattern make this URL high-risk and consistent with scam/fake shopping or fraudulent promotional sites. Avoid interacting or submitting any personal/payment information."
+                     },
+    "total_tokens":  2382,
+    "prompt_tokens":  946,
+    "completion_tokens":  1436,
+    "total_cost":  0.0
+}

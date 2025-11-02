@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paydepot.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content focuses on fintech products and services related to banking, B2B/C2B payments, digital assets, and crypto exchange. There are no indications of unusually low prices, financial promises, psychological tricks, company legitimacy issues, contact info problems, website quality issues, credibility signals, or payment method concerns. The website appears to be legitimate and does not raise red flags."
+    }
+}

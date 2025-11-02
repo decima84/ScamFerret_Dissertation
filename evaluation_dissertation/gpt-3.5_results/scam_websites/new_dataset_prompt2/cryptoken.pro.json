@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoken.pro",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake Investment Opportunity",
+        "reason": "The website showcases financial promises, psychological tricks, lack of company legitimacy, fake credibility signals, and uncommon payment methods."
+    }
+}

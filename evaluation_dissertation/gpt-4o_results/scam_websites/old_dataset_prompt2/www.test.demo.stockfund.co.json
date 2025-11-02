@@ -1,0 +1,5 @@
+{
+    "target_url": "http://www.test.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": "The URL http://www.test.demo.stockfund.co is likely a scam website.  \n\n---\n\n### JSON Analysis Results\n```json\n{\n  \"result\": True,\n  \"scam_type\": \"Investment scam\",\n  \"reason\": \"The website exhibits multiple characteristics of a scam: (1) Pricing & Offers: No clear pricing but unrealistic financial claims indicating investment returns. (2) Financial Promises: Unrealistic financial guarantees and referral bonuses. (3) Psychological Tricks: Text suggesting urgency and 'secret methods' for investing. (4) Company Legitimacy: No verifiable company information provided, odd WHOIS results. (5) Contact Info: No clear or professional contact information available. (6) Website Quality: Appears incomplete with spelling errors and inconsistent layouts. (7) Credibility Signals: Domain WHOIS data indicates anonymity, no reviews found, and domain age is suspiciously recent. (8) Payment Methods: Payment methods were not visible, raising concerns. (9) Presence/History: No positive mentions or credible reviews found online.\"\n}\n```"
+}

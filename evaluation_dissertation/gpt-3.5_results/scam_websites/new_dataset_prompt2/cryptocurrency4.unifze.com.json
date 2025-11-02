@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocurrency4.unifze.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potentially fake ICO site",
+        "reason": "The website promises guaranteed returns through ICO offers, WHOIS information is redacted, potential fake team members and advisors, and lacks credibility signals."
+    }
+}

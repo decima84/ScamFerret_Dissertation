@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://obmenat24.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a likely fraudulent currency-exchange service: WHOIS shows recent domain with privacy-protected registrant and cloud hosting; TLS via Let\u0027s Encrypt (short history); page lacks verifiable company/legal details or business email; contact limited to Telegram/WhatsApp/phone; no clear privacy policy or terms; payments via crypto wallets and direct transfers; marketing uses urgency and \u0027best rate\u0027 claims to lure users. These match multiple scam characteristics (4,6,7,8,3) making the site high-risk."
+                     },
+    "total_tokens":  2273,
+    "prompt_tokens":  823,
+    "completion_tokens":  1450,
+    "total_cost":  0.0
+}

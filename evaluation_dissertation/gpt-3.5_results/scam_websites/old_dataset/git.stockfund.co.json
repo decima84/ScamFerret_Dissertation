@@ -1,0 +1,15 @@
+{
+    "target_url": "http://git.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": {
+            "Website Quality": "The website may have broken links, spelling/grammar errors, inconsistent logos, or outdated information.",
+            "Company Legitimacy": "The website may provide information on non-existent companies, fake addresses, odd phone numbers, or invite users to join suspicious chat platforms like Telegram/Whatsapp/WeChat.",
+            "Credibility Signals": "The website may display fake awards, generic reviews, unverifiable licenses, or fail to update information consistently.",
+            "Contact Info": "The inquiry phone number and email address may be odd or not appropriate for business use.",
+            "Presence/History": "The absence of entries on known review websites may indicate a new or suspicious site."
+        }
+    }
+}

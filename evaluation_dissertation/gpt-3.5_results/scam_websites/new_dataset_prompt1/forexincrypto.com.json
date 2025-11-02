@@ -1,0 +1,9 @@
+{
+    "target_url": "https://forexincrypto.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website displays financial promises of guaranteed returns, utilizes psychological tricks in testimonials, lacks verifiable company information, mentions unique payment methods, and provides potentially fabricated testimonials."
+    }
+}

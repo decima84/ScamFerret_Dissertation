@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://relayprime.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits characteristics of a scam site, including unrealistic financial claims, psychological targeting, ambiguous privacy information, unusual payment methods, private WHOIS registration, and community reports of fraudulent activity."
+                     }
+}

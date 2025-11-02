@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://oneminers.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the characteristics of scam websites, the website https://oneminers.com does not appear to be a scam. It seems to be a legitimate cryptocurrency mining and hosting website."
+}

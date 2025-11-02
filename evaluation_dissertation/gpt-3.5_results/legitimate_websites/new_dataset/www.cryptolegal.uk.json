@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.cryptolegal.uk",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.cryptolegal.uk does not show any signs of being a scam website based on the content analysis."
+    }
+}

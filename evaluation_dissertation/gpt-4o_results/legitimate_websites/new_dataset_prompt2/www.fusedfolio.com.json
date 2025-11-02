@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.fusedfolio.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website offers cryptocurrency portfolio tracking services and does not exhibit indicators of a scam such as unusually low prices, unrealistic monetary claims, ambiguous privacy notations, or suspicious payment methods. The contact email is appropriate for business use, and no evidence of scam characteristics was found in user reviews or WHOIS data."
+    }
+}

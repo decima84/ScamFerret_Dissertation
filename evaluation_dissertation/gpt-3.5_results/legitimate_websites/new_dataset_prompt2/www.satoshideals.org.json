@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.satoshideals.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake website",
+        "reason": "The website returned a 404 error, indicating it does not exist or has been taken down, a common characteristic of scam websites."
+    }
+}

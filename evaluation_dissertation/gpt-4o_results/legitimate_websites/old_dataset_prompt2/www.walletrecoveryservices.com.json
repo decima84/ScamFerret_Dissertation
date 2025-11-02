@@ -1,0 +1,19 @@
+{
+    "target_url": "https://www.walletrecoveryservices.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not a scam",
+        "reason": {
+            "Pricing & Offers": "No indication of unusually low prices or unrealistic claims. The service charges 20% for successful wallet recovery, which is within reasonable bounds for such services.",
+            "Financial Promises": "No guarantees of unrealistic returns or pyramid schemes detected. The service operates on brute force password recovery, which is explained transparently.",
+            "Psychological Tricks": "No use of urgency or fear tactics. The service explains its process and risks honestly.",
+            "Company Legitimacy": "The website claims to have operated since 2013, supported by matching domain creation date in WHOIS records. The registrant uses privacy protection, but this is common and not inherently suspicious.",
+            "Contact Info": "Contact information includes a Gmail email address, which may seem informal for a business, but is actively referenced in positive reviews and customer interactions.",
+            "Website Quality": "No spelling or grammar errors detected. The site layout and content appear professional and consistent.",
+            "Credibility Signals": "Credibility is established through multiple positive reviews on Reddit, Trustpilot, and Bitcointalk forums. There is no evidence of fake awards or unverifiable licenses.",
+            "Payment Methods": "The payment method (20% commission) is transparent and standard for this type of service.",
+            "Presence/History": "The service has a long history of positive reviews across trusted platforms, with user testimonials confirming successful wallet recoveries."
+        }
+    }
+}

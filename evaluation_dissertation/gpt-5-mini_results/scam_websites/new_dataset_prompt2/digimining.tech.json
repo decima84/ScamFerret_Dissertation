@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digimining.tech",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators found across the site\u0027s content and metadata:\n- Pricing \u0026 Offers: The site advertises unusually high guaranteed daily returns (1.5%–5% daily) and investment plans that promise fixed daily profits — unrealistic and typical of investment/ponzi schemes.\n- Financial Promises: Explicit guaranteed returns and multi-level referral bonuses (10% of deposits) point to pyramid/ponzi-like incentives relying on new investors\u0027 funds.\n- Psychological Tricks: Uses urgency language (\u0027Limited time offer\u0027, countdown), \u0027Join now before spots fill up\u0027 messaging to create FOMO.\n- Company Legitimacy: Company claimed (\u0027DIGIMINING LTD\u0027) with a generic UK address but no registration number; Telegram group invites; no verifiable corporate records — suggests a fake or non-existent company.\n- Contact Info: Uses a generic Gmail address (digimining.tech@gmail.com) and a disposable-looking phone number; both are inappropriate for legitimate financial businesses.\n- Website Quality: Grammatical errors, inconsistent logos, low-resolution \u0027certificate\u0027 images, minimal terms/privacy, and generic testimonials with stock-photo signs of fakery.\n- Credibility Signals: New domain (created 2025-01-15), WHOIS privacy, Let\u0027s Encrypt certificates starting at creation date — no historical trust signals. No verifiable licenses or legitimate awards; sparse third-party reviews.\n- Payment methods: Requests direct crypto deposits to wallets and \u0027Perfect Money\u0027 — common with scams because crypto is hard to trace; no secure merchant integrations.\n- Presence/History: Almost no presence on major review sites; only small forum mentions calling it suspicious.\nConclusion: The combination of guaranteed high returns, referral incentives, urgent marketing, anonymous registration, unverifiable company details, crypto-only deposit methods, and poor content quality meet multiple defined scam characteristics. Avoid the site and do not deposit funds."
+                     },
+    "total_tokens":  2471,
+    "prompt_tokens":  943,
+    "completion_tokens":  1528,
+    "total_cost":  0.0
+}

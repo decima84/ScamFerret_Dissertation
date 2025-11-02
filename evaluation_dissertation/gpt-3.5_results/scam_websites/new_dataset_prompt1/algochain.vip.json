@@ -1,0 +1,9 @@
+{
+    "target_url": "https://algochain.vip/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://algochain.vip/ provides detailed information about their services, team, and mission, which adds to its credibility. Additionally, they offer information on how their AI trading technology works and their investment strategies. The contact information provided includes physical office addresses in Dubai and London, along with phone numbers and email addresses."
+    }
+}

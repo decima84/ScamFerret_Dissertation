@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockearner.com.au",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website 'https://blockearner.com.au' shows no evidence of scam characteristics. The company provides legitimate services, has verifiable credibility signals (e.g., licensing, awards), appropriate contact information, and standard business practices. WHOIS data confirms its legitimacy, and there are no red flags in pricing, offers, or psychological tactics."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.www2.db.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain http://www.www2.db.stockfund.co does not resolve (DNS lookup and WHOIS returned no data and HTTP access failed). The use of an odd chained subdomain (www.www2.db...) is highly suspicious. Unreachable or non-existent domains commonly indicate fake/abandoned scam sites (characteristic 4: information on non-existent companies). The lack of any server response also implies the site cannot provide valid business information or updated content (characteristic 9). Other scam indicators (unusual contact info, payment methods, psychological text) could not be checked due to non-resolution, but the domain\u0027s nonexistence is sufficient to treat it as unsafe."
+                     },
+    "total_tokens":  1456,
+    "prompt_tokens":  825,
+    "completion_tokens":  631,
+    "total_cost":  0.0
+}

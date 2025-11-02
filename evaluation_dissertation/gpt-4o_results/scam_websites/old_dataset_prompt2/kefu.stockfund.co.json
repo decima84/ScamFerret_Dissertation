@@ -1,0 +1,19 @@
+{
+    "target_url": "http://kefu.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of returns and referral bonuses.",
+            "Financial Promises": "Guaranteed financial returns and pyramid scheme elements.",
+            "Psychological Tricks": "Sense of urgency and targeting human weaknesses.",
+            "Company Legitimacy": "No public registrant details; very recent domain registration.",
+            "Contact Info": "Generic inquiry email and odd phone number.",
+            "Website Quality": "No major issues in quality but promotes unsafe practices.",
+            "Credibility Signals": "Negative reviews on Reddit and Twitter; no legitimate certifications.",
+            "Payment Methods": "Not specified but likely unsafe based on referral schemes.",
+            "Presence/History": "Newly registered domain with negative public sentiment."
+        }
+    }
+}

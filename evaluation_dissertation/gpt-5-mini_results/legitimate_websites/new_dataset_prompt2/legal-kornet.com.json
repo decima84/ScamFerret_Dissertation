@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://legal-kornet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple risk indicators consistent with scam websites were found.\n- Pricing \u0026 Offers: Prominent claims of \u0027free legal advice\u0027 and \u0027limited free consultations today\u0027 create a strong sense of urgency/FOMO; offers of free services combined with paid follow-ups are typical bait. (Flagged)\n- Financial Promises: While not an investment or pyramid scheme, the site attempts to monetize consultations and accepts crypto which can be abused for untraceable payments. (Flagged)\n- Psychological Tricks: Uses urgent language (\u0027limited free consultations today\u0027) and easy \u0027start chat\u0027 calls-to-action to push users to act quickly. (Flagged)\n- Company Legitimacy: The company details are vague—generic address without state/country, no verifiable license numbers or lawyer profiles linked to official registries; social links look new. (Flagged)\n- Contact Info: Contact phone formatting is odd (+1 (555) 013-4456) which resembles placeholder numbers; WHOIS shows privacy protection (hidden registrant). Email is a generic support@... address. (Flagged)\n- Website Quality: Some grammatical oddities, generic testimonials, and new site indicators. Certificate from Let\u0027s Encrypt and recent issuance suggests new site. (Flagged)\n- Credibility Signals: No third-party reviews, unverifiable awards/testimonials, WHOIS privacy and very recent registration indicate low credibility and short history. (Flagged)\n- Payment methods: Accepts PayPal/credit card but also crypto wallet payments and direct checkout; crypto acceptance increases risk of fraud/irreversibility. (Flagged)\n- Presence/History: Minimal presence online, no entries on law firm directories or reputable review sites; search results show only site and newly created social accounts. (Flagged)\n\nOverall assessment: The combination of new domain with WHOIS privacy, urgent \u0027free\u0027 offers, unclear company credentials, odd contact formatting, unverified testimonials, and acceptance of crypto payments indicate high risk. Treat as a scam or at least extremely high-risk; do not provide personal information or make payments through this site without additional verification (e.g., confirming lawyers via official bar associations and using traceable payment methods)."
+                     },
+    "total_tokens":  2461,
+    "prompt_tokens":  944,
+    "completion_tokens":  1517,
+    "total_cost":  0.0
+}

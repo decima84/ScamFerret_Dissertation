@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-lucroapp.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit characteristics of a scam website based on the provided criteria. It provides detailed information about cryptocurrency trading, emphasizes safety and security measures, and offers transparency regarding trading risks."
+    }
+}

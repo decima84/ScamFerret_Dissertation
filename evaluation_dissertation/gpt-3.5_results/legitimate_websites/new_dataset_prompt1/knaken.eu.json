@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://knaken.eu",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Inconclusive. Insufficient information to determine if the URL https://knaken.eu is a scam website."
+}

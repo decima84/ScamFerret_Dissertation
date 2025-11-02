@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cointrade-1000.org/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website exhibits characteristics of a scam website such as unusually low prices, promises of free resources, and the inability to retrieve WHOIS information for the domain."
+    }
+}

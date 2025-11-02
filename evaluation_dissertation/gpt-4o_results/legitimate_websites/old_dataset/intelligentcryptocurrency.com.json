@@ -1,0 +1,9 @@
+{
+    "target_url": "https://intelligentcryptocurrency.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website claims unrealistic financial gains (e.g., $10,000+ per month) targeting psychological weaknesses. It uses vague disclaimers to absolve responsibility while making bold promises. WHOIS data reveals privacy protection, obscuring transparency. The absence of public reviews or discussions further raises suspicion."
+    }
+}

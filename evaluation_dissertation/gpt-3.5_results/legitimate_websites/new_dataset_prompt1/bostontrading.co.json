@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bostontrading.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://bostontrading.co shows some characteristics of a scam website, such as promises of guaranteed returns and emphasis on safety and simplicity in investing. However, the WHOIS information indicates that the domain has been registered since 2018, adding some credibility."
+}

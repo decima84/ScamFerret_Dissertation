@@ -1,0 +1,9 @@
+{
+    "target_url": "https://durangomerchantservices.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": "The website https://durangomerchantservices.com does not appear to be a scam. It provides merchant services targeting high-risk industries, has a long-established domain presence since 2001, links to legitimate social media platforms, uses a valid SSL certificate, and does not exhibit common scam characteristics such as unrealistic offers, psychological tricks, or odd contact information.\n\n### JSON Analysis Results:\n```json\n{\n  \"result\": False,\n  \"scam_type\": \"Not a scam\",\n  \"reason\": {\n    \"Pricing & Offers\": \"No unusually low prices or unrealistic claims observed.\",\n    \"Financial Promises\": \"No financial guarantees, pyramid schemes, or unrealistic investment returns.\",\n    \"Psychological Tricks\": \"No sense of urgency, fear-of-missing-out tactics, or secret methods detected.\",\n    \"Company Legitimacy\": \"Domain registered since 2001, linked to social media platforms, and provides a business address.\",\n    \"Contact Info\": \"Contact details appear legitimate (+1 (970) 259-8660, sales@durangomerchantservices.com).\",\n    \"Website Quality\": \"No broken links, grammatical errors, or outdated information found.\",\n    \"Credibility Signals\": \"Valid SSL certificate and long-standing domain registration; no fake awards or unverifiable claims detected.\",\n    \"Payment Methods\": \"Accepts standard payment types; no uncommon or unsafe methods reported.\",\n    \"Presence/History\": \"Domain established in 2001 and linked to credible social platforms.\"\n  }\n}\n```"
+    }
+}

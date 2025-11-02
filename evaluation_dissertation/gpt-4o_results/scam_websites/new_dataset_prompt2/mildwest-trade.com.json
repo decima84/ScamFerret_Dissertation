@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mildwest-trade.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high earnings claims ($10,000/month), low pricing ($99 for premium membership), psychological targeting ('get rich quick'), vague privacy policy, invalid contact information (generic email, suspicious phone number), recently registered domain with no company details, and social media reports identifying it as a scam."
+    }
+}

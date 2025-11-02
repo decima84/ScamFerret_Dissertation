@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://relai.app",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the content of the website https://relai.app, it does not exhibit any characteristics of a scam website. The website appears to be legitimate and does not raise any red flags according to the provided criteria."
+}

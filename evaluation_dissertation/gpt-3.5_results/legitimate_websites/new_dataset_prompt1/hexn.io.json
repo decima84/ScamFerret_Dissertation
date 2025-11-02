@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://hexn.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://hexn.io is a potential Crypto Asset Management Scam based on the characteristics identified in the content and domain registration information."
+}

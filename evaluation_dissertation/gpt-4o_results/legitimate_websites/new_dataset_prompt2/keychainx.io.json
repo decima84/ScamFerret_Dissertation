@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://keychainx.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "Overall, the design and secure payment options make the website appear safe."
+                     }
+}

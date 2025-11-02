@@ -1,0 +1,9 @@
+{
+    "target_url": "https://oicoin.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website makes bold claims about investing in Osmium and provides revenue participation through an ERC20 token, which is unconventional and aligns with scam indicators. The privacy policy is ambiguous, and the payment method is unusual. The registrant information is heavily redacted, and the legitimacy of the listed company 'OSMIUM GLOBAL CONSULTING d.o.o.' is uncertain."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chainbrooklimited.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site advertises investment plans with guaranteed/unrealistic returns and tiered deposit plans promising high yields. (Issue flagged)\nFinancial Promises: Promises of guaranteed/high returns, possible referral/bonus programs are present (pyramid/ponzi-style signals). (Issue flagged)\nPsychological Tricks: Uses urgency language (\"limited spots\", \"start earning today\"), FOMO and pressure to join chat groups. (Issue flagged)\nCompany Legitimacy: Company name is used but WHOIS shows privacy-protected registrant and very recent domain registration; claimed registration details on the site are unverifiable. (Issue flagged)\nContact Info: Contact email is generic (support@...), phone number formatting is odd, and the site invites users to join Telegram/WhatsApp/WeChat chats as primary contact channels. (Issue flagged)\nWebsite Quality: Some spelling/grammar inconsistencies and inconsistent presentation; lacks verifiable third-party seals and contains generic testimonials. (Issue flagged)\nCredibility Signals: No verifiable licenses or regulator links; SSL is a standard DV cert; WHOIS privacy hides ownership; domain age is recent which conflicts with credibility. (Issue flagged)\nPayment methods: Site likely requests crypto or non-standard payment methods (common for such services); checkout/signup funnels emphasize deposits. (Potential issue)\nPresence/History: Domain is new and there are no verifiable external reviews or regulator records linked on the site. (Issue flagged)\nOverall: Multiple high-risk indicators consistent with investment scam or fraudulent site. Avoid depositing funds or sharing personal/financial information and report the site to relevant authorities and hosting/registrar if necessary."
+                     },
+    "total_tokens":  2215,
+    "prompt_tokens":  943,
+    "completion_tokens":  1272,
+    "total_cost":  0.0
+}

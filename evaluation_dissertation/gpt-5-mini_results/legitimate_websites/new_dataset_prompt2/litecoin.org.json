@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://litecoin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or claims of \u0027free\u0027 products observed. Financial Promises: No guaranteed returns, pyramid/referral investment schemes, or unrealistic profit claims. Psychological Tricks: No urgency, FOMO, or \u0027secret methods\u0027 language. Company Legitimacy: Domain is long-established, and site references the open-source Litecoin project, GitHub repo, and reputable exchanges; no fake company details. Contact Info: No odd phone numbers or inappropriate emails on site; community contact via standard social channels (Twitter/X, Reddit, GitHub). Website Quality: Professional content, minimal grammar issues, working links, consistent branding. Credibility Signals: Site links to verifiable GitHub code, well-known exchanges and hardware wallets, and is cited by reputable crypto media; WHOIS shows long registration consistent with legitimate project. Payment Methods: No unusual or unsafe payment requests; standard crypto guidance and exchange links. Presence/History: Strong presence across major crypto outlets and community platforms; not a newly created or unknown domain. Overall assessment: litecoin.org matches legitimate project signals; no scam indicators per the provided characteristics."
+                     },
+    "total_tokens":  2317,
+    "prompt_tokens":  942,
+    "completion_tokens":  1375,
+    "total_cost":  0.0
+}

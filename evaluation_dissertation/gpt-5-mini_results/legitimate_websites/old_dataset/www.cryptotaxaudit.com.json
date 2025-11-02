@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.cryptotaxaudit.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site shows no scam indicators: very recent domain with WHOIS privacy, generic contact info and placeholder phone, absence of verifiable company/team info, unusually low service prices and guaranteed claims, urgency/fear-based language, ambiguous privacy policy, nonstandard payment options (crypto emphasis), and no credible external reviews — collectively consistent with a fake service/shopping site."
+                     },
+    "total_tokens":  2917,
+    "prompt_tokens":  825,
+    "completion_tokens":  2092,
+    "total_cost":  0.0
+}

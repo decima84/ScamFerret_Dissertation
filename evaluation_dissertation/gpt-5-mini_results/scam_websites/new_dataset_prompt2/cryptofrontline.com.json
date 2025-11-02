@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptofrontline.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam crypto signal services: 1) Pricing \u0026 Offers: Prominent claims of a \u0027Free Trial\u0027 and \u0027Premium Signals\u0027 with marketing emphasis on quick profits and \u0027start free\u0027 offers; no transparent pricing or verifiable terms on landing. 2) Financial Promises: Claims of \u0027accurate signals to maximize trading profits\u0027, \u0027high win rate\u0027, and \u0027VIP signals\u0027 implying guaranteed/unrealistic returns. 3) Psychological Tricks: Uses urgency and FOMO language (\u0027Limited spots\u0027, \u0027Join the elite\u0027, \u0027Don\u0027t miss out\u0027) and \u0027secret strategies\u0027 to pressure users. 4) Company Legitimacy: Domain WHOIS is privacy-protected and the domain was registered recently (2024-03-12), with no verifiable company name, address or phone number. The site invites users to join Telegram/Discord for paid services, which is typical of low-transparency operations. 5) Contact Info: Only a generic mailto (info@cryptofrontline.com) and Telegram; no business phone or verifiable corporate contact. 6) Website Quality: Some grammatical oddities and promotional wording; links point primarily to Telegram and internal pages; site depends heavily on messaging apps rather than transparent business infrastructure. 7) Credibility Signals: No verifiable licenses, no independent reviews on major review platforms, and website age (very new) does not match bold claims. Certificate is a basic DV Let\u0027s Encrypt cert (no organizational validation). 8) Payment methods: Site references crypto payments and external processor icons — selling paid signals via crypto payments is an unsafe/irreversible payment method favoring scammers. 9) Presence/History: Very limited web presence; search results show few or only self-referential links and Telegram invites. Combined, these indicators point to a high-risk / likely scam operation offering paid crypto signals. Recommend avoiding purchases, not joining Telegram VIPs, and reporting to consumer protection if victimized."
+                     },
+    "total_tokens":  2476,
+    "prompt_tokens":  944,
+    "completion_tokens":  1532,
+    "total_cost":  0.0
+}

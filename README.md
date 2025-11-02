@@ -7,111 +7,74 @@ This is the implementation code, dataset, and evaluation results for the paper "
 
 <pre>
 .
-├── README.md
-├── dataset
-│   ├── legitimate_websites
-│   │   ├── cryptocurrency
-│   │   │   ├── sample_screenshot
-│   │   │   │   └── ...
-│   │   │   ├── toppage_html
-│   │   │   │   └── ...
-│   │   │   └── groundtruth_url.txt
-│   │   ├── investment
-│   │   │   └── ...
-│   │   ├── online_shopping_english
-│   │   │   └── ...
-│   │   ├── online_shopping_german
-│   │   │   └── ...
-│   │   ├── online_shopping_japanese
-│   │   │   └── ...
-│   │   └── technical_support
-│   │       └── ...
-│   └── scam_websites
-│       ├── cryptocurrency
-│       │   ├── sample_screenshot
-│       │   │   └── ...
-│       │   ├── toppage_html
-│       │   │   └── ...
-│       │   └── groundtruth_url.txt
-│       ├── investment
-│       │   └── ...
-│       ├── online_shopping_english
-│       │   └── ...
-│       ├── online_shopping_german
-│       │   └── ...
-│       ├── online_shopping_japanese
-│       │   └── ...
-│       └── technical_support
-│           └── ...
-├── dataset_training
-│   ├── legitimate_websites
-│   │   ├── cryptocurrency
-│   │   │   ├── toppage_html
-│   │   │   │   └── ...
-│   │   │   └── groundtruth_url.txt
-│   │   ├── investment
-│   │   │   └── ...
-│   │   ├── online_shopping_english
-│   │   │   └── ...
-│   │   └── technical_support
-│   │       └── ...
-│   └── scam_websites
-│       ├── cryptocurrency
-│       │   ├── toppage_html
-│       │   │   └── ...
-│       │   └── groundtruth_url.txt
-│       ├── investment
-│       │   └── ...
-│       ├── online_shopping_english
-│       │   └── ...
-│       └── technical_support
-│           └── ...
-├── evaluation
-│   ├── classification_accuracy.ipynb
-│   ├── geminipro_results
-│   │   ├── legitimate_websites
-│   │   │   ├── cryptocurrency
-│   │   │   ├── investment
-│   │   │   ├── online_shopping_english
-│   │   │   ├── online_shopping_german
-│   │   │   ├── online_shopping_japanese
-│   │   │   └── technical_support
-│   │   └── scam_websites
-│   │       ├── cryptocurrency
-│   │       ├── investment
-│   │       ├── online_shopping_english
-│   │       ├── online_shopping_german
-│   │       ├── online_shopping_japanese
-│   │       └── technical_support
-│   ├── gpt-3.5_results
-│   │   ├── legitimate_websites
-│   │   │   └── ...
-│   │   └── scam_websites
-│   │       └── ...
-│   ├── gpt-4_results
-│   │   ├── legitimate_websites
-│   │   │   └── ...
-│   │   └── scam_websites
-│   │       └── ...
-│   └── information_used.ipynb
-└── prompt
-│   ├── prompt_template.txt
-│   └── single-turn_prompt.txt
-└── system
-    ├── content
-    │   └──...
-    ├── logs
-    │   └── ...
-    ├── results
-    │   └──...
-    ├── screenshot
-    │   └── ...
-    ├── .env
-    ├── app.py
-    ├── docker-compose.yml
-    ├── Dockerfile
-    ├── requirements.txt
-    └── sample_urls.txt
+artifact/
+├─ README.md
+├─ LICENSE
+├─ dataset/
+├─ dataset_training/
+├─ evaluation/
+│  ├─ classification_accuracy.ipynb
+│  ├─ information_used.ipynb
+│  └─ geminipro_results/
+│     ├─ legitimate_websites/...
+│     └─ scam_websites/...
+├─ evaluation_dissertation/
+│  ├─ gpt-3.5_results/
+│  │  ├─ legitimate_websites/
+│  │  │  ├─ old_dataset/
+│  │  │  ├─ old_dataset_prompt1/
+│  │  │  ├─ old_dataset_prompt2/
+│  │  │  ├─ new_dataset/
+│  │  │  ├─ new_dataset_prompt1/
+│  │  │  └─ new_dataset_prompt2/
+│  │  └─ scam_websites/
+│  │     ├─ old_dataset/
+│  │     ├─ old_dataset_prompt1/
+│  │     ├─ old_dataset_prompt2/
+│  │     ├─ new_dataset/
+│  │     ├─ new_dataset_prompt1/
+│  │     └─ new_dataset_prompt2/
+│  ├─ gpt-4o_results/
+│  │  ├─ legitimate_websites/
+│  │  │  ├─ old_dataset/
+│  │  │  ├─ old_dataset_prompt2/
+│  │  │  ├─ new_dataset/
+│  │  │  └─ new_dataset_prompt2/
+│  │  └─ scam_websites/
+│  │     ├─ old_dataset/
+│  │     ├─ old_dataset_prompt2/
+│  │     ├─ new_dataset/
+│  │     └─ new_dataset_prompt2/
+│  ├─ gpt-5-mini_results/
+│  │  ├─ legitimate_websites/
+│  │  │  ├─ old_dataset/
+│  │  │  ├─ old_dataset_prompt2/
+│  │  │  ├─ new_dataset/
+│  │  │  └─ new_dataset_prompt2/
+│  │  └─ scam_websites/
+│  │     ├─ old_dataset/
+│  │     ├─ old_dataset_prompt2/
+│  │     ├─ new_dataset/
+│  │     └─ new_dataset_prompt2/
+│  └─ eval_metrics.py
+├─ prompt/
+├─ system/
+│  ├─ content/
+│  ├─ logs/
+│  ├─ results/
+│  └─ screenshots/
+├─ .env
+├─ app.py
+├─ docker-compose.yml
+├─ Dockerfile
+├─ requirements.txt
+├─ new_dataset.txt
+├─ old_dataset.txt
+├─ legit_new_dataset.txt
+├─ legit_old_dataset.txt
+├─ scam_new_dataset.txt
+└─ scam_old_dataset.txt
+
 
 </pre>
 
@@ -155,22 +118,46 @@ This is the implementation code, dataset, and evaluation results for the paper "
       - **cryptocurrency/**,**investment/**, **online_shopping_english/**, **online_shopping_german/**, **online_shopping_japanese/**, **technical_support/**: Follow the same structure as `geminipro_results/legitimate_websites/cryptocurrency/`, containing respective data.
     - **scam_websites/**: Contains directories related to different types of scam websites.
       - **cryptocurrency/**,**investment/**, **online_shopping_english/**, **online_shopping_german/**, **online_shopping_japanese/**, **technical_support/**: Follow the same structure as `geminipro_results/legitimate_websites/cryptocurrency/`, containing respective data.
+- **evaluation_dissertation/**: Evaluation results used for the dissertation analysis, focusing on comparing model performance (GPT-3.5, GPT-4o, and GPT-5-mini) across cryptocurrency datasets and prompt iterations. The structure mirrors the main `evaluation/` directory but includes organised results for both scam and legitimate cryptocurrency website subsets, divided by model version and prompt configuration.
+  - **gpt-3.5_results/**: Experimental results with GPT-3.5 for LLM.
+    - **legitimate_websites/**: Contains directories related to different types of legitimate websites.
+      - **old_dataset/**, **new_dataset/**: Contain baseline results using the original and updated datasets.
+      - **old_dataset_prompt1/**, **old_dataset_prompt2/**, **new_dataset_prompt1/**, **new_dataset_prompt2/**: Contain evaluation outputs for iterative prompt updates during testing.
+    - **scam_websites/**: Contains directories related to different types of scam websites.
+      - **old_dataset/**, **new_dataset/**, **old_dataset_prompt1/**, **old_dataset_prompt2/**, **new_dataset_prompt1/**, **new_dataset_prompt2/**: Follow the same structure as `legitimate_websites/`, containing respective data.
+  - **gpt-4o_results/**: Experimental results with GPT-4o for LLM.
+    - **legitimate_websites/**: Contains directories related to different types of legitimate websites.
+      - **old_dataset/**, **old_dataset_prompt2/**, **new_dataset/**, **new_dataset_prompt2/**: Contain evaluation results for the refined prompt version.
+    - **scam_websites/**: Contains directories related to different types of scam websites.
+      - **old_dataset/**, **old_dataset_prompt2/**, **new_dataset/**, **new_dataset_prompt2/**: Follow the same structure as `legitimate_websites/`, containing respective data.
+  - **gpt-5-mini_results/**: Experimental results with GPT-5-mini for LLM.
+    - **legitimate_websites/**: Contains directories related to different types of legitimate websites.
+      - **old_dataset/**, **old_dataset_prompt2/**, **new_dataset/**, **new_dataset_prompt2/**: Contain evaluation results for the refined prompt version.
+    - **scam_websites/**: Contains directories related to different types of scam websites.
+      - **old_dataset/**, **old_dataset_prompt2/**, **new_dataset/**, **new_dataset_prompt2/**: Follow the same structure as `legitimate_websites/`, containing respective data.
+  - `eval_metrics.py`: Python script for computing and comparing evaluation metrics (e.g., accuracy, precision, recall, F1-score) across_
 
 - **prompt/**: List of full prompts used in the paper.
   - `prompt_template.txt`: Prompt template used for analysis of scam websites in the proposed system.
   - `single-turn_prompt.txt`:Prompt used in the system for comparative evaluation.
 
-- **system/**: Source code for the proposed system in the paper.
-  - **content/**: The HTML content that the system saves when analyzing scam websites.
-  - **logs/**: The logs from the execution of the proposed system.
-  - **results/**: The results output by the proposed system.
-  - **screenshots/**: The screenshots that the proposed system saves when analyzing scam websites.
-  - `.env`: This .env file needs to be set with API keys, etc.
-  - `app.py`: Code that includes the processing that is the core of the system.
-  - `docker-compose.yml`: Docker compose configuration file.
-  - `Dockerfile`: Docker configuration file.
-  - `requirements.txt`: File specifying python's dependent libraries.
-  - `sample_urls.txt`: List of sample URLs for use in the proposed system input.
+- **system/**: Source code for the proposed system in the paper.  
+  - **content/**: The HTML content that the system saves when analyzing scam websites.  
+  - **logs/**: The logs from the execution of the proposed system.  
+  - **results/**: The results output by the proposed system.  
+  - **screenshots/**: The screenshots that the proposed system saves when analyzing scam websites.  
+  - `.env`: Environment configuration file containing API keys and system variables.  
+  - `app.py`: Main application script that runs the ScamFerret pipeline and processes website evaluations.  
+  - `docker-compose.yml`: Docker Compose configuration file for running the system in a containerized environment.  
+  - `Dockerfile`: Docker build configuration file.  
+  - `requirements.txt`: List of Python dependencies required to run the system.  
+  - `new_dataset.txt`: List of scam and legitimate websites used for evaluation in the new dataset.  
+  - `old_dataset.txt`: List of scam and legitimate websites used for evaluation in the old dataset.  
+  - `legit_new_dataset.txt`: Subset of legitimate websites from the new dataset.  
+  - `legit_old_dataset.txt`: Subset of legitimate websites from the old dataset.  
+  - `scam_new_dataset.txt`: Subset of scam websites from the new dataset.  
+  - `scam_old_dataset.txt`: Subset of scam websites from the old dataset.  
+
 
 - **README.md**: This readme file.
 
@@ -210,7 +197,7 @@ TWITTER_BEARER_TOKEN="xxxxxxxxxxxxxxx"
 REDDIT_CLIENT_ID="xxxxxxxxxxxxxxx"
 REDDIT_CLIENT_SECRET="xxxxxxxxxxxxxxx"
 TARGET_URL_FILE="./sample_urls.txt"
-ANALYSIS_LLM_TYPE="gpt-4"
+ANALYSIS_LLM_TYPE="gpt-35-turbo"
 ```
 
 Note: These API keys are sensitive information. Replace them with your own API keys.

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page promotes unusually large and easy earnings (\"earn up to $500 per referral\", \"No investment required\", \"Free sign-up\") and uses psychological triggers (\"Limited time offer\", \"Claim Bonus\"). It provides minimal company information, no verifiable corporate registration, and is hosted as a subdomain of a recent (2023) privacy-protected personal domain (danieldudzic.com). Contact details are inappropriate for a legitimate business (personal ProtonMail address and a suspicious placeholder phone number +1 555 0100). The privacy policy text is vague and there are no credible external references or reputational mentions online. Crypto payment methods and lack of clear, standard payment processing details further increase risk. These map to multiple scam characteristics (1, 2, 3, 4, 6, 7, 8, 9), so the site should be treated as a scam and avoided."
+                     },
+    "total_tokens":  2472,
+    "prompt_tokens":  827,
+    "completion_tokens":  1645,
+    "total_cost":  0.0
+}

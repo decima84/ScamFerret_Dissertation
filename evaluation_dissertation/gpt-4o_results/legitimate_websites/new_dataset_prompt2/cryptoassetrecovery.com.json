@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoassetrecovery.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: it targets psychological weaknesses by promising recovery of millions of dollars in crypto assets, offers free consultations, and lacks clear business contact details. Additionally, its WHOIS information is redacted, and no verification of the company's legitimacy was found through external searches."
+    }
+}

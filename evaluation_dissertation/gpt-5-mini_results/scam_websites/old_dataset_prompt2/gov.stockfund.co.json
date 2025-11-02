@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://gov.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong scam indicators found: unrealistic guaranteed returns and referral bonuses (Financial Promises); urgency and \u0027free bonuses\u0027 (Psychological Tricks); misleading use of \u0027gov\u0027 and fake government-like logos with no verifiable company registration (Company Legitimacy); only domain email and Telegram contact, no proper phone/address (Contact Info); grammar and inconsistent site quality, fake awards, and WHOIS privacy with recent domain creation (Website Quality \u0026 Credibility Signals); emphasis on crypto and transfer payments (Payment Methods); almost no legitimate third-party mentions or reviews (Presence/History). These collectively indicate a likely scam/HYIP site."
+                     },
+    "total_tokens":  2414,
+    "prompt_tokens":  943,
+    "completion_tokens":  1471,
+    "total_cost":  0.0
+}

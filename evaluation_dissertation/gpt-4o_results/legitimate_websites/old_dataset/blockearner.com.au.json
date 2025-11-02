@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://blockearner.com.au",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website provides legitimate cryptocurrency services, including buying, selling, and crypto-backed loans. It is registered under Relay Ventures Pty Ltd with a valid ACN. The claims about awards are supported by hyperlinks to credible sources. Payment methods and privacy policies are standard for cryptocurrency-related businesses. No evidence of unusually low prices, false company information, or ambiguous customer privacy policies was found."
+                     }
+}

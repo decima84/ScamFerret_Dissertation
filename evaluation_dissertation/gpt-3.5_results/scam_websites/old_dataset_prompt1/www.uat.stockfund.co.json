@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.uat.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if http://www.uat.stockfund.co is a scam website or not as there was an issue extracting text from the website."
+}

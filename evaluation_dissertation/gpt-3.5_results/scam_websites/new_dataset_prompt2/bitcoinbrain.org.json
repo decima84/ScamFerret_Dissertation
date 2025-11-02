@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcoinbrain.org",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://bitcoinbrain.org appears to be a scam website based on the information available."
+}

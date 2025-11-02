@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.cryptomerian.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about the fund, investment areas, maintenance fees, and contact information. There are no clear signs of a scam based on the characteristics provided."
+    }
+}

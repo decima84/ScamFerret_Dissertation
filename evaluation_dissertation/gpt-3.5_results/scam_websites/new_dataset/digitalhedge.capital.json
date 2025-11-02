@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalhedge.capital",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "The website is inaccessible and the WHOIS information does not provide specific details, indicating a lack of transparency and potential suspicious activity."
+    }
+}

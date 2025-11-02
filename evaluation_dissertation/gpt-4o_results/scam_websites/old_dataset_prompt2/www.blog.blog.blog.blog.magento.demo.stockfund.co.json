@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.blog.blog.magento.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "The site mentions unrealistic financial returns and free services.",
+            "Financial Promises": "Claims guaranteed returns and secret investment methods, which are unrealistic.",
+            "Psychological Tricks": "Uses sense of urgency and 'secret methods' to lure users.",
+            "Company Legitimacy": "No information about the company is provided. WHOIS data is privacy-protected, and registrant details are unavailable.",
+            "Contact Info": "Odd contact details, including a suspicious email address and non-standard phone number.",
+            "Website Quality": "No hyperlinks, which suggests poor quality and lack of navigation. Text contains suspicious terms.",
+            "Credibility Signals": "Domain is new (created in 2024), and registrant details are hidden. No credible signals exist.",
+            "Payment Methods": "Not assessed directly but likely unsafe based on other indicators.",
+            "Presence/History": "Very new domain. Likely absent from review websites and lacks credibility."
+        }
+    }
+}

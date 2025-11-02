@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://traderai-app.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam: fraudulent trading/investment platform)\n- reason: Multiple red flags match the given scam characteristics:\n  1. Promises of unusually high returns (\"Earn up to 10x\"",
+                         "reason":  null
+                     },
+    "total_tokens":  2156,
+    "prompt_tokens":  823,
+    "completion_tokens":  1333,
+    "total_cost":  0.0
+}

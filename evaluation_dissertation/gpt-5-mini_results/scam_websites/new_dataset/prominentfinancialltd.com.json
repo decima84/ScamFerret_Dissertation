@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://prominentfinancialltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam characteristics: it makes unrealistic financial claims (guaranteed, very high returns), uses psychologically targeted language promising quick wealth, provides vague or no verifiable company information and lacks registration/license numbers, uses generic contact email (Gmail) and no proper business phone/address, accepts unusual payment options (cryptocurrency/wire) while not listing standard regulated payment processors, site text has grammatical/template issues and no up-to-date content, domain is recently registered with WHOIS privacy, and SSL is a basic Let\u0027s Encrypt certificate—collectively matching common scam signals."
+                     },
+    "total_tokens":  1961,
+    "prompt_tokens":  824,
+    "completion_tokens":  1137,
+    "total_cost":  0.0
+}

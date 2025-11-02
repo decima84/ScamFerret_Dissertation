@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://madhedgetrader.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam characteristics present: (1) Strong claims of unusually high returns (\u0027double-digit returns\u0027, \u0027helped clients double their money in months\u0027) and \u0027Free 14-day trial\u0027 which are typical unrealistic promises; (2) Texts use psychological triggers (guarantees of beating the market, urgent-sounding offers); (3) Company information is vague — WHOIS privacy-protected, no verifiable founders or business registration, and the provided office address is generic; (4) The site handles financial services/products (portfolio management) that would normally require regulation and clear disclosures, but lacks regulatory disclaimers and proper business contact verification; (5) Payment methods include crypto which is commonly abused by scams and the instruction to \u0027send us funds via bank transfer or crypto\u0027 is suspicious; (6) Privacy Policy is very short/ambiguous and lacks detail on data handling; (7) Blog posts and site content appear outdated (latest posts around 2020) indicating stale maintenance; (8) No external reputable references, reviews, or regulatory listings were found, and testimonials are generic. These issues align with characteristics 1,2,3,4,6,7,8,9 from the provided list, supporting classification as a scam site."
+                     },
+    "total_tokens":  2477,
+    "prompt_tokens":  824,
+    "completion_tokens":  1653,
+    "total_cost":  0.0
+}

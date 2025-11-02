@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.fusedfolio.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "It seems genuine as its social media links lead to verified accounts."
+    }
+}

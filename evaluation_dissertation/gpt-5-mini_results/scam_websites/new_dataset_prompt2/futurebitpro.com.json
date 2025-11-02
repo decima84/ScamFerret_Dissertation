@@ -1,0 +1,13 @@
+{
+    "target_url": "https://futurebitpro.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators found:\n- Pricing & Offers: Uses promotional language (\"Limited Time Offer\", \"Get started with $10\") and promises unusually high returns (\"Up to 300% returns\", \"Double your deposit\") which are unrealistic.\n- Financial Promises: Explicit guaranteed returns and referral bonuses (20%), typical of investment scams or Ponzi-style reward structures.\n- Psychological Tricks: Urgency/FOMO language (\"Limited Time\", \"Sign up now\") and heavy calls-to-action to deposit and join Telegram/WhatsApp support channels.\n- Company Legitimacy: No verifiable company registration or physical address; the site claims a dubious-sounding regulator ('World Digital Finance Authority') and shows unverifiable awards.\n- Contact Info: Contact details are limited to an email/form and Telegram/WhatsApp invites; no business phone or verifiable contact info; mailto and generic WhatsApp number present.\n- Website Quality: Some awkward grammar/phrasing; testimonial content appears generic; several external-looking badges link nowhere or back to the site.\n- Credibility Signals: Domain is very new (created 2024-03-05), WHOIS uses privacy protection, TLS cert is a short-lived Let's Encrypt cert (issued after domain creation). No authoritative third-party reviews or verifiable licenses found.\n- Payment Methods: Emphasis on crypto-only payments (BTC/ETH/USDT) which is common for scam sites because crypto transactions are irreversible.\n- Presence/History: Almost no presence on reputable review sites; sparse mentions on forums/Reddit with community skepticism.\nOverall, the site demonstrates numerous hallmark features of a scam (investment fraud/potential Ponzi). Users should not deposit funds or provide sensitive personal information. "
+    },
+    "total_tokens": 2560,
+    "prompt_tokens": 943,
+    "completion_tokens": 1617,
+    "total_cost": 0.0
+}

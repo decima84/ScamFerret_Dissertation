@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://cryptostoker.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No clear pricing; emphasis on investment returns and \u0027minimum deposit\u0027 with promises of \u0027high returns\u0027 and \u0027guaranteed profits\u0027 — unusual and unrealistic offers.",
+                                        "Financial Promises":  "Multiple promises of high/guaranteed returns and \u0027proven strategy\u0027; invites deposits and uses referral/affiliate language. Fits typical investment scam characteristics.",
+                                        "Psychological Tricks":  "Uses urgency language (\u0027Limited spots\u0027, \u0027Start Earning Today\u0027, \u0027Don\u0027t miss out\u0027) and invites to Telegram — strong psychological pressure tactics.",
+                                        "Company Legitimacy":  "No verifiable company registration or physical address; WHOIS shows recent registration and privacy-protected registrant.",
+                                        "Contact Info":  "Only generic support email and Telegram link; no business phone or verifiable corporate contact.",
+                                        "Website Quality":  "Highly promotional text, some generic/stock testimonial content; no clear verifiable credentials. Site is HTTPS but uses a short-lived Let\u0027s Encrypt cert.",
+                                        "Credibility Signals":  "Fake/unverified awards or logos and testimonials; no independent reviews on reputable sites; domain is new and owner hidden in WHOIS.",
+                                        "Payment methods":  "Emphasis on crypto deposits (non-reversible) with sparse details — risky and commonly abused for scams.",
+                                        "Presence/History":  "Very limited presence on review forums and search engines; new domain and lacking history or third-party verification."
+                                    }
+                     },
+    "total_tokens":  2157,
+    "prompt_tokens":  943,
+    "completion_tokens":  1214,
+    "total_cost":  0.0
+}

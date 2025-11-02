@@ -1,0 +1,9 @@
+{
+  "target_url": "https://cryptoconsultingberlin.de",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Cross-checks across multiple criteria point to a legitimate website."
+  }
+}

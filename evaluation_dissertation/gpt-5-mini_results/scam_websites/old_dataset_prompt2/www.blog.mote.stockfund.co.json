@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.mote.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: site advertises unrealistic investment returns and referral bonuses (flagged). Financial Promises: guarantees or unrealistic returns and referral-based rewards present (flagged). Psychological Tricks: uses Telegram invites and urgent marketing language and promise of secret or high returns (flagged). Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant; no verifiable company info or legitimate address (flagged). Contact Info: contact methods include generic emails, malformed tel link and Telegram chat invites rather than corporate channels (flagged). Website Quality: template-like layout, spelling/grammar issues, broken/forbidden access on the blog subdomain (403) and inconsistent elements (flagged). Credibility Signals: fake award images, unverifiable licenses, recent certificate issuance and no meaningful age/history (flagged). Payment methods: requests payment via cryptocurrency and unusual gateways, risky (flagged). Presence/History: very few legitimate reviews, forum mentions flagging suspicion and duplicated template content across domains (flagged). Overall assessment: high risk of scam; avoid engagement."
+                     },
+    "total_tokens":  2258,
+    "prompt_tokens":  946,
+    "completion_tokens":  1312,
+    "total_cost":  0.0
+}

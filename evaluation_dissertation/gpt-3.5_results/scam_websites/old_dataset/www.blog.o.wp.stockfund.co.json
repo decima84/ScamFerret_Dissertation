@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.o.wp.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "Unregistered domain, lack of visible content, limited WHOIS information"
+    }
+}

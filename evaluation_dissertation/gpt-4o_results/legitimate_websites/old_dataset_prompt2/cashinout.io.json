@@ -1,0 +1,9 @@
+{
+  "target_url": "https://cashinout.io",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The website appears legitimate based on a review of content, ownership, and policies."
+  }
+}

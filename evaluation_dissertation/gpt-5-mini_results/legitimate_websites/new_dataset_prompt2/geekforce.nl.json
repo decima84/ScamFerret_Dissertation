@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://geekforce.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis did not find indicators of a scam. Evaluation by category:\n- Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises; site uses \u0027get a free quote\u0027 which is normal for services.\n- Financial Promises: No guaranteed/unrealistic returns, no investment/pyramid/referral schemes.\n- Psychological Tricks: No high-pressure urgency, no \u0027secret methods\u0027 language.\n- Company Legitimacy: Company details present (GeekForce B.V.), Dutch registration (KVK number), plausible Amsterdam address, LinkedIn presence. Address and phone may be generic but WHOIS shows registrant organization; no invitations to join opaque messaging channels.\n- Contact Info: Business email and phone number in international format; mailto and tel links present. Contact details consistent with business use.\n- Website Quality: Professional design, partner logos link to vendor pages, blog posts with dates, working links, minor grammar fine. TLS certificate valid.\n- Credibility Signals: KVK registration, LinkedIn, partner logos (Microsoft, AWS), site age since 2018, WHOIS not hidden — all positive.\n- Payment methods: No unusual or unsafe payment methods shown.\n- Presence/History: Indexed content, LinkedIn and KVK entries, no negative reviews or scam reports found.\nOverall, no red flags matching the provided scam characteristics were found. If you need deeper checks (e.g., contacting KVK to verify registration number, or running reverse IP checks for additional domains), I can perform more actions."
+                     },
+    "total_tokens":  2648,
+    "prompt_tokens":  943,
+    "completion_tokens":  1705,
+    "total_cost":  0.0
+}

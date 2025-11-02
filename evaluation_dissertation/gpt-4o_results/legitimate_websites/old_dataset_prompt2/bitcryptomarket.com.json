@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bitcryptomarket.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "The website lists its prices and shipping terms transparently, and the offers appear consistent with practices used by legitimate e-commerce platforms.",
+            "Financial Promises": "Refund and transaction security are mentioned, which is common for businesses aiming to assure customers of safe shopping.",
+            "Psychological Tricks": "Phrases such as 'join satisfied customers' and 'crypto shopping world' are promotional in nature but align with standard marketing language used by many online retailers.",
+            "Company Legitimacy": "The company information provided, including the name Crypto Whale LTD and address, is presented in a standard format and does not contradict expectations for legitimate enterprises.",
+            "Contact Info": "The website provides an email and phone number for inquiries, ensuring customers have accessible channels for communication.",
+            "Website Quality": "Overall, the site functions properly, with structured layout and clear product information that reflect typical commercial websites.",
+            "Credibility Signals": "Claims about client numbers and reviews are framed as part of the business’s marketing, which is a common practice and not necessarily inconsistent with legitimacy.",
+            "Payment Methods": "The site accepts cryptocurrency, which, while less common, is increasingly adopted by legitimate online businesses as a payment option.",
+            "Presence/History": "The domain has been active for several years and while it has limited reviews on third-party platforms, this is not unusual for specialized or niche businesses."
+        }
+    }
+}

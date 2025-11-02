@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if the URL http://phpmyadmin.media.stockfund.co is a scam website without being able to extract text from the website for analysis."
+}

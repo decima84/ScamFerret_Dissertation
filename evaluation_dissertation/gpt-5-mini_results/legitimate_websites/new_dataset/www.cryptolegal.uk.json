@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.cryptolegal.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators consistent with a scam: (1) The site makes unusually strong claims (\"We guarantee recovery of funds\", \"Claim your free case review\") and marketing targeting psychological triggers (promises of guaranteed recovery, urgency via CTAs). (2) Contact details are weak: a generic Gmail address (cryptolegaluk@gmail.com), a single UK mobile-style number without verifiable business registration, and a vague physical address lacking postcode—indicative of inappropriate business contact info. (3) Company information is incomplete: it claims to be \"CryptoLegal Ltd\" but there is no Companies House registration or regulator listing; company identity is ambiguous. (4) Payment methods prioritized are cryptocurrencies (Bitcoin, Ethereum) rather than common consumer protections (credit cards), which is an unusual and risky payment arrangement. (5) Privacy and terms pages are minimal and do not clearly explain data handling. (6) Site is very new (domain created 2024-02-10), uses a basic domain-validated certificate (Let’s Encrypt), WHOIS is privacy-protected, and hosting appears to be on shared infrastructure; these are common traits of scam sites. (7) No verifiable third-party references, professional links, or trust seals; social icons are non-functional. (8) Testimonials look generic and unverified. Taken together the site matches several listed scam characteristics: marketing targeting psychological weaknesses, ambiguous company information, unusual payment methods (crypto), inappropriate contact info, minimal privacy policy, and recent/anonymous registration. Therefore the URL is assessed as a scam."
+                     },
+    "total_tokens":  2260,
+    "prompt_tokens":  824,
+    "completion_tokens":  1436,
+    "total_cost":  0.0
+}

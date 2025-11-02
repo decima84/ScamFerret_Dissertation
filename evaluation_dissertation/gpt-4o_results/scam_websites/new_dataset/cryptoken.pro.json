@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoken.pro",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic profit claims, psychological targeting, ambiguous contact information, restricted WHOIS access, isolated hyperlink structure, and unusual payment terms. These collectively indicate that CrypToken.pro is a scam site."
+    }
+}

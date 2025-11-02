@@ -1,0 +1,9 @@
+{
+    "target_url": "https://abbeyshirefinance.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website displays financial promises of guaranteed returns, lacks clear company legitimacy details, uses psychological tricks to entice users, and provides generic client reviews."
+    }
+}

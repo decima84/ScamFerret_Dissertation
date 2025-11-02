@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes unrealistic/guaranteed Bitcoin/money claims and \u0027free\u0027 offers; employs urgent psychological triggers; requests crypto transfers and personal info; uses generic contact email and privacy-protected WHOIS; lacks verifiable company details or trustworthy references; privacy policy and terms are vague; payment methods and verification steps are unusual — all consistent with a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  1967,
+    "prompt_tokens":  828,
+    "completion_tokens":  1139,
+    "total_cost":  0.0
+}

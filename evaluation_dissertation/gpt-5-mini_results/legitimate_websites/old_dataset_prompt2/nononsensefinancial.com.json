@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nononsensefinancial.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "I evaluated the site across the provided scam characteristics: 1) Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 product/promises were present — site is educational. 2) Financial Promises: No guaranteed or unrealistic investment returns, pyramid/referral schemes, or investment products pushing deposits. 3) Psychological Tricks: No urgency, FOMO, or secret method gimmicks detected — tone is educational. 4) Company Legitimacy: The site lists an author and mission; no fake company claims observed. WHOIS uses privacy protection (common) but domain was created in 2016, indicating age and continuity. 5) Contact Info: Contact form and business email (info@nononsensefinancial.com) present; no odd phone numbers or chat invites. 6) Website Quality: Page content appears coherent; blog posts with dates, links to reputable sources, and privacy/terms pages present — no obvious broken links or major grammatical problems in the extracted text. 7) Credibility Signals: Affiliate disclosures present (transparent). No fake awards or unverifiable claims found. Domain age is several years. 8) Payment methods: No payment or unusual requests observed. 9) Presence/History: Site appears in search results and is cited on forums; no presence on complaint boards as a scam. Additional technical checks: HTTPS certificate from Let\u0027s Encrypt (normal), DNS hosted on DigitalOcean (common), MX/SPF present. Based on these findings, I judge this URL not to be a scam."
+                     },
+    "total_tokens":  2435,
+    "prompt_tokens":  943,
+    "completion_tokens":  1492,
+    "total_cost":  0.0
+}

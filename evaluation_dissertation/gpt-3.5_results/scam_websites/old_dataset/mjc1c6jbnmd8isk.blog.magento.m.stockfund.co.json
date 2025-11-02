@@ -1,0 +1,14 @@
+{
+    "target_url": "http://mjc1c6jbnmd8isk.blog.magento.m.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": {
+            "ExtractText": "No text extracted from the URL",
+            "ExtractHyperlink": "No hyperlinks extracted from the URL",
+            "RetrieveWHOIS": "Redacted registrant information",
+            "GetSearchResult": "Error in retrieving search results"
+        }
+    }
+}

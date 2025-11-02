@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://tradinggene.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2409,
+    "prompt_tokens":  822,
+    "completion_tokens":  1587,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the accessible content, metadata, and web signals, tradinggene.net exhibits multiple red flags consistent with a scam. The site makes unrealistic financial promises, uses urgency and psychological pressure, offers free/very low-priced premium services, requests sign-ups and crypto-only payments, lacks verifiable company registration or physical address, uses a generic free email for contact, has vague privacy/terms information, and is a newly created domain with a basic domain-validated certificate and minimal DNS/business email setup. These align with many of the listed scam characteristics.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promises unrealistic/high guaranteed crypto returns and \u0027free\u0027 or unusually low-priced premium services (characteristic 1 and 2), uses urgency and psychological triggers (3), provides no verifiable company registration or physical address (4), mixes financial product offerings and acts as one-stop source (5), lists a generic free email and unclear phone format (6), has vague and short privacy/terms text (7), requests or emphasizes crypto-only payments (8), and is a recently created domain with minimal external reputation or updates (9). Combined, these indicators strongly suggest the site is fraudulent.\""
+}

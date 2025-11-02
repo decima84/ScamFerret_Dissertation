@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://tradingfusion.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake trading / investment platform (fraudulent broker)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Flags — low barrier claims (minimum deposit €10), \u0027low spreads\u0027, \u0027high leverage\u0027, no transparent fee schedule; referral rewards and \u0027private signals\u0027 suggest promotional inducements.",
+                                        "Financial Promises":  "Flags — promises of easy trading, referral bonuses, and promotional language imply unrealistic/simple profit routes (private bots/signals), typical of fraudulent trading schemes.",
+                                        "Psychological Tricks":  "Flags — \u0027Exclusive launches\u0027, referral incentives and community Telegram invite create FOMO/urgency; emphasis on quick sign-up and instant deposits.",
+                                        "Company Legitimacy":  "Flags — claims \u0027Licensed \u0026 regulated\u0027 but no regulator name or license number; provided physical address appears generic; registrant details are privacy-protected in WHOIS despite being a financial service.",
+                                        "Contact Info":  "Flags — phone number displayed is invalid/placeholder format (+49 000 0000000); only a generic support email (support@tradingfusion.de) and Telegram invite — no verifiable corporate contact.",
+                                        "Website Quality":  "Flags — terse/generic legal pages, some grammatical oddities; site uses modal sign-up; many trust elements are generic images rather than verifiable badges.",
+                                        "Credibility Signals":  "Flags — domain was created very recently (2025-02-10); TLS via Let\u0027s Encrypt (normal for new sites) and owner hidden; no external reviews or authority listings; no verifiable regulatory registration.",
+                                        "Payment Methods":  "Suspicious — shows crypto payment option and referral incentives; payment logos present but no clear payment processing disclosures or terms.",
+                                        "Presence/History":  "Flags — minimal web presence beyond the site and Telegram; absent from major review sites and regulator warnings; single Reddit question with no responses."
+                                    }
+                     },
+    "total_tokens":  3653,
+    "prompt_tokens":  943,
+    "completion_tokens":  2710,
+    "total_cost":  0.0
+}

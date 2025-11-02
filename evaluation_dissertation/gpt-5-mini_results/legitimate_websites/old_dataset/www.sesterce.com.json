@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.sesterce.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "No red flags consistent with scam shopping sites: unusually low prices on high-end luxury watches and aggressive scarcity language (characteristic 1 and 3), claims of authenticity without verifiable provenance or third-party certification, use of a generic Gmail contact address (characteristic 6), vague or missing company registration and physical address (characteristic 4), mixed/unusual payment options including cryptocurrency and bank transfer without reputable payment processor integration (characteristic 8), privacy policy and terms that are brief/ambiguous (characteristic 7), site is newly registered with WHOIS privacy and uses only a DV Let\u0027s Encrypt certificate (suggests low trust, characteristic 9), and minimal external reputation or reviews (characteristic 5 and overall low trust). These combined indicators point to a high risk of fraudulent activity."
+                     },
+    "total_tokens":  2196,
+    "prompt_tokens":  823,
+    "completion_tokens":  1373,
+    "total_cost":  0.0
+}

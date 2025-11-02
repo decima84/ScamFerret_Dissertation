@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitcoindynamit.app",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake trading platform",
+                         "reason":  "The website makes unrealistic claims about financial gains, offers all resources for free (targeting psychological weaknesses), lacks transparency about the company behind it, uses ambiguous privacy policies, and promotes unusual payment methods like Bitcoin. Additionally, the inquiry information is inadequate and the platform\u0027s promises are overly exaggerated without credible evidence."
+                     }
+}

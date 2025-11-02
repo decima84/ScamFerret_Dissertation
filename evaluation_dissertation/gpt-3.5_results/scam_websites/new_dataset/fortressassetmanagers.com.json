@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fortressassetmanagers.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Inconclusive, as the website https://fortressassetmanagers.com is inaccessible and further analysis cannot be conducted."
+}

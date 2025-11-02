@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digimining.tech",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong scam indicators consistent with fraudulent cloud-mining/crypto investment schemes: (1) Unrealistic returns and unusually low minimum investment (promises up to 40% daily and minimum $5), (2) Promotional and urgency-focused language targeting psychological weaknesses (\u0027Limited spots\u0027, \u0027Start earning today\u0027), (3) Vague or unverifiable company information (company name shown but no registration number; WHOIS uses privacy protection), (4) Site handles financial products (crypto investment) similar to common scam patterns rather than legitimate e-commerce, (5) Contact methods are limited to an email and Telegram (no proper business phone or corporate contact), (6) Privacy and Terms are vague and minimal, (7) Payment methods include non-traditional options often used in scams (Payeer, Perfect Money, crypto transfers), (8) Domain is recently registered and uses a short-term Let\u0027s Encrypt certificate—typical of throwaway scam sites, (9) External search finds forum warnings and no reputable coverage. These factors together indicate a fraudulent site designed to solicit deposits and likely operate as a Ponzi or exit-scam.",
+                         "result":  true
+                     },
+    "total_tokens":  2108,
+    "prompt_tokens":  822,
+    "completion_tokens":  1286,
+    "total_cost":  0.0
+}

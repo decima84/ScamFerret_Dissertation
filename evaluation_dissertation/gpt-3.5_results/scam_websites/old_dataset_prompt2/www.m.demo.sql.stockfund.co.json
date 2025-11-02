@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Suspicious website",
+        "reason": "Unregistered subdomain, lack of text content, no hyperlinks"
+    }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.shop.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Further investigation is needed to determine if the URL is a scam website."
+}

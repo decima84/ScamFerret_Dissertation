@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://megatradezone.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Yes — Promises \u0027free signals\u0027, \u0027zero fees for first 30 days\u0027, \u0027Start with $10\u0027 and unusually high returns; promotional pricing and unrealistic offers.",
+                                        "Financial Promises":  "Yes — Claims of \u0027Guaranteed profits\u0027, \u0027Daily returns up to 2%\u0027, referral bonuses and \u0027double your returns\u0027 language indicating unrealistic guaranteed financial returns.",
+                                        "Psychological Tricks":  "Yes — Uses urgency/FOMO: \u0027Limited spots available\u0027, invites to join Telegram for exclusive signals, referral incentives and countdown-like wording.",
+                                        "Company Legitimacy":  "No verifiable company information — no registration number, no physical address, and WHOIS is privacy-protected; hosting on cloud provider with recent domain creation suggests new/opaque operator.",
+                                        "Contact Info":  "Sparse/inappropriate — only a generic support email and contact form; no business phone; invites to Telegram/WhatsApp for support which is a common tactic for scams.",
+                                        "Website Quality":  "Mixed/Low — grammar issues, generic template, some broken/outbound links, generic testimonials and unverifiable awards.",
+                                        "Credibility Signals":  "Weak — fake-looking awards and testimonials, no verifiable licenses, site created recently (2024) but claims of established reputation; WHOIS privacy hides ownership.",
+                                        "Payment methods":  "Risky — emphasizes crypto deposits (BTC/USDT) and wire transfers, which are difficult to reverse and commonly requested by scammers.",
+                                        "Presence/History":  "Sparse — little to no presence on reputable review sites; few indexed results indicating a new or low-reputation site."
+                                    }
+                     },
+    "total_tokens":  2603,
+    "prompt_tokens":  944,
+    "completion_tokens":  1659,
+    "total_cost":  0.0
+}

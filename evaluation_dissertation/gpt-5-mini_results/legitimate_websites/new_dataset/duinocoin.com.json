@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://duinocoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation of https://duinocoin.com against listed scam characteristics: 1) No unusually low prices or \u0027free\u0027 product claims—site promotes mining DUCO tokens via devices. 2) No claims of impossible monetary gains—earnings tied to mining and token economics. 3) No manipulative psychological pressure text detected. 4) Project is associated with an existing open-source GitHub repo and active community (not a non-existent company). 5) Site does not handle diverse consumer products like common e-commerce sites. 6) Contact is via GitHub/community channels rather than a consumer phone/email, which is typical for open-source projects (not necessarily inappropriate for business use but privacy protection used in WHOIS). 7) Privacy and Terms pages exist (not ambiguous). 8) No unusual payment methods promoted on site. 9) Site content and repositories show recent updates. Additional positive signals: valid TLS certificates, domain age since ~2018, active GitHub and community, and external references (Reddit/Discord) with technical discussion. Based on these observations, the site appears to be a legitimate open-source/hobby cryptocurrency project rather than a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  2146,
+    "prompt_tokens":  823,
+    "completion_tokens":  1323,
+    "total_cost":  0.0
+}

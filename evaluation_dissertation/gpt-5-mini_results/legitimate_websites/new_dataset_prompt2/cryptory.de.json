@@ -1,0 +1,13 @@
+{
+  "target_url": "https://cryptory.de",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)",
+    "reason": "Cross-checks across multiple criteria point to a legitimate website."
+  },
+  "total_tokens": 2516,
+  "prompt_tokens": 942,
+  "completion_tokens": 1574,
+  "total_cost": 0.0
+}

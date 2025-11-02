@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.coinmama.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site does not match the listed scam characteristics: coinmama.com returns HTTP 200 and presents transparent information (company references, KYC/AML, Privacy Policy, Terms). It has standard payment methods (credit/debit cards, bank transfers), no unrealistic \u0027free\u0027 or impossible money claims, no ambiguous contact info (support center links and social profiles), and active updates. WHOIS shows domain age since ~2013/2014, valid TLS certificates from trusted CAs, and normal DNS settings. Public searches show Coinmama is a long-established crypto broker with legitimate coverage and user reviews; reported issues are typical service complaints (fees, verification) rather than indications of a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  1936,
+    "prompt_tokens":  823,
+    "completion_tokens":  1113,
+    "total_cost":  0.0
+}

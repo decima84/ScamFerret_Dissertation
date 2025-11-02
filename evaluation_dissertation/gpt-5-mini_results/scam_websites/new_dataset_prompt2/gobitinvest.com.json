@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://gobitinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Promises unrealistic guaranteed returns (e.g., up to 2% daily) and package-based guaranteed profits (Flagged). Financial Promises: Explicit guaranteed/high daily returns and referral/bonus incentives typical of fraudulent investment schemes (Flagged). Psychological Tricks: Uses urgency/FOMO banners (countdowns, \u0027limited spots\u0027) and heavy CTAs to pressure deposits (Flagged). Company Legitimacy: Company details are generic and unverifiable; corporate claims lack verifiable registration; WHOIS shows privacy-protected registrant and very recent domain age inconsistent with claimed history (Flagged). Contact Info: Contact emails and phone numbers are inconsistent/odd (generic email, privacy-protected WHOIS); support emphasizes Telegram invites rather than verifiable business channels (Flagged). Website Quality: Grammar/typos, inconsistent logos, broken license links, and placeholder images present (Flagged). Credibility Signals: Fake/unverifiable awards and testimonials with stock photos; no authoritative licensing numbers; minimal presence on reputable review sites and some user complaints (Flagged). Payment methods: Emphasis on cryptocurrency payments and lesser-known e-wallets (unsafe for chargebacks) and no reputable processors (Flagged). Presence/History: New domain with little to no history or credible reviews; sparse external reporting (Flagged). Overall assessment: multiple high-risk indicators consistent with a scam; do not deposit funds or share personal/KYC documents."
+                     },
+    "total_tokens":  2532,
+    "prompt_tokens":  944,
+    "completion_tokens":  1588,
+    "total_cost":  0.0
+}

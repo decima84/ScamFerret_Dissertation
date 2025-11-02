@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nononsensefinancial.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake financial investment site",
+        "reason": "The professional tone of language suggests the website is authentic."
+    }
+}

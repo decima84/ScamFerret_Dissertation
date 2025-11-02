@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bestcripto.xyz",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Possible cryptocurrency scam",
+        "reason": "The website exhibits characteristics of a scam site, including promises of free money, unrealistic financial returns, lack of company information, unprofessional contact info, website quality issues, and a lack of credibility signals."
+    }
+}

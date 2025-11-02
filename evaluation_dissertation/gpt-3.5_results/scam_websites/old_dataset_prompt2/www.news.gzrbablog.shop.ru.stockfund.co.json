@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.news.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake news site\n- reason: The URL http://www.news.gzrbablog.shop.ru.stockfund.co appears to be a scam website as it contains multiple subdomains",
+                         "reason":  null
+                     }
+}

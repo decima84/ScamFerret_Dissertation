@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://glcrypto.ro",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: The website is an educational platform offering resources and tutorials for technical analysis in cryptocurrencies and stocks",
+                         "reason":  null
+                     }
+}

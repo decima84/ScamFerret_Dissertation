@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cardanos.ai",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": "The website makes unrealistic financial promises of high returns through staking services, the domain registration information is redacted for privacy, and the contact email provided is a privacy service email. These are common characteristics of scam websites."
+    }
+}

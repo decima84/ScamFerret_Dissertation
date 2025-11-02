@@ -1,0 +1,9 @@
+{
+    "target_url": "https://the-crypto-boom.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the analysis, the website does not exhibit typical characteristics of scam websites. The domain is registered, the certificate is valid, and the website content emphasizes user empowerment and security measures."
+    }
+}

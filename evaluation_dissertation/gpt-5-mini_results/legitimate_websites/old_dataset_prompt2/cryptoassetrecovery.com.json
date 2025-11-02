@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoassetrecovery.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: no transparent pricing and ambiguous \u0027contingency\u0027 promises. Financial Promises: unverified claims of high recovery rates and \u0027millions recovered\u0027. Psychological Tricks: urgent calls-to-action targeting distressed victims. Company Legitimacy: recent domain, WHOIS privacy, no verifiable company registration or address. Contact Info: only a web form/email; phone/address not verifiable. Website Quality: templated marketing copy and shallow testimonials. Credibility Signals: unverifiable awards/testimonials, DV certificate only, sparse external mentions. Payment methods: suggests wire/crypto/custom payments rather than reputable escrow. Presence/History: minimal third-party reviews or complaints, indicating new or unestablished site."
+                     },
+    "total_tokens":  2761,
+    "prompt_tokens":  944,
+    "completion_tokens":  1817,
+    "total_cost":  0.0
+}

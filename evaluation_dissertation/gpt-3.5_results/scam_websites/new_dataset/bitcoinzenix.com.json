@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinzenix.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Trading Scam",
+        "reason": "The website promotes cryptocurrency trading with promises of high profits and leveraged trading, which are common characteristics of scam websites targeting individuals looking to invest in cryptocurrency."
+    }
+}

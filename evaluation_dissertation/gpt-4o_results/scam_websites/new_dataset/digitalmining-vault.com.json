@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalmining-vault.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays several scam characteristics including unusually high claims of returns (50% annual return), targeting psychological weaknesses (recovery from losses and guarantees), ambiguous privacy policies, and unconventional communication channels (Telegram). Furthermore, the WHOIS information shows private registration, which obscures the identity of the registrant, aligning with common scam website practices."
+    }
+}

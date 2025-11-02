@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cornemarchand.nl",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A",
+                         "reason":  null
+                     }
+}

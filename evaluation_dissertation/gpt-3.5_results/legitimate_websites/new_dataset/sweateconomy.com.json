@@ -1,0 +1,9 @@
+{
+    "target_url": "https://sweateconomy.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about a legitimate cryptocurrency token and related services, with no indication of scam characteristics."
+    }
+}

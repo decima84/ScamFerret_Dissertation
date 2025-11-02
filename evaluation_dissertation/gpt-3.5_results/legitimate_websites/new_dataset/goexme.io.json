@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://goexme.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: The website https://goexme.io exhibits characteristics of a legitimate cryptocurrency exchange platform with no signs of a scam based on the analysis provided.",
+                         "reason":  null
+                     }
+}

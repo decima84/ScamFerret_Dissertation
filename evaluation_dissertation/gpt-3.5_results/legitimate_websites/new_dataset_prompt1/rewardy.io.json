@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rewardy.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential pyramid scheme scam",
+        "reason": "The website exhibits characteristics of a scam website including unrealistic financial promises, lack of company legitimacy, use of psychological tricks, and offering unusually high rewards for simple tasks."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://megatradezone.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None\n    - reason: The website does not exhibit clear characteristics of a scam website based on the absence of unusually low prices",
+                         "reason":  null
+                     }
+}

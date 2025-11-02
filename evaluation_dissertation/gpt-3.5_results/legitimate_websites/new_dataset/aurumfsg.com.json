@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aurumfsg.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website offers legitimate services related to crypto tax accounting and advisory with no indications of scam characteristics."
+    }
+}

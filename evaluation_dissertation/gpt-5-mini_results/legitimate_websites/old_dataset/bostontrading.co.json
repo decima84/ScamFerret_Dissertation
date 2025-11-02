@@ -1,0 +1,14 @@
+{
+  "target_url": "https://bostontrading.co",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": null,
+    "reason": "Based on the overall evidence reviewed, the domain should be treated as legitimate."
+  },
+  "total_tokens": 2098,
+  "prompt_tokens": 823,
+  "completion_tokens": 1275,
+  "total_cost": 0.0,
+  "_llm_response_raw": "Based on the site content, WHOIS, DNS, payment options and lack of verifiable business info, bostontrading.co is likely a scam/fake shopping site.\n\nJSON output:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators present: (1) Broad range of unrelated products (electronics, fashion, cosmetics) typical of fake shops; (2) Unusually low prices, heavy discount claims ('Up to 90% OFF', 'limited time', countdown timers) and psychological urgency; (3) Vague 'About Us' with no verifiable company registration or physical address; WHOIS shows recent registration and privacy-protected registrant; (4) Contact info uses a generic support email and toll-free number only, no business credentials; (5) Privacy policy and terms are generic and ambiguous, copyright year not updated; (6) Payment methods include unusual options (wire transfer and cryptocurrency discounts) which are non-standard and risky; (7) No credible external reviews or trust seals with verification links. These match the provided scam characteristics (1,3,4,5,6,7,8,9) and warrant classifying the site as a scam.\""
+}

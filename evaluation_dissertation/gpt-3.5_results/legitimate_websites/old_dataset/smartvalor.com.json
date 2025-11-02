@@ -1,0 +1,9 @@
+{
+    "target_url": "https://smartvalor.com/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No characteristics of a scam website were found based on the analysis of the website content and domain registration information."
+    }
+}

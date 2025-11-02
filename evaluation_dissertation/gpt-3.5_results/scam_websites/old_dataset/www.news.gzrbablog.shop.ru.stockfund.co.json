@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.news.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Empty Content Scam",
+        "reason": {
+            "Domain Legitimacy": true,
+            "Website Quality": true,
+            "Content": true
+        }
+    }
+}

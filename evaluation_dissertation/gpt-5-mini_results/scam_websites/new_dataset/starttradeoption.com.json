@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://starttradeoption.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: \n  - Unusually high/fast returns claims (promises like \"earn up to 80% in minutes\") ⇒ characteristic 1 \u0026 2 (unrealistic gains).\n  - Marketing uses psychological triggers (urgent CTAs",
+                         "reason":  null
+                     },
+    "total_tokens":  2471,
+    "prompt_tokens":  822,
+    "completion_tokens":  1649,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://xaudits.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The domain is very recently registered (2024-05-10) and uses WHOIS privacy protection; the site provides a trust-sensitive service (smart contract audits) but lacks verifiable company registration, physical address, or detailed team credentials. The privacy policy is vague, payment methods and invoicing are not transparent, and contact channels are limited to an email and Telegram without phone or business registration details. These align with multiple scam characteristics (4, 6, 7, 8) and make the site high-risk. No direct fraud reports were found online, but the lack of verifiable information combined with recent registration suggests it may be a fraudulent or untrustworthy service."
+                     },
+    "total_tokens":  2491,
+    "prompt_tokens":  822,
+    "completion_tokens":  1669,
+    "total_cost":  0.0
+}

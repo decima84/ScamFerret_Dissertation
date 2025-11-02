@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://www.fusedfolio.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2378,
+    "prompt_tokens":  823,
+    "completion_tokens":  1555,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the analysis, fusedfolio.com appears to be a legitimate business offering an AI-powered portfolio website builder for creatives rather than a scam. It does not exhibit the key scam characteristics listed: it does not promise unrealistic payouts or free high-value goods, prices are standard with a free tier and paid tiers, contact email is a professional domain (help@fusedfolio.com), privacy and terms pages exist, payment via common processors (Stripe) is indicated, social presence and third-party references exist, and content is consistent with its stated purpose. Caveats: domain is relatively new and WHOIS uses privacy protection (common for legit startups), and company physical address is not prominently listed — users should verify payment pages are served by Stripe (secure) and read the privacy policy before purchasing.\n\nJSON:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Evaluation against the provided scam characteristics: 1) No unusually low prices or \u0027free\u0027 claims beyond a standard free tier. 2) No claims to get unrealistic amounts of money. 3) Content targets creatives rather than exploiting psychological weaknesses. 4) Company information is minimal and WHOIS uses privacy, but the site has an About page, Terms, and Privacy Policy — not \u0027non-existent company\u0027 evidence. 5) Sells its own service (portfolio hosting), not disparate products from common e-commerce sites. 6) Contact email is a professional address at the site domain; no suspicious phone numbers. 7) Privacy Policy and Terms exist (though brief). 8) Payment via common processor (Stripe) indicated. 9) Content and blog posts show recent dates. External searches, social accounts, and reviews show legitimate activity and no scam reports. Therefore it is not flagged as a scam.\""
+}

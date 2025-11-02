@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fortresscapitals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of an untrustworthy site consistent with scam characteristics: (4) Company information is minimal and not verifiable — team entries lack bios or external profiles and WHOIS uses privacy protection. (6) Contact details are generic (info@ domain and a toll-free formatted number) and registrant privacy prevents verification. (7) Privacy policy language is vague about data sharing and no strong data-controller/contact details or DMARC exist. (9) Domain is very new (created 2023-11-04) and uses lightweight hosting (DigitalOcean) and a Let’s Encrypt certificate — common for throwaway scam sites. Additionally, there is no regulatory registration found for an investment firm and no external third-party verification or social proof. While the site does not make explicit impossible money promises or unusually low prices, the combination of minimal verifiable corporate information, privacy-protected WHOIS, vague privacy practices, lack of regulatory credentials and sparse online footprint means the site should be considered high risk/potentially scam."
+                     },
+    "total_tokens":  3289,
+    "prompt_tokens":  823,
+    "completion_tokens":  2466,
+    "total_cost":  0.0
+}

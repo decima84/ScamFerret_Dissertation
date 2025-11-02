@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www2.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators detected: Company Legitimacy – domain stockfund.co is newly registered and uses WHOIS privacy, no verifiable company details or legitimate contact info; Contact Info – site lacks appropriate business phone/email and uses generic/parked content; Website Quality – the provided URL (deep subdomain \u0027www2.etcurwww.blog.magento.staging.stockfund.co\u0027) returns 404/unreachable and the root domain shows minimal/parked content suggesting incomplete/misconfigured staging or phishing pages; Credibility Signals – no established presence in reviews/search results, new TLS certificates and no verifiable licenses; Pricing \u0026 Offers / Financial Promises – site context (domain name and minimal content) suggests potential financial/investment claims without verification; Psychological Tricks – subdomain naming (staging/magento/blog) and possible calls to join messaging apps are typical of scams; Payment Methods / Presence – DNS and hosting point to generic cloud provider, no robust business infrastructure. Overall the URL is highly suspicious and should be treated as a scam or phishing attempt; do not provide any personal or financial information."
+                     },
+    "total_tokens":  2163,
+    "prompt_tokens":  952,
+    "completion_tokens":  1211,
+    "total_cost":  0.0
+}

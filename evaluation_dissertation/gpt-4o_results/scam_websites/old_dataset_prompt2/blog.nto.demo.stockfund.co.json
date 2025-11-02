@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.nto.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promises of unusually high returns (500% in 7 days) and referral bonuses.",
+            "Financial Promises": "Guaranteed and unrealistic investment returns based on the amount invested.",
+            "Psychological Tricks": "Sense of urgency ('Limited time offer') and exclusivity ('Unlock secrets').",
+            "Company Legitimacy": "Anonymous domain registration, reliance on Telegram for communication.",
+            "Contact Info": "Odd email address (support@stockfund.demo).",
+            "Website Quality": "Generic reviews, inconsistent testimonials.",
+            "Credibility Signals": "Unverifiable reviews/testimonials, anonymity in WHOIS records.",
+            "Payment Methods": "Cryptocurrency payments only, unsafe methods.",
+            "Presence/History": "Reported as a scam on Reddit; recent domain registration (2 months old)."
+        }
+    }
+}

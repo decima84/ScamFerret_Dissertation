@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://exbaza.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or promises of free found. Financial Promises: No investment or guaranteed return claims. Psychological Tricks: No urgent or \u0027secret\u0027 language observed. Company Legitimacy: Domain is very new (2024-02-10) and registrant uses privacy protection; only city-level address (Los Angeles) with no street address. Contact Info: Email (info@exbaza.com) and social links provided; phone number partially masked on site; contact details minimal. Website Quality: Site is reachable, content coherent, standard marketing copy; portfolio/testimonials generic. Credibility Signals: No verifiable third-party reviews or listings; TLS is Let\u0027s Encrypt (standard); WHOIS privacy hides owner. Payment Methods: Not displayed. Presence/History: Little or no presence in review sites or press, indicating a new/small operation. Overall, no direct scam indicators (no fraudulent offers), but caution advised due to new domain, privacy-protected WHOIS, and lack of third-party reputation. "
+                     },
+    "total_tokens":  2332,
+    "prompt_tokens":  943,
+    "completion_tokens":  1389,
+    "total_cost":  0.0
+}

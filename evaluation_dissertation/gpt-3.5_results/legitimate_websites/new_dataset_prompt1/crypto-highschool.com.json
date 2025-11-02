@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://crypto-highschool.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake cryptocurrency investment scheme\n- reason: The domain registration information shows a privacy protection foundation as the registrant",
+                         "reason":  null
+                     }
+}

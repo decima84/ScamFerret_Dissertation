@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradinghexa.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website promotes legitimate investment opportunities in Bitcoin mining and expert trading strategies. The presence of a Telegram chat link is common for customer support in such platforms."
+    }
+}

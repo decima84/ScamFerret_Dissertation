@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.hel.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about its services, including cryptocurrency payment integrations and e-commerce solutions. No unusual claims, unusually low prices, or ambiguous privacy information were found. The WHOIS data confirms the domain is registered to a valid company, 'Helio Fintech Ltd,' and the registration is up-to-date. Furthermore, the hyperlinks and content align with a legitimate business, and no scam-related characteristics were identified."
+    }
+}

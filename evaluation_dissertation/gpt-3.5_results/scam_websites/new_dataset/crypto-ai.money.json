@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-ai.money",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not show any clear signs of being a scam based on the content, WHOIS information, and certificate details. The text provides detailed information about services and features, the WHOIS information lacks specific details but not conclusive evidence of a scam, and the website is using Let's Encrypt certificates for security."
+    }
+}

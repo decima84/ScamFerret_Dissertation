@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://blockearner.com.au",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if https://blockearner.com.au is a scam website based on the extracted text."
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://westmackcapital.net/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: Based on the analysis of the URL https://westmackcapital.net/",
+                         "reason":  null
+                     }
+}

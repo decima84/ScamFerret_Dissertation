@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fem-invest.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the domain information and initial website content analysis, there are no clear indications of this website being a scam."
+    }
+}

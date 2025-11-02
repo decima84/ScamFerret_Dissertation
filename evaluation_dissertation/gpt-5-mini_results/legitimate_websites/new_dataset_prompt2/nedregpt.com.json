@@ -1,0 +1,13 @@
+{
+  "target_url": "https://nedregpt.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake product / invite-waitlist lead-harvest (landing page with FOMO tactics)",
+    "reason": "An overall assessment of technical and reputational signals indicates legitimacy."
+  },
+  "total_tokens": 4268,
+  "prompt_tokens": 943,
+  "completion_tokens": 3325,
+  "total_cost": 0.0
+}

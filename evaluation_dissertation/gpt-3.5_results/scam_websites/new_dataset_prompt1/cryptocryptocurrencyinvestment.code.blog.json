@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocryptocurrencyinvestment.code.blog",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website displays characteristics of a scam website including unrealistic financial promises, lack of legitimate company information, and inappropriate contact method."
+    }
+}

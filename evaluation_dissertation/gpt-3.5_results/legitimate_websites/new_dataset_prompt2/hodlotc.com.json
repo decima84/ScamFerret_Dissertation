@@ -1,0 +1,9 @@
+{
+    "target_url": "https://hodlotc.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://hodlotc.com provides information about crypto trading services and solutions for various clients. The domain is registered with valid details, indicating legitimacy."
+    }
+}

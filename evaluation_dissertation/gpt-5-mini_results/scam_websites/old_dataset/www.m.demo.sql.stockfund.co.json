@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2221,
+    "prompt_tokens":  825,
+    "completion_tokens":  1396,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The requested URL (http://www.m.demo.sql.stockfund.co) appears to be a non-existent subdomain of stockfund.co; it fails DNS resolution. The base domain stockfund.co is a small demo site explicitly labeled \"demo\" and \"Not for production use,\" with a demo contact email and minimal content. There is no evidence of e-commerce functionality, pricing claims, or solicitation for money; the site appears to host demo/sample tools rather than operate as a shopping or financial service. Given the missing subdomain and the demo nature, the specific URL should be treated as suspicious/unreachable rather than an active scam site.\n\nJSON:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The specific subdomain www.m.demo.sql.stockfund.co does not resolve (DNS lookup failed), so the URL is unreachable. The parent domain stockfund.co is an explicit demo site (\u0027Not for production use\u0027) with minimal content, a demo@ contact, and no e-commerce or payment methods. There are no indicators of typical scam characteristics: no unusually low prices or free claims, no promises of impossible money, no manipulative psychological text, no indication of a nonexistent company (the site identifies itself as a demo), no handling of diverse consumer products, contact uses a demo email, privacy statement exists (stated), no unusual payment methods, and content is current. Therefore, the URL itself is not an active scam site but is an invalid/unresolved subdomain of a harmless demo site; treat it as unreachable/suspicious rather than a live scam.\""
+}

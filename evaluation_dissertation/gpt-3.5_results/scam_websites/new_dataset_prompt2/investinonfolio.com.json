@@ -1,0 +1,9 @@
+{
+    "target_url": "https://investinonfolio.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promotes unrealistic financial promises of a 12% annual dividend for accredited investors without providing clear information on the company's legitimacy or credibility signals."
+    }
+}

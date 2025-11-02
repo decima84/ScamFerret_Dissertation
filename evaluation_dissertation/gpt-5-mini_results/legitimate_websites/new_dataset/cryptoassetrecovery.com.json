@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoassetrecovery.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: The domain is very new and uses privacy-protected WHOIS (characteristic 9 and 4). The site makes strong recovery claims (\"Industry leading success rate\"",
+                         "reason":  null
+                     },
+    "total_tokens":  2293,
+    "prompt_tokens":  823,
+    "completion_tokens":  1470,
+    "total_cost":  0.0
+}

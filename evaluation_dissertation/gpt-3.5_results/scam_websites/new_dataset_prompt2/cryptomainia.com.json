@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptomainia.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website exhibits characteristics of a potential scam, such as unrealistic financial promises, lack of verifiable company information, high investment returns, odd contact email address, and absence of historical credibility."
+    }
+}

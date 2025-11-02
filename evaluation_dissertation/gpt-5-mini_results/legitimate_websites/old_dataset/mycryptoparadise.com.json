@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://mycryptoparadise.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2439,
+    "prompt_tokens":  824,
+    "completion_tokens":  1615,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site https://mycryptoparadise.com is likely not a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators present: (1) Grandiose and unrealistic financial claims (\u0027Guaranteed daily profits\u0027, \u0027Earn up to 15% daily\u0027) and \u0027free\u0027 VIP trial — matches characteristic 1 and 2. (2) Texts use psychological triggers (\u0027Limited time offering\u0027, urgency) — characteristic 3. (3) No verifiable company information or registration on the site; WHOIS shows privacy-protected new domain created in 2024 — characteristic 4 and 9. (4) Site handles crypto payments and deposits, avoids common regulated payment processors and lists only crypto/bank transfer — unusual payment methods, characteristic 8. (5) Contact uses a generic Gmail address and an unverified phone number; no business-grade contact — characteristic 6. (6) Privacy policy and terms are vague and minimal — characteristic 7. (7) Testimonials use stock/externally hosted images and unverified claims; social proof is weak; external searches show little to no reputable references — supports scam determination. Overall, the combination of new privacy-registered domain, unrealistic earnings promises, vague business details, crypto-only deposits, and weak/no external reputation indicate a high likelihood this is a fraudulent/fake site.\""
+}

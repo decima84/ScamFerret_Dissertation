@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxpig.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment across scam characteristics:\n- Pricing \u0026 Offers: Claims of \u0027raw spreads from 0 pips\u0027 and low commissions are common in FX prime brokers; not an automatic scam flag but could be marketing. (No unrealistic \u0027free\u0027 promises detected.)\n- Financial Promises: No guaranteed returns or pyramid/referral investment schemes visible; standard trading product marketing.\n- Psychological Tricks: Standard CTAs (urgency in marketing) but not heavy FOMO/secret-methods language.\n- Company Legitimacy: Some concerns — WHOIS privacy used, mentions of offshore addresses (St. Vincent \u0026 the Grenadines/Belize) and P.O. Boxes. These suggest limited regulatory protection and higher risk.\n- Contact Info: Business emails and phone numbers present, though some phone formats and P.O. Box addresses are characteristic of offshore brokers and reduce trust.\n- Website Quality: Site loads normally, functional links, valid SSL, minor marketing grammar issues but generally consistent branding.\n- Credibility Signals: Domain age (since ~2013) and external reviews/forums exist (mixed). No clear fake awards detected; regulatory disclosures are ambiguous — possible lack of strong onshore regulation.\n- Payment methods: Standard for FX brokers (bank wire, card, crypto). Crypto option can increase risk if used exclusively, but here multiple options provided.\n- Presence/History: Presence on review sites and forums; not a brand-new site. Some complaints about withdrawals/verification exist in forums but not widespread scam alerts.\nConclusion: Not an obvious scam website, but carries elevated risk typical of offshore forex brokers (possible regulatory and withdrawal risk). Users should perform due diligence (verify regulatory status, test small deposit and withdrawal, confirm identity and legal entity) before transacting."
+                     },
+    "total_tokens":  2555,
+    "prompt_tokens":  942,
+    "completion_tokens":  1613,
+    "total_cost":  0.0
+}

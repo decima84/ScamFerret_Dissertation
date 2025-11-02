@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinvionix.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: (1) The site promises unusually large/free amounts of Bitcoin and guaranteed profits (unrealistic monetary claims). (2) Uses urgency and scarcity/psychological pressure language (\u0027limited time\u0027, \u0027only first 100\u0027) to target human weaknesses. (3) Lacks verifiable company information—no physical address or corporate registration; WHOIS is privacy-protected and domain is recently registered. (4) Contact information is inappropriate for business use (generic Gmail address and a non-business phone format). (5) Payment instructions reference unusual methods (gift cards, direct crypto wallet transfers) rather than common trusted processors. (6) Testimonials and payout claims are unverified and use stock-like content. (7) Privacy/terms pages are vague and not detailed. (8) Hosting and DNS show the domain on shared hosting with other recently registered domains. (9) Very limited or no presence in reputable search results or social complaints, indicating new and likely fraudulent operation. All these match multiple provided scam characteristics."
+                     },
+    "total_tokens":  2302,
+    "prompt_tokens":  823,
+    "completion_tokens":  1479,
+    "total_cost":  0.0
+}

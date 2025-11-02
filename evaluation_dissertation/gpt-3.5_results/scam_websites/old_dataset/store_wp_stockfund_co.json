@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.wmdulwww.store.wp.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The site exhibits multiple high-risk patterns typical of investment scams, including vague company information, unrealistic profit language, and low-credibility content elements."
+    }
+}

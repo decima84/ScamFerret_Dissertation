@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.altercap.com/en",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "None",
+                         "reason":  "The website provides detailed information about its services and includes sections for Privacy Policy, Terms \u0026 Conditions, and AML Statement, which are typical for legitimate websites. The domain registration details indicate long-term registration, and the website does not make exaggerated claims that align with the characteristics of scam websites. However, some registrant details are redacted, which is common but could raise minor concerns. Overall, no clear evidence of scam activities was found."
+                     }
+}

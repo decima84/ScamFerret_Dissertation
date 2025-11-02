@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nedregpt.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason :\n  - Unusual/extraordinary claims and pricing: The site promises unusually high passive income (\"Make $300-$2000 per day\"",
+                         "reason":  null
+                     },
+    "total_tokens":  2210,
+    "prompt_tokens":  822,
+    "completion_tokens":  1388,
+    "total_cost":  0.0
+}

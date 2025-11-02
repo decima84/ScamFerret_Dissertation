@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradeprohub.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple scam characteristics: unrealistic financial claims, targeting psychological weaknesses, ambiguous privacy notations, unprofessional contact information, hidden WHOIS registrant details, shared hosting server, and external reports labeling it as a scam."
+    }
+}

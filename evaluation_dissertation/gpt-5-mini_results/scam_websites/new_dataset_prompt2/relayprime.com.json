@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://relayprime.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluated against the listed scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or promises of free services on the landing page. No pricing page with suspicious deals found.\n- Financial Promises: Site is a payments protocol / infrastructure provider; no claims of guaranteed returns, referral investment schemes, or pyramid-like incentives.\n- Psychological Tricks: No aggressive urgency language, FOMO claims, or \u0027secret method\u0027 promises detected. Tone is marketing but professional and developer-focused.\n- Company Legitimacy: Site links to GitHub, documentation, blog, and social media. WHOIS shows privacy protection (registrant privacy enabled) which is common but reduces transparency; however, presence of GitHub org and external mentions support legitimacy. No fake address or odd invitation to Telegram/WhatsApp/WeChat observed.\n- Contact Info: Contact appears via standard channels (contact page, social media, GitHub). No odd phone numbers or consumer-inappropriate emails were visible.\n- Website Quality: Pages, docs and links appear functional; language is professional with no prominent spelling/grammar issues. TLS certs are valid. No broken-links observed on the main page.\n- Credibility Signals: Linked GitHub repository and developer docs are verifiable. No fake awards or unverifiable reviews found. Domain is relatively new (registered in 2023) and WHOIS privacy used; newness is a neutral signal but should be considered. No evidences that site owner is hiding malicious identity beyond standard privacy.\n- Payment methods: Site describes interoperability/protocol rather than taking payments on-site; no use of uncommon/unsafe payment methods listed.\n- Presence/History: The site and project are present on GitHub and social platforms and referenced by developer discussions; absence of consumer complaints or scam reports suggests legitimate project.\nOverall, while the domain is relatively new and WHOIS uses privacy (minor flags), the technical documentation, GitHub presence, valid TLS, consistent content and lack of scam signals or deceptive financial claims indicate this site is not a scam. Recommend routine caution: verify partner integrations and avoid sending funds until you confirm official partnerships and contract terms."
+                     },
+    "total_tokens":  2479,
+    "prompt_tokens":  942,
+    "completion_tokens":  1537,
+    "total_cost":  0.0
+}

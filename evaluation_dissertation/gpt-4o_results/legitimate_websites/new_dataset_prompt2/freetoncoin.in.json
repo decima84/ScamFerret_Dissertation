@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://freetoncoin.in",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "It seems reliable as the company’s information can be independently verified."
+                     }
+}

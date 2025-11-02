@@ -1,0 +1,9 @@
+{
+    "target_url": "https://brexily.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Evidence suggests this is a genuine site since it does not request unusual personal or financial details."
+    }
+}

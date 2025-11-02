@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madhedgetrader.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides educational content about trading alerts, market wisdom, and economic insights. It emphasizes the high risk involved in trading and encourages independent evaluation of information."
+    }
+}

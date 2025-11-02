@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoassetsystems.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://cryptoassetsystems.com provides detailed information about the services offered, team members, and investment strategies. It does not exhibit any of the common characteristics of scam websites such as unrealistic claims or unusually low prices."
+    }
+}

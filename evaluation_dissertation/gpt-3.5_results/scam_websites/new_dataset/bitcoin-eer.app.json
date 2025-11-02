@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcoin-eer.app/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://bitcoin-eer.app/ does not appear to be a scam website based on the content analysis. It seems to be a website focused on providing educational content related to cryptocurrency trading, specifically Bitcoin."
+}

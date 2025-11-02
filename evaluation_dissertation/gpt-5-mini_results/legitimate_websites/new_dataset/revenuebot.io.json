@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://revenuebot.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is reachable with valid TLS certificates, domain registered multiple years ago, uses common payment processors (mentions Stripe/PayPal), has privacy policy and terms, active blog/updates, and community discussion without large-scale scam reports. While WHOIS uses privacy protection (reduces transparency) and customers should exercise caution with API key permissions (security risk), the site does not exhibit key scam characteristics such as unrealistic money claims, a broad mix of unrelated products, unusual payment methods, ambiguous privacy notice, or non-existent company information. Therefore it does not meet the defined scam criteria."
+                     },
+    "total_tokens":  2088,
+    "prompt_tokens":  822,
+    "completion_tokens":  1266,
+    "total_cost":  0.0
+}

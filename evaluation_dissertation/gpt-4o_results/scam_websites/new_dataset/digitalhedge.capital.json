@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalhedge.capital",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: it claims unrealistic returns (characteristic #2), uses psychological targeting (characteristic #3), provides unverifiable company and team information (characteristic #4), lists ambiguous contact details (characteristic #6), and lacks transparency in WHOIS and DNS records (characteristic #7). Additionally, the site's structure and claims strongly indicate fraudulent intentions."
+    }
+}

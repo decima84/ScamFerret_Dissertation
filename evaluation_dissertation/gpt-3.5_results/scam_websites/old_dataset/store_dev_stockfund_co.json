@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.store.dev.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The domain and subdomain structure suggest a throwaway or staging environment, paired with promotional investment language and lack of verifiable company details\u2014common in scam operations."
+    }
+}

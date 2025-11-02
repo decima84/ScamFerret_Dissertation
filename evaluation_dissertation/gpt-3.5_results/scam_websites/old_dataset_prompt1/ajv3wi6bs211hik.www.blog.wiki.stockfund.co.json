@@ -1,0 +1,9 @@
+{
+    "target_url": "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains multiple subdomains and the domain name 'stockfund.co', which is suspicious. Further analysis may reveal characteristics of a scam website such as unusually low prices, false claims of free items, or non-existent company information."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple characteristics of a scam: (1) unrealistic promises of financial returns and referral bonuses, (2) urgency and psychological manipulation tactics, (3) privacy redaction in WHOIS information and newly created domain, (4) generic and unprofessional contact information, (5) absence of credibility signals like awards or licenses, and (6) poor website structure with no external links or reviews."
+    }
+}

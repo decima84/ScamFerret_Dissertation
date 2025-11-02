@@ -1,0 +1,12 @@
+{
+    "target_url": "http://www.blog.blog.blog.blog.magento.demo.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": "Unregistered domain 'stockfund.co'",
+            "Website Quality": "Lack of content extraction, suspicious domain structure"
+        }
+    }
+}

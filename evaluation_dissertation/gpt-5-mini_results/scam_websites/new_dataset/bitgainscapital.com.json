@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitgainscapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises guaranteed, unusually high crypto returns (e.g., up to 7% daily), uses pressure/referral language, provides vague company details and a generic Gmail contact, uses crypto-only payments, domain is newly registered with WHOIS privacy, certificate is standard Let\u0027s Encrypt, and there are minimal/no trustworthy third‑party references—matching multiple scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2445,
+    "prompt_tokens":  823,
+    "completion_tokens":  1622,
+    "total_cost":  0.0
+}

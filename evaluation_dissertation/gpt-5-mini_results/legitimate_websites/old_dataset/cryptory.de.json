@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptory.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is reachable and uses a valid TLS certificate with typical crypto exchange UI and common payment methods, multiple company registration number or full corporate address for a Germany-targeted crypto service and WHOIS shows registrant privacy."
+                     },
+    "total_tokens":  3092,
+    "prompt_tokens":  821,
+    "completion_tokens":  2271,
+    "total_cost":  0.0
+}

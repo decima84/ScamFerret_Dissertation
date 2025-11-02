@@ -1,0 +1,13 @@
+{
+  "target_url": "https://bitpapa.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Following an assessment of multiple signals, the site was considered legitimate."
+  },
+  "total_tokens": 1997,
+  "prompt_tokens": 822,
+  "completion_tokens": 1175,
+  "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptofrontline.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "cryptofrontline.com exhibits multiple scam indicators: recent domain with WHOIS privacy, generic TLS cert, unrealistic guaranteed profit claims and \u0027up to 90% win rate\u0027, emotional testimonials that appear stocky, misuse of well-known media logos, lack of verifiable company registration or real address, generic Gmail contact and fake 555 phone, vague privacy/terms, acceptance of crypto/direct deposits, and multiple third-party warnings and user complaints. These align with the provided scam characteristics."
+                     },
+    "total_tokens":  3968,
+    "prompt_tokens":  823,
+    "completion_tokens":  3145,
+    "total_cost":  0.0
+}

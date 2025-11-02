@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aurumfsg.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website offers specialized crypto tax services, has links to legitimate platforms like Trustpilot and social media accounts, and does not exhibit any of the outlined scam characteristics such as unusually low prices, ambiguous customer privacy policies, or inappropriate payment methods."
+    }
+}

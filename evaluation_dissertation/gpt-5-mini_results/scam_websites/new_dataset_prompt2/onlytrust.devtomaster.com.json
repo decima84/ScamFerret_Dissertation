@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://onlytrust.devtomaster.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No pricing or offers visible on the sign-in page (neutral but could be used to lure sign-ups). Financial Promises: No explicit promises found (none visible). Psychological Tricks: No explicit urgency text on the sign-in page. Company Legitimacy: High concern — domain is a subdomain of devtomaster.com, which appears to be a development/staging domain; WHOIS registration is recent and privacy-protected. Contact Info: No public contact phone/email on the page. Website Quality: Minimal content (only login/signup), no trust badges, and likely a staging environment. Credibility Signals: No verifiable company information, no reviews, and site age (domain recently created) does not match any long-standing business. Payment methods: No payment methods shown. Presence/History: No presence in reviews or web search results for OnlyTrust as a legitimate vendor. Combined, these factors indicate the site is suspicious and likely used for fraudulent or testing purposes; do not provide personal or financial information. "
+                     },
+    "total_tokens":  2391,
+    "prompt_tokens":  946,
+    "completion_tokens":  1445,
+    "total_cost":  0.0
+}

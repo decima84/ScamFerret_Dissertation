@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://onlytrust.devtomaster.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://onlytrust.devtomaster.com is a scam website."
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://santosocapital.com.xlabscloud.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) Unusually high claims of guaranteed wealth (10x returns in 30 days), (2) Psychological targeting through promises of life-changing wealth, (3) WHOIS records show recent registration with privacy protection, (4) DNS records lack proper configuration (e.g., no MX records), (5) Payment methods are restricted to cryptocurrency, which is uncommon, (6) Reports on X/Twitter and Reddit indicate that users have labeled the site as fraudulent. These factors strongly indicate that the website is a scam."
+    }
+}

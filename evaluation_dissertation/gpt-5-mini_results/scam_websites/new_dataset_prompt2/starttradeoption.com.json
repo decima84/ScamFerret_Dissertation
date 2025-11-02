@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://starttradeoption.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: unrealistic guaranteed financial returns and referral bonuses (Financial Promises); urgent calls-to-action and countdowns (Psychological Tricks); unclear/hidden company registration and privacy-protected WHOIS (Company Legitimacy); use of free email and Telegram/WhatsApp invites instead of verifiable business contacts (Contact Info); grammar issues, inconsistent logos and possible broken links (Website Quality); fake-looking awards and no verifiable licenses or regulatory records, recent domain creation (Credibility Signals); requests for crypto/other hard-to-reverse payments (Payment methods); near-absence from reputable review sites (Presence/History)."
+                     },
+    "total_tokens":  2716,
+    "prompt_tokens":  943,
+    "completion_tokens":  1773,
+    "total_cost":  0.0
+}

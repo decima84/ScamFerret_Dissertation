@@ -1,0 +1,13 @@
+{
+    "target_url": "https://maxtrades.ltd",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site (specific type of scam)",
+        "reason": "Pricing & Offers: site promises unusually high returns and limited-time offers ('earn up to X% daily', 'start earning today'), and referral bonuses\u2014indicative of unrealistic financial promises. Financial Promises: explicit guaranteed/unrealistic returns and referral/reward structures consistent with investment/pyramid-style schemes. Psychological Tricks: uses urgency language ('limited time offer', 'join now') and FOMO messaging. Company Legitimacy: company details are vague/generic (incomplete address), WHOIS shows privacy-protected registrant and very recent domain creation\u2014no verifiable corporate identity. Contact Info: contact email is a generic Gmail address and support is routed to Telegram\u2014unprofessional and typical of scams. Website Quality: multiple grammatical errors, broken links (some 404s), and inconsistent content. Credibility Signals: claims of licenses/certificates are unverifiable; TLS cert is only domain-validated (Let\u2019s Encrypt) and WHOIS is private; site is very new and lacks presence on review sites. Payment Methods: promotes cryptocurrency/direct crypto payments and nonstandard processors, increasing risk. Presence/History: minimal external references or reviews; some forum/Telegram mentions raise concerns. Taken together, these factors strongly indicate this is a scam site."
+    },
+    "total_tokens": 2312,
+    "prompt_tokens": 944,
+    "completion_tokens": 1368,
+    "total_cost": 0.0
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitflexgpt.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Could not determine if the website https://bitflexgpt.com/ is a scam or not as the analysis did not provide sufficient information."
+}

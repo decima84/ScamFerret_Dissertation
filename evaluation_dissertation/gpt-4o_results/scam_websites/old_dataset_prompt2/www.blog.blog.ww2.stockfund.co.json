@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Unusually high returns promised (500% in 24 hours).",
+            "financial_promises": "Guaranteed and unrealistic investment returns. Referral bonuses are offered.",
+            "psychological_tricks": "Sense of urgency (limited time offer), fear of missing out, secret methods.",
+            "company_legitimacy": "No information on 'Global Financial Trust Inc.' exists; fake contact details provided.",
+            "contact_info": "Odd email (support@moneyfast123.biz) and fake phone number (+1-555-FAKE).",
+            "website_quality": "Broken links for 'About Us' and 'Terms of Service.'",
+            "credibility_signals": "Newly registered domain with privacy protection. Fake awards and unverifiable certifications.",
+            "payment_methods": "Unsafe payment methods (crypto wallets only).",
+            "presence_history": "Flagged as a scam on X/Twitter."
+        }
+    }
+}

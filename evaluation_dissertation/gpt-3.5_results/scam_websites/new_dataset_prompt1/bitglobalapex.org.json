@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitglobalapex.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website offers unusually high returns on investments, uses psychological tricks like creating a sense of urgency, lacks credibility signals, and provides generic contact information."
+    }
+}

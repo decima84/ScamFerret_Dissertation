@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptolivermore.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "While the website content and SSL certificate do not show clear scam characteristics, the error in retrieving WHOIS information raises concerns about the lack of domain transparency, indicating potential suspicious activity."
+    }
+}

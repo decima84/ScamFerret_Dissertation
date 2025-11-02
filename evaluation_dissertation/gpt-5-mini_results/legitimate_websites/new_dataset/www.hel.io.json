@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.hel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site hel.io is a finance app site describing an AI personal finance assistant. It shows plausible company information (Hel Inc., San Francisco), business email support@hel.io, privacy policy, terms, security pages, common payment processing (Stripe), SOC2 claims, up-to-date blog posts, valid TLS certificate, normal DNS/MX records, and external reviews/app listings. It lacks scam indicators: no unusually low/free claims, no promises of impossible money, no ambiguous privacy notices, no odd contact info, and overall professional presentation. WHOIS shows multi-year registration and not privacy-protected, and searches reveal neutral-to-positive coverage. Based on the provided scam characteristics, this URL does not exhibit signs of a scam."
+                     },
+    "total_tokens":  2173,
+    "prompt_tokens":  822,
+    "completion_tokens":  1351,
+    "total_cost":  0.0
+}

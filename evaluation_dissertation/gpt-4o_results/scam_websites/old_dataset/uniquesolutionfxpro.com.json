@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://uniquesolutionfxpro.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits several characteristics of scam websites: unusually high claims of returns (10x within 30 days), targeting psychological weaknesses (get rich quickly), outdated privacy policy (2021), hidden WHOIS information, lack of security measures in DNS records, and multiple reports on X/Twitter identifying it as a scam."
+                     }
+}

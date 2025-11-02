@@ -1,0 +1,9 @@
+{
+    "target_url": "https://saltlending.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "This is a legitimate, established crypto lending platform with clear company information, regulatory disclosures, and no scam indicators."
+    }
+}

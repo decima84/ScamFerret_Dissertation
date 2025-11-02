@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bestpremiumtradingx.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading platform",
+        "reason": "The website exhibits several scam characteristics: unrealistic claims of earning $10,000 daily, targeting psychological weaknesses with promises of high returns and no risk, ambiguous privacy policy, unusual payment methods (cryptocurrency only), recently registered domain with anonymous ownership, problematic DNS records, and user feedback on social media confirming fraudulent activities."
+    }
+}

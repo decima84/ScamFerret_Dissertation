@@ -1,0 +1,9 @@
+{
+    "target_url": "https://thriven.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the characteristics of a scam website. It offers services related to smart DCA, auto trading, and financial education in the cryptocurrency space, with no signs of unrealistic promises, fake companies, or unusual payment methods."
+    }
+}

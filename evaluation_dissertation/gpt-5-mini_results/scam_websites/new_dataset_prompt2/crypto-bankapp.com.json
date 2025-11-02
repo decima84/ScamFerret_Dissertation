@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-bankapp.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators were found across the provided checklist:\n\n1) Pricing \u0026 Offers: The site promises unusually high returns (\"up to 12% daily\", \"guaranteed returns\", \"start from $10\"). These unrealistic promises of high guaranteed profits are classic scam hallmarks.\n\n2) Financial Promises: Explicit guaranteed/unsustainable returns, referral bonuses (8%) and pyramid-like incentives are present. Language emphasizes passive income and automated trading with instant payouts — unrealistic guarantees.\n\n3) Psychological Tricks: The site uses urgency and FOMO language (\"Limited spots available\", \"Join our private group on Telegram\") and pushes users toward immediate sign-up and deposits.\n\n4) Company Legitimacy: No verifiable company registration, no physical address or phone, only a privacy-protected WHOIS. The domain was recently created (2024-03-11) which does not match claims of established operation. Invites to Telegram-only support are present (common in scam operations).\n\n5) Contact Info: Only a generic support email (support@crypto-bankapp.com) and Telegram link; no business phone or verifiable corporate contact. No proper mail infrastructure (no MX records).\n\n6) Website Quality: Some awkward phrasing and generic testimonials; pseudo-trust badges/awards without verifiable links; site relies on stock-looking testimonials and lacks verifiable third-party audits.\n\n7) Credibility Signals: WHOIS privacy protection, very recent domain age, no verifiable licenses or regulator listings, and the TLS cert is a basic Let\u0027s Encrypt certificate (no identity verification). Claiming licenses/awards without verifiable evidence.\n\n8) Payment methods: The site requests cryptocurrency deposits (direct wallet transfers) — once funds are sent they are typically irreversible and commonly used by scams. No reputable payment processors.\n\n9) Presence/History: Sparse presence on reputable review platforms; some low-quality blog warnings and a few user complaints about withdrawal issues on small forums and Reddit. Absence of authoritative positive reviews.\n\nCombined, these factors strongly indicate a fraudulent high-yield crypto investment scam. Users should not deposit funds or join the Telegram group; do not send cryptocurrency to wallet addresses presented on the site."
+                     },
+    "total_tokens":  2937,
+    "prompt_tokens":  943,
+    "completion_tokens":  1994,
+    "total_cost":  0.0
+}

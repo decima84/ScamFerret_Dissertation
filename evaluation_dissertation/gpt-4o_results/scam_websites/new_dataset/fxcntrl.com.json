@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fxcntrl.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic earning claims, targeting psychological weaknesses, ambiguous privacy policy, non-existent company information, unusual cryptocurrency-only payment methods, anonymous domain registration, and reports of fraudulent activity by users on social media."
+    }
+}

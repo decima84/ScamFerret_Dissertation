@@ -1,0 +1,19 @@
+{
+    "target_url": "https://stockcaptialtrades.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Promises of unusually high returns (up to 40% daily).",
+            "financial_promises": "Guaranteed returns, pyramid-like structure with referral bonuses.",
+            "psychological_tricks": "Sense of urgency ('limited time offer'), fear of missing out ('exclusive strategies').",
+            "company_legitimacy": "No verified company information, hidden registrant identity, fake Telegram group.",
+            "contact_info": "Odd phone number format (+1-555-800-9000), generic email (info@stockcaptialtrades.com).",
+            "website_quality": "Basic SSL certificate, newly registered domain (January 2023).",
+            "credibility_signals": "Negative Reddit reviews, hidden WHOIS details, unverifiable claims.",
+            "payment_methods": "Likely unsafe due to unverified payment details (not explicitly stated but inferred from Reddit claims).",
+            "presence_history": "No credible entries on review websites, newly registered domain."
+        }
+    }
+}

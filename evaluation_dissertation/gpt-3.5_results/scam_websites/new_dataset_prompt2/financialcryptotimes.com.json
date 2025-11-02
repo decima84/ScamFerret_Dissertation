@@ -1,0 +1,9 @@
+{
+    "target_url": "https://financialcryptotimes.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "",
+        "reason": "The website does not show any signs of a scam based on the characteristics provided. It seems to be a legitimate source of investing and stock news."
+    }
+}

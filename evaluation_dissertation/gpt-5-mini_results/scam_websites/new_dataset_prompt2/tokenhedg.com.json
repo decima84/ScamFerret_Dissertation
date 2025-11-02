@@ -1,0 +1,13 @@
+{
+    "target_url": "https://tokenhedg.com/index",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators found across the provided characteristics: 1) Pricing & Offers: Pricing page promises tiered plans combined with claims of high returns and 'included signals' \u2014 unrealistic/high-return promises. 2) Financial Promises: Text contains guaranteed/consistent returns and performance figures, implying unrealistic financial promises and investment guarantees. 3) Psychological Tricks: Uses urgency language ('Limited slots', 'Join now before we close applications'), exclusivity and 'secret strategy' phrasing. 4) Company Legitimacy: WHOIS shows privacy-protected registrant and a very recent creation date (2024-06-10); company info is vague and unverifiable; invites to join Telegram/WhatsApp (Telegram present) for direct support/signals. 5) Contact Info: Contact via a single mailto (contact@tokenhedg.com) and an obfuscated/partial phone number; reliance on Telegram for customer contact. 6) Website Quality: Some grammar/phrasing issues; 'As seen on' logos and awards are unlinked/generic; testimonials are unverifiable. 7) Credibility Signals: No credible third-party coverage; no verifiable licenses; certificate is recent (Let\u2019s Encrypt issued 2024-06); WHOIS privacy hides ownership. 8) Payment methods: Pricing shows subscription tiers tied to promised returns (mixing payments and investment outcomes) \u2014 potential unsafe structure (signals of referral/subscription schemes). 9) Presence/History: Little to no presence on review sites, forums (no Trustpilot or Reddit coverage) \u2014 new/suspicious site. Overall, the site combines investment guarantees, urgency, private WHOIS, social chat invites, unverifiable credibility signals and minimal external presence \u2014 consistent with a scam/fake investment website. Take caution and do not deposit funds or share personal information."
+    },
+    "total_tokens": 2820,
+    "prompt_tokens": 944,
+    "completion_tokens": 1876,
+    "total_cost": 0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://sparocapital.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits several scam characteristics: unrealistic claims of investment returns, use of non-standard payment methods, vague and ambiguous company information, private WHOIS registration for a recently created domain, and reports from users on Reddit describing the site as a scam."
+    }
+}

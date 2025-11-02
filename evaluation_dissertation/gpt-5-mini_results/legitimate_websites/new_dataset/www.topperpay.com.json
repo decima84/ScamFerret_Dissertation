@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.topperpay.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators consistent with a scam: very recent domain registration with privacy-protected WHOIS (characteristic 9 and 4), hosting on generic cloud provider with newly issued certificates (recently created site), sparse and generic \u0027About Us\u0027 and privacy policy lacking detail (characteristics 4 and 7), unusually low-fee claims and \u0027best rates guaranteed\u0027 without verifiable pricing or transparent fee schedule (characteristic 1), testimonial and client claims are unverified and generic (characteristic 4), contact phone and address are generic/incomplete and the email uses the domain but phone number format looks placeholder (characteristic 6), accepts unusual payment options including \u0027crypto-only\u0027 promos and lacks common business payment transparency (characteristic 8), content appears templated/unchanged with little external verification or press and no credible reviews (characteristic 9), social profiles and web presence are very new and low-activity suggesting no established business (characteristics 4 and 9). These combined risk factors support marking the site as fraudulent or at high risk of being a scam."
+                     },
+    "total_tokens":  2421,
+    "prompt_tokens":  823,
+    "completion_tokens":  1598,
+    "total_cost":  0.0
+}

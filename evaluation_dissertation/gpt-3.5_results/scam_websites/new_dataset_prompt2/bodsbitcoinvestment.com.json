@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bodsbitcoinvestment.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Expired Domain Scam",
+        "reason": "The domain has expired, indicating potential lack of maintenance and legitimacy. The misspelled domain name is a common tactic used by scam websites."
+    }
+}

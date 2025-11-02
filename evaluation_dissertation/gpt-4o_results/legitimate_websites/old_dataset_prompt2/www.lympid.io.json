@@ -1,0 +1,19 @@
+{
+    "target_url": "https://www.lympid.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or promises of free services detected.",
+            "Financial Promises": "No guaranteed or unrealistic returns mentioned.",
+            "Psychological Tricks": "Some urgency implied in fast fundraising claims, but not overly manipulative.",
+            "Company Legitimacy": "Company legitimacy seems plausible, with mentions of compliance with EU regulations (MiFID/MiCA). However, the registrant's information is redacted in WHOIS, limiting transparency.",
+            "Contact Info": "Contact options include Calendly and social media links, which are common for startups. No odd or inappropriate contact info detected.",
+            "Website Quality": "Website appears professionally designed with no broken links or significant errors.",
+            "Credibility Signals": "Hyperlinks to reputable sources (e.g., Forbes, Cointelegraph) add credibility. WHOIS indicates recent domain creation (2022), which is a minor caution.",
+            "Payment Methods": "No unsafe or uncommon payment methods detected.",
+            "Presence/History": "Limited history due to recent domain creation, but external references to reputable platforms are present."
+        }
+    }
+}

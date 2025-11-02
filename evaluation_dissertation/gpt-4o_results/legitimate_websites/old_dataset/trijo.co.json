@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is operated by Trijo AB, a registered Swedish company under EU jurisdiction. It provides legitimate contact details, adheres to GDPR compliance, and offers cryptocurrency trading services. WHOIS data and social media searches confirm its legitimacy. There are no signs of unusually low prices, fake claims, or other scam characteristics."
+    }
+}

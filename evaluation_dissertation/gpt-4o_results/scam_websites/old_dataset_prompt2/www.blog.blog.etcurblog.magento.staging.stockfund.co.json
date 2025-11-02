@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": {
+            "Pricing & Offers": "Unusually high returns (30% monthly), free sign-up, and referral bonuses.",
+            "Financial Promises": "Guaranteed unrealistic returns with 'secret algorithms.'",
+            "Psychological Tricks": "Urgency tactics and incentive offers like limited time bonuses.",
+            "Company Legitimacy": "Unverifiable physical address and Telegram-only communication.",
+            "Contact Info": "Odd and inappropriate email and phone number for business use.",
+            "Website Quality": "Lack of hyperlinks and questionable structure.",
+            "Credibility Signals": "WHOIS data shows redacted registrant info and mismatched domain age.",
+            "Payment Methods": "Not visible on the site.",
+            "Presence/History": "No external reviews or presence on known review sites."
+        }
+    }
+}

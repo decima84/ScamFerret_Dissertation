@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coindoubler.net",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website claims to double Bitcoin investments in a short period, which is financially unrealistic (characteristic 2). It uses psychological triggers like urgency and trustworthiness to exploit greed (characteristic 3). Additionally, it lacks verifiable company information and transparency (characteristics 4 and 7)."
+    }
+}

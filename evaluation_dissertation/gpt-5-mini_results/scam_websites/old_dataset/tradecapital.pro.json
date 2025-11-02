@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradecapital.pro",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises unrealistic guaranteed returns (10% daily, double investments) and \u0027risk-free\u0027 claims (characteristic 2 and 1). Uses psychological triggers (limited exclusive offers, urgent CTAs) (3). No verifiable company registration or address; WHOIS uses privacy and domain is very recently registered (4 and 9). Handles financial products across many markets and claims to process deposits/withdrawals with unusual methods (cryptocurrency and gift cards) and lacks mainstream trusted payment processors (5 and 8). Contact details are minimal (single support@ email and mobile number) and no corporate contact details (6). Privacy policy and terms are vague and missing clear data controller information (7). DNS/certificate and hosting are consistent with quickly created scam landing pages and there are reports/forum warnings and lack of third-party reputation (WHOIS, cert short-lived, hosting with other suspicious domains). Combined indicators strongly point to a fraudulent site."
+                     },
+    "total_tokens":  2079,
+    "prompt_tokens":  821,
+    "completion_tokens":  1258,
+    "total_cost":  0.0
+}

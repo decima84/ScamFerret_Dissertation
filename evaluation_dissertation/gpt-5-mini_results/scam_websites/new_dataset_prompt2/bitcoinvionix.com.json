@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinvionix.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "High-yield crypto investment (HYIP) scam signals: unrealistic guaranteed returns (1.2%–3.7% daily), referral commissions, urgency/FOMO tactics, fake badges/testimonials, no verifiable company registration or licensing, WHOIS privacy and recent domain creation (2024-03-10), Telegram-only contact and generic support email, hosted on a DigitalOcean droplet with Let\u0027s Encrypt cert (no long-term credibility), minimal/only promotional external mentions. These factors match multiple scam characteristics (1–9) and strongly indicate the site is a scam."
+                     },
+    "total_tokens":  2797,
+    "prompt_tokens":  944,
+    "completion_tokens":  1853,
+    "total_cost":  0.0
+}

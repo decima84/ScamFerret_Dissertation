@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://blog.nto.demo.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL http://blog.nto.demo.stockfund.co does not exhibit characteristics of a scam website based on the lack of content and the non-standard domain extension."
+}

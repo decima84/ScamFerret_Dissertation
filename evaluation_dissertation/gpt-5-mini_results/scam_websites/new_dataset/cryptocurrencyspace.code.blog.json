@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptocurrencyspace.code.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2211,
+    "prompt_tokens":  823,
+    "completion_tokens":  1388,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "I assess that https://cryptocurrencyspace.code.blog is very likely a scam (fake shopping/crypto giveaway site).\n\nJSON result:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site contains multiple high-risk indicators: (1) many headlines promise unusually large and fast financial gains and ‘free’ coins (characteristic 1 and 2); (2) content uses urgent, emotionally targeted language (characteristic 3); (3) no legitimate company information or physical address is provided and WHOIS shows privacy-protected registration (characteristic 4); (4) the site mixes unrelated product listings alongside crypto giveaways (handling different products) (characteristic 5); (5) contact email is a generic Gmail address (cryptosupport123@gmail.com) rather than a business address (characteristic 6); (6) privacy policy is vague/placeholder (characteristic 7); (7) payment flows emphasize crypto wallet transfers and external unusual payment pages (pay-cryptoworld.xyz), not common card processors (characteristic 8); (8) many posts lack consistent or up-to-date timestamps and some content appears recycled (characteristic 9). Additionally, external links point to known suspicious domains and shortlinks, and community reports connect associated payment domains to fraud. All signs indicate a fraudulent site attempting to lure victims with unrealistic offers and nonstandard payment requests.\""
+}

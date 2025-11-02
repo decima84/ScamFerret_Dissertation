@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.blog.cloud.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The URL contains keywords related to financial promises ('stockfund'). Further analysis is needed to determine if it exhibits other characteristics of a scam website."
+    }
+}

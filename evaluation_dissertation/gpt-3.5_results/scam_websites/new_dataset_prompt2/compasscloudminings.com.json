@@ -1,0 +1,9 @@
+{
+    "target_url": "https://compasscloudminings.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment Scam",
+        "reason": "The website displays financial promises of guaranteed returns through investment plans, the WHOIS information contains potentially fake address details, the contact email is not appropriate for business use, and there are discrepancies in the claimed establishment date of the website."
+    }
+}

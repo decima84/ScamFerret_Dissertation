@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3504,
+    "prompt_tokens":  827,
+    "completion_tokens":  2677,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The exact URL http://www.blog.blog.test.relay.stockfund.co does not resolve (NXDOMAIN) and is therefore unreachable. The parent domain stockfund.co is active and hosts a landing page exhibiting multiple scam indicators. Based on the evidence, classify the (parent) site as a scam — specifically a fake financial/shopping-style scam site that solicits payments for unrealistic returns.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The exact multi-label subdomain does not resolve (NXDOMAIN), and the parent domain stockfund.co is a newly registered, privacy-protected domain that hosts a landing page with numerous scam indicators: (1) unusually low trial price ($1) and \u0027free trial\u0027 language; (2) claims of unrealistic money-making (\\\"Double your money in 30 days\\\", extreme testimonials); (3) psychological triggers (limited spots, urgency, flashy testimonials); (4) vague/unverifiable company information (no registration details despite a company name and address); (5) the site handles financial products/offers rather than legitimate retail goods; (6) contact uses a generic Gmail address and a placeholder-style phone number; (7) privacy statement is ambiguous with no full privacy policy link; (8) payment methods are crypto-only (unusual and favored by scammers); (9) the domain is very new and content lacks verifiable updates. These factors together indicate a scam.\""
+}

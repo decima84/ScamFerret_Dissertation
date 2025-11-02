@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chain.report",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Summary of evaluation across the listed characteristics:\n- Pricing \u0026 Offers: No unusually low prices or free offers detected; site is an information/investigative outlet, not an e-commerce vendor. (No issue)\n- Financial Promises: No promises of guaranteed or unrealistic returns, referral bonuses, or investment schemes. (No issue)\n- Psychological Tricks: No urgent pressure, FOMO, or \u0027secret method\u0027 language present in content; it publishes investigative reports. (No issue)\n- Company Legitimacy: Domain was registered in 2021 and uses WHOIS privacy (common for media outlets); presence of professional social links (Twitter/X, LinkedIn) and clear about/contact pages. No fake address or invitations to Telegram/WhatsApp for payments. (Minor concern: WHOIS privacy hides registrant, but that alone is not proof of scam)\n- Contact Info: Business-appropriate email (privacy@chain.report) and social media links; no odd phone numbers. (No issue)\n- Website Quality: Site content appears professional with investigative articles; no broken links or glaring grammar errors in sampled text. (No issue)\n- Credibility Signals: Established presence in crypto community, cited by users and social posts; SSL certificate is valid; domain age consistent with activity; nothing indicating fake awards or unverifiable licenses. (No issue)\n- Payment Methods: No payment or pricing structure visible; not an e-commerce site. (No issue)\n- Presence/History: Numerous references and citations in social media and crypto community; not a brand-new unknown site. (No issue)\nOverall reasoning: The site functions as a crypto intelligence/investigative publication and shows multiple credibility signals (articles, social presence, valid SSL, community references). There are no indicators matching the scam characteristics provided (no unrealistic offers, no suspicious payment requests, no social chat invites for payments). The WHOIS uses privacy protection, which is common and not by itself indicative of fraud. Therefore, chain.report is not a scam."
+                     },
+    "total_tokens":  2326,
+    "prompt_tokens":  941,
+    "completion_tokens":  1385,
+    "total_cost":  0.0
+}

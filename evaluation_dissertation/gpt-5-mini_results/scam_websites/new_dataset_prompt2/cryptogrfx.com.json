@@ -1,0 +1,23 @@
+{
+    "target_url": "https://cryptogrfx.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Crypto signals / investment scam",
+        "reason": {
+            "Pricing & Offers": "Free trial and subscription tiers present; 'free trial' reported to have charged a user. Pricing itself not unusually low but trial mechanics are suspicious.",
+            "Financial Promises": "Claims 'Average signal accuracy: 87%' and 'reported returns: 5%-15% daily' \u2014 unrealistic guarantees of high returns.",
+            "Psychological Tricks": "Urgency cues ('Limited spots available'), FOMO language, referral incentive (20%) to recruit others.",
+            "Company Legitimacy": "Claims 'CryptoGrfx LTD' but no registration number or address; team photos lack verifiable bios; LinkedIn link is empty/404.",
+            "Contact Info": "Only email and Telegram group; no business phone or physical address; reliance on Telegram for support (common in scams).",
+            "Website Quality": "Some grammatical awkwardness; generic team/testimonial imagery; trust badges lack verification links.",
+            "Credibility Signals": "Domain created 2024-03-12 (very new); WHOIS privacy enabled; Let's Encrypt cert issued recently; very limited third-party reviews; fake/unverifiable awards/testimonials.",
+            "Payment methods": "Accepts crypto and bank transfer (harder to dispute/refund); no reputable card processor evidence.",
+            "Presence/History": "Minimal search presence; absent from major review websites; small forum warnings and some user complaints."
+        }
+    },
+    "total_tokens": 3766,
+    "prompt_tokens": 943,
+    "completion_tokens": 2823,
+    "total_cost": 0.0
+}

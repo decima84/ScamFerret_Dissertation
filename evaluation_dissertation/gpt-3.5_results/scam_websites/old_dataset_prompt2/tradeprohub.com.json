@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradeprohub.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website tradeprohub.com appears to be legitimate based on the WHOIS information and content related to Forex trading."
+    }
+}

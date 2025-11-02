@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://express-crypto.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the lack of clear scam characteristics in the extracted text, it is inconclusive whether https://express-crypto.com is a scam website or not."
+}

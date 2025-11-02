@@ -1,0 +1,13 @@
+{
+    "target_url": "https://highpeakfinance.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with scam characteristics: Pricing & Offers: No explicit pricing/offers found (neutral), but absence of verifiable service pricing can be used to hide malicious intent. Financial Promises: Site claims general financial services but makes no verifiable claims of credentials or realistic audited performance; vague promises of 'help clients achieve financial goals' could be a psychological sales pitch. Psychological Tricks: Text is generic and includes a CTA 'Get Started' and 'Schedule a consultation today' \u2014 uses conventional marketing urgency. Company Legitimacy: WHOIS shows domain created very recently (2025-01-10) and registrant details are privacy-protected; the provided address and phone appear generic (1234 Market Street, Anytown, CA and phone +1 (555) 012-3456 uses 555 placeholder) and likely fake. Contact Info: Email is a domain-based info@ address (neutral), but phone number looks like a placeholder and not appropriate for a legitimate business. Website Quality: Page content is minimal and templated; no staff bios, credentials, or verifiable licensing; footer claims \u00a9 2025 but domain very new. Credibility Signals: No independent reviews, no regulatory/licensing verification, WHOIS privacy hides ownership. Payment Methods: No payment methods listed. Presence/History: No entries on BBB, Trustpilot, Reddit, or social networks; only self-references. Overall assessment: Given the newly created domain, privacy WHOIS, placeholder address/phone, absence of verifiable business records or third-party reviews, and minimal templated content, the site is suspicious and should be treated as potentially fraudulent."
+    },
+    "total_tokens": 2224,
+    "prompt_tokens": 943,
+    "completion_tokens": 1281,
+    "total_cost": 0.0
+}

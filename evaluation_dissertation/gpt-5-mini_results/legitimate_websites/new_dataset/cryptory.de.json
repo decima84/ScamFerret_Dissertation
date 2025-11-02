@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptory.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a cryptocurrency news portal, not a storefront. It does not display unusually low prices, claims of free goods, offers impossible returns, or sell mixed products from common e-commerce sites. There are no atypical payment methods or shopping listings. Contact uses a site-matching email/contact form (no phone), and privacy/terms pages exist, though company registration details are not prominently listed. WHOIS shows domain registration with privacy protection and a standard Let\u0027s Encrypt TLS certificate. No external complaints or scam reports were found. Overall, the content and structure do not match the provided scam characteristics for a fake shopping site."
+                     },
+    "total_tokens":  1962,
+    "prompt_tokens":  821,
+    "completion_tokens":  1141,
+    "total_cost":  0.0
+}

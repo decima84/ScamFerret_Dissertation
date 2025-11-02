@@ -1,0 +1,9 @@
+{
+    "target_url": "https://goexme.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unusually low prices, promises of free gift cards, vague company information, inappropriate contact details, and numerous negative user reviews indicating fraudulent activity."
+    }
+}

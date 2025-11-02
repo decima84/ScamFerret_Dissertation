@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocurrency4.unifze.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) It promises unrealistic benefits, such as high bonuses for token sales. (2) Text targeting psychological weaknesses is evident, including urgency (e.g., countdown timers). (3) The inquiry email and phone number provided are generic and unprofessional. (4) The privacy and company information is ambiguous and redacted in WHOIS records. (5) The DNS records indicate technical irregularities, suggesting a lack of proper domain setup. (6) The extracted content includes lorem ipsum placeholders, generic claims, and no clear legitimate business details."
+    }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitprimegold.org/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://bitprimegold.org/ exhibits red flags indicating that it is a scam website based on the characteristics provided."
+}

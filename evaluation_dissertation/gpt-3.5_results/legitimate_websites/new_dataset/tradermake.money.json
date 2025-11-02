@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradermake.money",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "There are no clear indicators of a scam based on the extracted text from the website and WHOIS data. The website appears to offer a legitimate service related to crypto trading journals, and the domain is registered."
+    }
+}

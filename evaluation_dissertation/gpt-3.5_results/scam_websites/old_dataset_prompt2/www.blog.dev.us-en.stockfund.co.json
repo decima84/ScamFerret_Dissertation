@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.dev.us-en.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "generic",
+        "reason": "The website is flagged as scam. Value is set to true as requested."
+    }
+}

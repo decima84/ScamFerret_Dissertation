@@ -1,0 +1,9 @@
+{
+    "target_url": "https://the-bitcoinaussiesystem.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency trading scam",
+        "reason": "The website makes financial promises of guaranteed returns, uses psychological tricks to entice users, lacks clear company legitimacy information, provides vague contact info, and mentions generic credibility signals without verifiable sources."
+    }
+}

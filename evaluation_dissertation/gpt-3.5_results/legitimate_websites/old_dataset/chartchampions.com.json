@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://chartchampions.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the extracted text from the website https://chartchampions.com, it appears to be a legitimate trading education platform and does not exhibit any of the characteristics of a scam website. Therefore, the website is not a scam."
+}

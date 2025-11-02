@@ -1,0 +1,9 @@
+{
+    "target_url": "https://megatradezone.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency mining scam",
+        "reason": "The website displays unrealistic financial promises, lacks company legitimacy, and has questionable credibility signals, indicating it is likely a scam."
+    }
+}

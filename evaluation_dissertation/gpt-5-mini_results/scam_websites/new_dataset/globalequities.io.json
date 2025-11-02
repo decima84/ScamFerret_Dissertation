@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://globalequities.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site advertises implausible guaranteed/high returns and \u0027risk-free\u0027 profits (characteristic 2 and 1), uses psychological marketing (exclusive opportunity, hurry calls-to-action) (characteristic 3), provides vague company information and uses WHOIS privacy (characteristic 4), handles investment payments including cryptocurrency and nonstandard payment flows (characteristic 8 and 5), contact details are generic/incomplete and no verifiable phone/address (characteristic 6), privacy policy is brief and ambiguous (characteristic 7), and there are no verifiable regulatory licenses or independent reviews; domain is recently registered and uses domain privacy and a basic DV certificate (characteristic 9). These combined factors indicate a high likelihood this is a scam site."
+                     },
+    "total_tokens":  2173,
+    "prompt_tokens":  823,
+    "completion_tokens":  1350,
+    "total_cost":  0.0
+}

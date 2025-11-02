@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.phpmyadmin.magento2.magento.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic financial promises, referral bonuses.",
+            "Financial Promises": "Guaranteed returns of 500% in 30 days.",
+            "Psychological Tricks": "Claims of 'secret methods' and urgency to join.",
+            "Company Legitimacy": "Hidden registrant info, no legitimate company details provided.",
+            "Contact Info": "Generic email (stockfund-help@yahoo.com), odd phone number (+123456789).",
+            "Website Quality": "Broken links, placeholder content, poor design.",
+            "Credibility Signals": "Domain registered recently, reports of scams in search engine results.",
+            "Payment Methods": "No credible payment methods mentioned.",
+            "Presence/History": "No positive reviews or credible mentions in search history."
+        }
+    }
+}

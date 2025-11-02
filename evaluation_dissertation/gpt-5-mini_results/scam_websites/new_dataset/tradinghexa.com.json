@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradinghexa.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site makes unrealistic money/return claims and uses psychological triggers (urgency, guarantees), has privacy-protected WHOIS with no verifiable company data, generic contact details, minimal privacy policy, and recently created hosting/certificate—strong indicators of a fraudulent/untrustworthy platform per the listed characteristics."
+                     },
+    "total_tokens":  2234,
+    "prompt_tokens":  823,
+    "completion_tokens":  1411,
+    "total_cost":  0.0
+}

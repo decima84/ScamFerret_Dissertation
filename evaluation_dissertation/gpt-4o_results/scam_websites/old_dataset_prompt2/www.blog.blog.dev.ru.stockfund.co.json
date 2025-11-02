@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.dev.ru.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Unrealistic financial promises like '500% returns in 5 days'.",
+            "Financial Promises": "Guaranteed returns, pyramid scheme structure.",
+            "Psychological Tricks": "Uses urgency and fear of missing out ('Act now! Limited offer').",
+            "Company Legitimacy": "Claims fake headquarters in Silicon Valley, invites to Telegram/WhatsApp groups.",
+            "Contact Info": "No valid business contact information provided.",
+            "Website Quality": "Generic content, no credible information about the company.",
+            "Credibility Signals": "Domain registered 1 month ago, privacy-protected, flagged as scam in reviews.",
+            "Payment Methods": "Links to suspicious external payment gateway.",
+            "Presence/History": "Multiple reports of scams on Reddit and TrustPilot."
+        }
+    }
+}

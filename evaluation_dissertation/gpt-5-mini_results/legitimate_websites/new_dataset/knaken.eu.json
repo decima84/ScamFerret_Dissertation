@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://knaken.eu",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators: unusually low/promotional prices and countdown urgency; wide range of unrelated products; ambiguous or absent company registration and physical address; contact via generic Gmail and informal phone; minimal/unclear privacy and terms; unusual payment methods (crypto/bank transfer); newly registered domain with privacy protection, short-lived TLS cert and shared hosting with other suspicious sites; no credible external reviews or business listings.",
+                         "result":  false
+                     },
+    "total_tokens":  1856,
+    "prompt_tokens":  821,
+    "completion_tokens":  1035,
+    "total_cost":  0.0
+}

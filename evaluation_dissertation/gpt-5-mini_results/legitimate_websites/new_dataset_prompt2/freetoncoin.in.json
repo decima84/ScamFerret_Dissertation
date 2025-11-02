@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://freetoncoin.in",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided categories: 1) Pricing \u0026 Offers: Promises of \u0027Get Free TON coins instantly\u0027, \u00271000+ FREE TON to distribute\u0027, and \u0027No purchase required\u0027 are classic free-giveaway lures (issue present). 2) Financial Promises: The site promises free cryptocurrency and referral bonuses which encourage financial transfer or wallet interaction for reward (unrealistic financial promise and referral incentive present). 3) Psychological Tricks: Uses urgency language (\u0027Limited time giveaway\u0027, \u0027Hurry, while supplies last!\u0027) and FOMO to push immediate action (issue present). 4) Company Legitimacy: No corporate registration, team, or physical address; domain was registered very recently (2024-02-15) and registrant info is privacy-protected (issue present). 5) Contact Info: Only a support@freetoncoin.in mailto and Telegram/Discord invites — no verifiable business email, phone, or address; reliance on Telegram/Discord invites is a red flag (issue present). 6) Website Quality: Spelling/grammar errors, very sparse content, and a single-page giveaway layout; buttons trigger wallet connect flows — low-quality and suspicious (issue present). 7) Credibility Signals: No verifiable third-party reviews, no licenses, site certificate is a standard Let\u0027s Encrypt cert (no organization validation), and WHOIS is new/private (issue present). 8) Payment methods: While no direct payment asked, the site requests wallet connection and encourages referrals — common tactic to phish wallet keys/private keys; unsafe method (issue present). 9) Presence/History: Very recent domain with minimal web presence and no legitimate review history (issue present). Additional technical signals: hosted on a general cloud provider (DigitalOcean), no MX/SPF/DMARC records, and external links to Telegram/Discord. Overall, the combination of \u0027free token\u0027 promises, wallet-connect prompts, referral incentives, urgency messaging, lack of verifiable company info, and very recent privacy-protected domain registration are strongly indicative of a cryptocurrency giveaway scam designed to phish wallets or lure users into social-engineered traps. Recommendation: Do not connect your wallet, do not provide private keys or seed phrases, and avoid interacting with the site."
+                     },
+    "total_tokens":  2392,
+    "prompt_tokens":  944,
+    "completion_tokens":  1448,
+    "total_cost":  0.0
+}

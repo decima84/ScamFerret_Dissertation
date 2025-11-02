@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://moonbet.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is an online gambling/crypto betting platform: domain is recently registered and WHOIS uses privacy (characteristic 4 and 9). TLS cert is basic (no organization info). Site emphasizes large wins and bonuses (psychological targeting - characteristic 3) and uses cryptocurrency payments (unusual/common for risky sites - characteristic 8). Contact info is limited to email/live chat without verifiable business address or phone (characteristic 6). Privacy and licensing information are present but not clearly verifiable; license claims point to third-party seals often used by affiliate sites (characteristic 7). Web searches reveal user complaints about withdrawals and many affiliate review pages, consistent with scam behavior. Overall risk is high; treat as scam."
+                     },
+    "total_tokens":  2315,
+    "prompt_tokens":  821,
+    "completion_tokens":  1494,
+    "total_cost":  0.0
+}

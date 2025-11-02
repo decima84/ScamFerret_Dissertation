@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://madelonvos.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "No indicators of scam were found. Analysis across the provided scam characteristics: 1) Pricing \u0026 Offers: legitimate therapy rates listed on a \u0027Tarieven\u0027 page; no unusually low prices or \u0027free\u0027 promises. 2) Financial Promises: no investment, ROI or referral schemes. 3) Psychological Tricks: no urgency, FOMO, or \u0027secret methods\u0027 language present. 4) Company Legitimacy: site lists a person (Madelon Vos), a Dutch street address, and professional descriptions consistent with a small therapy practice. 5) Contact Info: reasonable business phone and an info@ email; contact methods appear appropriate. 6) Website Quality: site is professionally written in Dutch, no obvious spelling/grammar errors, navigation and content (about, offerings, rates, contact, privacy) are coherent. 7) Credibility Signals: WHOIS shows domain registered several years ago, public registrant information consistent with the site, site links to professional associations and business directories. 8) Payment Methods: no unusual/unsafe payments requested. 9) Presence/History: site appears in professional directories and search results; no scam reports found. Overall evidence supports legitimacy rather than a scam."
+                     },
+    "total_tokens":  2255,
+    "prompt_tokens":  944,
+    "completion_tokens":  1311,
+    "total_cost":  0.0
+}

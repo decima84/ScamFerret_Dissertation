@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.cashify.eu",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website provides information about cryptocurrency exchange services and educational content about avoiding crypto scams. The WHOIS information indicates registration with OVH SAS."
+    }
+}

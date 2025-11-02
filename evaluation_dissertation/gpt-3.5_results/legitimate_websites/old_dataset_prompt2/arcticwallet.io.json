@@ -1,0 +1,9 @@
+{
+    "target_url": "https://arcticwallet.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://arcticwallet.io appears to be legitimate based on the information extracted. There are no signs of a scam based on the content and transparency of the website."
+    }
+}

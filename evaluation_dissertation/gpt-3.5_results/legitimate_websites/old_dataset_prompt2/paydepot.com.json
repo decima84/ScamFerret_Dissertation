@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paydepot.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://paydepot.com provides detailed information about legitimate fintech products and services, with no indications of scam characteristics."
+    }
+}

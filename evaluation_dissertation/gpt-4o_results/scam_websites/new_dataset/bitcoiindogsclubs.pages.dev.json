@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoiindogsclubs.pages.dev",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unrealistic claims of earning unlimited money, unusually low prices, ambiguous privacy policy, unusual payment methods (crypto wallets only), anonymous WHOIS registration, and warnings from users on social media about fraudulent activity."
+    }
+}

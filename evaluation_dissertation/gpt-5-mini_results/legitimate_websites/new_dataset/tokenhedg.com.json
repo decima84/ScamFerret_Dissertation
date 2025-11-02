@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tokenhedg.com/index",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises guaranteed, unrealistic high returns (e.g., daily percentage payouts), uses urgency and testimonials, lacks verifiable company registration or address, uses privacy-protected WHOIS and a newly registered domain, uses generic contact email, ambiguous privacy/terms, and requests crypto payments. These match multiple scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  3574,
+    "prompt_tokens":  1724,
+    "completion_tokens":  1850,
+    "total_cost":  0.0
+}

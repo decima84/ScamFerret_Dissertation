@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitfundcapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises unrealistically high returns, lacks detailed company information, has ambiguous privacy information, and unusual payment methods."
+    }
+}

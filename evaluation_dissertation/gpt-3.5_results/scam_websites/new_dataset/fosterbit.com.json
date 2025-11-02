@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fosterbit.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site\n- reason: The website fostersbit.com displays characteristics of a scam website",
+                         "reason":  null
+                     }
+}

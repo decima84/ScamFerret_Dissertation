@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crowdfundcondo.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Promises unusually low barrier to entry (\u0027Invest with as little as $1\u0027) and advertised high returns (8-12% and \u0027guaranteed returns\u0027) — flags for unrealistic financial claims. Financial Promises: Guarantees/assured high yields and recurring payouts; resembles get-rich/guaranteed-return pitch. Psychological Tricks: Uses urgency and FOMO language (\u0027Limited spots\u0027, \u0027Offer ends soon\u0027, \u0027Exclusive deals\u0027, \u0027Act now\u0027). Company Legitimacy: Domain recently registered (2024-03-10), WHOIS private, generic-looking address and a placeholder-like phone number; promotes joining Telegram/other chat apps. Contact Info: Uses a generic support@ email and a suspicious phone number pattern (+1 (555) 000-0000). Website Quality: Marketing-heavy copy, grammatical oddities, some broken/redundant links, sparse team/legal disclosures. Credibility Signals: Generic testimonials and media logos without verifiable sources, no regulatory filings or third-party escrow/custodian, site is new and lacks presence in reputable review sites. Payment Methods: Encourages crypto payments (Bitcoin/USDT) which are commonly abused in scams and lacks clear trusted payment/escrow methods. Presence/History: Very limited web footprint and no authoritative reviews or regulatory mentions. Overall, multiple high-risk indicators suggest the site is a scam."
+                     },
+    "total_tokens":  2617,
+    "prompt_tokens":  945,
+    "completion_tokens":  1672,
+    "total_cost":  0.0
+}

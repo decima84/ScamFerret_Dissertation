@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.moonpay.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  "The website is legitimate based on WHOIS data, SSL certificate details, website content, valid hyperlinks, and positive user feedback. No scam characteristics such as unusually low prices, psychological targeting, or non-existent companies were observed."
+                     }
+}

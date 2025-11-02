@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.shop.db.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Unusual/free pricing and guaranteed returns; urgent/FOMO language; recent domain with privacy WHOIS; disposable contact (mailinator) and Telegram invite; poor site quality (typos, broken JS checkout); fake awards and unverifiable testimonials; asks for cryptocurrency/wires only; no presence on review sites. These factors collectively indicate a scam."
+    },
+    "total_tokens": 2442,
+    "prompt_tokens": 945,
+    "completion_tokens": 1497,
+    "total_cost": 0.0
+}

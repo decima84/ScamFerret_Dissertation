@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bake.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a SaaS/platform for AI apps (not a retail storefront) and does not display hallmark scam characteristics: no unusually low/free retail offers, no impossible money claims, no manipulative urgency or typical psychological trick text, company presence (branding, docs, social profiles) exists, contact via form and social channels rather than suspicious phone/email, privacy and terms pages are present, TLS certificate valid and domain age ~3 years, and search results show legitimate activity rather than scam reports. Therefore it does not match the provided scam characteristics for a fake shopping site."
+                     },
+    "total_tokens":  1847,
+    "prompt_tokens":  821,
+    "completion_tokens":  1026,
+    "total_cost":  0.0
+}

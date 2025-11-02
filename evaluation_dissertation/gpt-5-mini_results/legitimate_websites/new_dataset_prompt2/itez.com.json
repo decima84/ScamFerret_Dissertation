@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://itez.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After analysis, Itez shows no scam indicators across the specified categories. 1) Pricing \u0026 Offers: Pricing is transparent (transaction fees), no unusually low prices or guaranteed free offers. 2) Financial Promises: No unrealistic returns, investment schemes, or referral-only earnings. 3) Psychological Tricks: No urgent FOMO text or secret-method claims detected. 4) Company Legitimacy: Company name (Itez Ltd), address in London, team presence on LinkedIn, and press coverage are present; no fake company indicators. 5) Contact Info: Professional support email (support@itez.com), social links to official LinkedIn and X; no odd phone numbers or chat invites. 6) Website Quality: Site loads cleanly, developer docs and blog posts present, few/no obvious grammar errors, consistent branding. 7) Credibility Signals: Domain created several years ago, WHOIS and certificate valid, external press coverage and developer references exist. 8) Payment methods: Uses standard crypto wallets and fiat rails; no unsafe or unusual payment methods requested. 9) Presence/History: Indexed and discussed on reputable crypto news and developer forums; no absence from review sites. Given these factors, the site appears legitimate rather than a scam."
+                     },
+    "total_tokens":  2274,
+    "prompt_tokens":  941,
+    "completion_tokens":  1333,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://polyx.net/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://polyx.net/en is legitimate as it returned a status code of 200 and did not exhibit any characteristics of a scam website."
+    }
+}

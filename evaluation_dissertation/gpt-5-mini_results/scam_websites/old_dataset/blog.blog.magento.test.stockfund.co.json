@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://blog.blog.magento.test.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1519,
+    "prompt_tokens":  826,
+    "completion_tokens":  693,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is not a reachable public website and therefore cannot be an active scam shopping site. It appears to be a local/test or misconfigured subdomain (non-resolving).\n\nJSON:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The URL http://blog.blog.magento.test.stockfund.co is not publicly resolvable (no HTTP response, no DNS records, no WHOIS, no TLS certificates). The hostname includes \u0027.test\u0027 and \u0027magento\u0027, indicating a local or development subdomain rather than an active e-commerce site. Because it is non-functional and inaccessible, it cannot be confirmed as an active scam site; however, if presented as a shopping site it would be highly suspicious due to lack of reachable content, no contact or business information, no privacy/payment details, and absence from DNS/WHOIS/certificate records.\""
+}

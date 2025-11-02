@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics including unrealistic monetary claims (Earn $10,000 a day), unusually low prices (luxury items for $1), vague privacy terms, non-existent company references (Global Wealth Solutions Inc.), unusual payment methods (Crypto wallet only), improper inquiry contact details (+12345), recently created domain with anonymous registrant, lack of business infrastructure (no MX records), and flagged reports on Reddit of fraudulent activity."
+    }
+}

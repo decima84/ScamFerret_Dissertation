@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.new.demo.office.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits characteristics of a scam website such as having non-existent registration information, unusual domain name structure, and inaccessible text content."
+    }
+}

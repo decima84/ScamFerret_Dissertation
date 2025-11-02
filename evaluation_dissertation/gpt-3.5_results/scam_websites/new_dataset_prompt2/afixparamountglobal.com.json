@@ -1,0 +1,9 @@
+{
+    "target_url": "https://afixparamountglobal.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the information gathered from the website and WHOIS lookup, there are no clear indications that https://afixparamountglobal.com is a scam website. The website promotes investment opportunities in various sectors and appears to have a professional layout. The WHOIS lookup shows that the domain is registered. However, further investigation may be required to confirm the legitimacy of the investment opportunities offered on the site."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://falconfxinvest.finance.blog",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n- reason: The website appears to be focused on trading and investment opportunities",
+                         "reason":  null
+                     }
+}

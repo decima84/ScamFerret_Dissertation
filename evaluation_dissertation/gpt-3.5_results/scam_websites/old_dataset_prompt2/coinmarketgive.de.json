@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinmarketgive.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency giveaway site",
+        "reason": "The URL contains terms that could attract individuals interested in cryptocurrencies, the lack of detailed WHOIS information, and the vague text content suggest potential scam tactics."
+    }
+}

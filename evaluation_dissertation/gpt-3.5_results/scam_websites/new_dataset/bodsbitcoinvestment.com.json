@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bodsbitcoinvestment.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if the website https://bodsbitcoinvestment.com is a scam without being able to extract text from the website."
+}

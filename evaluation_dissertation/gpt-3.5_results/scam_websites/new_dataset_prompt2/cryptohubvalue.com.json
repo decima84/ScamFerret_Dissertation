@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptohubvalue.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam website",
+        "reason": "Unrealistic financial promises, pricing plans, psychological tricks, limited contact info, questionable company legitimacy."
+    }
+}

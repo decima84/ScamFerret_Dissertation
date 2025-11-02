@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walbi.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential financial scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to create urgency, lacks clear company legitimacy details, and does not provide clear payment method information."
+    }
+}

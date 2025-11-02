@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ymirmining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: (1) Unusual claims of high guaranteed profits, (2) Ambiguous company information, (3) Generic inquiry email inappropriate for business use, (4) Anonymous domain registration with a recent creation date, and (5) User reports on Reddit flagging the site as fraudulent."
+    }
+}

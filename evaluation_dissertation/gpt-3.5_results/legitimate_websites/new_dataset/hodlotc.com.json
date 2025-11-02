@@ -1,0 +1,9 @@
+{
+    "target_url": "https://hodlotc.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers legitimate services related to crypto wealth management and OTC trading, and the WHOIS data confirms that the domain is registered with a real company. There are no clear characteristics of a scam website present."
+    }
+}

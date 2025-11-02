@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bc-vault.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "Its secure setup and clear domain registration make it appear trustworthy."
+                     }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bc-vault.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bc-vault.com does not exhibit any characteristics of a scam website. It provides detailed information about their product and services, customer reviews, security features, and supported currencies. The website also includes company information, affiliate program, privacy policy, terms of use, and valid SSL certificate."
+    }
+}

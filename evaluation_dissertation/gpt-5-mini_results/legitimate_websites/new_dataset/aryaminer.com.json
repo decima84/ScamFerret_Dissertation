@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://aryaminer.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (1) Unusually high and unrealistic returns (promises of guaranteed daily BTC payouts and \u0027earn up to 10% daily\u0027) and \u0027free/huge bonuses\u0027 — matches characteristic 1 and 2. (2) Texts use psychological pressure (limited time offers, \u0027no risk\u0027, big referral bonuses) — characteristic 3. (3) No legitimate company details or registration number provided; only a privacy-protected WHOIS and a P.O. box — characteristic 4. (4) The site purports to sell cloud-mining packages (handling financial/crypto products, not standard e-commerce goods) and mixes unusual payment methods like gift cards and Western Union alongside lesser-known processors — characteristics 5 and 8. (5) Contact email is a generic Gmail and phone is a generic placeholder number — characteristic 6. (6) Privacy policy and terms are vague, with ambiguous data protection statements and \u0027no refunds\u0027 clauses — characteristic 7. (7) Domain is recently registered (Jan 2025) and uses inexpensive hosting (DigitalOcean) and a free Let\u0027s Encrypt certificate — suggests ephemeral site; some content timestamps inconsistent — characteristic 9. (8) Additional red flags: testimonials appear generic/stock, images hosted on free hosts, social links are placeholders. All signs indicate a fraudulent cloud-mining/shopping scam rather than a legitimate business."
+                     },
+    "total_tokens":  2305,
+    "prompt_tokens":  822,
+    "completion_tokens":  1483,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.qa.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of earning large sums of money ('Earn up to $10,000 daily with no upfront investment'), psychological manipulation ('Get rich quick'), vague privacy statements ('Privacy: We value your trust'), inappropriate contact information (support@moneycashquick.com | Phone: 123-456-7890), no hyperlinks indicating legitimate operations, and redacted WHOIS registrant details which conceal the identity of the site's owner. These indicators strongly align with scam website traits."
+    }
+}

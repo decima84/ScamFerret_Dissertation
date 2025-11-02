@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.alpha.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple high-risk indicators: the page promises guaranteed and unrealistic financial returns (30% monthly), offers a free $500 bonus and extreme testimonials; uses a generic Gmail contact instead of business email and lists an ambiguous London address with no company registration number; accepts unusual payment methods (Western Union, Bitcoin) and shows no HTTPS certificate; WHOIS shows a recently created domain with privacy-protected registrant and country mismatch; DNS points to domain parking. Content also appears outdated (Last Updated: 2018) and lacks verifiable links or business verification. These match the provided scam characteristics (claims to get unrealistic money amounts, psychologically targeted promises, inappropriate business contact, ambiguous privacy notation, unusual payment methods, and outdated information), indicating a fraudulent site."
+                     },
+    "total_tokens":  2110,
+    "prompt_tokens":  823,
+    "completion_tokens":  1287,
+    "total_cost":  0.0
+}

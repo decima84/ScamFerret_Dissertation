@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cornemarchand.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason : Multiple indicators from the site consistent with scam characteristics: unusually low prices on luxury watches and claims of large discounts; site sells many different branded luxury products (handling varied common-ecommerce items) — common sign of fraudulent reseller; site uses psychological pressure (urgent \"limited offer\" language); contact details are generic (free Gmail address and a single mobile number) and lack proper business registration or KVK information; privacy and terms pages are vague without clear data processing or GDPR details; payment options include bank transfer and cryptocurrency rather than reputable consumer protections (no major payment processors)",
+                         "reason":  null
+                     },
+    "total_tokens":  2084,
+    "prompt_tokens":  823,
+    "completion_tokens":  1261,
+    "total_cost":  0.0
+}

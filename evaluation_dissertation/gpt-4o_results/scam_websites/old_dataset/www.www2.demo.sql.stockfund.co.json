@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.www2.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam traits: (1) Claims of instant money ($10,000 instantly), (2) Offers free products and services, (3) Suspicious domain registration and certificate information, (4) Uncommon payment methods (gift cards and cryptocurrency), (5) Ambiguous privacy information, and (6) Negative feedback on Reddit confirming scam behavior."
+    }
+}

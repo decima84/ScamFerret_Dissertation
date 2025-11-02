@@ -1,0 +1,13 @@
+{
+  "target_url": "https://bitcryptomarket.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)\n- reason:\n  - Pricing & Offers: The site advertises \"Free sign-up\"",
+    "reason": "The combined evidence supports classifying the website as legitimate."
+  },
+  "total_tokens": 2375,
+  "prompt_tokens": 944,
+  "completion_tokens": 1431,
+  "total_cost": 0.0
+}

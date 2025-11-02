@@ -1,0 +1,9 @@
+{
+    "target_url": "https://builderfxsignals.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading signals site",
+        "reason": "The website https://builderfxsignals.com lacks detailed information and hyperlinks on the homepage, which are common characteristics of scam websites."
+    }
+}

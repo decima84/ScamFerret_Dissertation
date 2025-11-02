@@ -1,0 +1,9 @@
+{
+    "target_url": "https://swift-financeltd.com/home.php",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam website",
+        "reason": "The website contains financial promises of guaranteed returns, uses psychological tricks to attract users, lacks transparency in company legitimacy, and offers unrealistic pricing and returns."
+    }
+}

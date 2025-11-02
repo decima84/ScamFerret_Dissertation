@@ -1,0 +1,9 @@
+{
+    "target_url": "https://oneofonefunding.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: (1) ambitious claims such as '100% payouts' and 'low profit target of 8%' targeting psychological weaknesses, (2) unclear legitimacy due to anonymized domain registration (Domains By Proxy), (3) handling diverse trading products such as crypto, forex, indices, commodities unusual for a legitimate single entity, (4) no external validation links or credible affiliations, and (5) the domain was recently created in August 2023, raising suspicion."
+    }
+}

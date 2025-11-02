@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradeprohub.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays multiple scam indicators: extremely low and unrealistic prices, free sample claims, urgent/psychological sales language, handling many unrelated product categories, lack of verifiable company information, use of generic Gmail and masked WHOIS, ambiguous privacy/terms (outdated ©2021), unusual payment methods (Western Union, crypto, gift cards), fake trust badges, dead social links, and user complaints about non-delivery.",
+                         "result":  true
+                     },
+    "total_tokens":  2327,
+    "prompt_tokens":  822,
+    "completion_tokens":  1505,
+    "total_cost":  0.0
+}

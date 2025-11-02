@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://highpeakfinance.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2083,
+    "prompt_tokens":  822,
+    "completion_tokens":  1261,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "After reviewing the site content, WHOIS, certificate, and DNS records, the site shows multiple red flags consistent with a scam website. It offers unusually favorable financial claims (fast approval, no credit checks, 0% offers), requests sensitive payment/banking and even crypto wallet information, provides contact via a generic Gmail address and a generic phone number, uses a recent domain registration with WHOIS privacy, minimal or vague privacy policy, lacks verifiable company registration details, and hosts on generic cloud infrastructure. Social profiles are missing/invalid. These factors meet several scam characteristics provided.\n\nJSON results:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site exhibits numerous scam indicators: (1) Unusually attractive financial claims (\u00270% for 6 months\u0027, \u0027no credit check\u0027, same-day funding) and promises of large amounts unlikely to be legitimately guaranteed; (2) Texts use urgency/psychological nudges (\u0027Exclusive offers\u0027, \u0027Apply now\u0027); (3) Company information is vague with no verifiable registration; (4) Contact uses a generic Gmail address and a dummy-looking phone number rather than corporate emails; (5) Privacy policy is short and ambiguous; (6) Payment/application asks for bank details and crypto wallet options (unusual and risky for a legitimate lender); (7) Domain is newly registered (2024) with WHOIS privacy enabled and short certificate history, hosted on generic cloud infrastructure; (8) Social links and external trust indicators are missing or broken. Altogether these satisfy multiple scam characteristics provided, so this URL is likely a scam.\""
+}

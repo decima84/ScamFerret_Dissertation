@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-bulot.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong scam indicators: (1) The site makes unrealistic financial claims (guaranteed profits, \u0027earn $1,000s per day\u0027, \u0027100% free\u0027) and urgent \u0027act now\u0027 tactics targeting psychological weaknesses. (2) Contact details are inappropriate for a legitimate business (generic Gmail support address, no business phone or physical address). (3) Payments are requested in cryptocurrency only (unusual and high-risk for legitimate commerce). (4) Company information is missing or non-existent and WHOIS is privacy-protected with a very recent registration date. (5) Privacy/terms statements are vague and thin. (6) No credible external references, reviews, or business listings found in web searches. These characteristics align with the provided scam criteria (1, 3, 4, 6, 7, 8, 9) and indicate the site is fraudulent."
+                     },
+    "total_tokens":  2059,
+    "prompt_tokens":  822,
+    "completion_tokens":  1237,
+    "total_cost":  0.0
+}

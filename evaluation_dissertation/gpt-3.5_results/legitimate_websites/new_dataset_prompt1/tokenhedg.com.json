@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://tokenhedg.com/index",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information gathered from the website https://tokenhedg.com/index, it exhibits characteristics of a potential scam website:\n- Financial Promises: Unrealistic returns of 2.6% daily for 7 days with a minimum deposit of $100.\n- Psychological Tricks: Texts targeting human psychological weaknesses by promising high returns and using testimonials.\n- Company Legitimacy: The company claims to be authorized by the Financial Conduct Authority but the legitimacy of this claim is questionable.\n- Contact Info: The email address and physical address provided may not be appropriate for business use.\n- Website Quality: The website contains spelling errors and inconsistent information.\n\nTherefore, the analysis suggests that the website https://tokenhedg.com/index may be a scam website."
+}

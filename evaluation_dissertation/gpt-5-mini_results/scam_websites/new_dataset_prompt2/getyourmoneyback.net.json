@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://getyourmoneyback.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: promises \u0027Pay only if we recover funds\u0027 and \u0027No upfront fees\u0027 (could be legitimate contingency but also common in recovery scams). Financial Promises: claims of recovering \u0027millions\u0027 and guarantees of recovery; vague guarantees. Psychological Tricks: uses urgency language (\u0027Act now\u0027, \u0027some claims expire\u0027), FOMO (\u0027Limited-time offer\u0027). Company Legitimacy: company info is vague, registration number missing, address generic; WHOIS is privacy-protected; site is very new (created 2024) which conflicts with large claims of recovered funds. Contact Info: email uses domain-based email contact@getyourmoneyback.net but phone number uses \u0027555\u0027 pattern (non-routable/test number) which is suspicious. Also invites users to join Telegram group. Website Quality: minor grammar oddities, generic testimonials with no verifiable sources, sparse social presence. Credibility Signals: no third-party verifications, unverifiable \u0027licensed investigators\u0027 claim, site age (recent) doesn\u0027t match claims. Payment methods: not fully detailed; invites to Telegram and unclear payment flows. Presence/History: absence of meaningful entries on review sites or authoritative complaints. Additional technical notes: site uses Cloudflare and Let\u0027s Encrypt (common), WHOIS privacy via Namecheap, both neutral but typical for disposable sites. Overall, multiple red flags consistent with scam/recovery-scheme operations; recommend treating as suspicious and not providing sensitive financial information or payments."
+                     },
+    "total_tokens":  2586,
+    "prompt_tokens":  944,
+    "completion_tokens":  1642,
+    "total_cost":  0.0
+}

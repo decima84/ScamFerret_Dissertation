@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://yourcryptocoach.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website \"https://yourcryptocoach.co.uk\" appears to be legitimate and not a scam based on the analysis conducted."
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.o.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is unreachable and likely inactive or fabricated. Flags: Company Legitimacy - suspicious subdomain structure (blog.o.wp...) designed to mimic legitimate Wordpress/blog hosting; Presence/History - no DNS resolution, no WHOIS data, no certificate entries, and no search engine results indicating absence on known review sites; Website Quality/Credibility Signals - cannot retrieve content, no verifiable contact info, no credentials or history; Payment methods/Pricing - unknown due to no content; Psychological Tricks - subdomain may be intended as trust signal (wp/blog). Given the lack of verifiable information and domain non-resolution, the URL should be treated as potentially malicious or a scam."
+                     },
+    "total_tokens":  1927,
+    "prompt_tokens":  946,
+    "completion_tokens":  981,
+    "total_cost":  0.0
+}

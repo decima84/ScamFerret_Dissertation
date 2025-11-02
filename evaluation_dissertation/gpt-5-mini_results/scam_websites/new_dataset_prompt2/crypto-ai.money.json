@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-ai.money",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: \n- Pricing \u0026 Offers: Promises a \u0027Free Trial - 7 days\u0027 and unusually bold pricing combined with a referral program. The site advertises unrealistic \u0027Guaranteed 5-10% daily returns\u0027 which is an improbable financial promise. (Issues flagged)\n- Financial Promises: Explicit guaranteed returns (5-10% daily), referral bonuses (10% of referrals) — matches pyramid/referral and unrealistic returns patterns. (Issues flagged)\n- Psychological Tricks: Uses urgency messaging \u0027Join in next 24 hours to secure bonus\u0027 and FOMO-style language. (Issues flagged)\n- Company Legitimacy: Company name \u0027Crypto AI Ltd.\u0027 and address \u002712 Ocean Drive, London\u0027 do not appear in official registries; license number is unverifiable. (Issues flagged)\n- Contact Info: Only a generic support email at domain and a Telegram contact (t.me/crypto_ai_support). No verifiable phone, and social icons link to generic Twitter/LinkedIn homepages. Reliance on Telegram is suspicious. (Issues flagged)\n- Website Quality: Site contains generic testimonials, stock images in whitepaper, and likely fabricated backtested results. Some inconsistencies (TXT SPF referencing Outlook while no MX). (Issues flagged)\n- Credibility Signals: Domain is recent (registered Dec 2024) and WHOIS is privacy protected; no reputable third-party reviews or verifiable licenses found. Certificate is from Let\u0027s Encrypt (valid) but that\u0027s common and not a trust signal. (Issues flagged)\n- Payment methods: Only crypto payments (USDT TRC20) and bank transfer listed — asking for crypto payments is common in scams and reduces recourse. (Issue flagged)\n- Presence/History: Very few external references, no presence on major review/trust sites, and forum/Reddit posts already flagging the guaranteed returns. (Issues flagged)\nOverall assessment: The combination of guaranteed unrealistic returns, referral incentives, urgent offers, unverifiable company/licensing data, reliance on Telegram, recent domain with WHOIS privacy, and lack of independent verification indicates this website is a scam. Take caution and avoid providing funds or personal information."
+                     },
+    "total_tokens":  2643,
+    "prompt_tokens":  942,
+    "completion_tokens":  1701,
+    "total_cost":  0.0
+}

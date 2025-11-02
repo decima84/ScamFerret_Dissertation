@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://dotaudiences.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Extremely low prices for large follower/viewer/member packages; promises of rapid large-scale delivery (likely bots); vague About/Privacy and private WHOIS with recent domain registration; generic Gmail contact and placeholder-style phone number; external mentions/reports noting bot/fake deliveries; mismatch in site footer date. These match multiple listed scam characteristics (1,2,3,4,6,7,9).",
+                         "result":  false
+                     },
+    "total_tokens":  4051,
+    "prompt_tokens":  823,
+    "completion_tokens":  3228,
+    "total_cost":  0.0
+}

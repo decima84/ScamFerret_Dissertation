@@ -1,0 +1,13 @@
+{
+    "target_url": "http://blog.blog.blog.bi.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Pricing & Offers: No pricing or legitimate product pages were found; the specific long subdomain returned no DNS/HTTP records, which is suspicious. Financial Promises: The domain name suggests finance but there are no legitimate investment pages; absence of verifiable content raises risk of future financial fraud. Psychological Tricks: N/A on the parked page, but the constructed long subdomain pattern is often used in phishing to imitate deep blog paths. Company Legitimacy: WHOIS shows domain created recently (2024-02-29) and uses Domains By Proxy privacy service; registrant hidden; Cloudflare nameservers\u2014common in scam domains. Contact Info: Main domain shows only a generic sales@ email (parking), not appropriate business contact. Website Quality: The site is parked/for-sale with minimal content\u2014broken/missing content for the requested subdomain. Credibility Signals: No verifiable licenses, no reviews, no history for the subdomain; search returned no results. Payment Methods: None present. Presence/History: The long subdomain has no DNS records and the domain is new; absence from reputable review sites. Overall assessment: high risk \u2014 the URL is not a legitimate site and should be treated as suspicious or malicious."
+    },
+    "total_tokens": 2452,
+    "prompt_tokens": 946,
+    "completion_tokens": 1506,
+    "total_cost": 0.0
+}

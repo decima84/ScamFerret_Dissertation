@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.coinmama.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Using the specified scam characteristics, coinmama.com does not match major red flags: 1) Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises; fees and spreads are disclosed. 2) Financial Promises: No guaranteed or unrealistic returns, no pyramid/referral investment schemes on the homepage. 3) Psychological Tricks: No overt urgency or \u0027secret methods\u0027 claims on main pages. 4) Company Legitimacy: Long-established domain (since ~2008), consistent business presence, press coverage, and company references; no fake address claims found on homepage. 5) Contact Info: Contact links lead to help center/support; no odd personal phone/email on the homepage. 6) Website Quality: Professionally designed site, consistent language, no obvious broken links or glaring grammar issues in extracted text. 7) Credibility Signals: Historical TLS certificates and WHOIS/domain age support legitimacy; many external reviews and coverage. 8) Payment Methods: Uses common payment methods (credit card, bank transfer); no uncommon/unsafe methods insisted upon. 9) Presence/History: Strong presence in search results, reviews on Trustpilot and discussions on Reddit; not a newly created or hidden site. Some flags to note: user complaints (common in large exchanges) about fees, verification delays, and customer support exist, but these are service-quality issues rather than indicators of a scam. Therefore the site is not considered a scam."
+                     },
+    "total_tokens":  2292,
+    "prompt_tokens":  944,
+    "completion_tokens":  1348,
+    "total_cost":  0.0
+}

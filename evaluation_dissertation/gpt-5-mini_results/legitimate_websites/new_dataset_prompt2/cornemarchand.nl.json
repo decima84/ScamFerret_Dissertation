@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cornemarchand.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2327,
+    "prompt_tokens":  944,
+    "completion_tokens":  1383,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "After reviewing the site content, links, domain registration, certificate, DNS, and search presence, this site appears to be a legitimate personal/professional portfolio of a freelance product designer and frontend developer — not a scam. There are no signs matching the scam characteristics (no pricing/offers that are too good to be true, no financial promises, no urgency/fear tactics, verifiable social profiles, reasonable WHOIS/domain age, valid TLS cert, no odd payment methods, no Telegram/WhatsApp invites, and good website quality).\n\nJSON analysis results:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises found. Financial Promises: No investment or guaranteed returns. Psychological Tricks: No urgency or \u0027secret methods\u0027 language. Company Legitimacy: Domain is multi-year, registered in .nl, and linked to professional profiles; no fake address or chat invites. Contact Info: No odd phone numbers or strange emails; provides professional social links and a contact form. Website Quality: Content is well-written in Dutch, no major spelling/grammar issues, functional links and portfolio items. Credibility Signals: LinkedIn/GitHub/Dribbble profiles and portfolio projects found; certificate valid (Let\u0027s Encrypt); WHOIS not suspicious. Payment methods: None present. Presence/History: Indexed and present in search results and professional networks. Overall assessment: legitimate personal portfolio site, not a scam.\""
+}

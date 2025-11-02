@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bestpremiumtradingx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators align with common scam characteristics: the site makes unrealistic claims of guaranteed and large returns and \u0027risk-free\u0027 trading (characteristics 1 and 2), uses psychological triggers like urgency and limited-time offers (3), provides vague or nonexistent company information with WHOIS privacy protection and no verifiable registration (4), handles multiple financial products (crypto, forex, stocks) in a generic way (5), uses a free webmail contact address and masked registrant details (6), has a vague privacy policy with no clear updates (7), accepts unusual payment methods (crypto/wire transfers) while lacking common trusted payment processors (8), and the domain is newly created with generic template content and no third-party verification (9). These combined factors strongly indicate a fraudulent site seeking users\u0027 funds or personal information."
+                     },
+    "total_tokens":  1904,
+    "prompt_tokens":  824,
+    "completion_tokens":  1080,
+    "total_cost":  0.0
+}

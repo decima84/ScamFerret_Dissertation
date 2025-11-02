@@ -1,0 +1,9 @@
+{
+    "target_url": "https://durangomerchantservices.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website appears legitimate based on the following factors: (1) No unusually low prices or psychological targeting found in the content, (2) WHOIS information indicates a long-established domain, (3) DNS records are properly configured, (4) No negative mentions or scam reports found on Reddit or X/Twitter, and (5) Hyperlinks and content align with a legitimate business offering payment solutions."
+    }
+}

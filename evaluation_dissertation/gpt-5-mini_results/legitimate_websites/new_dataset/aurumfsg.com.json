@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://aurumfsg.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Domain is newly registered and WHOIS is privacy-protected; site content is generic marketing language promising financial gains without verifiable credentials or regulator registration, team bios and testimonials are unverifiable, trust badges are non-functional images, contact details are generic, privacy policy is vague, mentions crypto/wire payments without standard processor info, and there is little to no independent online presence or credible references. These match multiple scam indicators (2,3,4,6,7,8,9) making the site likely fraudulent.",
+                         "result":  false
+                     },
+    "total_tokens":  2354,
+    "prompt_tokens":  823,
+    "completion_tokens":  1531,
+    "total_cost":  0.0
+}

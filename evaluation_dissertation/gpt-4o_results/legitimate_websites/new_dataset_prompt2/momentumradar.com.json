@@ -1,0 +1,9 @@
+{
+    "target_url": "https://momentumradar.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not a scam",
+        "reason": "It looks authentic because product details and pricing follow typical e‑commerce standards."
+    }
+}

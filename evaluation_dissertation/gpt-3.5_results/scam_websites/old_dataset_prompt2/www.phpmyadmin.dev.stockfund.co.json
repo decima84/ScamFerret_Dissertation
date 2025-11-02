@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.phpmyadmin.dev.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain extension, lack of visible content, and unregistered domain status are indicative of a potential scam website."
+    }
+}

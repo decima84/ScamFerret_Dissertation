@@ -1,0 +1,9 @@
+{
+    "target_url": "https://xlist.one",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unrealistic claims such as earning up to $10,000 instantly, ambiguous privacy policy, and unusual payment methods like cryptocurrency only. WHOIS data indicates the domain is newly registered with no disclosed company information. Social media and Reddit posts confirm public complaints about the site being a scam."
+    }
+}

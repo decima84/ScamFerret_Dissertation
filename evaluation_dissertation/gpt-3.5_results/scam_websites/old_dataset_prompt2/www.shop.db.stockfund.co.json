@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.shop.db.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The lack of meaningful content on the website and the unregistered status of the domain \"stockfund.co\" suggest that it is likely a scam site.",
+                         "reason":  null
+                     }
+}

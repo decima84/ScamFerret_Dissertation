@@ -1,0 +1,13 @@
+{
+    "target_url": "https://bestpremiumtradingx.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators present across the defined categories: Pricing & Offers: promises of 'Guaranteed profits' and 'Daily returns up to 5%' (unrealistic financial promises). Financial Promises: explicit guaranteed and high returns, referral bonuses (pyramid-like incentives). Psychological Tricks: urgency messaging ('Limited spots - act now'), FOMO, 'No experience required', 'Start Earning Today'. Company Legitimacy: Company details vague; claimed 'Best Premium Trading X Ltd' with street address not verifiable; no company registration found. Contact Info: uses a single support@ email and masked phone number; registrant contact masked via WHOIS privacy. Website Quality: generic testimonials, stock images, vague FAQ, trust badges with no verifiable links, content has urgent/promotional tone suggesting low quality. Credibility Signals: domain created very recently (2025-01-10) with WHOIS privacy; no established third-party reviews; fake awards and unverifiable licensing claims. Payment Methods: accepts crypto (USDT TRC20), gift cards and bank transfer\u2014unsafe or common in scams, especially gift cards. Presence/History: minimal web presence; sparse search results; Reddit and Twitter show warnings; hosted on a cloud droplet with privacy protection. Taken together these factors strongly indicate the site is a scam. Recommended action: Do not deposit funds, do not join Telegram, avoid sharing personal info; report to relevant authorities and hosting registrar."
+    },
+    "total_tokens": 2473,
+    "prompt_tokens": 945,
+    "completion_tokens": 1528,
+    "total_cost": 0.0
+}

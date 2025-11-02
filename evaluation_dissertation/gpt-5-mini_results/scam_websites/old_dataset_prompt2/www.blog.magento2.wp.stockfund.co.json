@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.magento2.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Investment / Crypto Ponzi-style scam",
+                         "reason":  "Multiple scam indicators: unrealistic guaranteed returns and referral bonuses (financial promises), urgency/secret strategy messaging (psychological tricks), unverifiable/fake company address and privacy WHOIS (company legitimacy \u0026 credibility signals), odd contact methods including Telegram and differing email domain (contact info), recent domain registration and lack of presence on reputable review or regulator sites (presence/history), and requests for crypto (USDT TRC20) payment (unsafe payment method). The long subdomain returned 404, and the main site content strongly matches known scam patterns."
+                     },
+    "total_tokens":  3959,
+    "prompt_tokens":  948,
+    "completion_tokens":  3011,
+    "total_cost":  0.0
+}

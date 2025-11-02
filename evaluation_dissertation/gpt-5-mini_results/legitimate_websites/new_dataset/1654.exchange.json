@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://1654.exchange",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises easy earnings and referral commissions (characteristics 1,2,3), provides unverifiable company information and placeholder contact (characteristics 4,6), vague privacy policy (7), crypto-based payouts and minimal verifiable payment/compliance practices (8), very recent domain with privacy-protected registrant and no external reputation or company registration (9). Overall site structure and contact details are consistent with scam indicators."
+                     },
+    "total_tokens":  2799,
+    "prompt_tokens":  821,
+    "completion_tokens":  1978,
+    "total_cost":  0.0
+}

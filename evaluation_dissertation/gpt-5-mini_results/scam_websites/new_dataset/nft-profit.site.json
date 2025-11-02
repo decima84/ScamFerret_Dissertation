@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nft-profit.site",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site makes unrealistic guaranteed profit claims (turn $200 into $50,000+), uses urgency and testimonials to exploit psychology, asks for crypto-only deposits (irreversible), provides no verifiable company information or address, uses a mismatched support email and has no proper MX/SPF, has a recently created privacy-protected domain, unclear/ambiguous privacy policy, outdated site metadata, and has user complaints online — all consistent with a scam."
+                     },
+    "total_tokens":  3773,
+    "prompt_tokens":  822,
+    "completion_tokens":  2951,
+    "total_cost":  0.0
+}

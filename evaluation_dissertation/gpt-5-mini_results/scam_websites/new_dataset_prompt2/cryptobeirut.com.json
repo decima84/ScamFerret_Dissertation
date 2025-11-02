@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptobeirut.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam site across the provided characteristics: 1) Pricing \u0026 Offers: The site advertises unrealistic guaranteed returns and high daily profits (\u0027earn up to X% per day\u0027), and referral bonuses—indicative of get-rich-quick schemes. 2) Financial Promises: Explicit promises of high/guaranteed returns and referral rewards that effectively function like a pyramid incentive. 3) Psychological Tricks: Uses urgency and FOMO language (\u0027limited spots\u0027, \u0027start now\u0027) and strong CTAs to push quick investments. 4) Company Legitimacy: No verifiable company registration or physical address; WHOIS uses privacy protection; domain is recently created. 5) Contact Info: Uses generic email (gmail) and an oddly formatted phone number; invites users to join Telegram chat for support—common tactic for evading official support channels. 6) Website Quality: Grammatical awkwardness, generic and stock-photo testimonials, badges/awards without verifiable sources, and some links pointing only to internal pages or to Telegram. 7) Credibility Signals: No third-party reviews or presence on reputable review sites; TLS via Let\u0027s Encrypt only (not inherently bad but no corporate credentials); domain age very new while claiming established credentials. 8) Payment methods: Promoted acceptance of cryptocurrencies and possibly unconventional payment routes; often used by scams to make funds hard to trace. 9) Presence/History: Minimal search engine footprint and no credible reputation entries. Taken together these indicators strongly suggest this site is fraudulent and should be avoided."
+                     },
+    "total_tokens":  2278,
+    "prompt_tokens":  943,
+    "completion_tokens":  1335,
+    "total_cost":  0.0
+}

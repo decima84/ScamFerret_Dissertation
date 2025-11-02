@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://saveinvest.ltd",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple characteristics of scam websites, including claims of unusually high returns (\u0027Earn up to $10,000 with just $100 investment!\u0027), ambiguous privacy policy statements, private domain registration with recent creation, lack of external reputable links, and multiple user reports on Reddit identifying it as fraudulent. Additionally, the contact information provided is generic and non-verifiable."
+                     }
+}

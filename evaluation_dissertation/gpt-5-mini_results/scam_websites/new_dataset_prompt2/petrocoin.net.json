@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://petrocoin.net/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Pricing \u0026 Offers: site advertises limited pre-sale pricing, early-bird bonuses and referral rewards—typical unusually advantageous offers and urgency (flags present). Financial Promises: the project promises oil-backed stability and implies investment returns and wealth building; referral/bounty programs and bonuses suggest pyramid/referral incentives (flags present). Psychological Tricks: urgent calls to action (\u0027buy now\u0027, \u0027limited offering\u0027), promises to \u0027secure assets\u0027 and fear of missing out via early-bird bonuses (flags present). Company Legitimacy: WHOIS shows recent registration (2024-02-10) and privacy-protected registrant; team uses stock photos/minimal bios; no verifiable company registration or proof of actual oil reserves (flags present). Contact Info: contact email is generic (contact@petrocoin.net) and the site actively pushes Telegram/WhatsApp channels for contact (flags present). Website Quality: grammatical awkwardness, generic content, stock photos, and over-reliance on social invites and external chat groups (flags present). Credibility Signals: no verifiable third-party audits or reputable press coverage; whitepaper claims not independently verifiable; domain age is recent and owner is hidden (flags present). Payment Methods: payment via crypto transfers and direct bank transfers without escrow or custodial safeguards (unsafe methods present). Presence/History: limited or no coverage on reputable review sites; some social/forum skepticism and few promotional posts—indicates new or suspicious operation (flag present). Overall these combined factors indicate a high likelihood of scam."
+                     },
+    "total_tokens":  2417,
+    "prompt_tokens":  943,
+    "completion_tokens":  1474,
+    "total_cost":  0.0
+}

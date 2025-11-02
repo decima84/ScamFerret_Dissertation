@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains suspicious subdomains, lacks common e-commerce products, and may have unusually low prices."
+    }
+}

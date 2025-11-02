@@ -1,0 +1,9 @@
+{
+    "target_url": "https://stellaredgetrade.online",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading website",
+        "reason": "The website exhibits characteristics of a scam website such as claims of free trading, high returns, and unregulated crypto assets."
+    }
+}

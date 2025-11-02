@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://futurebitpro.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: extremely low unrealistic prices and \u0027free\u0027 style claims (1), claims of limited-time huge discounts and urgency countdowns targeting psychological triggers (3), mix of unrelated products across categories like electronics, fashion, cosmetics indicating dropshipping/fake inventory (5), contact uses a generic Gmail and placeholder phone rather than a business email or verifiable company contact (6), privacy policy is vague with no specific handling details and no clear refund/terms dates (7,9), checkout pushes unusual payment methods (Bitcoin/Western Union/bank transfer) and emphasizes crypto payment before shipping (8), WHOIS shows recent registration with privacy protection and no company info (4). Additional signs: stock images, grammatical errors, no verifiable social presence or reviews. All combined point to a fraudulent/fake shopping site."
+                     },
+    "total_tokens":  2163,
+    "prompt_tokens":  822,
+    "completion_tokens":  1341,
+    "total_cost":  0.0
+}

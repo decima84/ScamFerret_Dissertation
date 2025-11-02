@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalprofitlabs.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site uses classic get-rich-quick sales funnel tactics: promises of unusually high income (e.g., $100k+ months and $5k–$10k monthly claims) and \u0027limited free\u0027 offers (characteristic 1 and 2). It targets psychological weaknesses with scarcity/urgency and emotionally persuasive copy (characteristic 3). Company information is minimal and lacks verifiable registration or physical address; WHOIS shows a recently created domain with privacy protection (characteristic 4). The site is a marketing funnel selling training/coaching rather than legitimate verifiable products and uses generic testimonials (related to characteristic 5). No appropriate business phone, only a generic contact form and private email handling (characteristic 6). The privacy policy is vague and marketing-oriented without clear data practices (characteristic 7). Payment handling is via third-party funnel and not transparently shown on the site (characteristic 8). Content shows no clear update timestamps and the certificate/WHOIS are recent, suggesting a new site without established history (characteristic 9). Combined, these indicators make the URL high-risk and consistent with a scam/fraudulent site."
+                     },
+    "total_tokens":  2378,
+    "prompt_tokens":  822,
+    "completion_tokens":  1556,
+    "total_cost":  0.0
+}

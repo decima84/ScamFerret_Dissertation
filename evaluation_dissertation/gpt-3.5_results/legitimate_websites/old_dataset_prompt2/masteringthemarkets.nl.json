@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://masteringthemarkets.nl",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://masteringthemarkets.nl is most likely legitimate as it provides education and mentoring services for trading, and the domain is registered and active, indicating legitimacy."
+}

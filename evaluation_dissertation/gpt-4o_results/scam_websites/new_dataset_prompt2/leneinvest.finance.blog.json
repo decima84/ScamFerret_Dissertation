@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://leneinvest.finance.blog",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website contains multiple scam indicators: exaggerated claims about making money online, psychological targeting with emotionally persuasive language, promotion of non-existent platforms (e.g., 99cattles app and moneyeasily-jkwa.top), ambiguous privacy information, and unusual payment methods (referral codes and pyramid-style operations). Additionally, the registrant\u0027s details are redacted in WHOIS, and the domain structure is generic, further supporting the suspicion of fraudulent activities."
+                     }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.imap.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Agent stopped due to iteration limit or time limit."
+}

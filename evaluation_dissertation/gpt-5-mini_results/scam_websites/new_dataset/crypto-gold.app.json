@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-gold.app",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site exhibits multiple scam indicators: unrealistic returns (up to 500% APY), psychological marketing encouraging immediate staking, unverifiable company info (no address, WHOIS privacy, new domain), inappropriate contact email (Gmail), ambiguous/insufficient privacy policy, reliance on direct crypto wallet payments, unverifiable audit and a likely placeholder/invalid contract address, and promotional social presence from low-credibility accounts. These facts align with the provided scam characteristics and point to a likely fraudulent DeFi/token scam."
+                     },
+    "total_tokens":  4590,
+    "prompt_tokens":  822,
+    "completion_tokens":  3768,
+    "total_cost":  0.0
+}

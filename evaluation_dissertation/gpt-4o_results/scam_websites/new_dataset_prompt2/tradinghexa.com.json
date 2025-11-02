@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradinghexa.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website claims unusually high and guaranteed profits (up to 60% profit on investment), employs psychological triggers (e.g., 'wallet-friendly ticket to financial freedom'), provides ambiguous privacy information, and uses private domain registration to conceal ownership details. Additionally, the investment strategies (Bitcoin mining and expert trading) are often associated with fraudulent schemes, and the website lacks transparency in external partnerships or credible affiliations."
+    }
+}

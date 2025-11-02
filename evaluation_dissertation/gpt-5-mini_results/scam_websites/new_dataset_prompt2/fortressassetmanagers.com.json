@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fortressassetmanagers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No product pricing, but promises of \u0027stable returns\u0027 and \u0027consistent monthly returns\u0027 imply unrealistic financial promises — flagged. Financial Promises: Marketing language about \u0027low risk high yield\u0027, \u0027maximize investor profits\u0027, and \u0027consistent monthly returns\u0027 constitute promises of returns without verifiable evidence — flagged. Psychological Tricks: Calls-to-action like \u0027join now\u0027 and \u0027start earning immediately\u0027 use urgency/FOMO — flagged. Company Legitimacy: WHOIS shows privacy protection and a very recent creation date; possible impersonation risk with name similar to established firms — flagged. Contact Info: Email and phone present but registrant privacy and lack of verifiable corporate registration reduce credibility — flagged. Website Quality: Site is professionally styled, relatively few obvious spelling errors, but uses marketing stock content and lacks verifiable team bios or licenses — partial flag. Credibility Signals: No verifiable licenses, no authoritative reviews, site age (recent) inconsistent with claims of experience — flagged. Payment Methods: No clear payment or investment onboarding details visible; absence of transparent processes — flagged. Presence/History: Little to no presence on major review sites or regulator registers — flagged. Overall: multiple red flags; treat as suspicious and likely scam."
+                     },
+    "total_tokens":  2727,
+    "prompt_tokens":  945,
+    "completion_tokens":  1782,
+    "total_cost":  0.0
+}

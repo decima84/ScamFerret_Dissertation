@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://asset-vault.online",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits characteristics of a scam: unrealistic claims of earning large sums quickly, vague privacy policies, newly registered domain with hidden registrant information, absence of links to legitimate sources, and scam reports on X/Twitter."
+                     }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptradefx.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple scam indicators: unrealistic claims of high returns, limited transparency (privacy-protected WHOIS registration), and testimonials targeting psychological weaknesses. Additionally, the domain is relatively new, lacks external links to validate credibility, and has no reviews or discussions on Reddit or other platforms."
+    }
+}

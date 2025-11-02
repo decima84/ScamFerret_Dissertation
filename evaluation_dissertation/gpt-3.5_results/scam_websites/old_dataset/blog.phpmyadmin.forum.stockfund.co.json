@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.phpmyadmin.forum.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n    - reason: The website \"http://blog.phpmyadmin.forum.stockfund.co\" shows signs of being a potential scam due to the unregistered domain \"stockfund.co\" and the lack of readable content on the website. These factors align with characteristics commonly found in scam websites.",
+                         "reason":  null
+                     }
+}

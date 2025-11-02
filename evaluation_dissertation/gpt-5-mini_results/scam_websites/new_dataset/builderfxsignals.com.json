@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://builderfxsignals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1935,
+    "prompt_tokens":  822,
+    "completion_tokens":  1113,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the site content, metadata, and external findings, this URL is highly likely to be a scam.\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site offers forex signal services with \u0027free trial\u0027 and strong psychological triggers (scarcity, easy profit promises). It lacks verifiable company information (no business address or team), uses a generic Gmail contact, has vague privacy policy and payment method descriptions (mentions crypto/bank transfers without clear processors), and the domain is recently registered with WHOIS privacy. There are no trustworthy external reviews or verifiable social proof. These match multiple scam indicators: unusually \u0027free\u0027 or easy-earn claims (1), targeting psychological weaknesses (3), non-existent company info (4), inappropriate contact info (6), ambiguous privacy notation (7), unusual payment handling (8), and new/un-updated information (9). Therefore the site is highly suspicious and likely fraudulent.\""
+}

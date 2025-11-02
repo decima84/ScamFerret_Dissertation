@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stacoin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is recent and domain privacy-protected (WHOIS), has a newly issued TLS certificate, and little or no external credible coverage. The content uses urgency, claims of \u0027free\u0027 or high guaranteed returns/airdrops and requests crypto transfers to wallet addresses (unusual, irreversible payment methods). Contact information is generic or missing, privacy policy is vague, and there is no verifiable company registration or team info. Social presence is minimal and promotional. These correspond to the listed scam characteristics: (1) claims of free/low cost, (3) psychological targeting/urgency, (4) no verifiable company info, (6) inappropriate/unusual contact info/payment handling, (7) ambiguous privacy notation, (8) unusual payment methods (crypto wallet transfers), and (9) lack of updated or authoritative information.",
+                         "result":  true
+                     },
+    "total_tokens":  2338,
+    "prompt_tokens":  822,
+    "completion_tokens":  1516,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+  "target_url": "https://moonbet.io",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake gambling and cryptocurrency-based site",
+    "reason": "Cross-checks of on-site features and metadata support legitimacy."
+  }
+}

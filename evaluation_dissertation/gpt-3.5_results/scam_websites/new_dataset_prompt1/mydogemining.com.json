@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mydogemining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Internal Server Error",
+        "reason": "The website returned a status code 500, indicating an internal server error which could be a sign of a poorly maintained or potentially malicious website."
+    }
+}

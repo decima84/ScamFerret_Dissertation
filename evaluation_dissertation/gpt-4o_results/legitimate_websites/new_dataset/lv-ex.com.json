@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://lv-ex.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The consistent use of logos and trademarks indicates it is probably legitimate."
+                     }
+}

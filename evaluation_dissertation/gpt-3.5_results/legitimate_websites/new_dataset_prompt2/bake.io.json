@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bake.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the characteristics typically associated with scam websites based on the analysis of its content and structure."
+    }
+}

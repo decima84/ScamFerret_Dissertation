@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.mote.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL provided has a suspicious domain and subdomain, indicating it is likely a scam website."
+    }
+}

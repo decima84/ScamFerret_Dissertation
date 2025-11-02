@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.news.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic financial claims, unusually low prices, psychological triggers like free gifts, vague privacy policy, exclusive use of cryptocurrency for payments, newly registered domain without organizational details, and no MX records for business email handling. Additionally, Reddit users have flagged this domain as a scam."
+    }
+}

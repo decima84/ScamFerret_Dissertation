@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fortresscapitals.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake financial services website",
+        "reason": "The website claims to provide financial services globally but shows several red flags. These include no hyperlinks for navigation (highly unusual for financial institutions), failure in WHOIS lookup, and the domain being non-existent in DNS records. Additionally, the content includes psychological appeals like 'no hidden fees' and 'free applications,' which align with scam characteristics."
+    }
+}

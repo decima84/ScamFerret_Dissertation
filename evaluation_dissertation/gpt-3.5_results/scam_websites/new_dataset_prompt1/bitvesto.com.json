@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitvesto.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential investment scam",
+        "reason": "The website promises unrealistic returns, lacks clear company information, has quality issues in the text, and lacks credibility signals."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://freetoncoin.in",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential cryptocurrency scam",
+        "reason": "The website exhibits characteristics such as unrealistic financial promises, psychological tricks, lack of company legitimacy, unclear contact information, and absence of credibility signals or payment information."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradeprohub.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across categories: \n- Pricing \u0026 Offers: Low-cost subscription promises (e.g., $1 trial) and guarantees of high accuracy/profits (\"Guaranteed 80%+ accuracy\", \"Start Earning Today\") — unrealistic financial/promotional claims. \n- Financial Promises: Promises of consistent daily profits and guaranteed high accuracy are typical of fraudulent trading/signal schemes. Referral/Telegram group incentivization present. \n- Psychological Tricks: Urgency and scarcity language present (\"Limited Spots Available\", caps \u0026 emphatic claims), FOMO tactics. \n- Company Legitimacy: Company details are generic; listed company and address are not verifiable from public records. WHOIS privacy enabled and the domain is very new (created Jan 15, 2024), which conflicts with professional claims (fake longevity). \"As seen on\" logos lack verification links. \n- Contact Info: Contact uses a generic support@tradeprohub.com email and a US phone number that looks odd (format +1 (305) 555-0134 uses a placeholder-like \"555\" exchange). Invitation to join Telegram for direct interaction — common for scam operations. \n- Website Quality: Site is modern but contains marketing-heavy language, minor grammar/punctuation issues, generic testimonials without verifiable details, and external logos without links. Blog and FAQ lack credible authorship/dates. \n- Credibility Signals: TLS cert is recent and issued via Let\u0027s Encrypt (not suspicious by itself), but certificate history is short. WHOIS privacy hides ownership. No listings on major review sites; search found only sparse forum complaints. \n- Payment methods: Accepts cryptocurrencies (Bitcoin/USDT) which are harder to trace — a risk factor. Payment processing details appear masked/unclear. \n- Presence/History: Domain age is very recent and there is little independent coverage or trustworthy reviews; some forum reports of refund problems.\nOverall, the site exhibits many red flags (unrealistic financial claims, urgency tactics, hidden WHOIS, short domain age, scarce independent reviews, crypto payments, dubious contact details). Recommend treating as likely scam, avoid subscribing or providing payment or personal information, and verify via independent sources before engaging."
+                     },
+    "total_tokens":  2842,
+    "prompt_tokens":  943,
+    "completion_tokens":  1899,
+    "total_cost":  0.0
+}

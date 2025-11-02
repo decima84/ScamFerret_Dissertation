@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hodlotc.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (OTC crypto marketplace impersonation / scam)",
+                         "reason":  "Multiple indicators of a likely scam: (1) Domain is very new (created 2025-03-02) and WHOIS is privacy-protected, so no verifiable company info (characteristic 4, 9). (2) No physical address, no company registration number, and team/testimonials are unverified — indicates possible non-existent company. (3) Contact phone number uses a reserved/example 555 number (+1-800-555-0199) and only generic support emails — inappropriate/unverifiable business contact (characteristic 6). (4) Payment methods include Western Union and cash deposit alongside bank transfers — use of unusual/untraceable payment options is a red flag (characteristic 8). (5) Privacy policy is generic and vague about data retention and lacks a named data controller or address (characteristic 7). (6) Site claims escrow protection/KYC but provides no named third-party escrow provider, no regulator or verification — unsupported claims that could mislead users (characteristics 2 and 3). (7) No external reputation (no meaningful Reddit/Twitter presence, no verifiable reviews or social links) and auto-issued short-lived TLS cert — low trust signals. (8) Site mixes many crypto assets and payment mechanisms without verifiable infrastructure, consistent with fake shopping/OTC scam patterns (characteristic 5). Taken together these issues justify classifying hodlotc.com as a scam."
+                     },
+    "total_tokens":  3533,
+    "prompt_tokens":  822,
+    "completion_tokens":  2711,
+    "total_cost":  0.0
+}

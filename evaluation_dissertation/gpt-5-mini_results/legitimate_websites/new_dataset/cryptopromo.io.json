@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptopromo.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site advertises \u0027free\u0027 crypto giveaways and impossible payouts (up to $5,000) with urgent/scarcity messaging, lacks verifiable company registration or address, uses privacy-protected WHOIS, has placeholder contact details (e.g., +1 (555) number) and a generic support email with no MX, has an ambiguous privacy policy, misuses exchange logos without verification, and is a newly created domain with short-lived certificates. Forum reports indicate users did not receive promised funds. These match multiple scam characteristics (1,2,3,4,5,6,7,8,9).",
+                         "result":  false
+                     },
+    "total_tokens":  3637,
+    "prompt_tokens":  822,
+    "completion_tokens":  2815,
+    "total_cost":  0.0
+}

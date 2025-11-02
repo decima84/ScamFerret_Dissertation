@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cointelegraph.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2345,
+    "prompt_tokens":  822,
+    "completion_tokens":  1523,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL https://cointelegraph.com is not a scam. It is a legitimate, well-established cryptocurrency news and media site.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Not applicable (legitimate crypto news site)\",\n  \"reason\": \"Evaluation against the listed scam characteristics found no matches: (1) No unusually low prices or \u0027free\u0027 product claims—site is a news publisher, not a storefront. (2) No claims promising impossible monetary returns. (3) No manipulative \u0027get rich quick\u0027 psychology-driven sales text on the official site. (4) Company information/history is consistent and traceable; domain is long-registered and linked to an established media organization. (5) The site does not handle shopping or mixed unrelated ecommerce products. (6) Contact information and inquiry channels are appropriate (dedicated Contact, Advertise, editorial pages and social media links). (7) A privacy policy is present and standard. (8) No payment methods or unusual payment requests are present. (9) Content and site metadata are actively updated with publication dates. Certificate and WHOIS records show valid TLS and long-term registration. Note: there are reports of impersonation/phishing using Cointelegraph\u0027s name—users should verify the exact domain (cointelegraph.com) and be cautious of copycat sites or unsolicited messages that claim to be Cointelegraph.\""
+}

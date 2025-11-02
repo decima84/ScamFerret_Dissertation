@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradenexi.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": "The website exhibits multiple scam characteristics: unusually high returns with low investment amounts, targeting psychological weaknesses with 'get rich quick' claims, non-existent company ('Tradenexi Ltd'), unusual payment methods (gift cards and cryptocurrency), ambiguous privacy policy, and scam reports on social media. Additionally, the domain is newly registered with anonymous ownership."
+    }
+}

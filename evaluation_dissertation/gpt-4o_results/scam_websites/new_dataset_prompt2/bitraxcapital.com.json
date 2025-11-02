@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitraxcapital.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: unrealistic claims of high earnings, psychological targeting with words like \u0027guaranteed\u0027 and \u0027effortless,\u0027 absence of legitimate company registration details, use of generic contact information (e.g., Gmail), anonymized WHOIS data, and scam warnings in search results."
+                     }
+}

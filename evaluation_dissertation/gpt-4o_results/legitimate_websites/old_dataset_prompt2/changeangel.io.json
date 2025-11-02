@@ -1,0 +1,19 @@
+{
+    "target_url": "https://changeangel.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or free promises detected.",
+            "Financial Promises": "No unrealistic returns or guarantees found.",
+            "Psychological Tricks": "No evidence of urgency, fear, or secret methods.",
+            "Company Legitimacy": "WHOIS data uses privacy protection, but the domain age and reviews suggest legitimacy.",
+            "Contact Info": "Contact information not prominently displayed.",
+            "Website Quality": "Functional links and consistent content; no major grammar issues.",
+            "Credibility Signals": "Valid SSL certificate and domain age support legitimacy.",
+            "Payment methods": "Restricted to cryptocurrency, which is expected for this niche.",
+            "Presence/History": "Mixed reviews but generally positive sentiment; no major scam accusations."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://effortelinvestment.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website shows signs of offering unrealistic returns on investments, lack of transparency in information, and questionable WHOIS details, indicating a potential scam."
+    }
+}

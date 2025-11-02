@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinswap.exchange",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site exhibits multiple scam indicators: unrealistic free token/airdrop claims and urgent FOMO language; requires wallet connection and signing which can facilitate theft; anonymous developers and WHOIS privacy with a very recent registration date; sparse/ambiguous privacy and terms; only generic contact email; low-liquidity token contract and user reports warning of scam. These factors align with characteristics 1, 2, 3, 4, 6, 7, 8, and 9 from the provided list, supporting classification as a scam.",
+                         "result":  true
+                     },
+    "total_tokens":  2607,
+    "prompt_tokens":  821,
+    "completion_tokens":  1786,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madelonvos.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any of the common characteristics of scam websites. It provides information about art, coaching, and workshops, with valid domain registration, DNS records, SSL certificate, and legitimate hyperlinks. No claims of unusually low prices, unrealistic offers, or ambiguous privacy policies were detected."
+    }
+}

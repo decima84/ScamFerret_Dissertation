@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.coinstrat.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment across the provided scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or promises of free products/services are presented on the site. No evidence of suspicious pricing or \u0027free\u0027 offers. (No issue)\n- Financial Promises: The site promotes marketing, growth and advisory services; it does not promise guaranteed financial returns, unrealistic investment returns, pyramid/referral payouts, or other investment schemes. (No issue)\n- Psychological Tricks: Standard marketing language is present (e.g., \u0027accelerate growth\u0027) but no aggressive FOMO, countdowns, or \u0027secret method\u0027 claims typical of scams. (Minor: normal marketing tone only)\n- Company Legitimacy: Site shows company information, team bios with LinkedIn links, client logos/case studies, and an office location referenced (New York). Domain was created in 2017. WHOIS shows privacy protection but this is common; presence of long history supports legitimacy. (No major issue)\n- Contact Info: Contact form, a business email (info@coinstrat.com), and social profiles (Twitter/X, LinkedIn) are provided. No odd phone numbers or invitation-only chat channels as primary contact. (No issue)\n- Website Quality: The site content is professional with client links, blog, and no obvious broken links or glaring grammar errors. Visuals and logos appear consistent. (No issue)\n- Credibility Signals: Client logos, case studies, team LinkedIn profiles, and presence in press and social media add credibility. Certificates and DNS point to reputable hosting. WHOIS privacy is enabled but domain age (2017) matches an established service. (No issue)\n- Payment methods: No unusual payment methods are shown on the public site. Pricing is not public (typical for B2B agencies). (No issue)\n- Presence/History: The company appears in industry press, social media, and client references; absence of scam reports in searches. (No issue)\nOverall conclusion: coinstrat.com shows characteristics of a legitimate blockchain marketing/advisory agency and lacks typical scam indicators. Recommended precautions: verify any contractual engagement by checking references, review client testimonials independently, and confirm billing/payment terms before transferring funds."
+                     },
+    "total_tokens":  2793,
+    "prompt_tokens":  944,
+    "completion_tokens":  1849,
+    "total_cost":  0.0
+}

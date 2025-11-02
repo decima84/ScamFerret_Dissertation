@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://greenbtc-token.pages.dev",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake crypto/token investment site (presale/referral scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Flagged — pre-sale \u0027special low prices\u0027 and \u0027first 100 investors get bonus\u0027 (limited-time pricing -\u003e urgency to buy).",
+                                        "Financial Promises":  "Flagged — \u0027guaranteed high returns\u0027 and \u0027guaranteed APR\u0027 claims; referral program promising percentage of purchases (pyramid/referral reward structure).",
+                                        "Psychological Tricks":  "Flagged — use of scarcity/urgency (limited time, first 100 investors), referral incentives, and \u0027coming soon\u0027 hype to induce FOMO.",
+                                        "Company Legitimacy":  "Flagged — no registered company, no address, generic team roles without real names or verifiable bios; hosted as a Cloudflare Pages subdomain (no corporate domain).",
+                                        "Contact Info":  "Flagged — no business email, phone, physical address; primary call-to-action is a Telegram group invite (common for scam coordination).",
+                                        "Website Quality":  "Flagged — landing page is minimal and generic (\u0027COMING SOON\u0027), whitepaper is unverified and contains vague language; no verifiable audit links; overall low-effort static site.",
+                                        "Credibility Signals":  "Flagged — no listings on major trackers (CoinGecko/CoinMarketCap), no verifiable contract audit or Etherscan verification, WHOIS shows only Cloudflare Pages subdomain (owner identity hidden), no coverage from reputable sources.",
+                                        "Payment methods":  "Flagged/Unknown — whitepaper promotes pre-sale and token purchase incentives but provides no secure/standard payment channels or transparent exchange/audit info.",
+                                        "Presence/History":  "Flagged — very little web presence beyond the site and Telegram; promotional activity appears only on new/low-credibility social accounts."
+                                    }
+                     },
+    "total_tokens":  4521,
+    "prompt_tokens":  944,
+    "completion_tokens":  3577,
+    "total_cost":  0.0
+}

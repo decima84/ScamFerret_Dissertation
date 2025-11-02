@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://crypto-bulot.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information extracted from the website https://crypto-bulot.com, the website does not exhibit any clear characteristics of a scam website. The website provides detailed information about their services, strategies, fees, and customer testimonials. The website also mentions partnerships with reputable organizations. Therefore, it seems to be a legitimate website offering crypto savings services."
+}

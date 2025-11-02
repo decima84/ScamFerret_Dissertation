@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptobeirut.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Inconclusive. The information gathered from the website https://cryptobeirut.com/ did not provide clear evidence of scam characteristics. Further analysis may be needed to determine if it is a scam website."
+}

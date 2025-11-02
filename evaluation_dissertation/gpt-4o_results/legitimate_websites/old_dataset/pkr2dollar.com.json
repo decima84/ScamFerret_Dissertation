@@ -1,0 +1,9 @@
+{
+    "target_url": "https://pkr2dollar.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: claims of free services and unusually favorable rates, targeting psychological weaknesses like 'no hassle, no complications,' unusual payment methods, a recent domain registration with private details, lack of proper DNS configurations, and public warnings on social media about scams related to the site."
+    }
+}

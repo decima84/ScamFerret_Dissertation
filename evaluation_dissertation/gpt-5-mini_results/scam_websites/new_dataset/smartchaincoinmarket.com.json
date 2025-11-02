@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://smartchaincoinmarket.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site runs a crypto presale with unusually low token price and bonus incentives, instructs users to send funds directly via wallet/contract, lacks verifiable company registration or team identities, uses privacy-protected WHOIS and generic contact (Gmail/Telegram), has generic privacy/terms, and external checks (BscScan/social) indicate owner holds most tokens and liquidity isn\u0027t transparently locked — matching multiple scam characteristics (1, 3, 4, 6, 7, 8, 9).",
+                         "result":  true
+                     },
+    "total_tokens":  3649,
+    "prompt_tokens":  823,
+    "completion_tokens":  2826,
+    "total_cost":  0.0
+}

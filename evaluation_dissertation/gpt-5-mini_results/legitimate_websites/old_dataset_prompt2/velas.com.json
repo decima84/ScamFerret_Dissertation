@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://velas.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After checking the site and public records against the listed scam characteristics: Pricing \u0026 Offers: No unusually low prices or free-product claims on homepage. Financial Promises: No guaranteed or unrealistic returns; staking is described but accompanied by documentation (no guaranteed returns stated). Psychological Tricks: Marketing language present but no strong urgency/FOMO/secret methods. Company Legitimacy: WHOIS shows creation in 2018 with registrant Velas Network; site links to GitHub and official social channels; not a nonexistent company. Contact Info: Contact is via form and public social channels; no odd phone numbers or consumer-email-only contacts. Website Quality: Page contains whitepaper, docs, and working links; no obvious broken pages or pervasive grammar errors. Credibility Signals: Project has entries on CoinMarketCap/CoinGecko, press coverage, and GitHub activity; certificates valid and domain not brand-new. Payment methods: No unusual or unsafe payment requests on the site. Presence/History: Established domain (2018) and community presence; no dominant scam reports in search/Reddit. Some community warnings exist about fake third-party wallet apps impersonating Velas (common in crypto); users should ensure they use official links (linked from velas.com) and verify app store publisher signatures. Overall, velas.com displays legitimacy and does not match the key characteristics of a scam or fake shopping site."
+                     },
+    "total_tokens":  3732,
+    "prompt_tokens":  943,
+    "completion_tokens":  2789,
+    "total_cost":  0.0
+}

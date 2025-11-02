@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinhaventrade.tech/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency investment site",
+        "reason": "The website promises high returns on cryptocurrency investments and lacks WHOIS information, indicating it could be a potential scam."
+    }
+}

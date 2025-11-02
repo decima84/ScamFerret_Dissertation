@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptofortuneltd.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises guaranteed returns on investments, uses psychological tricks to lure users, provides generic contact information, and has spelling errors and inconsistent logos, indicating a lack of credibility."
+    }
+}

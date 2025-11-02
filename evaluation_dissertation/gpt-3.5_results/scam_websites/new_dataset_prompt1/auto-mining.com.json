@@ -1,0 +1,9 @@
+{
+    "target_url": "https://auto-mining.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency mining scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to create urgency, lacks company legitimacy information, and does not specify payment methods."
+    }
+}

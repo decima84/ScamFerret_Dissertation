@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitinvestor.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "",
+        "reason": "No characteristics of a scam website were identified based on the content and WHOIS data."
+    }
+}

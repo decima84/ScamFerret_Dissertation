@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockwallet.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not display any characteristics of a scam website based on the analysis conducted. The information provided focuses on the features of the crypto wallet, self-custody, privacy, and security. The website also provides information about the company, upcoming events, and has appropriate contact information. There are no signs of unusually low prices, claims of free items, or promises of impossible amounts of money."
+    }
+}

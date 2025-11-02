@@ -1,0 +1,9 @@
+{
+    "target_url": "http://markettestqwe.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL http://markettestqwe.stockfund.co exhibits characteristics of a scam website, such as unusual domain name, low prices, and claims of free. The content of the website should be further examined for more evidence."
+    }
+}

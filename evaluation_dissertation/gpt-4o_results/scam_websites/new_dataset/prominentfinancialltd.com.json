@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://prominentfinancialltd.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake financial investment site",
+                         "reason":  "The website exhibits multiple scam characteristics, including unrealistic financial claims (500% returns in 30 days), targeting psychological weaknesses (fear of missing out), ambiguous privacy policy, unprofessional inquiry email and phone number, and negative user reports on social media and Reddit. Additionally, the domain registration is recent and lacks transparency about the company."
+                     }
+}

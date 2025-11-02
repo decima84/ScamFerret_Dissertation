@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://asset-vault.online",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags found: the site promises \u0027Zero fees\u0027 and \u0027Guaranteed returns\u0027 and \u0027Instant yield up to 20% APR\u0027 which are unusually high/profitable claims (characteristics 1 and 2). The content uses urgency and fear-based language (characteristic 3). There is no verifiable company information or registration and WHOIS is privacy-protected with a recent domain creation date (characteristic 4 and 9). The site handles cryptocurrency wallet connections only (unusual payment method) and lacks conventional business payment channels (characteristic 8 and 6). Privacy policy and contact details are minimal/vague (characteristic 7). External searches show little to no independent credible references or reviews. These indicators together point to a scam/fake site; treat as malicious and do not connect wallets or send funds.",
+                         "result":  true
+                     },
+    "total_tokens":  2078,
+    "prompt_tokens":  822,
+    "completion_tokens":  1256,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://getyourmoneyback.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Recovery Scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to create urgency, lacks specific company legitimacy details, and provides generic contact information."
+    }
+}

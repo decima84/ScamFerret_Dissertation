@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.mote.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "Unable to extract text from the website to analyze for scam characteristics."
+    }
+}

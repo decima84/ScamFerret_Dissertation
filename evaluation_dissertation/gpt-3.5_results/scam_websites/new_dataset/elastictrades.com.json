@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elastictrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://elastictrades.com does not exhibit any characteristics of a scam website. It appears to be a legitimate business that is still in the process of launching."
+    }
+}

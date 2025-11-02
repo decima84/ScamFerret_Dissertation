@@ -1,0 +1,10 @@
+{
+    "target_url": "https://chainmyne.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason":"```json\n{\n  \"result\": False,\n  \"scam_type\": null,\n  \"reason\": \"The website does not exhibit characteristics of a scam. It provides detailed information about services, claims regulatory compliance (FINTRAC and FINCEN), has a professional presentation, and no signs of unrealistic offers, psychological tricks, or suspicious contact details. The domain has existed since 2018, which aligns with legitimacy.\"\n}\n```"
+
+    }
+}

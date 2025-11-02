@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptocharged.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the WHOIS information showing a legitimate registration and the website returning a status code of 200, the URL https://cryptocharged.com is likely not a scam website."
+}

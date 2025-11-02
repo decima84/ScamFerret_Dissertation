@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bancaprofilo.tinaba.it",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Overall assessment finds no scam indicators. Accessibility and content: site is reachable (200 OK) and presents professional Italian content tied to known brands (Tinaba, Banca Profilo). Pricing \u0026 Offers: no unusually low prices or \u0027free\u0027 promises detected. Financial Promises: no guarantees of unrealistic returns, no pyramid/referral schemes visible. Psychological Tricks: no urgent/FOMO language or \u0027secret methods\u0027 found. Company Legitimacy: WHOIS and site content show real companies (Tinaba S.p.A., Banca Profilo), registrant not hidden. Contact Info: site includes standard contact/privacy links and links to official social profiles (Facebook, LinkedIn); no odd phone/email seen. Website Quality: text appears professional, links are valid, no broken links or glaring spelling errors in extracted content. Credibility Signals: valid TLS certificates covering subdomain, domain registered since 2017, mentions in mainstream press and no evidence of fake awards or hidden ownership. Payment methods: no unusual/unsafe payment methods promoted on the landing page. Presence/History: domain and brand have established presence; searches return reputable sources. Based on the provided characteristics, bancaprofilo.tinaba.it does not exhibit indicators of a scam site."
+                     },
+    "total_tokens":  2305,
+    "prompt_tokens":  948,
+    "completion_tokens":  1357,
+    "total_cost":  0.0
+}

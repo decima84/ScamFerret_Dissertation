@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://crypto-bulot.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://crypto-bulot.com is likely to be legitimate and not a scam."
+}

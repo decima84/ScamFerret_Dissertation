@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fortressassetmanagers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Newly registered domain with privacy protection, generic marketing content with no verifiable company registrations or leadership, generic contact info including placeholder phone number and info@ email, absence from search/regulatory results and social media, short-lived Let\u0027s Encrypt certificate — together these indicate a likely fraudulent or non-legitimate site consistent with scam characteristics: (4) information on non-existent companies, (6) inappropriate inquiry contacts, (7) ambiguous privacy/registrations, (9) recently created/unstable information.",
+                         "result":  true
+                     },
+    "total_tokens":  2334,
+    "prompt_tokens":  824,
+    "completion_tokens":  1510,
+    "total_cost":  0.0
+}

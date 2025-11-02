@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n    - reason: The lack of visible content and hyperlinks on the website raises suspicion that it may be a scam.",
+                         "reason":  null
+                     }
+}

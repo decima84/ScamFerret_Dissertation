@@ -1,0 +1,9 @@
+{
+    "target_url": "https://itrustinvestment.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic financial claims (e.g., 10x returns in 30 days, guaranteed profits), anonymous WHOIS registration, recent domain creation, inappropriate contact details (generic phone number and email), and multiple warnings from users on social media platforms. These factors strongly indicate that it is a fake investment site."
+    }
+}

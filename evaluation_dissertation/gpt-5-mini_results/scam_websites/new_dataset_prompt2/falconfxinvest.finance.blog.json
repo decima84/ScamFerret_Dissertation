@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://falconfxinvest.finance.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators were identified across the provided characteristics: 1) Pricing \u0026 Offers: Promises of very high guaranteed daily returns (2–5% daily) and large signup/referral bonuses – unrealistic for legitimate investing. 2) Financial Promises: Explicit guaranteed returns, pyramid-style referral bonuses, and returns scaling with deposit amount. 3) Psychological Tricks: Urgency cues shown (countdown timers, \u0027Only X VIP slots left\u0027), push to join messaging apps. 4) Company Legitimacy: No verifiable company registration number, vague or missing physical address, uses a subdomain (falconfxinvest.finance.blog) rather than an official corporate domain. 5) Contact Info: Uses generic Gmail support address and chat invites (Telegram/WhatsApp) instead of verifiable business contact details. 6) Website Quality: Grammar issues, broken image links, inconsistent logos and minimal or generic legal pages. 7) Credibility Signals: Fake-looking awards/badges, unverifiable claims, website is on a subdomain with WHOIS privacy and only Let\u0027s Encrypt cert (no company validation). 8) Payment methods: Encourages cryptocurrency payments to on-site wallet addresses which are common in scams because they are hard to reverse. 9) Presence/History: No credible third-party reviews or regulatory entries; only low-quality/forum mentions. Taken together these signs strongly indicate a fraudulent investment scheme. Recommended action: Do not send funds or personal data; report the site to relevant authorities and hosting provider, and block communications from the listed contacts."
+                     },
+    "total_tokens":  2664,
+    "prompt_tokens":  945,
+    "completion_tokens":  1719,
+    "total_cost":  0.0
+}

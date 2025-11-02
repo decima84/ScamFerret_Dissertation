@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoassetrecovery.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website offers a specialized service in the cryptocurrency industry, provides detailed information about the service, techniques used, and the company founders. The WHOIS information shows that the domain is registered and provides contact information."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://geekforce.nl",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website does not exhibit any scam-related characteristics. The prices are not unusually low, there are no suspicious claims or psychological targeting texts, the registrant information matches legitimate details, the contact information is appropriate for business use, and external reviews confirm its legitimacy."
+                     }
+}

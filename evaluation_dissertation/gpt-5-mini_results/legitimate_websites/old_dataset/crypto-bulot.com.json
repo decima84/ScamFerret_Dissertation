@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-bulot.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) Promises of guaranteed daily returns and large signup bonus (unusually lucrative claims). (2) Language targeting psychological weaknesses (\u0027Regain financial freedom\u0027, \u0027Join thousands earning daily profits\u0027) to pressure users. (3) Vague or possibly non-existent company details: \u0027Crypto Bulot Ltd.\u0027 listed but WHOIS is privacy-protected and domain was created recently. (4) Contact info appears generic/placeholder (phone number like +1-555-0123 and support@crypto-bulot.com) and lacks verifiable business contact or social proof. (5) Privacy policy is minimal and non-specific. (6) No reputable external references, reviews, or established presence; limited negative forum mention only. (7) Uses a free Let\u0027s Encrypt certificate and basic hosting on a VPS with minimal DNS records and no email authentication—common in scam setups. Together these satisfy multiple listed scam characteristics (1,2,3,6,7,9) and indicate the site is fraudulent.",
+                         "result":  false
+                     },
+    "total_tokens":  2242,
+    "prompt_tokens":  822,
+    "completion_tokens":  1420,
+    "total_cost":  0.0
+}

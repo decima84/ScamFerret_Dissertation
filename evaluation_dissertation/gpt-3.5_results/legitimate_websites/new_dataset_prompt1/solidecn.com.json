@@ -1,0 +1,9 @@
+{
+    "target_url": "https://solidecn.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://solidecn.com does not exhibit any characteristics of a scam website. It provides detailed information on trading services, promotions, and risk warnings, as well as contact information and regulatory details, which are common in legitimate trading platforms."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://masteringthemarkets.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: ambiguous claims of guaranteed profits (psychological manipulation), lack of valid company information, unusual payment methods (cryptocurrency and direct bank transfers), and private WHOIS registration. Additionally, there is no external verification or reputable reviews, and search results indicate suspicion surrounding similar websites."
+    }
+}

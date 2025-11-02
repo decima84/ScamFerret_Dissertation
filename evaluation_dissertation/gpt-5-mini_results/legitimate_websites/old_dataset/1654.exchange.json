@@ -1,0 +1,13 @@
+{
+  "target_url": "https://1654.exchange",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)",
+    "reason": "The website appears legitimate after a comprehensive review of content, ownership details, and policies."
+  },
+  "total_tokens": 4630,
+  "prompt_tokens": 821,
+  "completion_tokens": 3809,
+  "total_cost": 0.0
+}

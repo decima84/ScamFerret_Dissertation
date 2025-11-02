@@ -1,0 +1,13 @@
+{
+    "target_url": "https://hexn.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple indicators consistent with a scam crypto node/staking site:\n- Pricing & Offers: Promises of staking rewards and \"earn up to X% APY\" and automated high yields without clear risk disclosure. Language like 'start with minimal amount' and strong earning claims indicate unrealistic financial promises (Characteristic 1 & 2).\n- Financial Promises: The website touts guaranteed returns from staking and reinvestment, and implies easy/automatic earnings. Potential referral/slot urgency suggests pyramid/affiliate incentives (Characteristic 2 & 3).\n- Psychological Tricks: Uses urgency language ('Limited node slots available', 'Join now') and FOMO to push signups (Characteristic 3).\n- Company Legitimacy: No verifiable company registration, physical address, or corporate identity on the site; WHOIS shows privacy-protected registration and recent creation date (2023), and low external coverage (Characteristic 4 & 7).\n- Contact Info: Only a generic email (admin@hexn.io) and a contact form; presence of Telegram group invites and social links rather than official corporate contacts, which is a red flag (Characteristic 5 & 4).\n- Website Quality: Basic site with limited external validation, occasional minor grammar/phrasing oddities; relies on wallet connect and Telegram rather than verifiable corporate presence (Characteristic 6).\n- Credibility Signals: No verifiable licensing, no third-party audits, no reputable reviews; new domain age and WHOIS privacy hide operator identity (Characteristic 7 & 9).\n- Payment Methods: Only crypto wallet connections (MetaMask/WalletConnect) and no escrow or regulated payment channels \u2014 common for crypto scams (Characteristic 8).\n- Presence/History: Sparse presence on review sites, forums, and social media; lack of independent coverage suggests it's new or not reputable (Characteristic 9).\nGiven these combined factors, the site should be treated as high risk. If you are considering interacting with it, avoid connecting your wallet, do not deposit funds, and seek platforms with transparent company details, audited smart contracts, and strong community reviews."
+    },
+    "total_tokens": 2532,
+    "prompt_tokens": 942,
+    "completion_tokens": 1590,
+    "total_cost": 0.0
+}

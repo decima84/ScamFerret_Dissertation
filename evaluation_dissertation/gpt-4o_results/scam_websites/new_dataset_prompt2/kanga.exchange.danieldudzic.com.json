@@ -1,0 +1,9 @@
+{
+    "target_url": "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL uses a suspicious subdomain structure (`kanga.exchange.danieldudzic.com`), which does not match the expected official domain (`kanga.exchange`). This raises concerns about impersonation. Additionally, the WHOIS data retrieval failed, and although the SSL certificate is valid, it links to other unrelated subdomains. The site claims to offer 'free crypto' upon verification, targeting psychological weaknesses. While the website content and hyperlinks appear professional, the subdomain deviation and lack of transparency in domain ownership strongly indicate it is likely a fake site impersonating the legitimate Kanga Exchange."
+    }
+}

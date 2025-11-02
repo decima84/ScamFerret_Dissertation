@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.c9otesopk7jfufgsb1o0.phpmyadmin.dev.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Unrealistic offer of 300% returns in 24 hours and a limited-time promotion to invest $50 and instantly receive $500.",
+            "Financial Promises": "Guaranteed financial returns and secret investment methods indicating a scam.",
+            "Psychological Tricks": "Text targeting human weaknesses, such as urgency ('Limited offer') and 'secret methods'.",
+            "Company Legitimacy": "Fake address (123 Wealth Lane, MoneyCity, Country 99999) and odd contact information (Telegram invite and generic Gmail address).",
+            "Contact Info": "Phone number (+1-800-FAKE-NUMBER) and email address (stockfund1234@gmail.com) are inappropriate for legitimate business use.",
+            "Website Quality": "No hyperlinks detected; poorly constructed, single-purpose website.",
+            "Credibility Signals": "WHOIS information redacted for privacy; domain registered recently (2024) and registered user details are hidden.",
+            "Payment Methods": "No safe or common payment methods are displayed; unrealistic promotions suggest unsafe practices.",
+            "Presence/History": "Absence of hyperlinks and limited content on the website indicates minimal or no legitimate presence."
+        }
+    }
+}

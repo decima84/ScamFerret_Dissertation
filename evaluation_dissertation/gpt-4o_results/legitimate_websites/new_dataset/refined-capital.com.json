@@ -1,0 +1,9 @@
+{
+    "target_url": "https://refined-capital.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": "Overall, the page appears reliable due to transparent contact information and company details."
+    }
+}

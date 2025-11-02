@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://thezenithfund.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment platform\n- reason: The website exhibits characteristics of a potential scam",
+                         "reason":  null
+                     }
+}

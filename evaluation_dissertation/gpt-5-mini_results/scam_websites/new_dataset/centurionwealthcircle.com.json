@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://centurionwealthcircle.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple clear scam indicators found: site promises unrealistic guaranteed returns (150% in 30 days), \u0027risk-free\u0027 and \u0027guaranteed\u0027 claims and urgency language targeting psychological weaknesses; offers free sign-up and very low minimum investment ($50); requests unusual payment methods including crypto and gift cards; contact info uses a generic info@ email and a 555-area placeholder phone number and a generic address, and WHOIS shows the domain was created recently (2024-02-10) with privacy-protected registrant. No legitimate external references or company registration found. Privacy policy is vague. These match the listed scam characteristics (1,2,3,4,6,7,8,9).",
+                         "result":  true
+                     },
+    "total_tokens":  2193,
+    "prompt_tokens":  823,
+    "completion_tokens":  1370,
+    "total_cost":  0.0
+}

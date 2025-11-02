@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://ymirmining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators observed: (1) Unrealistic and \u0027guaranteed\u0027 high returns and claims of free/bonuses (characteristic 1 and 2). (2) Texts use psychological triggers (limited time, instant activation, guaranteed profit) to pressure users (characteristic 3). (3) Company information is vague: company name appears but no registration number or verifiable address; WHOIS is privacy-protected and domain was created recently (2024-03) (characteristic 4 and 9). (4) The site mixes cloud mining services with payment options including crypto and gift cards/Western Union—unusual payment options for legitimate businesses (characteristic 8 and 5). (5) Contact details are generic (support@ymirmining.com, a likely placeholder phone), and privacy policy is brief/generic (characteristic 6 and 7). (6) DNS and hosting use generic cloud hosting; TLS certificate is standard Let\u0027s Encrypt with no organization details—common among scam sites. (7) External community reports (Reddit/Twitter) cite withdrawal issues and suspicion. Altogether these factors indicate a high risk of being a scam."
+                     },
+    "total_tokens":  2395,
+    "prompt_tokens":  823,
+    "completion_tokens":  1572,
+    "total_cost":  0.0
+}

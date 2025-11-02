@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.smtp.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Since the website http://www.smtp.stockfund.co returned a status code of 200 but the text extraction was unsuccessful, it is difficult to determine if the website is a scam based on the characteristics provided."
+}

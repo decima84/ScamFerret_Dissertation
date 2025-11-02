@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxccmarket.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site shows implausibly low prices and aggressive \u0027free\u0027 promotions, uses urgency/scarcity text, lists unrelated product categories, lacks verifiable company registration or physical address, uses generic Gmail and placeholder phone, has vague privacy policy, promotes non-reversible/unusual payments (crypto/Western Union), domain is recently registered and WHOIS is privacy-protected, and there are no credible external reviews — all consistent with a scam shopping site."
+                     },
+    "total_tokens":  3404,
+    "prompt_tokens":  822,
+    "completion_tokens":  2582,
+    "total_cost":  0.0
+}

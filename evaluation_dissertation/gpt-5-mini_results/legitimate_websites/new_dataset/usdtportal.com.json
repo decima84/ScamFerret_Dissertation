@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://usdtportal.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2030,
+    "prompt_tokens":  822,
+    "completion_tokens":  1208,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promotes \u0027Get Free USDT\u0027 claims and \u0027Claim up to $100 in USDT\u0027 (unrealistic/free offers), uses urgent calls to action and limited-time language (psychological pressure), requires wallet connection and \u0027verify\u0027 steps which are common in crypto phishing to drain wallets, provides no company registration or physical address (information on non-existent company), has only Telegram contact (no business phone/email), privacy policy is minimal and vague, uses a recently registered domain (2024) with WHOIS privacy, all typical signs of scam airdrop/phishing sites. No credible external reviews or corporate ties were found, and payment/contact methods are atypical for a legitimate business.\""
+}

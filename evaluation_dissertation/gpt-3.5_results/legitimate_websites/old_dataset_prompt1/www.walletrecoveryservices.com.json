@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walletrecoveryservices.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides a legitimate service for recovering lost passwords for cryptocurrency wallets. The content on the website does not exhibit any of the characteristics of a scam website."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://freetron.in",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "A likely legitimate site since its structure resembles that of known reputable companies."
+    }
+}

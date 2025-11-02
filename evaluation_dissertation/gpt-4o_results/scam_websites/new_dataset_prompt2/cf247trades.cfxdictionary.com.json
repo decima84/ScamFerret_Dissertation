@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cf247trades.cfxdictionary.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading platform",
+        "reason": "The website exhibits multiple scam characteristics: withheld registrant information (characteristic #6), unusual email addresses (characteristic #6), ambiguous or absent content (characteristic #7), and a newly created domain (characteristic #9). These align with the markers of a fake trading platform attempting to deceive users."
+    }
+}

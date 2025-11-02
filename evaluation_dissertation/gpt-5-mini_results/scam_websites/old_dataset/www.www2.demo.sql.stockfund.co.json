@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.www2.demo.sql.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1545,
+    "prompt_tokens":  826,
+    "completion_tokens":  719,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The domain and the given URL do not resolve (host not found / domain inactive). Therefore this specific URL is not an active scam website, but the domain structure is highly suspicious and could be used for scams if activated.\n\nJSON result:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The provided URL (http://www.www2.demo.sql.stockfund.co) does not resolve — DNS lookup failed and WHOIS returned no registration data. No site content or links are available to evaluate. The hostname uses suspicious test-like subdomains (www2.demo.sql) which often indicate leftover demo/test hosts or attempts to appear technical; however, because the domain is inactive/unregistered and there is no content, it is not currently an active scam site. If the domain becomes active, the suspicious subdomain pattern, potential for misleading promises, and lack of proper registration would warrant caution.\""
+}

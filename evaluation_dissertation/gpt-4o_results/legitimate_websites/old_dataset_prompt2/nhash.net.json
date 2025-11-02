@@ -1,0 +1,9 @@
+{
+  "target_url": "https://nhash.net",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "After evaluating available evidence, the site is treated as legitimate."
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://miningfarmltd.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website MiningFarm Ltd displays several characteristics of a scam, including unusually ambitious claims of profitability across unrelated industries, mismatched registration details between the claimed location and WHOIS data, an unprofessional email address, ambiguous privacy policies, and reliance on less common payment practices. These factors collectively indicate high likelihood of fraudulent activity."
+    }
+}

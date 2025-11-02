@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitalphaearners.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (high-yield investment program / HYIP)",
+                         "reason":  "The site promises guaranteed, unrealistic returns (120%–400% in days), offers referral bonuses, and uses urgency/FOMO language. WHOIS shows a recent registration (Aug 2024) with privacy protection hiding the owner. Contact info is generic and the site pushes Telegram. Payment methods include crypto and manual bank wires. The site has stock-photo testimonials, no verifiable licenses or regulatory details, sparse external presence, and aligns with typical HYIP/Ponzi characteristics."
+                     },
+    "total_tokens":  2787,
+    "prompt_tokens":  945,
+    "completion_tokens":  1842,
+    "total_cost":  0.0
+}

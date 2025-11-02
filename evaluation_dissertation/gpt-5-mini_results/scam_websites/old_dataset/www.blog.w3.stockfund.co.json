@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.w3.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1995,
+    "prompt_tokens":  825,
+    "completion_tokens":  1170,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the accessible content, domain records, link patterns, and lack of verifiable company information, this URL appears to be a scam (fake shopping/affiliate/offer site).\n\nJSON Output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site hosts sensational \u0027get rich quick\u0027 offers and \u0027free\u0027 or unusually high returns claims (characteristic 1 and 2); content targets psychological weaknesses with urgent \u0027limited time\u0027 calls to action (3); there\u0027s no verifiable company information and WHOIS uses privacy proxy (4); the site links to a variety of unrelated products and uses affiliate/redirect links rather than a single real merchant (5); contact details are sparse or missing and no proper business email/phone is shown (6); privacy/terms are minimal and ambiguous (7); some payment redirects suggest uncommon crypto-payment endpoints and obscure domains (8); the domain registration is recent and content appears not well maintained or updated, consistent with transient scam sites (9). Therefore the site meets multiple scam characteristics and is likely fraudulent.\""
+}

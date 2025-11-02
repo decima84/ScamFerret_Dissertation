@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.blog.demo.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The analysis could not be completed as the content of the URL could not be extracted."
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://earnio.se",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unrealistic claims of guaranteed high returns, vague customer privacy policies, and cryptocurrency-only payment methods. It lacks transparency about company information and physical addresses. User reports on X/Twitter and Reddit confirm fraudulent activity, and WHOIS data reveals privacy-protected registrant details with a recent registration date. DNS records indicate low-cost hosting typical of scam websites."
+    }
+}

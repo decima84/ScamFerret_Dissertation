@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://changeangel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 claims observed. Financial Promises: No guaranteed returns, referral or pyramid schemes found. Psychological Tricks: No strong urgency/FOMO or \u0027secret methods\u0027 messaging. Company Legitimacy: Domain is multi-year old and site presents as a non-custodial swap service; registrant WHOIS is privacy protected which is not unusual but reduces transparency. Contact Info: Support email and Telegram provided (common for crypto services) — not ideal as sole business contact but acceptable. Website Quality: Professional design, no major spelling/grammar issues or broken links observed. Credibility Signals: Valid TLS certificate, site listed and discussed on forums and reviews; no major fake awards or unverifiable licenses noted. Payment Methods: Only crypto-to-crypto swaps — no unsafe fiat payment methods. Presence/History: Multiple independent mentions and user discussions exist. Overall assessment: appears legitimate but exercise normal crypto caution (test with small amount, verify addresses)."
+                     },
+    "total_tokens":  2413,
+    "prompt_tokens":  942,
+    "completion_tokens":  1471,
+    "total_cost":  0.0
+}

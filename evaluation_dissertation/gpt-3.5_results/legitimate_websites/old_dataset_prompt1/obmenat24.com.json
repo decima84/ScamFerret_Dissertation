@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://obmenat24.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://obmenat24.com is a legitimate cryptocurrency exchange platform with proper registration details and information."
+}

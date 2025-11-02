@@ -1,0 +1,9 @@
+{
+    "target_url": "http://invoice.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain is not registered, no hyperlinks extracted, and lack of updated information suggest it is a scam website."
+    }
+}

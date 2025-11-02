@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.uat.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) unrealistic claims of financial returns and free money, (2) ambiguous company information, (3) private domain registration with no organizational details, (4) shared hosting infrastructure, (5) complaints of fraudulent activity on Reddit, and (6) absence of links to credible financial institutions or regulatory authorities."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elastictrades.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is under construction with minimal content available for analysis. No evidence of unusually low prices, implausible claims, psychological manipulation, or non-existent company information was found. The WHOIS data indicates legitimate registration details, and no suspicious activity was observed."
+    }
+}

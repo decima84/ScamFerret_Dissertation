@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://afixparamountglobal.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: Logical basis using the provided scam characteristics:\n  - Pricing \u0026 Offers: Promises high returns (\"Earn up to 5% daily\")",
+                         "reason":  null
+                     },
+    "total_tokens":  2602,
+    "prompt_tokens":  945,
+    "completion_tokens":  1657,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://getyourmoneyback.net",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake recovery fund site",
+        "reason": "The website exhibits multiple scam characteristics including unrealistic claims of fund recovery across various scam types, targeting psychological vulnerabilities of victims, non-existent or generic company information, inappropriate and generic contact details, ambiguous privacy policy, and domain registration under a privacy service with recent creation date. Additionally, the internal links lack external validation or reputable verification sources."
+    }
+}

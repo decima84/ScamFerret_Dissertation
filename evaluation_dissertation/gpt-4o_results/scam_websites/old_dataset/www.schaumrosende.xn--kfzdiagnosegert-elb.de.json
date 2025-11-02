@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.schaumrosende.xn--kfzdiagnosegert-elb.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website promotes unrealistic cryptocurrency giveaways with promises of doubling investments, targeting psychological weaknesses like greed. The domain status is invalid and lacks proper registrant information, further indicating fraud. Hyperlinks also suggest a focus on misleading participation in fake transactions."
+    }
+}

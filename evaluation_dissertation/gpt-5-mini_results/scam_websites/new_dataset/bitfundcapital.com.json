@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitfundcapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple red flags consistent with investment/HYIP scams: it promises unrealistic, guaranteed high returns (up to 40% monthly), uses psychological triggers (limited time, guaranteed, exclusive), lacks verifiable company registration or physical address, uses generic contact (mailto and contact form) without proper business phone, accepts only crypto/unusual payment methods, domain is recently registered with WHOIS privacy, TLS is basic (Let\u0027s Encrypt) and hosting on generic cloud provider, privacy/terms appear generic and possibly outdated, and web searches return scam/complaint reports. These match characteristics 1,2,3,4,6,7,8,and 9 from the provided list."
+                     },
+    "total_tokens":  2098,
+    "prompt_tokens":  822,
+    "completion_tokens":  1276,
+    "total_cost":  0.0
+}

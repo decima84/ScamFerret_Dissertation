@@ -1,0 +1,9 @@
+{
+    "target_url": "https://smartvalor.com/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any clear signs of being a scam based on the characteristics provided. It provides legitimate information about investing in digital assets, is well-designed, and has appropriate contact information."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fortressassetmanagers.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: 1) Unrealistic claims of high returns (20% monthly), 2) Vague privacy policy, 3) Generic contact information, 4) Hidden WHOIS details and recent domain registration, 5) Negative user experiences reported on X/Twitter."
+                     }
+}

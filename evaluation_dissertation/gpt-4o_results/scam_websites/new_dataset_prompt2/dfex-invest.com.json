@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dfex-invest.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits characteristics of a scam, including unrealistic financial claims, psychological targeting (e.g., guaranteed profits, no risk), vague privacy policies, lack of credible contact information, and recent domain registration under privacy protection. Reddit feedback confirms the site scams users by promising high returns but does not deliver."
+    }
+}

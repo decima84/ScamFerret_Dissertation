@@ -1,0 +1,9 @@
+{
+    "target_url": "https://getyourmoneyback.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content focuses on fund recovery services, expertise of the team, success rate, and the process of fund recovery. There are no clear indications of scam characteristics present such as unusually low prices, guaranteed returns, psychological tricks, company legitimacy issues, odd contact information, website quality issues, credibility signals, uncommon payment methods, or absence of entries on known review websites."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://exbaza.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://exbaza.com is a legitimate exchange service for cryptocurrencies with a registered domain and detailed contact information. It does not exhibit characteristics of a scam website."
+    }
+}

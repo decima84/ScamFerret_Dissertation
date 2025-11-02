@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.qa.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The website http://blog.qa.stockfund.co exhibits characteristics of a potential scam website. The lack of hyperlinks on the website is unusual for a legitimate site. Additionally",
+                         "reason":  null
+                     }
+}

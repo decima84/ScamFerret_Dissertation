@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fem-invest.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not display typical scam characteristics such as unusually low prices, financial promises, psychological tricks, fake company legitimacy, odd contact info, poor website quality, lack of credibility signals, questionable payment methods, absence of history, or presence of scam tactics. The WHOIS information confirms the domain registration and activity, further supporting the legitimacy of the website."
+    }
+}

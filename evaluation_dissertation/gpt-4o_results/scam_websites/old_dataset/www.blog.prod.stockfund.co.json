@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.prod.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website contains claims of earning money that are generally impossible, psychological targeting through promises of overnight riches, and mentions of non-existent companies. WHOIS data reveals that the domain was recently registered with obscured ownership details, and DNS records lack proper business setup. Furthermore, user complaints on X/Twitter and Reddit confirm fraudulent activity associated with the site."
+                     }
+}

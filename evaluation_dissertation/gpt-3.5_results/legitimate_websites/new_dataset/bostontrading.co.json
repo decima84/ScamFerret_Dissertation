@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bostontrading.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake Investment Site",
+        "reason": "The website promotes a crypto mutual fund without a registered domain, lacks verifiable company information, and raises suspicions of being a scam."
+    }
+}

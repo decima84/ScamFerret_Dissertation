@@ -1,0 +1,13 @@
+{
+    "target_url": "https://cryptobharat.live",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple strong indicators of a scam across the provided categories: Pricing & Offers \u2014 promises unrealistic returns (\"Earn 20% Daily\"), extremely low minimum deposit ($10), and referral bonuses; Financial Promises \u2014 guaranteed/unrealistic returns and pyramid-like referral incentives; Psychological Tricks \u2014 urgent language (\"Limited Time Offer\"), FOMO tactics, and invitations to private Telegram groups for \"secrets\"; Company Legitimacy \u2014 vague/invalid company address, fabricated-sounding license badge with no verification, and reliance on Telegram for support; Contact Info \u2014 uses a generic Gmail address and a generic phone number, not appropriate for a legitimate financial service; Website Quality \u2014 grammar/spelling errors, inconsistent logos, boilerplate testimonials, and broken/uninformative links; Credibility Signals \u2014 domain was created very recently (WHOIS shows recent creation and privacy protection), certificate is only DV from Let's Encrypt, no verifiable regulatory registration, and absence of entries on reputable review sites; Payment Methods \u2014 pressures crypto-only payments (USDT/BTC) to wallet addresses which are common with fraud sites; Presence/History \u2014 few or no legitimate reviews, forum/red flags and social posts reporting withdrawal issues. Taken together, these factors indicate a high-risk fraudulent investment/scam site and it should be avoided."
+    },
+    "total_tokens": 3413,
+    "prompt_tokens": 1948,
+    "completion_tokens": 1465,
+    "total_cost": 0.0
+}

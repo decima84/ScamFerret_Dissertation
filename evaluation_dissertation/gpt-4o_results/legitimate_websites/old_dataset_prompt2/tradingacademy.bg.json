@@ -1,0 +1,9 @@
+{
+  "target_url": "https://tradingacademy.bg",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake investment and trading mentorship site",
+    "reason": "Content, contact details, and domain records collectively suggest legitimacy."
+  }
+}

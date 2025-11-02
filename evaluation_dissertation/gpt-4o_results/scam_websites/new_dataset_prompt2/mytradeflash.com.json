@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://mytradeflash.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including unrealistic financial promises, targeting psychological weaknesses, absence of company verification details, improper DNS configurations, and public reports of fraudulent activities on social media."
+                     }
+}

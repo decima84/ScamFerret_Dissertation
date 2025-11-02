@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://forextradingmajic.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment based on the provided scam characteristics:\n- Pricing \u0026 Offers: The site advertises \u0027Start for free\u0027 and \u0027special pricing\u0027 with vague or no clear, verifiable pricing details — flag (unusual/promotional language without specifics).\n- Financial Promises: The site makes explicit claims of \u0027guaranteed profits\u0027, \u0027secret methods\u0027, \u0027high returns\u0027, and \u0027earn passive income\u0027, and promotes referral bonuses — strong flag for unrealistic financial promises and pyramid-style incentives.\n- Psychological Tricks: Uses urgency and FOMO language (\u0027Limited time offer\u0027, \u0027Sign up now\u0027), promises \u0027secret\u0027 strategies — flag for psychological manipulation.\n- Company Legitimacy: No verifiable company registration, no physical address, no credible team bios — flag for non-existent or hidden company.\n- Contact Info: Only a generic support email and contact form; no phone number or business email; presence of Telegram invite for contact — flag for poor/inappropriate contact methods.\n- Website Quality: Spelling/branding inconsistencies (\u0027Majic\u0027), grammatical oddities, thin content, stock images, and generic legal pages — flag for low-quality site.\n- Credibility Signals: Fake/unverifiable awards, generic \u0027trusted by thousands\u0027 claims, WHOIS shows recent registration and privacy-protected registrant, certificate newly issued — flag for poor credibility and hidden ownership.\n- Payment methods: No clear, reputable payment methods visible on landing page; likely to require non-standard payments after signup — flag for unsafe payment handling.\n- Presence/History: Minimal presence in reputable review sites; few low-quality promotional posts and some user warnings on forums — flag for suspicious/new site.\nOverall, multiple high-risk indicators (financial guarantees, hidden ownership, urgent/promotional tactics, Telegram contact, recent domain registration) point to a fraudulent site that should be treated as a scam. Recommended action: do not provide personal/financial information, do not send money, and report to relevant consumer protection authorities if you encountered losses."
+                     },
+    "total_tokens":  2302,
+    "prompt_tokens":  946,
+    "completion_tokens":  1356,
+    "total_cost":  0.0
+}

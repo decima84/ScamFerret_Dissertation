@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.news.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to verify due to lack of text content, but suspicious given the domain structure.",
+            "Financial Promises": "No specific promises found in the extracted text.",
+            "Psychological Tricks": "No evidence of urgency or other tricks found in the content.",
+            "Company Legitimacy": "WHOIS reveals privacy redactions, making ownership unverifiable; domain is newly created (2024), which raises suspicion.",
+            "Contact Info": "No valid contact information or hyperlinks found on the site.",
+            "Website Quality": "No hyperlinks, poor structure, and absence of visible or functional elements indicate low quality.",
+            "Credibility Signals": "No online presence detected on Reddit or review platforms; domain owner is hiding identity via WHOIS privacy.",
+            "Payment Methods": "Cannot verify due to lack of extracted content.",
+            "Presence/History": "No mentions on social media platforms or review sites, indicating a lack of credibility."
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://passport.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic high returns, free signup bonuses.",
+            "Financial Promises": "Guaranteed 20% monthly ROI, which is unrealistic.",
+            "Psychological Tricks": "Sense of urgency, promises of insider tips via Telegram.",
+            "Company Legitimacy": "Hidden domain ownership, newly registered domain.",
+            "Contact Info": "Generic email and odd phone number.",
+            "Website Quality": "Broken links, poorly structured site.",
+            "Credibility Signals": "No extended SSL validation, domain age discrepancy.",
+            "Payment methods": "Requests sensitive payment info during signup.",
+            "Presence/History": "Reports on X/Twitter indicate scam activity."
+        }
+    }
+}

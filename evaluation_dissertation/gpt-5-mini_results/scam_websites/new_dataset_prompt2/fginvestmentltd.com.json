@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fginvestmentltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple high-risk indicators consistent with investment scam/HYIP: Pricing \u0026 Offers: promises extremely high guaranteed daily returns (2.5%–3.8% daily) which are unrealistic. Financial Promises: explicit guaranteed returns and referral commissions (10%)—classic pyramid/HYIP structure. Psychological Tricks: marketing language emphasizes high returns and invites urgency via attractive plans. Company Legitimacy: claimed company registration/address (\u002712 Investment Street, London\u0027) cannot be verified; WHOIS shows domain created Nov 2024 and uses privacy protection. Contact Info: only generic email (support@fginvestmentltd.com), invitation to Telegram (@FGInvestment_Support), and a London phone number with no verifiable ownership. Website Quality: site is simple but functional; certificate is recent (Let\u0027s Encrypt issued Feb 2025); limited content suggests template HYIP site. Credibility Signals: no presence on reputable review sites, no official regulatory filings found, domain very new, WHOIS privacy used. Payment methods: site references deposits/withdrawals but no trustworthy payment processors shown; referral-based commissions present. Presence/History: absent from trustworthy review platforms, mentioned only in HYIP lists and promotional tweets from unverified accounts. Collectively these indicate a high probability of fraud—likely an investment/HYIP scam masquerading as an investment firm. Recommended action: do not deposit funds, avoid engagement, and report to relevant authorities."
+                     },
+    "total_tokens":  2731,
+    "prompt_tokens":  944,
+    "completion_tokens":  1787,
+    "total_cost":  0.0
+}

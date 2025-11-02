@@ -1,0 +1,9 @@
+{
+    "target_url": "https://accessbasetrade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises unrealistic returns, uses psychological tricks, provides fake company information, and has poor website quality."
+    }
+}

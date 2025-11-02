@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://elitefxexpert.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site claims guaranteed/high returns and free trials (unrealistic earnings), uses pressure language and psychological triggers, provides vague company info with WHOIS privacy and recent registration, uses generic Gmail and generic phone number, has an ambiguous privacy policy, emphasizes crypto payments, and lacks verified third-party performance audits or legitimate company registration — all consistent with a scam."
+                     },
+    "total_tokens":  2253,
+    "prompt_tokens":  822,
+    "completion_tokens":  1431,
+    "total_cost":  0.0
+}

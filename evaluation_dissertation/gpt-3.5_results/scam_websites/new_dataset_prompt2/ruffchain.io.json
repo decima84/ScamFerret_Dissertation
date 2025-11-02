@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ruffchain.io/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website provides information about blockchain technology and IoT solutions. The WHOIS information indicates a registered domain with contact details, which adds to its credibility. However, promise of high returns us suspicious."
+    }
+}

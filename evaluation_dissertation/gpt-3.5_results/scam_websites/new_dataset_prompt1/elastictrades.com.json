@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://elastictrades.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://elastictrades.com is likely a scam website based on the characteristics observed."
+}

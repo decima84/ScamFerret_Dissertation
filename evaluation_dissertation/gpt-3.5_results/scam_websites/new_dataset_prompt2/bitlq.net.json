@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitlq.net/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the limited information gathered by accessing the URL, I cannot definitively determine if https://bitlq.net/ is a scam website."
+}

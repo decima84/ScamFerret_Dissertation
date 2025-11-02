@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalmining-vault.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any clear signs of being a scam based on the characteristics provided. The domain is registered, and the website offers digital asset mining, security, and recovery solutions."
+    }
+}

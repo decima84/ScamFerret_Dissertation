@@ -1,0 +1,12 @@
+﻿{
+  "reason": "The website seems legitimate because it uses consistent branding and professional layout.", 
+  "result": false, 
+    "target_url":  "https://euno.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://euno.co is not a scam website.\n\n    ```json\n    {\n        \"result\": False,\n        \"scam_type\": None,\n        \"reason\": \"The website is associated with a cryptocurrency project, EUNO Coin, with structured site sections, legitimate WHOIS data, and no evidence of scam-related reports in search results or social media discussions. No scam characteristics such as unrealistic claims, non-existent companies, or unusual payment methods were detected.\"\n    }\n    ```"
+}

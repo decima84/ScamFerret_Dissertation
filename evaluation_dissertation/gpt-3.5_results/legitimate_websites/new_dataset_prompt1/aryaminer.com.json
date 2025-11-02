@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aryaminer.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency mining equipment site",
+        "reason": "The website exhibits characteristics of a scam website, including unusually low prices, financial promises, psychological tricks, lack of company legitimacy, odd contact info, website quality issues, lack of credibility signals, unsafe payment methods, and absence of reviews from known sources."
+    }
+}

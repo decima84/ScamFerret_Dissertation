@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://highpeakfinance.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Potential Cryptocurrency Scam\n- reason: The website exhibits psychological tricks in its messaging",
+                         "reason":  null
+                     }
+}

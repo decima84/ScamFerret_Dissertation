@@ -1,0 +1,9 @@
+{
+    "target_url": "https://pavocoin.xyz",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of scam websites. It makes extraordinary financial claims, encourages psychological targeting by urging users to 'invest for a brighter financial future,' and uses anonymized WHOIS registration. The payment methods are decentralized and lack common, regulated platforms, increasing the risk for users. The domain was registered recently, and the contact information provided is not appropriate for legitimate business use."
+    }
+}

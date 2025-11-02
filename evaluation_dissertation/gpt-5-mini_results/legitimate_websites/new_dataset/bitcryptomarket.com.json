@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcryptomarket.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "No indicators consistent with scam."
+                     },
+    "total_tokens":  2070,
+    "prompt_tokens":  823,
+    "completion_tokens":  1247,
+    "total_cost":  0.0
+}

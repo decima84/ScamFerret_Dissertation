@@ -1,0 +1,9 @@
+{
+  "target_url": "https://fastmining.fr",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Findings across technical and reputational checks indicate a legitimate site."
+  }
+}

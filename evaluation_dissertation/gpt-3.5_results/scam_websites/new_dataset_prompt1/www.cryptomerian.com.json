@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.cryptomerian.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential financial scam",
+        "reason": "The website makes unrealistic financial promises, lacks transparency in company information, has generic contact details, lacks credibility signals, and provides limited details on payment methods."
+    }
+}

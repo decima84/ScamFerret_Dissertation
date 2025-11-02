@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mildwest-trade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website shows unrealistic financial promises, lacks transparency in company information, and displays generic contact details, indicating potential scam activities."
+    }
+}

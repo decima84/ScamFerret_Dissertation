@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bestcripto.xyz",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake earning site",
+        "reason": "The website exhibits characteristics such as unusually low prices, guaranteed returns, lack of company legitimacy details, odd payment methods, and possible fake testimonials, indicating it is likely a scam site."
+    }
+}

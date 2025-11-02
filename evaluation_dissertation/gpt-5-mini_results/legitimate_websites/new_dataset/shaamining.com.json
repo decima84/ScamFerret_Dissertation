@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://shaamining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site exhibits multiple scam indicators: unrealistic guaranteed returns, urgency/psychological triggers, lack of verifiable company or contact info (generic email, no phone/address), vague privacy/terms, crypto-only payment approach, recent domain registration and minimal external reputation. These match the listed scam characteristics."
+                     },
+    "total_tokens":  2190,
+    "prompt_tokens":  822,
+    "completion_tokens":  1368,
+    "total_cost":  0.0
+}

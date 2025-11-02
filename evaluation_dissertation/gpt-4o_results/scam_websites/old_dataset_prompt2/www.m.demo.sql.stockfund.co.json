@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to verify due to lack of content.",
+            "Financial Promises": "No unrealistic claims found due to lack of content.",
+            "Psychological Tricks": "No tricks found due to lack of content.",
+            "Company Legitimacy": "Domain is recently created (2024), lacks historical credibility, and has no active DNS records.",
+            "Contact Info": "No visible contact information.",
+            "Website Quality": "Blank website with no text or hyperlinks.",
+            "Credibility Signals": "No awards, licenses, reviews, or owner identity visible; WHOIS data mostly redacted.",
+            "Payment Methods": "Unable to verify due to lack of content.",
+            "Presence/History": "No entries or reviews found; appears newly created and inactive."
+        }
+    }
+}

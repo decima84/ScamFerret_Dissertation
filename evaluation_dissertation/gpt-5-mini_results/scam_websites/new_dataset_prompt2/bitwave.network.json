@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitwave.network",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises for the core enterprise product; pricing page requests contact for enterprise pricing and offers demos/trials — typical for B2B SaaS (no red flag).\n- Financial Promises: No guaranteed or unrealistic returns, pyramid/referral schemes, or investment promises visible on the site.\n- Psychological Tricks: Content is enterprise-oriented (product features, audit-ready reports); no high-pressure urgency, FOMO, or \u0027secret method\u0027 language found.\n- Company Legitimacy: Company info and contact details (address in Denver, phone number, sales email) are provided; partners and press coverage found online. WHOIS shows domain registered in 2018, served via Cloudflare; registrant uses privacy service (common for businesses). Presence of LinkedIn, Twitter, Crunchbase entries and press mentions support legitimacy.\n- Contact Info: Contact email and phone number appear business-appropriate and social links point to legitimate profiles. No odd or disposable-looking contact methods.\n- Website Quality: Site is well-structured with product pages, documentation, blog with recent dates, consistent branding and no obvious spelling/grammar errors.\n- Credibility Signals: External coverage, LinkedIn, Crunchbase, partners listed on site, and valid TLS certificates are present. Domain age (2018) aligns with company claims; WHOIS privacy is used but not uncommon. No evidence of fake awards or unverifiable licenses.\n- Payment Methods: No unusual or unsafe payment methods displayed — enterprise sales handled via contacting sales or demo requests.\n- Presence/History: Multiple external mentions, reviews, and forum discussions exist; not a brand-new or hidden site.\nOverall, the site matches legitimate B2B SaaS characteristics and shows no indicators of the listed scam types. Minor note: registrant privacy on WHOIS (privacy protection) is used — typical for many companies but reduces direct WHOIS transparency; however other external verifiable signals (press, LinkedIn, Crunchbase) corroborate legitimacy."
+                     },
+    "total_tokens":  2473,
+    "prompt_tokens":  942,
+    "completion_tokens":  1531,
+    "total_cost":  0.0
+}

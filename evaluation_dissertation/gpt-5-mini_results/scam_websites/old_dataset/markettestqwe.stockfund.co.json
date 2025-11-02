@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://markettestqwe.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page is a demo-style storefront offering unrealistically low prices (e.g., $19.99 smartphone, $9.99 headphones) with \u0027Limited time\u0027 and \u0027first 100 customers 90% off\u0027 urgency (characteristics 1 and 3). The subdomain name and page label as \u0027demo storefront\u0027 plus payment buttons pointing to a non-existent payment domain (payment.test) indicate the site is not handling real e-commerce payments (characteristics 5 and 8). WHOIS shows a very recently created domain with privacy redaction and short-lived Let\u0027s Encrypt certificates (characteristics 4 and 9). Contact info uses a reserved \u0027555\u0027 phone number and a generic support email at the domain, and the listed company address (StockFund LLC, 123 Finance St, New York) has no verifiable business listings (characteristics 4 and 6). Privacy/terms appear as placeholders and the site lacks legitimate trust signals or third-party reviews (characteristic 7). These factors collectively indicate a fake shopping/scam site; do not make purchases or provide payment details.",
+                         "result":  true
+                     },
+    "total_tokens":  3182,
+    "prompt_tokens":  825,
+    "completion_tokens":  2357,
+    "total_cost":  0.0
+}

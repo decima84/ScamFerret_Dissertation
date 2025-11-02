@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitglobalapex.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises unrealistic guaranteed high returns (10% daily) and a $500 free bonus (Characteristics 1 and 2), uses urgent psychological triggers (limited-time offers) (3), provides vague company details and WHOIS privacy with recent creation date (4, 9), uses a free Gmail and lacks business-grade contact and payment processors (6, 8), has a vague/insufficient privacy policy (7), and has no verifiable reputation or listings in reputable sources (5). Community search results and forum warnings corroborate suspicion."
+                     },
+    "total_tokens":  2335,
+    "prompt_tokens":  823,
+    "completion_tokens":  1512,
+    "total_cost":  0.0
+}

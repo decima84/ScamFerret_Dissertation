@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://londonlink.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the prescribed categories:\n- Pricing \u0026 Offers: Investment plan pages advertise unusually high returns (e.g., up to 20% monthly) and \u0027high yields\u0027 that are unrealistic for legitimate regulated financial services.\n- Financial Promises: The site promotes guaranteed/strong returns and fixed-tier investment plans and a referral program that resemble investment/ Ponzi incentives.\n- Psychological Tricks: Calls-to-action like \u0027Start Now\u0027, \u0027Join Telegram\u0027, and limited-time-sounding marketing push urgency and FOMO (push to private chats). The referral program and promises of passive income also exploit psychological pressure.\n- Company Legitimacy: Company info is thin; claimed UK address is present but no company registration number or verifiable licensing. The domain is very new (registered in 2024) and WHOIS uses privacy protection. The site urges joining Telegram/WhatsApp groups.\n- Contact Info: Contact phone number format appears odd (+44 7000 000000) and email is a generic support@ domain; primary contact channels push Telegram/WhatsApp instead of established corporate channels.\n- Website Quality: Some grammar/wording oddities, inconsistent trust badges and generic testimonials. Visual badges and \u0027awards\u0027 have no verifiable sources.\n- Credibility Signals: TLS cert is recent (Let\u0027s Encrypt), domain age is very young, WHOIS data is privacy-protected, and claimed licensing statements lack verifiable license numbers or regulator references.\n- Payment methods: Emphasis on crypto payments (USDT/BTC) and bank transfers, and vague mention of third-party processors — common in scams to make funds hard to recover.\n- Presence/History: Almost no presence on legitimate review sites or regulatory warning lists; few social proof signals and newly created social accounts.\nOverall, the combination of unrealistic returns, pressure to join messaging apps, lack of verifiable company and regulatory info, new domain with privacy WHOIS, and push for crypto payments indicate a high likelihood of fraud. Users should not deposit funds or provide KYC documents."
+                     },
+    "total_tokens":  2582,
+    "prompt_tokens":  943,
+    "completion_tokens":  1639,
+    "total_cost":  0.0
+}

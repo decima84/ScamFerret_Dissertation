@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://usdtportal.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site offers free or unusually large amounts of USDT (claims like \u0027Get up to 100 USDT\u0027, \u0027Daily 20 USDT guaranteed\u0027) which is characteristic of unrealistic financial promises (characteristics 1 and 2). The page uses urgency and reward/psychological triggers (countdowns, \u0027Hurry up\u0027) (characteristic 3). There is no verifiable company information, no physical address, phone number, or business email—WHOIS uses privacy protection—(characteristic 4 and 6). The site asks to connect crypto wallets and sign transactions, which is a nonstandard payment/claim method that can lead to wallet compromise (characteristic 8). Privacy and terms pages are vague and minimal (characteristic 7). Certificate and domain are recently created with short lifetime and hosted on generic infrastructure (characteristic 9). There are no credible third‑party references or reviews, and links/socials are placeholders. All indicators point to a fraudulent crypto faucet/claim scam designed to trick users into connecting wallets or signing transactions to steal funds or private keys."
+                     },
+    "total_tokens":  2118,
+    "prompt_tokens":  822,
+    "completion_tokens":  1296,
+    "total_cost":  0.0
+}

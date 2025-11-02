@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mildwest-trade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site displays multiple scam characteristics: Pricing \u0026 Offers — promises unrealistic financial returns (advertises \u0027up to 10% daily\u0027, \u0027guaranteed returns\u0027) and urging immediate deposits; Financial Promises — explicit guaranteed/unrealistic returns and referral bonuses that resemble pyramid/referral incentives; Psychological Tricks — urgent limited-time offers, countdown banners, and FOMO language; Company Legitimacy — minimal or no verifiable company information, short/suspicious registration number, and no physical address or legitimate phone; Contact Info — contact via generic Gmail and invitations to Telegram/WhatsApp rather than corporate channels; Website Quality — awkward grammar, generic trust badges and testimonials, and limited content depth; Credibility Signals — recently registered domain, TLS cert issued recently with no long history, no verifiable licenses or third-party endorsements; Payment methods — pushes crypto-only/uncommon payment routes and direct wallet instructions (unsafe); Presence/History — absence from reputable review sites and no trustworthy presence on forums. Collectively these flags indicate a fraudulent investment/trading scheme and the site should be considered a scam. "
+                     },
+    "total_tokens":  2268,
+    "prompt_tokens":  945,
+    "completion_tokens":  1323,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://readysteadyprofit.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2117,
+    "prompt_tokens":  824,
+    "completion_tokens":  1293,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is a scam (result True).\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site makes exaggerated money claims and \u0027guaranteed profits\u0027 and offers a free trial for automatic trading (characteristic 2 and 1). It uses strong scarcity/urgency and emotional persuasion (characteristic 3). There is no verifiable company information or physical address and WHOIS shows recent registration with privacy protection (characteristic 4). The site handles payments inconsistently, mentioning crypto and gift cards (unusual payment methods, characteristic 8). Contact uses a Gmail address and a generic phone number; the privacy policy is generic and vague (characteristics 6 and 7). Forms post to third-party lead-capture domains and testimonials appear fake; search results show consumer warnings. Overall indicators match a scam/fake shopping/lead-generation site.\""
+}

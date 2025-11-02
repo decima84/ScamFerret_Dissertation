@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walletrecoveryservices.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.walletrecoveryservices.com does not exhibit any characteristics of a scam website. It provides a legitimate service for recovering lost passwords for cryptocurrency wallets and has been in operation since 2013. The website offers transparency about their services and addresses potential concerns about trust. Overall, it appears to be a legitimate and trustworthy website."
+    }
+}

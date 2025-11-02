@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoin-eer.app/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: \n  - Pricing \u0026 Offers: Site advertises “start free trial” and “guaranteed/high daily returns” and seemingly unrealistic profit promises—flagged as suspicious.\n  - Financial Promises: Explicit claims of guaranteed profits",
+                         "reason":  null
+                     },
+    "total_tokens":  2140,
+    "prompt_tokens":  943,
+    "completion_tokens":  1197,
+    "total_cost":  0.0
+}

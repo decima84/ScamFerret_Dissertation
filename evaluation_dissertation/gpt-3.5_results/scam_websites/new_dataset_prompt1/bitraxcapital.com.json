@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitraxcapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website shows characteristics of a financial scam with promises of unrealistic returns, lack of company legitimacy, generic contact information, poor website quality, and lack of credibility signals."
+    }
+}

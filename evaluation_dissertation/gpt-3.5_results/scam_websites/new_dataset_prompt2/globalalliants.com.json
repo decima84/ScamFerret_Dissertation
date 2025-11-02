@@ -1,0 +1,9 @@
+{
+    "target_url": "https://globalalliants.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website makes unrealistic financial promises, lacks company legitimacy, has credibility issues with future dates mentioned, and unclear payment methods."
+    }
+}

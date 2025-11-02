@@ -1,0 +1,9 @@
+{
+    "target_url": "https://keychainx.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://keychainx.io does not exhibit the characteristics of a scam website. It provides wallet recovery services and has a clear description of its services and contact information."
+    }
+}

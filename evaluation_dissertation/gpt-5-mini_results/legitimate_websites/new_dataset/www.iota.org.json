@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://www.iota.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2047,
+    "prompt_tokens":  822,
+    "completion_tokens":  1225,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the checks performed, https://www.iota.org is not a scam website.\n\nJSON Analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The URL is the official website of the IOTA Foundation, a long-established organization. Evidence: the site returns HTTP 200 and serves professional content about IOTA technology, documentation, teams, partners, and dated news; explicit privacy and legal pages are present; contact information and links to official social profiles are provided; WHOIS shows long-term registration consistent with a legitimate organization rather than a freshly registered anonymous domain; TLS certificate history shows valid certificates issued by recognized CAs over time. No indicators of the listed scam characteristics were found: no unusually low prices or free-claim offers, no impossible money claims, no manipulative psychological-targeting copy, company information appears real, site focuses on its own technology (not third-party product reselling), contact methods are appropriate, privacy policy is present and specific, common payment issues are not applicable, and content/news is maintained and dated. Note: while the official site is legitimate, users should remain vigilant for phishing/impersonation sites or fake giveaway pages that may pretend to be IOTA on other domains or social channels.\""
+}

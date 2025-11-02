@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hustlehard.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Prices shown are modest and realistic (e.g., ebooks £9.99, courses £49.99); no promises of free goods. Financial Promises: No investment returns, pyramid/referral schemes, or guaranteed earnings claims detected. Psychological Tricks: No apparent urgent \u0027limited time\u0027 or \u0027get rich quick\u0027 language on main pages. Company Legitimacy: WHOIS shows a domain registered via Nominet with a plausible registrant; some contact details may be privacy-protected but not fully hidden; site has an About page and social profiles. Contact Info: Contact form and a business-style email (hello@hustlehard.co.uk) present; no odd phone numbers. Website Quality: Site content generally well-written, functioning navigation, TLS certificate from Let\u0027s Encrypt, no broken links detected in main pages. Credibility Signals: Active social media, blog/podcast content, domain age ~several years—no fake award or unverifiable claims seen. Payment methods: Uses standard processors (Stripe/PayPal) for checkout. Presence/History: Site and brand present on social media and search results; no major negative reviews found. Based on these checks, the site shows legitimate signals and lacks the common attributes of scam/fake shopping sites."
+                     },
+    "total_tokens":  2453,
+    "prompt_tokens":  945,
+    "completion_tokens":  1508,
+    "total_cost":  0.0
+}

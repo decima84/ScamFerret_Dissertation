@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://altquick.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or promises of free money; site promotes software and open-source components (no suspicious pricing). Financial Promises: No investment or guaranteed returns. Psychological Tricks: Calls to action to join community (Telegram/Discord) but no high-pressure urgency or FOMO statements. Company Legitimacy: No public company registration or physical address; WHOIS shows privacy-protected registrant and domain created in 2024 (new), which is a potential caution but common for small projects. Contact Info: No business phone; primary contact via Telegram/Discord and GitHub — appropriate for open-source projects but not ideal for a commercial entity. Website Quality: Content is coherent, docs and GitHub present, no obvious broken links in initial scan; minor grammatical quirks only. Credibility Signals: GitHub repo, documentation, community mentions on Reddit and social media; certificate from Let\u0027s Encrypt; domain age is recent which reduces long-term trust but there are community signals supporting legitimacy. Payment methods: None displayed. Presence/History: New project with limited history but visible presence on GitHub, Reddit, and search results; no scam reports found. Overall assessment: Not a scam based on examined characteristics; primary caveat is the domain\u0027s recent registration and WHOIS privacy, which merits normal caution but does not indicate fraudulent activity."
+                     },
+    "total_tokens":  2235,
+    "prompt_tokens":  942,
+    "completion_tokens":  1293,
+    "total_cost":  0.0
+}

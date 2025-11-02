@@ -1,0 +1,9 @@
+{
+    "target_url": "https://stockcaptialtrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "Promises of outsized returns and aggressive calls to invest, with unclear ownership and regulatory status, match investment scam red flags."
+    }
+}

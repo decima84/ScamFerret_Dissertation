@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://earnio.se",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://earnio.se does not appear to be a scam website based on the analysis. The domain is registered and active, the content of the website is related to cryptocurrency investments and automated trading strategies, and the WHOIS information does not raise any red flags."
+}

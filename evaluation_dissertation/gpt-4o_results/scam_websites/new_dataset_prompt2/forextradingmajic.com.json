@@ -1,0 +1,9 @@
+{
+    "target_url": "https://forextradingmajic.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading site",
+        "reason": "The website makes exaggerated claims about trading accuracy (80%), offers 'ancient trading secrets,' and uses psychological targeting (e.g., 'shake out,' 'head fake'). It lacks any credible external links or references to reputable trading organizations. WHOIS data is redacted, and the site primarily links back to itself, further raising suspicion."
+    }
+}

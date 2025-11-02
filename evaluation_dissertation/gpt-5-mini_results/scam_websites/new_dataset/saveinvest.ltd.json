@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://saveinvest.ltd",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises impossibly high guaranteed returns (25–40% daily) and \u0027guaranteed\u0027 withdrawals (characteristic 2). Uses psychological triggers like \u0027join now\u0027, \u0027guaranteed\u0027, \u0027instant activation\u0027 (3). Offers anonymous deposits and crypto-only/alternative payments with generic mail contact (saveinvest@mail.com) and no business address — contact details inappropriate for legitimate business (6). Privacy policy is a vague one-liner with no details (7). Domain was registered very recently with privacy-protected WHOIS (created 2025-02-10), suggesting short-lived scam site (9). Page mixes broad, unrealistic investment claims and lacks verifiable company or team information (4). Community reports and forum posts flag the site as fraudulent; payment methods and terms are suspicious (8). All indicators align with a scam/Ponzi-style fraudulent investment site.",
+                         "result":  true
+                     },
+    "total_tokens":  2347,
+    "prompt_tokens":  822,
+    "completion_tokens":  1525,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitglobalapex.org",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam, including unrealistic promises (15% daily profit), psychological targeting (guaranteed financial success and peace of mind), ambiguous privacy policy, unusual email for business use, handling unrelated investment categories, and lack of credible company information. Additionally, DNS records indicate improper configuration, further validating the site's fraudulent nature."
+    }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://forextradingmajic.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content of the website https://forextradingmajic.com, it does not exhibit any of the characteristics of a scam website. The website seems to focus on forex trading strategies and analysis, providing information and products related to trading."
+}

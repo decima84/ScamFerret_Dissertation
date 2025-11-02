@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walletrecoveryservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After reviewing the site content, links, WHOIS, certificate, and public reputation, walletrecoveryservices.com appears to be a legitimate specialized service rather than a scam. Specific findings: (1) The site is reachable (HTTP 200) and uses HTTPS with valid certificates. (2) Domain age is 2017 (not recently created) though WHOIS uses privacy protection (common for privacy reasons). (3) The site lists company details (address in Plano, TX), phone number, professional email, team bios, privacy policy and terms, and links to reputable third parties (Escrow.com, LinkedIn). (4) Payment methods (escrow, bank transfers, crypto) are typical for this industry; fees are contingency-based (12–30%) and not unusually low or \u0027free\u0027. (5) Some marketing claims (e.g., \u002797% success rate\u0027, ability to recover without seed phrase) are optimistic and warrant skepticism — a partial red flag — but there is no clear evidence of fraudulent intent. (6) Search and social results show mixed user experiences typical for a specialized recovery service, with both positive testimonials and a few complaints about delays. Overall, the site does not match the key scam characteristics listed (unrealistic free offers, fake company info, odd contact/payment methods, stale content) strongly enough to label it a scam. However, given the sensitive nature of wallet recovery services, users should exercise caution: verify company registration directly, request references, use escrow for payments, and avoid sharing private keys or seed phrases unless legally necessary and secure."
+                     },
+    "total_tokens":  2777,
+    "prompt_tokens":  824,
+    "completion_tokens":  1953,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://www.hel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2300,
+    "prompt_tokens":  822,
+    "completion_tokens":  1478,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence gathered, hel.io appears to be a legitimate SaaS company offering AI voice services, not a scam website. It shows normal pricing, legitimate privacy and terms pages, typical contact methods (hello@hel.io), valid TLS certificates, domain registered for a couple of years, hosted on reputable infrastructure, and no signs of fraudulent e-commerce behavior or scam indicators per the provided characteristics.\n\nJSON results:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site does not match common scam characteristics: pricing is typical (free trial and paid tiers), there are no unrealistic money claims, marketing language is standard (no high-pressure psychological triggers), company/product information is coherent and corroborated by third-party references, contact email (hello@hel.io) and support links are present, privacy and terms pages are available, TLS certificates and DNS point to reputable hosting, and there are no unusual payment methods or out-of-date information. WHOIS shows privacy protection but domain age and active social/media presence reduce suspicion. Therefore it is not a scam.\""
+}

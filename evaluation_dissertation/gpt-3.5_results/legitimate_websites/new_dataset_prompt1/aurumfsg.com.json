@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aurumfsg.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any of the characteristics associated with scam websites. It provides detailed information about their services, customer reviews, processes, challenges, solutions, and client testimonials. Clear contact options are also available for interested individuals."
+    }
+}

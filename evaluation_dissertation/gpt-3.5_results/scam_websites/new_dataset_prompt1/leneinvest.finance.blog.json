@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://leneinvest.finance.blog",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Online money-making scheme\n    - reason: The website exhibits characteristics of a potential scam website",
+                         "reason":  null
+                     }
+}

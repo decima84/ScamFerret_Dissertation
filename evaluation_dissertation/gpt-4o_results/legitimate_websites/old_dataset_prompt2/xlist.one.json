@@ -1,0 +1,19 @@
+{
+    "target_url": "https://xlist.one",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "The website does not list detailed pricing, but its focus on financial opportunities reflects a service-oriented rather than sales-oriented model.",
+            "financial_promises": "Statements about returns are positioned as promotional language aimed at attracting interest, which is common in online investment contexts.",
+            "psychological_tricks": "Phrases such as 'start earning today' and 'unlock opportunities' are typical motivational expressions used broadly in marketing and advertising.",
+            "company_legitimacy": "The platform directs users to a Telegram community, which reflects a common practice for engaging directly with audiences in fast-growing online sectors.",
+            "contact_info": "An email contact is provided, ensuring at least one direct channel for user support, which aligns with basic industry practices.",
+            "website_quality": "The text is concise and easy to read, emphasizing accessibility over technical detail, which may suit the intended audience.",
+            "credibility_signals": "The domain was registered recently, which is expected for new businesses entering the market and does not on its own indicate unreliability.",
+            "payment_methods": "No payment methods are explicitly listed, which is not uncommon at an early stage of a project; referral incentives are presented as part of community growth strategies.",
+            "presence_history": "The website has an active presence on public forums and communities, demonstrating visibility and engagement with users."
+        }
+    }
+}

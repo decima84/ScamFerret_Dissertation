@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.dev.us-en.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Unusually low prices and unrealistic promises (e.g., invest $50 and get $250 instantly).",
+            "financial_promises": "Guaranteed returns up to 500% within days, unrealistic investment claims.",
+            "psychological_tricks": "Sense of urgency and secret methods used to manipulate users.",
+            "company_legitimacy": "No legitimate company information; contact invites to Telegram and WhatsApp.",
+            "contact_info": "Odd communication methods (Telegram and WhatsApp); no professional email.",
+            "website_quality": "Broken links for Terms and Privacy Policy, indicating poor website quality.",
+            "credibility_signals": "Domain created recently (September 2023) and WHOIS registrant hidden.",
+            "payment_methods": "No payment methods disclosed on the website.",
+            "presence_history": "Reported as a scam by users on Reddit; no positive reviews or legitimate mentions."
+        }
+    }
+}

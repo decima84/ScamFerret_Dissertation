@@ -1,0 +1,9 @@
+{
+    "target_url": "http://gov.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website displays unrealistic claims of earning $10,000 weekly, leverages phrases targeting psychological weaknesses like 'limited time offer,' and falsely claims to be government-backed. WHOIS data shows the domain was recently created, and user reports on X/Twitter and Reddit label the website as a scam."
+    }
+}

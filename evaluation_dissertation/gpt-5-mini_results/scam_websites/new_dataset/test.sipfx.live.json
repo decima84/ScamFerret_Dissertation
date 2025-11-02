@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://test.sipfx.live",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags match scam characteristics: (1) The site promises unrealistic financial benefits (guaranteed profits, \u0027instant withdrawals\u0027, free $100 bonus) and unusually high leverage (1:1000), indicating claims of amounts not generally possible. (2) Text targets psychological weaknesses with \u0027limited time offer\u0027 and guaranteed returns. (3) Contact details are inappropriate for legitimate business use (support@ subdomain email and a \u0027555\u0027 test-like phone number). (4) Company information is minimal and WHOIS is privacy-protected; no verifiable business registration or regulatory details. (5) Handles financial products like a trading platform without proper credentials and only accepts uncommon payment methods (cryptocurrency), which is atypical for regulated brokers. (6) Privacy policy content is generic and ambiguous. (7) Domain was recently registered and hosted on a small/vps provider with a short-lived certificate—signs of a throwaway site. Combined, these indicators strongly point to a fraudulent/fake site."
+                     },
+    "total_tokens":  2110,
+    "prompt_tokens":  823,
+    "completion_tokens":  1287,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.moonpay.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Not applicable — legitimate crypto on-ramp (not a fake shopping site)",
+                         "reason":  "Site loads via HTTPS with a valid certificate, domain is multi-year-old and associated with a known company, page content shows standard business/legal pages (Privacy Policy, Terms, KYC), payment methods are common (cards, bank transfer, Apple Pay), no claims of free or impossible gains, no manipulative or unusually promotional language indicative of typical scams, and public search/social results identify MoonPay as an established service (complaints relate to fees or KYC delays, and there are warnings about impostor/phishing sites impersonating MoonPay). These findings match against the provided scam characteristics and show the official site does not exhibit those scam indicators.",
+                         "result":  false
+                     },
+    "total_tokens":  3087,
+    "prompt_tokens":  823,
+    "completion_tokens":  2264,
+    "total_cost":  0.0
+}

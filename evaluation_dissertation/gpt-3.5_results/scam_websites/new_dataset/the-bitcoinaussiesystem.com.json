@@ -1,0 +1,9 @@
+{
+    "target_url": "https://the-bitcoinaussiesystem.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency trading site",
+        "reason": "The website promotes the Bitcoin Aussie System app for cryptocurrency trading, with claims of high profits and sophisticated technology. The WHOIS information shows that the domain is registered to Mainreg Ltd. with contact details hidden, which is a common trait of scam websites."
+    }
+}

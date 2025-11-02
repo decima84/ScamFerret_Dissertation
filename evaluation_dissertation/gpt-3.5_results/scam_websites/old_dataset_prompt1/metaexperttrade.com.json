@@ -1,0 +1,9 @@
+{
+    "target_url": "https://metaexperttrade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays characteristics such as low prices, lack of detailed information, suspicious URL structure, ambiguous privacy information, and uncommon domain details, indicating it may be a scam site."
+    }
+}

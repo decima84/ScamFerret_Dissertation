@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://markettestqwe.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays multiple signs of being a scam: unrealistic financial claims, psychological manipulation, acceptance of cryptocurrency only, lack of legitimate company information, and reports on Reddit and X/Twitter identifying it as fraudulent."
+                     }
+}

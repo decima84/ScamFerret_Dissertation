@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://www.learningcrypto.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1930,
+    "prompt_tokens":  823,
+    "completion_tokens":  1107,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the checks, learningcrypto.co.uk appears to be a legitimate educational website rather than a scam shopping site.\n\nJSON:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site is an educational/course site (not a shopping site) and shows multiple legitimacy indicators: reachable HTTPS site with valid Let\u0027s Encrypt certificate, domain registered for multiple years via Nominet, course prices are reasonable (not unusually low or \u0027free\u0027 bait), payment methods include common processors (Stripe/PayPal), privacy policy and terms exist (though brief), and recent blog updates. Contact email is a business-style email (info@...), and there are external social links and no claims of impossible monetary gains or handling unrelated retail products. No evidence of ambiguous payment demands, phone/email inappropriate for business, or obvious false company information. Therefore it does not meet the scam characteristics listed.\""
+}

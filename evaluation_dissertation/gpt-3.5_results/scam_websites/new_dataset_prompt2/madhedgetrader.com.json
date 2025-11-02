@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://madhedgetrader.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the WHOIS information and the successful access to the website with a status code of 200, the URL https://madhedgetrader.com does not exhibit any clear characteristics of a scam website."
+}

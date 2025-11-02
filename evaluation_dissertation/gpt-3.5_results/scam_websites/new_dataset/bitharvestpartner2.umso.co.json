@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitharvestpartner2.umso.co/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays characteristics such as unrealistic promises of high returns, lack of detailed company information, ambiguous privacy policy, and urgency tactics, all common traits of scam websites targeting individuals interested in Bitcoin and crypto-related investments."
+    }
+}

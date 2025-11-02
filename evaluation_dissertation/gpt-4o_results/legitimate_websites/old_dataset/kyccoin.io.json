@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://kyccoin.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including targeting psychological weaknesses by promoting exclusivity (\u0027special invite\u0027), ambiguous privacy notations, use of an unusual phone number and email system, and the registrant address being associated with virtual offices often used by shell companies. Additionally, the roadmap is outdated, and there are no external validations for the products or services listed."
+                     }
+}

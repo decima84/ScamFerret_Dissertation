@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain and subdomain do not resolve and have no WHOIS, DNS, or TLS certificate records; there is no site content to verify legitimate business information. These indicate a nonexistent or disposable domain often used in scam campaigns and align with characteristics: nonexistent company information, absence of proper contact details, ambiguous privacy/payment details (no site), and outdated/unregistered domain.",
+                         "result":  true
+                     },
+    "total_tokens":  1488,
+    "prompt_tokens":  833,
+    "completion_tokens":  655,
+    "total_cost":  0.0
+}

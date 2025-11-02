@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://xaudits.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  null
+                     },
+    "total_tokens":  2088,
+    "prompt_tokens":  822,
+    "completion_tokens":  1266,
+    "total_cost":  0.0
+}

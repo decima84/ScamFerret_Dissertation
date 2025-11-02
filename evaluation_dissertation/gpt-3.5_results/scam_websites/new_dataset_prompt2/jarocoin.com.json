@@ -1,0 +1,14 @@
+{
+    "target_url": "https://jarocoin.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": {
+            "Financial Promises": "Promising guaranteed returns and unrealistic investment opportunities.",
+            "Psychological Tricks": "Using psychological tricks to entice users with promises of a valuable investment.",
+            "Company Legitimacy": "Lack of information on the legitimacy of the company.",
+            "Contact Info": "Contact information provided might not be appropriate for business use."
+        }
+    }
+}

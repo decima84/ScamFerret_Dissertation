@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crowdfundcondo.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises unrealistic returns (up to 30%), uses psychological tactics to lure investors, has ambiguous contact information, and offers unusual payment methods like cryptocurrency. User feedback and WHOIS data indicate suspicious activity."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.dev.us-en.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site makes implausible money/earnings claims and \u0027free\u0027 offers, uses urgency/psychological triggers, provides vague privacy and contact information, requests nonstandard payments (crypto/direct transfers), lacks verifiable company registration, is recently created and hosted on cloud services, and links to external untrusted payment/verification endpoints — all consistent with a fake shopping/investment scam."
+                     },
+    "total_tokens":  2412,
+    "prompt_tokens":  826,
+    "completion_tokens":  1586,
+    "total_cost":  0.0
+}

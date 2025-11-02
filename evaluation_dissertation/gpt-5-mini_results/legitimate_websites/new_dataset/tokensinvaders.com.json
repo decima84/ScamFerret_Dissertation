@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tokensinvaders.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake crypto airdrop / phishing site",
+                         "reason":  "Multiple scam indicators present: the site advertises a \u0027free\u0027 airdrop but requires KYC and wallet connection (unusual and risky for a free claim), uses a generic Gmail address for support (supporttokensinvaders@gmail.com) rather than corporate contact, and provides unverifiable \u0027team\u0027 claims with no linked professional profiles. The domain is very recently created (Apr 2024) and guarded by WHOIS privacy, uses a short‑lived Let\u0027s Encrypt cert and is behind Cloudflare (common for throwaway scam sites). Social accounts are new, low-followed and unverified; web searches and forum replies show user warnings. Privacy policy text is minimal/ambiguous and the site pushes referral codes (psychological/share pressure). These map to the provided scam characteristics: (1) free/unusually attractive offering, (3) psychological triggers (referral/urgency implied), (4) non-verifiable company/team info, (6) inappropriate contact info, (7) ambiguous privacy, and (9) newly created/limited authoritative information. Because of these factors, the site should be treated as a phishing/airdrop scam and avoided.",
+                         "result":  false
+                     },
+    "total_tokens":  3586,
+    "prompt_tokens":  822,
+    "completion_tokens":  2764,
+    "total_cost":  0.0
+}

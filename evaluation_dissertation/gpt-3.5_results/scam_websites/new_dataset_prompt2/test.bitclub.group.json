@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test.bitclub.group/en/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to lure users into investing, lacks clear company legitimacy information, and requires payment of registration fees and commission for introducing new members."
+    }
+}

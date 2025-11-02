@@ -1,0 +1,9 @@
+{
+  "target_url": "https://www.walbi.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake trading platform",
+    "reason": "The accumulated indicators favor a legitimate classification."
+  }
+}

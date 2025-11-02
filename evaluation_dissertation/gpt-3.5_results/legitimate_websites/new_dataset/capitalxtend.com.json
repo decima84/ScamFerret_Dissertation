@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://capitalxtend.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://capitalxtend.com is not a scam website based on the information available on the website. It appears to be a legitimate online trading platform."
+}

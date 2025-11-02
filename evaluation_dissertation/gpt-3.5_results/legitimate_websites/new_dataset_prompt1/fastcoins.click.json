@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fastcoins.click",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website exhibits characteristics of a potential scam, including unrealistic financial promises, psychological tricks, lack of company legitimacy information, unusual contact info, and lack of credibility signals."
+    }
+}

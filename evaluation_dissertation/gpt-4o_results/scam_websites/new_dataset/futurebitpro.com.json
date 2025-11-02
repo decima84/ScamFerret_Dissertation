@@ -1,0 +1,9 @@
+{
+    "target_url": "https://futurebitpro.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam-like characteristics: unrealistic financial claims (e.g., 'unlimited money-making machine'), psychological triggers (e.g., 'instant withdrawal,' 'free consulting'), vague company details, and masked ownership using privacy protection services. Additionally, it lacks external validation links and online mentions, which are typical for legitimate websites."
+    }
+}

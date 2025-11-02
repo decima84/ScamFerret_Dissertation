@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.blog.www.magento2.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL uses an odd, deeply nested subdomain pattern (www.blog.www.magento2.stockfund.co) resembling mirrored CMS/shop structures (Magento) often used in phishing. Technical checks show the domain does not resolve (DNS NXDOMAIN) and WHOIS returned no registration data; HTTPS connection also failed. No presence on search engines or review sites and no credibility signals. Although no page content could be retrieved, the domain\u2019s nonexistence, suspicious naming, and absence of legitimate contact or registration information are consistent with scam indicators (Company Legitimacy: non-existent; Presence/History: no entries; Website Quality: cannot verify content and likely spoofed structure; Credibility Signals: none). Treat it as a scam/malicious URL and avoid visiting or sharing any credentials or payments."
+    },
+    "total_tokens": 1745,
+    "prompt_tokens": 948,
+    "completion_tokens": 797,
+    "total_cost": 0.0
+}

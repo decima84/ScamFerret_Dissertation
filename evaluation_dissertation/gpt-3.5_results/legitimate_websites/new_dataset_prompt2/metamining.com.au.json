@@ -1,0 +1,9 @@
+{
+    "target_url": "https://metamining.com.au",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://metamining.com.au does not exhibit any clear characteristics of a scam website based on the provided criteria. The website provides information about ASIC mining products, hosting solutions, and general cryptocurrency mining services without any obvious signs of scam behavior."
+    }
+}

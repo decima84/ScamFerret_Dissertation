@@ -1,0 +1,19 @@
+{
+    "target_url": "https://coinmarketgive.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Promises of free cryptocurrency giveaways.",
+            "Financial Promises": "Guaranteed investment returns.",
+            "Psychological Tricks": "Uses urgency ('limited time offer', 'hurry, don't miss out').",
+            "Company Legitimacy": "No company details available; invites users to Telegram chats.",
+            "Contact Info": "No valid business contact information provided.",
+            "Website Quality": "Relatively new domain with inconsistent claims.",
+            "Credibility Signals": "No reviews found; WHOIS data hidden; SSL certificate lacks organization details.",
+            "Payment Methods": "Links redirect to unknown third-party wallets.",
+            "Presence/History": "No presence on legitimate review platforms; warnings found on forums."
+        }
+    }
+}

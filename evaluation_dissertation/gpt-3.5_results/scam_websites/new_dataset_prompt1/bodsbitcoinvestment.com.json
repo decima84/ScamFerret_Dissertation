@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bodsbitcoinvestment.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site\n- reason: \n  - Pricing \u0026 Offers: The URL contains the word \"investment",
+                         "reason":  null
+                     }
+}

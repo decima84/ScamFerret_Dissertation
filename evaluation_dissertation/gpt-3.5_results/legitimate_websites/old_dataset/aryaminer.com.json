@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://aryaminer.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis, the URL https://aryaminer.com is determined to be a legitimate website and not a scam site. The content of the website does not exhibit any of the characteristics typically associated with scam websites."
+}

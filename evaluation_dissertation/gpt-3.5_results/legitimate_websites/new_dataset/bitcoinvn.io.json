@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinvn.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bitcoinvn.io is a legitimate cryptocurrency exchange platform operating in Vietnam since 2014. It offers instant cryptocurrency exchange services for a variety of assets. There are no clear indications of it being a scam website based on the information available."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.blog.imap.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The URL exhibits characteristics of a scam website, including the domain 'stockfund.co' raising concerns about financial promises, the absence of meaningful content on the website, and the WHOIS information indicating possible data redaction and registration in 2024 with updated dates in the future."
+    }
+}

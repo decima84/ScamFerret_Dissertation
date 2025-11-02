@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.jira.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to determine due to lack of visible content.",
+            "Financial Promises": "Unable to determine due to lack of visible content.",
+            "Psychological Tricks": "Unable to determine due to lack of visible content.",
+            "Company Legitimacy": "Domain ownership details are redacted, making verification impossible. No meaningful company information is available.",
+            "Contact Info": "No contact information is provided on the website.",
+            "Website Quality": "The website lacks meaningful text or hyperlinks, indicating poor construction.",
+            "Credibility Signals": "Domain is newly registered with a short lifespan. Owner's identity is hidden in WHOIS records.",
+            "Payment Methods": "Unable to determine due to lack of visible content.",
+            "Presence/History": "No presence or history found on Reddit or other platforms, indicating it may be new or suspicious."
+        }
+    }
+}

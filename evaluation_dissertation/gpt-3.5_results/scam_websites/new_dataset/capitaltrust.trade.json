@@ -1,0 +1,9 @@
+{
+    "target_url": "https://capitaltrust.trade",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "Unrealistic investment returns, lack of transparent information, ambiguous company details"
+    }
+}

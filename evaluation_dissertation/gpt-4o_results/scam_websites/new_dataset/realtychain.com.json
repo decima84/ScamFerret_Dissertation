@@ -1,0 +1,9 @@
+{
+    "target_url": "https://realtychain.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays unrealistic financial claims, targets psychological weaknesses with promises of guaranteed wealth, lacks transparency in domain registration, uses unusual DNS infrastructure, and is flagged as fraudulent by users on Reddit. These characteristics align with the definition of a scam website."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://spaceinucoin.xyz",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a promotional landing for a dubious crypto token with FOMO language, free-giveaway claims, and promises of large returns; domain and TLS certificate are very new with privacy-protected WHOIS; no verifiable company, no professional contact or legal/privacy pages, limited external references, and use of wallet-connect/claim mechanics that commonly enable scams. These match multiple listed scam characteristics (1,2,3,4,6,7,8,9).",
+                         "result":  true
+                     },
+    "total_tokens":  2661,
+    "prompt_tokens":  822,
+    "completion_tokens":  1839,
+    "total_cost":  0.0
+}

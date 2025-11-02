@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://nononsensefinancial.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://nononsensefinancial.com is likely a legitimate website based on the WHOIS information and the successful access to the website with a status code of 200."
+}

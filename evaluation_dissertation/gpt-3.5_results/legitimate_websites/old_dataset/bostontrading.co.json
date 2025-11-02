@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bostontrading.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://bostontrading.co offers a legitimate service of a crypto mutual fund with detailed information, transparency on fees, and investment process. No characteristics of scam websites are present."
+    }
+}

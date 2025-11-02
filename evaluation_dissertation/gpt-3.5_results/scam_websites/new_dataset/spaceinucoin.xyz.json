@@ -1,0 +1,9 @@
+{
+    "target_url": "https://spaceinucoin.xyz",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency project",
+        "reason": "The website exhibits multiple characteristics of a potential scam, including unrealistic claims, targeting psychological weaknesses, lack of updated information, and unusual payment methods."
+    }
+}

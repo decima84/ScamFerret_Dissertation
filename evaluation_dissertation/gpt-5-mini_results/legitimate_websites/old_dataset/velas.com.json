@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://velas.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a legitimate blockchain project website (Velas) and does not show scam characteristics listed: (1) No unusually low prices or \u0027free\u0027 giveaways promising unrealistic gains; (2) No claims to obtain impossible sums of money; (3) Content is descriptive and technical rather than exploiting psychological pressure tactics; (4) Company information and ecosystem details are present and consistent (Velas Labs/project), not a non-existent company; (5) The site focuses on blockchain products and services, not handling unrelated consumer goods; (6) Contact and social links point to professional channels (official social accounts, docs, and support links) rather than inappropriate personal emails/phone numbers; (7) Privacy Policy and Terms links are present (privacy notation not ambiguous); (8) No unusual payment methods presented on the site itself (cryptocurrency token info is expected for this project); (9) Content and news are maintained and updated. Additional checks: site returns 200 OK, valid SSL certificate, established WHOIS registration, reputable DNS and hosting, and no credible scam reports found in search results. Therefore it does not match the scam criteria."
+                     },
+    "total_tokens":  2194,
+    "prompt_tokens":  822,
+    "completion_tokens":  1372,
+    "total_cost":  0.0
+}

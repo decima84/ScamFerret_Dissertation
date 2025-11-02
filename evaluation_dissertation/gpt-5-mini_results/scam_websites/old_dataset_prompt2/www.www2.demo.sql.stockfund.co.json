@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.www2.demo.sql.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The provided host www.www2.demo.sql.stockfund.co does not resolve and the parent domain stockfund.co shows no valid DNS/A records, no SSL certificate history, and no WHOIS ownership information or reputable web presence. Key scam indicators observed: \n- Presence/History: No entries on search engines, review sites, social platforms — suggests non-existent or abandoned domain/newly created/placeholder. \n- Company Legitimacy \u0026 Credibility Signals: No verifiable ownership, certificates, or site content; WHOIS is missing or privacy-protected, making legitimacy unverifiable. \n- Website Quality \u0026 Contact Info: Site is unreachable (no content), so contact info and site quality cannot be validated — effectively absent. \n- Payment methods \u0026 Pricing \u0026 Financial Promises \u0026 Psychological Tricks: Not applicable because the site is unreachable; however, the suspicious domain pattern (deep subdomain chaining like www2.demo.sql...) is commonly used in phishing/testing environments or to mimic legitimate services and is a red flag.\nGiven the domain does not exist/resolve and has no verifiable presence, treat any communication or links to it as malicious/suspicious and do not provide personal or financial information."
+                     },
+    "total_tokens":  1846,
+    "prompt_tokens":  947,
+    "completion_tokens":  899,
+    "total_cost":  0.0
+}

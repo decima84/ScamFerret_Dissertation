@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://blog.nto.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1950,
+    "prompt_tokens":  825,
+    "completion_tokens":  1125,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is likely a scam or at least not a legitimate business site (False — not trustworthy).\n\nJSON result:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The subdomain is a demo/test site with placeholder content and minimal legitimate information. Observed indicators: (4) no verifiable company information or business address; (7) privacy policy is missing or placeholder; (6) contact information is generic or placeholder (admin@example.com/demo@...); (9) content is demo/outdated and not updated; WHOIS shows recent registration and privacy-protected registrant; certificate/TLS is minimal or not covering the multi-level demo subdomain. While no explicit low-price/product pages were present (so not an active fake storefront now), the site lacks legitimate business signals and exhibits multiple red flags consistent with fake shopping/scam sites or a staging site that could be used for scams.\""
+}

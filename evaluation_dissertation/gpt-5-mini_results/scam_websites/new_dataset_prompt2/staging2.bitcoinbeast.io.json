@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://staging2.bitcoinbeast.io/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake trading/investment site (crypto trading signal / copy trading scam)\nReason:\n- Pricing \u0026 Offers: The site advertises unusually easy/low entry (\"start trading with as little as $10\") and emphasizes fast profits and maximizing returns—classic lure for risky financial promises. Flag: Present.\n- Financial Promises: Marketing copy promotes \"automated trading\"",
+                         "reason":  "- Pricing \u0026 Offers: The site advertises unusually easy/low entry (\"start trading with as little as $10\") and emphasizes fast profits and maximizing returns—classic lure for risky financial promises. Flag: Present."
+                     },
+    "total_tokens":  2635,
+    "prompt_tokens":  947,
+    "completion_tokens":  1688,
+    "total_cost":  0.0
+}

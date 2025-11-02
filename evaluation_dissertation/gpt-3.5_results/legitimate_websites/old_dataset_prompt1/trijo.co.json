@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://trijo.co does not exhibit the typical characteristics of a scam website based on the information extracted from the content. It provides information about the company, customer support contact details, and seems to be registered with Finansinspektionen in Sweden. Additionally, it offers guides and educational content related to cryptocurrencies, which is a positive sign."
+    }
+}

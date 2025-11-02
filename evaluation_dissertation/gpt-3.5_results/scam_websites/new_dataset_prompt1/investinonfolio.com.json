@@ -1,0 +1,18 @@
+{
+    "target_url": "https://investinonfolio.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": true,
+            "Financial Promises": true,
+            "Company Legitimacy": true,
+            "Contact Info": true,
+            "Website Quality": false,
+            "Credibility Signals": false,
+            "Payment": false,
+            "Presence/History": false
+        }
+    }
+}

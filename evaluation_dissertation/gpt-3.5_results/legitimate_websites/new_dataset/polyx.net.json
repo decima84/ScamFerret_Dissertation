@@ -1,0 +1,9 @@
+{
+    "target_url": "https://polyx.net/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not show any characteristics of a scam website based on the information provided."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://abbeyshirefinance.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake lending site (loan scam)",
+                         "reason":  "Multiple scam indicators present: (1) Pricing \u0026 Offers: unusually low advertised rates and limited-time promotions without clear representative examples. (2) Financial Promises: quick/guaranteed approvals implied with no regulatory disclosures. (3) Psychological Tricks: urgency language and FOMO. (4) Company Legitimacy: claims of UK registration but no Companies House number, WHOIS privacy, and a generic/unverified address. (5) Contact Info: single email and phone listed but no verifiable business listings or social profiles. (6) Website Quality: minor grammar issues, generic testimonials, lack of regulator links. (7) Credibility Signals: domain created very recently (2025-04-02), privacy-protected WHOIS, no third-party reviews. (8) Payment methods: not clearly explained. (9) Presence/History: near-zero presence on review sites, social media, or business directories. These factors combined indicate a high probability this is a scam or untrustworthy lending operation."
+                     },
+    "total_tokens":  4403,
+    "prompt_tokens":  944,
+    "completion_tokens":  3459,
+    "total_cost":  0.0
+}

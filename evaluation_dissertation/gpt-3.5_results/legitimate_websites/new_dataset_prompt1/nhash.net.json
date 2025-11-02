@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://nhash.net",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content analysis, the website https://nhash.net does not exhibit characteristics of a scam website. It appears to be a legitimate cryptocurrency mining solutions provider."
+}

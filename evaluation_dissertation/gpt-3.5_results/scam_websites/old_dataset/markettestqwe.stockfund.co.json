@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://markettestqwe.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: \n    - Company Legitimacy: The WHOIS information reveals that the domain stockfund.co is registered with redacted information",
+                         "reason":  null
+                     }
+}

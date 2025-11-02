@@ -1,0 +1,9 @@
+{
+    "target_url": "https://invest.prosperitytrades.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam indicators: ambiguous claims of financial gains, unusually high program cost, lack of hyperlinks or detailed company information, private domain registration that hides registrant details, and improper DNS configurations. Additionally, the program targets psychological weaknesses by showcasing exaggerated success stories. These characteristics align with common scam patterns."
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "target_url": "https://www.altercap.com/en",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)\n- reason : \n  - Pricing & Offers: The site uses promotional language like \"exclusive offers\" and \"welcome bonus\" (possible deposit bonuses) and claims \"competitive spreads.\" No obviously unrealistic \"free\" claims",
+    "reason": "The combined evidence supports classifying the website as legitimate."
+  },
+  "total_tokens": 4075,
+  "prompt_tokens": 1968,
+  "completion_tokens": 2107,
+  "total_cost": 0.0
+}

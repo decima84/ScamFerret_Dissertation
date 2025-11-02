@@ -1,0 +1,13 @@
+{
+    "target_url": "https://cryptochris.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Assessment against scam characteristics:\n- Pricing & Offers: Offers a mix of free resources and low-priced courses (e.g., $19). Low price and 'free' resources present but common for educational sites; no evidence of bait-and-switch or unrealistic pricing. (Flag: minor \u2014 free/low price present)\n- Financial Promises: No explicit guaranteed returns, pyramid or referral investment scheme, or promises of unrealistic profits detected in visible content. (Flag: none)\n- Psychological Tricks: Standard CTAs (\"Start Learning for Free\", join groups) and promotional language exist, but no heavy urgency or 'secret method' pressure found. Presence of Telegram/Discord invites is common for influencers but can be used to pressure users. (Flag: minor)\n- Company Legitimacy: No company registration/address shown; WHOIS privacy is enabled making ownership opaque. Domain was created recently (2024-03-10), which increases risk. (Flag: moderate)\n- Contact Info: Business-like email (hello@cryptochris.com) present; no phone or physical address. Contact info is minimal but appropriate for a creator. (Flag: minor)\n- Website Quality: Functional site, third-party payment (Gumroad) and valid Let\u2019s Encrypt TLS cert. Minor typos in blog posts but overall coherent. (Flag: minor)\n- Credibility Signals: Testimonials are generic and unverifiable; no third-party reviews or listings found; site is new so limited presence. (Flag: moderate)\n- Payment methods: Uses Gumroad (trusted third-party) for payments, which is a safe method versus direct crypto transfers or exotic payment rails. (Flag: none)\n- Presence/History: Very limited external mentions or reviews; new domain and sparse online footprint increase uncertainty. (Flag: moderate)\n\nConclusion: While cryptochris.com shows several positive indicators (valid SSL, reputable payment processor, no overt promises of guaranteed returns), it also shows risk factors (recent domain, WHOIS privacy, limited external reputation, generic testimonials, and invites to messaging groups). These factors warrant caution, but do not constitute clear evidence of a scam. Recommended user actions: verify creator social profiles (followers, activity), review Gumroad product details/refund policy before purchase, avoid sending crypto directly, and do not follow investment advice that guarantees returns."
+    },
+    "total_tokens": 2679,
+    "prompt_tokens": 943,
+    "completion_tokens": 1736,
+    "total_cost": 0.0
+}

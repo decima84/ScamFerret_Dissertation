@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://coindoubler.net",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Investment Scam\n    - reason: The website https://coindoubler.net exhibits characteristics of a potential scam website",
+                         "reason":  null
+                     }
+}

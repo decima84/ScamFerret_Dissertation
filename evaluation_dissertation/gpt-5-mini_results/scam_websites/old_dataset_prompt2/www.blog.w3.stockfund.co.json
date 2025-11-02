@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.w3.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2093,
+    "prompt_tokens":  946,
+    "completion_tokens":  1147,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL http://www.blog.w3.stockfund.co is part of the stockfund.co site and is highly suspicious and likely a scam (False for legitimacy).\n\nJSON:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags consistent with a scam: Pricing \u0026 Offers: site advertises unrealistic investment returns and referral bonuses (Financial Promises). Psychological Tricks: promotional language uses urgency and invites to join Telegram (psychological pressure). Company Legitimacy: WHOIS shows recent creation and privacy-masked registrant; no verifiable company records or legitimate address. Contact Info: contact uses free webmail (stockfundservice@gmail.com) and Telegram chat rather than business lines. Website Quality: multiple grammar errors, broken or odd subdomain (www.blog.w3.stockfund.co returned Bad Request) and internal links point to suspicious multi-label subdomains. Credibility Signals: fake-looking awards and no verifiable third-party reviews; site age inconsistent with claimed history. Payment methods: asks for crypto and obscure wire transfers (unsafe). Presence/History: absence of credible third-party references; search results dominated by the site itself and promotional posts. Based on these indicators, treat the URL as a scam and avoid interacting or sending funds.\""
+}

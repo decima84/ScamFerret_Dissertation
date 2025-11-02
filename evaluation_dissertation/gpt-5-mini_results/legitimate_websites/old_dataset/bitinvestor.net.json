@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitinvestor.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site offers guaranteed crypto returns (up to 20% monthly), uses psychological prompts and referral incentives, accepts crypto-only unusual payment methods, provides company details with WHOIS privacy and recent domain registration."
+                     },
+    "total_tokens":  2081,
+    "prompt_tokens":  822,
+    "completion_tokens":  1259,
+    "total_cost":  0.0
+}

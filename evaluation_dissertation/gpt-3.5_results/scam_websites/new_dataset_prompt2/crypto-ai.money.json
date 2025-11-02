@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-ai.money",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any clear characteristics of a scam website based on the information provided. The content emphasizes reliability, security measures, user-friendly interface, positive user reviews, and various trading tools for both novice and experienced traders."
+    }
+}

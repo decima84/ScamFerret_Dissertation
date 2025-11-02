@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bostontrading.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a fraudulent e-commerce site were found: unusually low prices and aggressive \u0027free\u0027 and \u0027up to 90% off\u0027 claims (characteristic 1); urgency/scarcity language targeting psychological weaknesses (characteristic 3); the site handles a wide variety of branded products inconsistent with a legitimate single retailer (characteristic 5); contact details are unprofessional or placeholders and use a generic Outlook email and invalid phone number (characteristic 6); privacy policy and terms are vague and minimal (characteristic 7); payment methods include unusual options like Bitcoin/Western Union and vague checkout processors (characteristic 8); domain is newly registered with privacy protection and lacks company registration details (characteristic 4); site content shows spelling/grammar errors and inconsistent dates suggesting lack of updates (characteristic 9); limited/no credible external reviews or presence online. All factors together indicate a high risk of fraud; do not provide personal or payment information.",
+                         "result":  false
+                     },
+    "total_tokens":  1910,
+    "prompt_tokens":  823,
+    "completion_tokens":  1087,
+    "total_cost":  0.0
+}

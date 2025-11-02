@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://hyrotrade.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the limited information obtained, it is inconclusive whether https://hyrotrade.com is a scam website or not."
+}

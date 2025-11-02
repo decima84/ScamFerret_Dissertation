@@ -1,0 +1,13 @@
+{
+    "target_url": "https://bitcoin-lucroapp.com/",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators present:\n- Pricing & Offers: The site promises easy/guaranteed high returns and 'easy profits'; language implies unrealistic earnings. Limited spots/urgent CTAs create urgency (Psychological Tricks).\n- Financial Promises: Explicit guarantees of high daily returns and a 'secret algorithm' are classic signs of fraudulent investment/trading schemes.\n- Psychological Tricks: Uses urgency, exclusivity, and FOMO language ('limited spots', 'exclusive', 'start now').\n- Company Legitimacy: No verifiable company name or physical address; registrant data is privacy-protected; domain was registered recently which conflicts with claims of established track record.\n- Contact Info: No professional contact phone/email; support is channeled to Telegram/WhatsApp which is common in scams.\n- Website Quality: Spelling/grammar issues, inconsistent logos, sparse legal/terms information; CTAs push to external affiliate/broker links.\n- Credibility Signals: Fake or generic awards and testimonials; no reviews on reputable sites; TLS cert and WHOIS show very recent creation and use of privacy protections.\n- Payment Methods: Encourages cryptocurrency deposits and direct transfers; reliance on hard-to-trace payment methods is risky.\n- Presence/History: Absence of credible third-party reviews or listings; primarily seen in promotional/ad contexts.\nGiven these factors, the site matches common scam patterns and should be treated as fraudulent. Avoid providing personal data or sending funds."
+    },
+    "total_tokens": 2133,
+    "prompt_tokens": 945,
+    "completion_tokens": 1188,
+    "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.magento2.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Subdomain patterns and 404 indicate misconfiguration or automated deployment; WHOIS shows recent registration and privacy protection with no verifiable business details; certificate data lacks subdomain coverage; parent domain content is generic with no legitimate contact, privacy policy, or business registration; no external references or reviews. These match multiple scam indicators such as ambiguous privacy, inappropriate contact info, improbable financial claims, and overall suspicious site structure."
+                     },
+    "total_tokens":  1857,
+    "prompt_tokens":  827,
+    "completion_tokens":  1030,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "http://mysql.new.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators found across the site and domain:\n- Pricing & Offers: Site advertises guaranteed high returns (up to 20% monthly) and uses referral bonuses; unrealistic financial promises.\n- Financial Promises: Guarantees and referral-based earnings (pyramid-like) are classic investment scam signals.\n- Psychological Tricks: 'Join now', 'Invest today' urgency, referral incentives, and 'guaranteed' language exploit FOMO and urgency.\n- Company Legitimacy: WHOIS shows domain created recently (2024-02-10) and registrant data is privacy-protected; no verifiable company registration or physical address found.\n- Contact Info: Only an email and a Telegram invitation were provided (contact@stockfund.co and t.me link); no business phone or address \u2014 use of Telegram for official support is suspicious.\n- Website Quality: Broken links (/dashboard, /docs), spelling/grammar issues, generic testimonial images, inconsistent/limited content.\n- Credibility Signals: No verifiable licenses or trusted third-party reviews found; sparse web presence and domain age do not match investment claims.\n- Payment Methods: Not directly shown in the mysql subdomain (which returns 502), but site pushes referral/payment features; absence of common safe payment details.\n- Presence/History: Minimal search results and no entries on reputable review sites.\nAdditional technical note: The analyzed URL (http://mysql.new.stockfund.co) returned 502 Bad Gateway, indicating an internal or misconfigured subdomain (\"mysql\" suggests an internal database endpoint), which is an operational security risk and not a legitimate customer-facing page.\nGiven the combination of new domain, privacy WHOIS, unrealistic financial promises, referral/pyramid features, use of Telegram, poor site quality, and broken internal subdomains, this site should be treated as fraudulent and potentially dangerous."
+    },
+    "total_tokens": 2536,
+    "prompt_tokens": 944,
+    "completion_tokens": 1592,
+    "total_cost": 0.0
+}

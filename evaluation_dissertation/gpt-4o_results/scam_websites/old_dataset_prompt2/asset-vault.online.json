@@ -1,0 +1,19 @@
+{
+    "target_url": "https://asset-vault.online",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing_Offers": "Unrealistic financial promises (300% profit in 24 hours, $50 bonus).",
+            "Financial_Promises": "Guaranteed returns and pyramid-like schemes.",
+            "Psychological_Tricks": "Sense of urgency ('limited-time offer').",
+            "Company_Legitimacy": "No company name or address; invites to Telegram/WhatsApp.",
+            "Contact_Info": "Odd email address (support@asset-vault.online).",
+            "Website_Quality": "Broken links; inconsistent professionalism.",
+            "Credibility_Signals": "Recently registered domain; hidden WHOIS information.",
+            "Payment_Methods": "No visible payment methods, likely unsafe.",
+            "Presence_History": "No reviews or mentions on public forums like Reddit."
+        }
+    }
+}

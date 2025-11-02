@@ -1,0 +1,9 @@
+{
+    "target_url": "https://empirecryptotrading.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading and education platform",
+        "reason": "The website exhibits several characteristics of a scam: promises of free resources (Pricing & Offers), urgency in calls to action (Psychological Tricks), lack of tangible company information (Company Legitimacy), domain privacy masking registrant identity (Credibility Signals), and a recent domain creation date (Presence/History)."
+    }
+}

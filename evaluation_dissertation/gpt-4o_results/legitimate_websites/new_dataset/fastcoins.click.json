@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fastcoins.click",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually high claims of earning money instantly, ambiguous company information, generic contact details, recent domain registration, and warnings from social media users about its fraudulent nature."
+    }
+}

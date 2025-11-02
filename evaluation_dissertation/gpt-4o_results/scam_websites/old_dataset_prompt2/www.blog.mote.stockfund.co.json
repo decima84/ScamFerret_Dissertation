@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.mote.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of 10x returns in 3 months.",
+            "Financial Promises": "Guaranteed returns and emphasis on high investment growth.",
+            "Psychological Tricks": "Sense of urgency ('Limited spots available'), use of secret methods.",
+            "Company Legitimacy": "Domain registered under privacy protection; very recent domain age (2 months).",
+            "Contact Info": "Odd phone number (+1-999-999-9999) and generic email address.",
+            "Website Quality": "No structural issues observed, but content is highly suspicious.",
+            "Credibility Signals": "Negative mentions on X/Twitter and Reddit; flagged by users as fraudulent.",
+            "Payment Methods": "No details extracted, but linking to Telegram suggests unsafe methods.",
+            "Presence/History": "No positive mentions or reviews found online; flagged as a scam site repeatedly."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://kefu.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n- reason: The website http://kefu.stockfund.co exhibits suspicious characteristics such as lack of hyperlinks",
+                         "reason":  null
+                     }
+}

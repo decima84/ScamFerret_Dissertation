@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://blog.old.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1849,
+    "prompt_tokens":  831,
+    "completion_tokens":  1018,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The given URL http://blog.old.etcurwww.blog.magento.staging.stockfund.co appears to be a non-resolving, suspicious nested staging subdomain that is not reachable and not covered by certificates. The root domain stockfund.co is reachable but shows limited trust signals (recent registration, privacy-protected WHOIS, shared hosting IP, sparse legitimate references). Based on these findings and the scam characteristics, treat the provided URL as a scam/malicious or at least unsafe link.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The target URL is an unusual, deeply nested \u0027staging\u0027 subdomain that does not resolve or present a valid certificate; the parent domain (stockfund.co) is newly registered with privacy-protected WHOIS, has limited public footprint, and lacks clear business contact, updated information, or legitimate company details. These factors match scam indicators: use of suspicious subdomains (likely leftover test/staging endpoints), ambiguous/absent business info (characteristics 4 and 7), and technical red flags (no valid certificate and DNS for the long subdomain). Consequently the URL should be treated as fraudulent/unsafe.\""
+}

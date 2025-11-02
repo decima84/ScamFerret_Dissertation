@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoindynamit.app",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of scam across several categories: Pricing \u0026 Offers — promises to \u0027Double your bitcoin in 24 hours\u0027 and \u0027100% guaranteed returns\u0027 (unrealistic financial promise); Financial Promises — guaranteed and unrealistic returns and a referral program that resembles pyramid incentives; Psychological Tricks — uses urgency/limited time, guaranteed language, and FOMO; Company Legitimacy — company name \u0027BitcoinDynamit Ltd.\u0027 with a vague/likely fake address (\u0027Unknown City\u0027, Suite 999) and registrant WHOIS redacted/private (country redacted), raising legitimacy concerns; Contact Info — single mailto info@bitcoindynamit.app and Telegram invite for support (inviting to chat apps is common in scams); Website Quality — newly created domain (creation date 2025-01-05) and basic landing page with minimal substance; Credibility Signals — no verifiable third-party reviews, no historical certificates prior to domain creation, no presence on major review sites; Payment Methods — instructs deposit of BTC (irreversible, common in crypto scams) and no transparent escrow or regulated payment method; Presence/History — new domain and lack of authoritative mentions or verifiable reputation. Overall, the combination of guaranteed returns, referral incentives, private WHOIS, Telegram support, and very recent domain creation strongly indicate a fraudulent scheme. Recommend avoiding deposits and reporting the site to relevant authorities and hosting/registrar if possible."
+                     },
+    "total_tokens":  2036,
+    "prompt_tokens":  945,
+    "completion_tokens":  1091,
+    "total_cost":  0.0
+}

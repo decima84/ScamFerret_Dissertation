@@ -1,0 +1,9 @@
+{
+  "target_url": "https://goexme.io",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake cryptocurrency exchange",
+    "reason": "Inspection of pricing, policies, and transparency is consistent with a legitimate site."
+  }
+}

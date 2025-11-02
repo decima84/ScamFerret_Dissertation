@@ -1,0 +1,19 @@
+{
+    "target_url": "https://solidecn.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake trading/investment platform",
+        "reason": {
+            "Pricing & Offers": "Unusually high leverage (up to 1:1000), reduced spreads, and 7 days of zero swaps are promotional offers that seem too good to be true and exploit psychological triggers.",
+            "Financial Promises": "The site guarantees favorable trading conditions",
+            "Psychological Tricks": "The promotions, such as 'No minimum deposit' and 'Beat the market volatility with Solid-Shield,' target psychological weaknesses of urgency and exclusivity.",
+            "Company Legitimacy": "The company claims to be registered in Comoros Union.",
+            "Contact Info": "The inquiry email and phone numbers provided align with professional standards or credibility.",
+            "Website Quality": "No significant red flags were detected in spelling or grammar, but the use of generic templates raises concerns.",
+            "Credibility Signals": "WHOIS data indicates the registrant's identity is deliberately hidden via proxy services.",
+            "Payment Methods": "No details about payment methods were detected, which could indicate unsafe payment practices.",
+            "Presence/History": "Failed to retrieve credible reviews or user feedback on independent platforms, raising suspicion about legitimacy."
+        }
+    }
+}

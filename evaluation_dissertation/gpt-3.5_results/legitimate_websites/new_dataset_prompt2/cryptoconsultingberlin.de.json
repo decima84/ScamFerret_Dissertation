@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoconsultingberlin.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content is focused on providing legitimate consulting services related to Bitcoin and cryptocurrencies. The WHOIS information confirms that the domain is registered."
+    }
+}

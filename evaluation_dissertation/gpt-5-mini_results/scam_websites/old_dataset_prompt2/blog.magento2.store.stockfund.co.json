@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.magento2.store.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain is new (2024) and privacy-protected, DNS points to a Cloudflare placeholder CNAME, TLS certificate is a generic Cloudflare cert, the site is unreachable/parked with no accessible content, no contact or company information, and no presence or reviews online. Subdomain structure is suspicious (mixing \u0027magento2\u0027/\u0027store\u0027 with \u0027stockfund\u0027). These factors indicate low legitimacy and high risk of scam."
+                     },
+    "total_tokens":  3835,
+    "prompt_tokens":  947,
+    "completion_tokens":  2888,
+    "total_cost":  0.0
+}

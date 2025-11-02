@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://dfex-invest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam investment site:\n- Pricing \u0026 Offers: The site advertises unusually high returns and multiple investment plans promising high/YIELD GUARANTEES (characteristic 1 and 2).\n- Financial Promises: Guarantees of returns and high daily/weekly payouts; referral/affiliate commissions are present (characteristic 2).\n- Psychological Tricks: Strong calls to action, urgency language, and promises of passive income; invites to join Telegram groups (characteristic 3).\n- Company Legitimacy: Minimal or hidden company information, WHOIS privacy, recent domain registration, no verifiable corporate presence or regulatory registrations (characteristic 4 and 7).\n- Contact Info: Contact appears to be via generic methods and an invitation to Telegram; no trustworthy business phone/email (characteristic 5).\n- Website Quality: Recent domain, TLS certificate recently issued, generic stock images, some grammar issues, and absence of verifiable trust seals (characteristic 6).\n- Credibility Signals: Fake/unverifiable awards, lack of presence on reputable review sites, no regulatory listings; owner identity hidden (characteristic 7).\n- Payment methods: Requests crypto deposits and has no reputable payment processors, which is risky and common for scams (characteristic 8).\n- Presence/History: Very limited web footprint, few or no reviews on established sites; newly created domain suggests suspicious origin (characteristic 9).\nGiven the combination of guarantees of high returns, referral incentives, hidden ownership, recent registration, and requests for crypto payments, users should treat dfex-invest.com as a scam and avoid depositing funds."
+                     },
+    "total_tokens":  2410,
+    "prompt_tokens":  943,
+    "completion_tokens":  1467,
+    "total_cost":  0.0
+}

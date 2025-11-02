@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crowdfundcondo.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website shows characteristics of a scam website including unrealistic financial promises, psychological tricks, lack of company legitimacy, lack of credibility signals, and poor website quality."
+    }
+}

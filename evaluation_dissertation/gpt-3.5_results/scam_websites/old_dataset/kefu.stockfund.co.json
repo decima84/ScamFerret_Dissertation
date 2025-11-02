@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://kefu.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "{\n  \"result\": true,\n  \"scam_type\": \"Fake investment site\",\n  \"reason\": \"The website http://kefu.stockfund.co exhibits characteristics of a scam website based on the following:\n  1. Financial Promises: The website seems to be related to stock funds, which could involve unrealistic returns or investment schemes.\n  2. Company Legitimacy: The URL itself seems suspicious, not reflecting a legitimate company website.\n  3. Website Quality: The website may have low-quality design or outdated information.\n}\""
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalstrading.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "The website is 'under construction,' contains no content, and is newly registered with privacy-protected WHOIS information. While it does not currently exhibit scam characteristics, its inactivity and lack of transparency make it difficult to assess definitively. Further monitoring may be necessary."
+    }
+}

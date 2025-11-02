@@ -1,0 +1,9 @@
+{
+    "target_url": "https://best-shopme.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Scam",
+        "reason": "The website exhibits characteristics of a potential scam, including promises of free cryptocurrencies, unrealistic returns, psychological tricks, lack of company legitimacy, minimal contact information, poor website quality, and lack of credible signals."
+    }
+}

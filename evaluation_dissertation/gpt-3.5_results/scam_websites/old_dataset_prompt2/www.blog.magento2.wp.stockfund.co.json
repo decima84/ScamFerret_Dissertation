@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.magento2.wp.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The lack of content and the unregistered domain are strong indicators of a potential scam website."
+    }
+}

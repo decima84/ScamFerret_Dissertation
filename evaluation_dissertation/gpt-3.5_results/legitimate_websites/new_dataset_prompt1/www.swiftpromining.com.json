@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.swiftpromining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency mining scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to lure users, lacks verifiable company information, and has questionable contact details."
+    }
+}

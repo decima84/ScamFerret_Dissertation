@@ -1,0 +1,13 @@
+{
+    "target_url": "http://invoice.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Technical and reputation indicators show multiple red flags: 1) Access & Website Quality: direct access returns HTTP 403 (forbidden) and the site content is inaccessible\u2014this is commonly used by phishing/invoice scam pages that are not indexed. 2) Presence/History & Credibility Signals: no search engine results, no social media or Reddit mentions, and no certificate entries on crt.sh \u2014 the absence of public presence suggests a new or hidden site. 3) Company Legitimacy & Contact Info: WHOIS lookup and DNS record retrieval returned no information (no registrar, no DNS records available via the tools), which indicates owner identity is hidden or domain is not properly configured \u2014 both are typical of scam setups. 4) Payment methods / Pricing & Offers / Financial Promises: unable to view page content due to 403, but the hostname (invoice.stockfund.co) strongly implies an invoice or payment collection page impersonating a financial service; such pages are commonly used to collect payments or credentials illicitly. 5) Psychological Tricks: although page text could not be extracted, the use of an 'invoice' subdomain under a finance-related domain is a common social-engineering tactic to prompt urgent payment. Given the combination of inaccessible content, lack of WHOIS/DNS/certificate info, and absent reputation/mentions, treat this URL as a likely scam/phishing site and avoid interacting with it or making any payments."
+    },
+    "total_tokens": 1741,
+    "prompt_tokens": 943,
+    "completion_tokens": 798,
+    "total_cost": 0.0
+}

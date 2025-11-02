@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://calyptus.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A (not a scam / legitimate SaaS)",
+                         "reason":  {
+                                        "pricing_offers":  "Free tier present but typical for SaaS; no unusually low or suspicious free promises.",
+                                        "financial_promises":  "No investment or guaranteed-return claims found.",
+                                        "psychological_tricks":  "No urgent or FOMO language detected.",
+                                        "company_legitimacy":  "WHOIS privacy enabled and domain age is relatively new (minor concern). However, presence of docs, changelog, status, GitHub, and social mentions support legitimacy.",
+                                        "contact_info":  "No phone/address visible on homepage; contact via docs/GitHub likely. Absence of phone/email is a minor flag but common for developer SaaS.",
+                                        "website_quality":  "Professional design, functioning links, coherent content; no major spelling/grammar issues.",
+                                        "credibility_signals":  "Valid SSL, GitHub presence, integration mentions, docs and changelog; domain age/privacy are mild flags but not disqualifying.",
+                                        "payment_methods":  "No unusual/unsafe payment methods observed on site.",
+                                        "presence_history":  "Some developer community mentions and GitHub presence; no scam reports or negative listings found."
+                                    }
+                     },
+    "total_tokens":  4126,
+    "prompt_tokens":  943,
+    "completion_tokens":  3183,
+    "total_cost":  0.0
+}

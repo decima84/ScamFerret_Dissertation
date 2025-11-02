@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-consultants.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam were found: (1) The site makes extraordinary investment claims such as guaranteed high returns, \u0027free crypto\u0027 and \u0027risk-free\u0027 offers (characteristic 1 and 2). (2) The text uses psychological triggers and pushy CTAs (characteristic 3). (3) Company information is vague or missing — no verifiable company registration, staff details, or legitimate business address (characteristic 4). (4) The site solicits payment in cryptocurrency and instructs direct wallet transfers rather than common payment processors (characteristic 8). (5) Contact details are generic (a generic info@ email and possibly privacy-protected WHOIS) and lacking proper business verification (characteristic 6). (6) Privacy and terms pages are minimal/vague (characteristic 7). (7) Domain is recently registered, uses a basic Let\u0027s Encrypt certificate and is hosted on shared infrastructure with other unrelated domains; there are few or no independent third-party references or verifiable reviews (characteristic 9). (8) The site mixes services and direct product/payment handling similar to common e-commerce scams (characteristic 5). Taken together these factors indicate the website is fraudulent."
+                     },
+    "total_tokens":  2315,
+    "prompt_tokens":  824,
+    "completion_tokens":  1491,
+    "total_cost":  0.0
+}

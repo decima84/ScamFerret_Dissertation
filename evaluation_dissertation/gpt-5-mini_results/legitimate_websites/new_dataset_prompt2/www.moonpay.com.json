@@ -1,0 +1,24 @@
+{
+    "target_url": "https://www.moonpay.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not a scam \u2014 legitimate crypto on\u2011ramp / payment processor",
+        "reason": {
+            "Pricing & Offers": "No evidence of unusually low prices or promises of free products on the homepage. (Flag: NONE).",
+            "Financial Promises": "No guaranteed returns, pyramid/referral investment promises, or unrealistic investment claims visible. (Flag: NONE).",
+            "Psychological Tricks": "Marketing language is standard (fast, easy), but no strong urgency/FOMO or 'secret methods' pitches typical of scams. (Flag: NONE / minor marketing language only).",
+            "Company Legitimacy": "Domain WHOIS and public-facing corporate information are consistent with an established company. Company appears in press and has known partnerships. (Flag: NONE).",
+            "Contact Info": "Professional contact/help center links are provided; no odd ad\u2011hoc phone numbers or personal email addresses used for business contact on site. (Flag: NONE).",
+            "Website Quality": "Site is professionally designed with valid links, coherent copy and working HTTPS. No obvious spelling/grammar abuse or inconsistent branding. (Flag: NONE).",
+            "Credibility Signals": "Verifiable press coverage, third\u2011party reviews, and valid TLS certs. Site age and public records are consistent. (Flag: NONE).",
+            "Payment methods": "Uses mainstream payment rails (cards, bank transfers) and is a payment processor. No requirement to use obscure or unsafe payment methods on the official site. (Flag: NONE).",
+            "Presence/History": "Well\u2011documented presence on review sites and news outlets. There are mixed reviews (legitimate concerns about fees and KYC delays), and reports of scammers impersonating MoonPay. Absence of negative signals that would indicate the official domain is a scam. (Flag: MINOR \u2014 consumer complaints exist)."
+        },
+        "notes": "Caveats and user safety guidance: There are legitimate consumer grievances (high fees, KYC delays, refunds/support friction). Importantly, fraudsters frequently instruct victims to pay using MoonPay or create phishing sites that mimic MoonPay \u2014 verify the exact domain (https://www.moonpay.com), do not follow unsolicited links, and confirm transactions with official support channels. If a third party demands payment via MoonPay for an improbable offer, treat it as a red flag and verify independently."
+    },
+    "total_tokens": 3448,
+    "prompt_tokens": 944,
+    "completion_tokens": 2504,
+    "total_cost": 0.0
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://sweateconomy.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://sweateconomy.com does not definitively exhibit all the characteristics of a scam website. Additional investigation may be required to make a final determination."
+}

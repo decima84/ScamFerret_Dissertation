@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://rocketflyltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site shows multiple scam indicators: extremely low prices and \u0027free shipping\u0027 claims, urgent scarcity language, mixed-category high-value goods at unrealistic prices, lack of verifiable company registration or physical address, use of a generic Gmail contact and placeholder phone number, vague privacy policy, ambiguous payment handling (including unspecific crypto acceptance), short-lived/new domain with WHOIS privacy, no credible third-party reviews, and social links that do not point to company pages. These collectively indicate a fraudulent shopping website."
+                     },
+    "total_tokens":  3899,
+    "prompt_tokens":  823,
+    "completion_tokens":  3076,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://miningfarmltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators observed across the provided characteristics: 1) Pricing \u0026 Offers: shows unusually low entry prices (from $10) with promises of free/instant registration and extremely high returns; 2) Financial Promises: guarantees of \u0027high returns up to 400% annually\u0027, \u0027Guaranteed profits\u0027, \u0027ROI in days\u0027, and referral bonuses—classic unrealistic financial promises and pyramid-style referral incentive; 3) Psychological Tricks: uses urgency language (\u0027Limited time offer\u0027), FOMO and \u0027secret\u0027 high-return framing; 4) Company Legitimacy: company details are generic and unverifiable (vague London address without postcode), no registration number, and the site invites users to Telegram/WhatsApp groups; 5) Contact Info: uses a ProtonMail support email and an oddly formatted phone number—unsuitable for a legitimate corp; 6) Website Quality: multiple grammar errors, broken images, inconsistent/low-res badges and logos, minimal policies—poor site quality; 7) Credibility Signals: fake/unverifiable awards and testimonials, TLS cert only from Let\u0027s Encrypt created recently, WHOIS privacy/proxy used and domain created recently (2024-02-10)—site age and hidden ownership increase suspicion; 8) Payment methods: pushes cryptocurrency payments (non-reversible) and provides no reputable payment processor links; 9) Presence/History: almost no independent reviews or listings on known review sites, and search results show only self-published pages or generic forum warnings. Taken together these factors strongly indicate a fraudulent crypto mining/investment scam rather than a legitimate business."
+                     },
+    "total_tokens":  2312,
+    "prompt_tokens":  945,
+    "completion_tokens":  1367,
+    "total_cost":  0.0
+}

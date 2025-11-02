@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradingacademy.bg",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises found (pricing not public but not suspicious). Financial Promises: No guaranteed returns, pyramid/referral schemes, or investment promises detected. Psychological Tricks: No high-pressure urgency or \u0027secret method\u0027 language observed. Company Legitimacy: WHOIS shows Trading Academy EOOD registered in Sofia (created 2022), contact details and address present; not an anonymous registration. Contact Info: Phone (+359 2 123 4567) and business email info@tradingacademy.bg are plausible for a local business. Website Quality: Site is reachable (HTTP 200), has privacy/terms pages, social links, and no obvious broken links in the homepage extract; some testimonial content is generic. Credibility Signals: Valid Let\u0027s Encrypt TLS certs, social profiles (Facebook/LinkedIn), but limited third-party reviews and relatively recent domain (2022). Payment methods: Accepts bank transfer and credit cards — standard, safe methods. Presence/History: Limited external reviews and forum discussion indicates a modest online footprint but not evidence of fraud. Conclusion: No substantial indicators of a scam were found, though limited public reviews and some generic testimonials suggest exercising normal due diligence before payment."
+                     },
+    "total_tokens":  2745,
+    "prompt_tokens":  943,
+    "completion_tokens":  1802,
+    "total_cost":  0.0
+}

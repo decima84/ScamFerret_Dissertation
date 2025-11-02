@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.lara.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website showed characteristics of a scam website based on the following: Financial Promises (unrealistic returns), Company Legitimacy (non-existent company), Website Quality (broken links), and Contact Info (odd email address)."
+    }
+}

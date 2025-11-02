@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.smtp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2449,
+    "prompt_tokens":  944,
+    "completion_tokens":  1505,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Assessment — Likely suspicious / potentially scam-like.\n\nRationale: The site is accessible and appears to be a minimal/sparse landing page focused on SMTP/email service with a login prompt, but the domain name \"stockfund.co\" suggests finance/investment which is mismatched with \"smtp\" subdomain. WHOIS shows very recent registration (Feb 2025) with privacy protection enabled. There are no verifiable company details, no physical address, no phone number, and only a generic support@ email. No pricing, no payment methods, no verifiable licenses, and no presence on review sites or social media. No clear financial promises visible on this page, but the domain name\u0027s mismatch and lack of credibility signals indicate untrustworthiness — the red flags include new domain age, hidden registrant, minimal content, lack of contact/company legitimacy, and absence of external reputation entries. These characteristics are consistent with scam or throwaway domains often used for phishing or ephemeral services. I recommend treating the site as untrusted; do not provide credentials or payment information and avoid logging in.\n\nJSON Analysis:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags detected across the scam characteristics: Pricing \u0026 Offers: no legitimate pricing info (site sparse). Financial Promises: domain implies investment but page lacks verifiable investment info; mismatch between \u0027smtp\u0027 subdomain and \u0027stockfund\u0027 domain raises suspicion. Psychological Tricks: no explicit urgent language found but limited content could be phishing/login bait. Company Legitimacy: registrant info privacy-protected; very recent registration date (2025-02-10); mismatch of service implied by domain. Contact Info: only a generic mailto support@stockfund.co, no physical address or phone. Website Quality: minimal content, placeholders, and internal links; site appears bare-bones. Credibility Signals: no external reviews, no verifiable licenses or awards; SSL cert is recent Let\u0027s Encrypt; owner hidden. Payment Methods: none displayed. Presence/History: absent from review sites and social media. Overall, the domain\u0027s newness, hidden WHOIS, sparse content, and lack of verifiable legitimacy indicate high risk of scam/phishing.\""
+}

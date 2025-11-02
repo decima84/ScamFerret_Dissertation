@@ -1,0 +1,9 @@
+{
+    "target_url": "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL http://phpmyadmin.media.stockfund.co exhibits characteristics of a scam website. The domain name is suspicious, and the website could potentially be a fake shopping site based on the unusual domain and lack of clear content."
+    }
+}

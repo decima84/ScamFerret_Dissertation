@@ -1,0 +1,13 @@
+{
+    "target_url": "https://changeangel.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "Overall assessment: Not flagged as a scam. Evidence reviewed:\n- Pricing & Offers: No unusually low prices or claims of free; rates are provided via widget. (No issue)\n- Financial Promises: No guarantees of investment returns or pyramid/referral schemes observed. (No issue)\n- Psychological Tricks: Marketing emphasizes speed/privacy but no urgent FOMO or secret-method language detected. (Minor: privacy/speed claims are common in industry)\n- Company Legitimacy: Domain created ~2017, WHOIS uses privacy protection (common), site references 'ChangeAngel Ltd' but provides no full business address; presence of GitHub and active social accounts. (Partial issue: lack of full business contact/address)\n- Contact Info: Contact uses a business email contact@changeangel.io and social channels (Telegram, Twitter). No phone number. (Minor issue: no phone or full address)\n- Website Quality: Site is functional, English is coherent, links to GitHub and policy pages; no major spelling/grammar errors. (No issue)\n- Credibility Signals: Domain age (2017) supports longevity; TLS certs valid; GitHub activity present; some community mentions and comparisons. (No issue)\n- Payment methods: Typical crypto swap flows (on-chain transfers). No unusual payment methods requested. (No issue)\n- Presence/History: Found on third-party review/comparison sites and user discussions. No widespread scam reports. (No issue)\n\nConclusion: changeangel.io appears legitimate as a crypto swap service. Minor caution: lack of clear physical company address and use of Telegram invites are typical in crypto space but should prompt users to exercise normal caution (verify addresses before sending funds, test with small amounts)."
+    },
+    "total_tokens": 2560,
+    "prompt_tokens": 942,
+    "completion_tokens": 1618,
+    "total_cost": 0.0
+}

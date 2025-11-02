@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://ymirmining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site exhibits no scam characteristics: (1) Promises unusually high returns and \u0027free\u0027 or guaranteed profits inconsistent with legitimate mining economics (characteristic 1 \u0026 2), (2) Uses urgency, referral bonuses, and marketing language targeting psychological weaknesses (characteristic 3), (3) Lacks verifiable company information or registration and uses generic/teamless content (characteristic 4), (4) Sells cloud-mining \u0027contracts\u0027—handling financial products similar to e-commerce but without credible business practices (characteristic 5), (5) Contact channels are only Telegram/web form with no corporate phone or business email (characteristic 6), (6) Privacy policy and terms are minimal and ambiguous (characteristic 7), (7) Accepts mainly cryptocurrency and uncommon payment methods with no mainstream payment processors (characteristic 8), and (8) Domain is recently registered and WHOIS is privacy-protected; site content is sparse and not verifiably updated (characteristic 9). Combined, these indicators strongly point to a fraudulent site offering fake cloud-mining/investment products."
+                     },
+    "total_tokens":  2035,
+    "prompt_tokens":  823,
+    "completion_tokens":  1212,
+    "total_cost":  0.0
+}

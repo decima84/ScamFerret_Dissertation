@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bostontrading.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website makes unverifiable claims about being the world's first crypto mutual fund with high returns and vague privacy policies. Company details such as EIN and registration numbers could not be validated externally. Payment methods are unclear and unusual. Additionally, privacy-protected WHOIS information raises credibility concerns."
+    }
+}

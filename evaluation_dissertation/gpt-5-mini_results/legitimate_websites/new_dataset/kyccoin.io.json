@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://kyccoin.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site makes unrealistic promises and urgency-driven offers (guaranteed approvals, huge rewards, free KYC), accepts only crypto payments, and pushes token pre-sale/airdrops (unusual payment/untraceable). Domain is very new and WHOIS is privacy-protected, TLS cert is basic Let\u0027s Encrypt, and there is no verifiable business address or reputable third-party listings (no CMC/Coingecko/exchange presence). Contact is limited to a mailto and Telegram, privacy/terms are boilerplate, and team profiles appear generic—matching multiple listed scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  2390,
+    "prompt_tokens":  822,
+    "completion_tokens":  1568,
+    "total_cost":  0.0
+}

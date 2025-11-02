@@ -1,0 +1,13 @@
+{
+  "target_url": "https://aurumfsg.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Evidence reviewed is consistent with a legitimate site rather than a scam."
+  },
+  "total_tokens": 2545,
+  "prompt_tokens": 944,
+  "completion_tokens": 1601,
+  "total_cost": 0.0
+}

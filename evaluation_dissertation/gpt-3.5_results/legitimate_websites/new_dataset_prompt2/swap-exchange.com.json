@@ -1,0 +1,9 @@
+{
+    "target_url": "https://swap-exchange.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://swap-exchange.com is a legitimate cryptocurrency exchange service based in Moscow, Russia. The domain is registered, and there are no immediate red flags indicating it is a scam website."
+    }
+}

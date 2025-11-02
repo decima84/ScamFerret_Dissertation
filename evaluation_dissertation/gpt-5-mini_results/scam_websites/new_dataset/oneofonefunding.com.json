@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://oneofonefunding.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site offers guaranteed/fast funding with overstated claims (\"No credit? No problem!\", fast approvals), uses urgency/psychological triggers, lacks verifiable company information (WHOIS privacy, no physical address or team), no named lender partners, privacy policy is vague, domain is very new and hosted on cloud provider, TLS is only DV (Let\u0027s Encrypt) — overall consistent with fraudulent lead-generation/fake financial offer sites."
+                     },
+    "total_tokens":  2262,
+    "prompt_tokens":  824,
+    "completion_tokens":  1438,
+    "total_cost":  0.0
+}

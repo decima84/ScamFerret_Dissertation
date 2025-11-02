@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.library.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: Pricing \u0026 Offers — unrealistic financial promises (guaranteed returns up to 20% monthly), \u0027no-risk\u0027 claims, and urgent limited-time bonus offers. Financial Promises — explicit guaranteed returns, referral bonuses tied to recruitment. Psychological Tricks — use of urgency (\u0027Offer ends soon!\u0027), \u0027secret algorithm\u0027 language and \u0027limited time\u0027 bonuses. Company Legitimacy — company name \u0027StockFund International\u0027 appears on-site but cannot be verified in official registries; vague address (\u00271234 Market Street\u0027 without city/country) and privacy-protected WHOIS. Contact Info — business contact uses a generic Gmail address (info.stockfund@gmail.com), a single short/international-looking phone number, and invites to Telegram (t.me/stockfund_support) which is commonly used by fraudsters. Website Quality — grammatical errors, inconsistent logos, and placeholder-like license language (\u0027license pending\u0027). Credibility Signals — domain is very new (created 2025-01-10), certificates are recent/only via Let’s Encrypt, no authoritative reviews on major sites, no verifiable licenses. Payment methods/offers — encourages deposits, low minimum ($10) and large sign-up bonus (50%) which is typical of scam onboarding. Presence/History — absence from known review sites and very new WHOIS registration. Overall verdict: high risk of fraud; treat as scam and do not deposit funds or provide personal information."
+                     },
+    "total_tokens":  2167,
+    "prompt_tokens":  944,
+    "completion_tokens":  1223,
+    "total_cost":  0.0
+}

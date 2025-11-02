@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bancaprofilo.tinaba.it",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or unrealistic promises detected.",
+            "Financial Promises": "No guaranteed or unrealistic financial returns identified.",
+            "Psychological Tricks": "No text exploiting psychological vulnerabilities like urgency or fear of missing out.",
+            "Company Legitimacy": "Company details, address, and domain registration are consistent with legitimate claims.",
+            "Contact Info": "No odd or inappropriate contact information detected.",
+            "Website Quality": "Website content and design appear professional and functional.",
+            "Credibility Signals": "WHOIS data and domain age align with legitimacy claims; no fake awards or unverifiable licenses observed.",
+            "Payment Methods": "No unsafe or uncommon payment methods flagged.",
+            "Presence/History": "Domain has existed since 2014; no evidence of absence or suspicious behavior found."
+        }
+    }
+}

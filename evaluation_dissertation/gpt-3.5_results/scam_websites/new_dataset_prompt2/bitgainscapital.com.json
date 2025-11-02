@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitgainscapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential investment scam",
+        "reason": "The website exhibits characteristics of a potential scam, such as financial promises, questionable company legitimacy, generic contact info, and credibility signals. Further research and verification are recommended before engaging with the website."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradinggene.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website has been suspended, and the hyperlinks lead to a different domain, indicating suspicious activity."
+    }
+}

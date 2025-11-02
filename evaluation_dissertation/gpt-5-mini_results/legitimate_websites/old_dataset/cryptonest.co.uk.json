@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptonest.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2340,
+    "prompt_tokens":  823,
+    "completion_tokens":  1517,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is not a scam.\n\nJSON:\n{\n  \"result\": false,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The website cryptonest.co.uk exhibits multiple scam indicators: (1) Promises unusually high guaranteed returns (120–150% ROI) and daily payouts—unrealistic claims. (2) Uses urgency/psychological pressure (\u0027Limited Time Offer\u0027, \u0027Hurry up\u0027). (3) Company details are vague or likely fake (generic address, no verifiable Companies House listing) and domain WHOIS is privacy-protected and recently registered. (4) Contact uses a free Gmail address and a generic mobile number—unprofessional for a legitimate UK financial business. (5) Privacy policy and terms are brief and ambiguous. (6) Payment methods include cryptocurrencies and an unusual provider rather than standard verified processors. (7) Testimonials look generic and stock-like. (8) External searches reveal user warnings and no credible third-party validation. These factors match the provided scam characteristics, so the site should be considered a scam.\""
+}

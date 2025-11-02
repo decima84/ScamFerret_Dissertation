@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.old.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website contains unusually low prices and unrealistic claims of money-making opportunities. It targets psychological weaknesses, provides vague privacy policies, and inappropriate contact details. WHOIS data shows the domain is recently registered with obscured ownership. Hyperlinks redirect to unrelated domains. DNS records point to a shared hosting IP linked to fraudulent sites, and public warnings confirm this is a fake shopping site."
+    }
+}

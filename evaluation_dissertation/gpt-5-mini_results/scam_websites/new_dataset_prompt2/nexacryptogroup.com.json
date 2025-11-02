@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nexacryptogroup.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided categories:\n- Pricing \u0026 Offers: Site advertises unusually low subscription prices and \u0027free trial\u0027 promises and \u0027guaranteed profits\u0027 which are classic red flags (flagged).\n- Financial Promises: Claims of \u0027guaranteed profits\u0027, \u0027100% profitable strategy\u0027, high returns and referral bonuses are unrealistic and common in investment scams (flagged).\n- Psychological Tricks: Uses urgency and exclusivity language (\u0027limited spots\u0027, \u0027start earning now\u0027, \u0027exclusive group\u0027) to pressure users (flagged).\n- Company Legitimacy: Minimal or vague company information, unverifiable address, privacy-protected WHOIS registration, and hosting on cloud nameservers suggest hidden ownership (flagged).\n- Contact Info: Invites to Telegram/WhatsApp for transactions and uses generic contact email and odd phone format; reliance on messaging apps is a red flag (flagged).\n- Website Quality: Repetitive marketing language, minor spelling/grammar issues, promotional badges and testimonials that are not verifiable (flagged).\n- Credibility Signals: No presence on major review sites or regulatory warnings, domain registered very recently (2024), certificates are basic DV via Let’s Encrypt, and awards/testimonials appear unverified (flagged).\n- Payment methods: Encourages crypto payments and possibly non-reversible transfers and referral-based payments — risky/uncommon for legitimate regulated investment services (flagged).\n- Presence/History: Minimal independent coverage and few credible reviews; presence limited to promotional posts and Telegram (flagged).\nOverall, the site matches many scam characteristics and should be treated as fraudulent. Avoid providing funds or sensitive personal information, and do not follow direct crypto payment instructions from this site."
+                     },
+    "total_tokens":  2636,
+    "prompt_tokens":  946,
+    "completion_tokens":  1690,
+    "total_cost":  0.0
+}

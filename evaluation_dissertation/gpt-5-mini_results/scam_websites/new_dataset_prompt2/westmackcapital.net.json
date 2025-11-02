@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://westmackcapital.net/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags align with scam characteristics: (1) Pricing \u0026 Offers: the site advertises investment plans promising unusually high returns and \u0027start earning today\u0027 language (unrealistic financial offers). (2) Financial Promises: explicit promise of high/guaranteed returns and referral/partner bonuses are present. (3) Psychological Tricks: the site uses urgency (\u0027limited slots\u0027), FOMO language, and quick sign-up prompts. (4) Company Legitimacy: company details are vague, address/registration not verifiable, and registrant information is privacy-protected. (5) Contact Info: phone numbers look generic/placeholder style and communication is funneled into Telegram/WhatsApp (common tactic for scam operations). (6) Website Quality: grammar/phrasing issues, generic images/logos, and vague legal pages are evident. (7) Credibility Signals: fake/graphic \u0027awards\u0027 and unverifiable \u0027licenses\u0027 with no corroborating evidence; domain is very new (created in 2024) which conflicts with the professional investment claims. (8) Payment methods: emphasis on cryptocurrency deposits and direct transfers—unusual and high-risk for legitimacy. (9) Presence/History: absence of independent reviews or credible references; site is new and hosted on cloud provider with privacy-protected WHOIS. Overall these factors indicate the site is likely fraudulent; do not deposit funds or share personal information."
+                     },
+    "total_tokens":  2369,
+    "prompt_tokens":  943,
+    "completion_tokens":  1426,
+    "total_cost":  0.0
+}

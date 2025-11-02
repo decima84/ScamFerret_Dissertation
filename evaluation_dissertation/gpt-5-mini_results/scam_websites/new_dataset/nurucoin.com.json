@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nurucoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a recently registered domain with WHOIS privacy, uses aggressive presale/pay-to-buy token CTAs promising large guaranteed returns (characteristic 1 and 2), targets psychological weaknesses with FOMO language like \u0027limited time\u0027, \u0027get in early\u0027, \u0027100x\u0027 (3), provides no legitimate company information or business contact (4), focuses on token presale rather than standard e-commerce product lines (5), offers only crypto-wallet payment/presale flows rather than normal payment methods (8), privacy policy and terms are sparse/ambiguous (7), and there is little verifiable third-party coverage, audits, or reputable listings (9). Contact info is limited to social invites and no proper business phone/email (6). Combined, these indicators support classification as a scam site."
+                     },
+    "total_tokens":  2195,
+    "prompt_tokens":  822,
+    "completion_tokens":  1373,
+    "total_cost":  0.0
+}

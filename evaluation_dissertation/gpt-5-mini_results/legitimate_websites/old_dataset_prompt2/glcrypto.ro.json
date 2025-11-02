@@ -1,0 +1,13 @@
+{
+  "target_url": "https://glcrypto.ro",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Considering the combined evidence, the website was judged legitimate."
+  },
+  "total_tokens": 2309,
+  "prompt_tokens": 942,
+  "completion_tokens": 1367,
+  "total_cost": 0.0
+}

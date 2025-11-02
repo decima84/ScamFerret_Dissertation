@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.cryptotaxaudit.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://www.cryptotaxaudit.com displays characteristics that raise suspicion of being a scam website. The domain registration information being privacy-guarded and the need to further analyze the website content suggest a potential scam."
+}

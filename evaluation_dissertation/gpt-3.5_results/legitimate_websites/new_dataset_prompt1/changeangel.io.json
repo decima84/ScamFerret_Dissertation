@@ -1,0 +1,9 @@
+{
+    "target_url": "https://changeangel.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not show any characteristics of a scam site. It is a legitimate cryptocurrency exchange platform."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://invoice.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: claims of guaranteed returns and unusually high profits, targeting psychological weaknesses, anonymous domain registration, association with a suspicious hosting provider, unconventional payment methods, and reports of fraudulent activity from users."
+    }
+}

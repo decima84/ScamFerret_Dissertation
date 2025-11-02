@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://invoice.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "http://invoice.stockfund.co is a scam website"
+}

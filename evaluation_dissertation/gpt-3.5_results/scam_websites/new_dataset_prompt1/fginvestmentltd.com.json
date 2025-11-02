@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fginvestmentltd.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Potential scam website\n- reason: The website https://fginvestmentltd.com returned a status code 403",
+                         "reason":  null
+                     }
+}

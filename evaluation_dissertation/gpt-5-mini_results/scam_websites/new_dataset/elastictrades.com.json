@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://elastictrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site advertises unusually low prices and urgency language, lacks verifiable company information, uses a generic gmail contact and a generic phone number, requests risky payment methods (bank transfer/Western Union/crypto), has a vague privacy policy, hosts a wide range of unrelated products with stock images and copied descriptions, uses WHOIS privacy and recent domain registration, and there are social reports of non-delivery — collectively matching multiple scam characteristics.",
+                         "result":  true
+                     },
+    "total_tokens":  2826,
+    "prompt_tokens":  822,
+    "completion_tokens":  2004,
+    "total_cost":  0.0
+}

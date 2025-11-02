@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cornemarchand.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unusually low prices, vague privacy policies, broken hyperlinks, hidden WHOIS registrant details, lack of email security measures, and public complaints on X/Twitter claiming fraudulent activities."
+    }
+}

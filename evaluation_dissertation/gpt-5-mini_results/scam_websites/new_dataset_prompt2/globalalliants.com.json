@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://globalalliants.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Multiple product prices are unrealistically low (e.g., iPhone for $230, shoes for $30) and explicit claims like \u0027Lowest Price Guaranteed\u0027 and \u0027Free Shipping On All Orders\u0027 — classic lure with too-good-to-be-true pricing.",
+                                        "Financial Promises":  "No investment promises found, but the site pushes payment via risky channels (see Payment methods). No guarantees of refunds beyond vague \u002730-day return\u0027 without process.",
+                                        "Psychological Tricks":  "Use of urgency and trust phrases (e.g., \u0027Lowest Price Guaranteed\u0027, \u0027Best Quality\u0027, \u0027100% Satisfaction Guaranteed\u0027) and prominent \u0027GET STARTED\u0027 CTAs encouraging immediate purchase. Telegram invite suggests moving to private chat — common scam tactic.",
+                                        "Company Legitimacy":  "About Us text is generic marketing copy without verifiable business registration, address is vague/generic (\u0027123 Global Street, Suite 100\u0027), and domain WHOIS is privacy-protected — no transparent company info.",
+                                        "Contact Info":  "Email (support@globalalliants.com) and phone (+1 234 567 890) appear generic placeholders; no credible corporate contact info. Telegram invite for support is suspicious for an e-commerce business.",
+                                        "Website Quality":  "Several grammatical/phrasing issues, reused stock images for different brands/products, inconsistent trust badges and generic-looking testimonial content — indicates low-quality or hastily made site.",
+                                        "Credibility Signals":  "Domain is very new (registered 2023-07), TLS cert is short-term Let\u0027s Encrypt issued recently, no verifiable awards/licenses, and lack of independent reviews on major review sites.",
+                                        "Payment methods":  "Accepts risky/offline payments such as Bitcoin, Bank Transfer, Western Union — these are common in scams and hard to dispute/refund.",
+                                        "Presence/History":  "Sparse web presence, few social followers, little or no credible third-party reviews. Searches show mainly the site’s own pages and minimal discussion, indicating new/suspicious operation."
+                                    }
+                     },
+    "total_tokens":  2587,
+    "prompt_tokens":  943,
+    "completion_tokens":  1644,
+    "total_cost":  0.0
+}

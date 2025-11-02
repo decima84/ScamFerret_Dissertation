@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitwave.network",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment platform",
+                         "reason":  "The website claims unusually high returns on investments (e.g., 30% return for $1,000 and 50% return for $5,000), which is unrealistic and unsustainable. It targets psychological weaknesses by emphasizing \u0027easy\u0027 and \u0027no risk\u0027 investments. Payment methods include cryptocurrencies, which are often used by scammers for anonymity. WHOIS data lacks transparency, with minimal registrant details provided, which is a common characteristic of scam websites."
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitglobalapex.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags detected: unrealistic guaranteed returns and high-yield plans (Financial Promises), urgent CTAs and FOMO language (Psychological Tricks), domain recently registered and WHOIS privacy-protected (Company Legitimacy, Credibility), minimal contact info and Telegram invitation only (Contact Info), poor site quality with grammar errors and broken links (Website Quality), unverifiable badges/testimonials (Credibility Signals), requests for crypto payments (Payment methods), and sparse legitimate presence with user complaints about withdrawals (Presence/History)."
+                     },
+    "total_tokens":  2523,
+    "prompt_tokens":  944,
+    "completion_tokens":  1579,
+    "total_cost":  0.0
+}

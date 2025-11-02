@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.phpmyadmin.magento2.magento.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain stockfund.co is newly registered (Jan 2024) with privacy-protected WHOIS, uses Cloudflare wildcard certificates issued the same day, and resolves to Cloudflare IPs. The provided URL is a multi-level subdomain pointing to \u0027phpmyadmin\u0027, which indicates an exposed administrative interface rather than a real storefront. No legitimate company information, contact details, privacy policy, or product listings were retrievable; search engines and forums show no reputable presence. These indicators match several scam characteristics: non-existent company information (4), ambiguous/absent privacy/business contact info (6,7), and information that appears transient/new (9). The domain behavior and unusual subdomain structure strongly suggest the URL is unsafe or part of a malicious/misconfigured site rather than a legitimate e-commerce site."
+                     },
+    "total_tokens":  2272,
+    "prompt_tokens":  830,
+    "completion_tokens":  1442,
+    "total_cost":  0.0
+}

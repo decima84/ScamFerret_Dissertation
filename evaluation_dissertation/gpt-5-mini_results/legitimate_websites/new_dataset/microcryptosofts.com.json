@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://microcryptosofts.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators were present: (1) The site promises unrealistic financial returns and \u0027free\u0027 sign-ups and limited-time bonuses (characteristic 1 and 2). (2) Uses emotionally targeted urgency language and \u0027get rich quick\u0027 messaging (characteristic 3). (3) No verifiable company information or registration in WHOIS (characteristic 4). (4) The site handles crypto investment products and requests direct crypto payments rather than common secure payment processors (characteristics 5 and 8). (5) Contact uses a generic Gmail address and no proper business phone or address (characteristic 6). (6) Privacy/Terms are missing or ambiguous and the site was recently registered with a domain-validated certificate (characteristic 7 and 9). (7) Domain has minimal external reputation or trustworthy references. These combined factors indicate a fraudulent website purporting to sell/invest crypto products and should be treated as a scam."
+                     },
+    "total_tokens":  1996,
+    "prompt_tokens":  823,
+    "completion_tokens":  1173,
+    "total_cost":  0.0
+}

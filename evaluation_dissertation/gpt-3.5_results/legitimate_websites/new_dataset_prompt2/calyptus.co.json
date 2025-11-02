@@ -1,0 +1,9 @@
+{
+    "target_url": "https://calyptus.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content and WHOIS information do not show any signs of a scam based on the provided characteristics."
+    }
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bitcoiindogsclubs.pages.dev",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  4100,
+    "prompt_tokens":  826,
+    "completion_tokens":  3274,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is highly suspicious and likely a scam.\n\nReasons / summary:\n- Unusually low price / claim of free: The site advertises \"0.00 ETH\" and \"Free mint + gas\" — a classic lure.\n- Psychological pressure: Uses urgency/limited wording (\"Limited to 10,000\", \"Do not miss out, claim your free mint now!\") to push quick action.\n- Contact info inappropriate: Contact is an email at a separate, newly-registered .xyz domain (support@bitcoiindogsclubs.xyz) with WHOIS privacy — no professional business contact or physical address.\n- Company information missing or dubious: \"Created by: BitcoiinDogs Team\" with no verifiable business or team details.\n- Smart contract/payout ambiguity: The mint page shows a placeholder smart contract address (0x000...0), meaning no deployed contract — a red flag indicating a template or possible attempt to collect wallet interactions later.\n- Privacy and updates ambiguous: Privacy Policy shows \"Last updated 2019\" while the project appears brand new — inconsistent and stale legal info.\n- Social footprint weak: Social accounts are new, low-following promotional posts only, no credible community validation.\n- Hosting is Cloudflare Pages (legitimate hosting) but that alone does not imply trustworthiness.\n\nGiven these findings, the site matches multiple scam characteristics from your list (1, 3, 4, 6, 7, 9). The \"free mint\" offer combined with placeholder contract and weak verifiable identity are strong indicators of a potential scam or at minimum an untrustworthy project to interact with.\n\nJSON analysis output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"The site advertises an unusually low/free price (0.00 ETH) and airdrop with urgent/limited language (psychological pressure). Contact is via an email on a newly-registered .xyz domain with WHOIS privacy and no physical/business information. The mint page displays a placeholder smart contract address (0x000...0) and promises deployment later, indicating a template or non-functional contract. Privacy policy date is outdated and inconsistent with the new project. Social accounts and web presence are new and low-trust. These points match multiple scam characteristics (free/unrealistic price, targeting psychological weaknesses, non-existent or opaque company info, inappropriate contact details, ambiguous privacy, outdated info), so the site is likely a scam.\""
+}

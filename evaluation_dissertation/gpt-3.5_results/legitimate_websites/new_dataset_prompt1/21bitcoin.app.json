@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://21bitcoin.app/en",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://21bitcoin.app/en is not a scam website based on the information and features observed on the website."
+}

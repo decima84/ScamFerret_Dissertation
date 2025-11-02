@@ -1,0 +1,13 @@
+{
+  "target_url": "https://sweateconomy.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": null,
+    "reason": "Evaluation across criteria did not substantiate fraud; the site is considered legitimate."
+  },
+  "total_tokens": 2454,
+  "prompt_tokens": 945,
+  "completion_tokens": 1509,
+  "total_cost": 0.0
+}

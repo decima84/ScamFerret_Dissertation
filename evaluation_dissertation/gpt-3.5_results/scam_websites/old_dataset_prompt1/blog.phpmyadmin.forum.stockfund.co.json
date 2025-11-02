@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.phpmyadmin.forum.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The domain stockfund.co is not registered",
+                         "reason":  null
+                     }
+}

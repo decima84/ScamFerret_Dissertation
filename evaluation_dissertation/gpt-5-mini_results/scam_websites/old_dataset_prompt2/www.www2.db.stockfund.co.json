@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.www2.db.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No legitimate product or pricing found; potential for fake offers if filled later. Financial Promises: No verified investment firm or regulated offering; domain name uses \u0027stockfund\u0027 and \u0027db\u0027 (which may imply a bank) — a classic lure for financial scams. Psychological Tricks: The multi-subdomain (www.www2.db...) is deceptive and intended to imply association with a reputable institution. Company Legitimacy: WHOIS shows recent registration and privacy-protection; no verifiable company name or address; domain name structure attempts to mimic \u0027DB\u0027 (Deutsche Bank) which indicates impersonation. Contact Info: No legitimate business contact information found on the site. Website Quality: Site appears parked or generic with minimal content; no real pages at the provided URL (404), indicating misconfiguration or placeholder. Credibility Signals: No verifiable awards, reviews, or long certificate history; certificates (if any) are recent and typical of ephemeral sites. Payment Methods: No payment methods presented, but given the context, any future requests for unusual payment would be suspect. Presence/History: No entries on reputable review websites; domain is new and absent from authoritative sources. Overall, the site exhibits multiple red flags consistent with scam or phishing activity."
+                     },
+    "total_tokens":  2191,
+    "prompt_tokens":  946,
+    "completion_tokens":  1245,
+    "total_cost":  0.0
+}

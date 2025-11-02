@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradecapital.pro",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "Unrealistic profit claims, lack of specific company information, ambiguous privacy/security details, and uncommon payment methods raise suspicion of being a scam."
+    }
+}

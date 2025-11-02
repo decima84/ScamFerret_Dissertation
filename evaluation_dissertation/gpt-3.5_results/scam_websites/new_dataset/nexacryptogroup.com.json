@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nexacryptogroup.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The domain information is privacy-protected, and the website content is focused on cryptocurrency trading with no clear indications of a scam based on the provided characteristics."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://phpmyadmin.shop.blog.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The host is unreachable (502/connection error) and the domain stockfund.co appears recently registered with WHOIS privacy and Cloudflare proxying, with no legitimate business presence in search engines or social media. The URL uses a suspicious long subdomain chain including \u0027phpmyadmin\u0027 (commonly abused to mimic admin panels), indicating either misconfiguration or an attempt to trick users. There is no verifiable company information, no accessible site content, and no appropriate business contact or privacy information available — all consistent with scam indicators (non-existent company, ambiguous privacy/contacts, unusual/irrelevant naming and content)."
+                     },
+    "total_tokens":  1841,
+    "prompt_tokens":  826,
+    "completion_tokens":  1015,
+    "total_cost":  0.0
+}

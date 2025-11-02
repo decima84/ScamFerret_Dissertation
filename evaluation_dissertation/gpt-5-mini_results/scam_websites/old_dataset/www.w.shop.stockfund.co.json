@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.w.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The provided host (www.w.shop.stockfund.co) is non-resolving, but the related site shop.stockfund.co is live and shows multiple scam characteristics: (1) Unusually low prices/free claims — e.g., \u0027free iPhone\u0027 and iPhone for $19.99; (2) Impossible/too-good-to-be-true money/value claims — free high-value items; (3) Psychological triggers — \u0027Limited Time Offer\u0027, urgency and clearance claims; (4) Company information is generic and registrant privacy is used (WHOIS redacted); (5) Sells an unrelated mix of products (electronics, designer bags, shoes, appliances) typical of fake shops; (6) Contact methods are generic (contact@stockfund.co) and phone number likely not a verifiable business line; (7) Privacy policy shows ambiguous/outdated info (\u0027last updated: 2018\u0027); (8) Unusual payment methods — crypto-only (Bitcoin, Monero) which is common in scams to avoid chargebacks; (9) Site content suggests outdated or inconsistent info and there are multiple online complaints/reports of non-delivery. Combined evidence (site content, DNS/WHOIS, certificate, and external complaints) supports classification as a fraudulent shopping site."
+                     },
+    "total_tokens":  3377,
+    "prompt_tokens":  824,
+    "completion_tokens":  2553,
+    "total_cost":  0.0
+}

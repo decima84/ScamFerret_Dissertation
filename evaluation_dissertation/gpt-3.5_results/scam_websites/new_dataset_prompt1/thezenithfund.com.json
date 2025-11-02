@@ -1,0 +1,9 @@
+{
+    "target_url": "https://thezenithfund.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website exhibits characteristics of a potential scam website, including promises of high returns, guaranteed returns, referral bonuses, and investment plans offering a high, guaranteed return. The lack of verifiable information about the company and team, as well as the presence of a referral program, further indicate potential scam activity."
+    }
+}

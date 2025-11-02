@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradinghexa.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website tradinghexa.com provides information about Bitcoin mining and trading, has a privacy policy, and the domain is registered with valid contact information, indicating it is likely a legitimate site and not a scam."
+    }
+}

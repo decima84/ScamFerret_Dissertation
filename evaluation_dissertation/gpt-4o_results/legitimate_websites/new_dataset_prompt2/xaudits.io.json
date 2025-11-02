@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://xaudits.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The webpage feels authentic because it follows industry-standard layouts and practices."
+                     }
+}

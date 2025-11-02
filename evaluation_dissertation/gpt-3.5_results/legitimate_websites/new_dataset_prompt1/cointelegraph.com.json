@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cointelegraph.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://cointelegraph.com is a legitimate cryptocurrency news website, not exhibiting any of the characteristics of a scam website."
+    }
+}

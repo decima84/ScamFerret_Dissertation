@@ -1,0 +1,12 @@
+{
+    "target_url": "https://cashinout.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": true,
+            "Website Quality": true
+        }
+    }
+}

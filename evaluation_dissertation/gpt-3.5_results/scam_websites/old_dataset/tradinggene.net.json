@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradinggene.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website exhibits characteristics of a potential scam such as unrealistic financial promises, lack of company legitimacy, unprofessional contact info, mention of common scam payment methods, and psychological tactics to lure users."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.dev.us-en.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided characteristics: Pricing \u0026 Offers: explicit \u0027free access\u0027 and \u0027guaranteed returns\u0027 claims and marketing for fast profits (flagged). Financial Promises: promises of guaranteed returns, \"exclusive system\" and referral/bonus style CTA (flagged). Psychological Tricks: urgent language (\u0027limited time\u0027, \u0027act now\u0027), FOMO and secrecy claims (flagged). Company Legitimacy: company name displayed (\u0027StockFund Global LLC\u0027) without verifiable registry, privacy-protected WHOIS and recent domain creation (flagged). Contact Info: only Telegram invite and a generic gmail mailto address (flagged). Website Quality: spelling/grammar problems, duplicated/incomplete pages, inconsistent images/logos and broken or redirecting payment links (flagged). Credibility Signals: fake awards/badges with no verification, no independent reviews on trusted sites, short certificate \u0026 domain history (flagged). Payment methods: emphasis on crypto-wallet transfers and external crypto-pay redirect domains (unsafe) (flagged). Presence/History: domain very new, WHOIS privacy, and almost no presence on review sites (flagged). Combined factors strongly indicate a fraudulent/scam site; avoid engaging, do not send money or personal data, and report the domain to relevant authorities."
+                     },
+    "total_tokens":  2305,
+    "prompt_tokens":  947,
+    "completion_tokens":  1358,
+    "total_cost":  0.0
+}

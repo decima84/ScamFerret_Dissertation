@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://remintapp.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple characteristics of scam websites: it claims users can earn rewards for free, targeting psychological triggers like exclusivity and ease of earning \u0027points.\u0027 The absence of clear company information, promotional posts emphasizing referral codes, and DNS setup issues further raise concerns about its legitimacy. Additionally, the WHOIS information could not be retrieved, adding to the suspicion."
+                     }
+}

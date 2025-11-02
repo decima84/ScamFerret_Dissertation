@@ -1,0 +1,9 @@
+{
+    "target_url": "https://eternalyst.ai",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website focuses on professional services related to digital art and blockchain. There are no signs of scam characteristics such as unrealistic claims, ambiguous privacy policies, or inappropriate contact information. Social media links are legitimate, and online mentions are positive."
+    }
+}

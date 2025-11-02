@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://empirecryptotrading.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: (1) Unusual claims of earning $10,000 in a week (#2), (2) Psychological targeting with free registration (#3), (3) Unusual payment methods (cryptocurrency only, #8), (4) Inappropriate contact information (#6), and (5) WHOIS information lacks transparency (#5). Additionally, Reddit posts confirm fraudulent activity."
+                     }
+}

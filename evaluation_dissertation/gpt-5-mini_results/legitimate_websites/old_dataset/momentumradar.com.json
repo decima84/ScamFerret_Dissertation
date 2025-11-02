@@ -1,0 +1,13 @@
+{
+  "target_url": "https://momentumradar.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)",
+    "reason": "Signals examined collectively support a legitimate classification."
+  },
+  "total_tokens": 2225,
+  "prompt_tokens": 823,
+  "completion_tokens": 1402,
+  "total_cost": 0.0
+}

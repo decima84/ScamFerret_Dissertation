@@ -1,0 +1,19 @@
+{
+    "target_url": "https://www.learningcrypto.co.uk",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No evidence of unusually low prices or unrealistic offers.",
+            "Financial Promises": "No guarantees of unrealistic returns or pyramid schemes detected.",
+            "Psychological Tricks": "No text targeting psychological weaknesses like urgency or fear of missing out.",
+            "Company Legitimacy": "Domain has public WHOIS information; no fake addresses or odd contact details found.",
+            "Contact Info": "Contact information appears appropriate for business use.",
+            "Website Quality": "Website has consistent branding, no broken links, and appropriate grammar.",
+            "Credibility Signals": "WHOIS data and SSL certificate are valid; website age matches its claims.",
+            "Payment Methods": "No unsafe or uncommon payment methods detected.",
+            "Presence/History": "No negative reviews or scam reports found on Reddit or other platforms."
+        }
+    }
+}

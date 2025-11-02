@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://effortelinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the defined categories:\n- Pricing \u0026 Offers: Promises of unusually high returns (e.g., daily up to 6%) and guaranteed profits, unrealistic for legitimate investments.\n- Financial Promises: Explicit guaranteed returns, referral bonuses, pyramid-like incentives; investment returns tied to amount invested—classic HYIP behavior.\n- Psychological Tricks: Urgency language (\u0027Limited time offer\u0027, \u0027Don\u0027t miss out\u0027), \u0027secret strategy\u0027 claims and pressure to \u0027invest now\u0027 and join messaging apps.\n- Company Legitimacy: Company details are vague—claimed UK address but no company number or verifiable registration; WHOIS uses privacy protection and domain registered recently (2024-02-15), inconsistent with credibility.\n- Contact Info: Uses generic Gmail support email and a generic/possibly fake phone number; invites to Telegram/WhatsApp for support which is common in scam operations.\n- Website Quality: Grammar/consistency issues, broken links (terms 404), inconsistent logos, stocky-looking badges and testimonials.\n- Credibility Signals: Fake/unverifiable awards and testimonials; TLS certificate is a basic Let\u0027s Encrypt cert; domain age is recent and there\u0027s minimal or no presence on credible review sites.\n- Payment methods: Requests crypto payments (BTC/USDT TRC-20) and niche processors like PerfectMoney—these are common for scams because of irreversibility and anonymity.\n- Presence/History: Sparse search results, no authoritative mentions, small Telegram channel — indicates a new or suspicious operation.\n\nGiven the strong presence of multiple red flags (guaranteed high returns, referral schemes, invites to chat apps, anonymous registration, crypto-only payments, and minimal verifiable presence), this site should be treated as a scam and avoided."
+                     },
+    "total_tokens":  2484,
+    "prompt_tokens":  945,
+    "completion_tokens":  1539,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinp2p.com.br",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is related to cryptocurrency, specifically Bitcoin, Solana, USDT, and PIX. The WHOIS information indicates a registered domain under the name of Nikolas Paolo Alves Dias. No clear indicators of a scam website were found."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://uulqtswtwjkcao1.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses a long, suspicious nested subdomain structure and the exact host does not resolve (site unreachable). WHOIS shows the base domain stockfund.co is recently registered and uses privacy-protected registrant details and generic name servers. Search results show little or no legitimate business presence. These signs match scam characteristics: (4) information on non-existent companies (no verifiable company info), (7) privacy/ownership ambiguous (WHOIS redacted), (9) domain is new and not maintained, and the long arbitrary subdomain pattern is common for short-lived phishing or fake shopping scams. Because the site is unreachable, content-based checks (prices, contact info, payment methods, privacy policy) could not be performed, but the domain evidence strongly indicates it is not a legitimate shopping site."
+                     },
+    "total_tokens":  1701,
+    "prompt_tokens":  834,
+    "completion_tokens":  867,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://compasscloudminings.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam) [Note: It is a fake cloud-mining / investment scheme rather than a conventional shopping site]\n- reason:\n  - Pricing \u0026 Offers: The site advertises unusually low entry prices and very high guaranteed daily returns (e.g.",
+                         "reason":  null
+                     },
+    "total_tokens":  3076,
+    "prompt_tokens":  945,
+    "completion_tokens":  2131,
+    "total_cost":  0.0
+}

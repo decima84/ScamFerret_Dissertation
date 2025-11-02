@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://financialcryptotimes.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: recent domain with WHOIS privacy, domain-validated TLS only, sparse external presence, invites to Telegram/WhatsApp, promises of insider/guaranteed earnings and \u0027secret\u0027 trading strategies, unclear subscription/payment flows tying to crypto payment gateways and affiliate links, generic contact info only, site quality issues (typos, template feel). Each category flagged: Pricing \u0026 Offers (unclear/ambiguous premium offers), Financial Promises (implied guaranteed returns), Psychological Tricks (FOMO/urgency, \u0027secret methods\u0027), Company Legitimacy (no verified company data, WHOIS privacy), Contact Info (generic email, no phone), Website Quality (errors and affiliate redirects), Credibility Signals (new domain, no reputable mentions), Payment Methods (crypto/third-party gateways), Presence/History (minimal reviews)."
+                     },
+    "total_tokens":  2910,
+    "prompt_tokens":  944,
+    "completion_tokens":  1966,
+    "total_cost":  0.0
+}

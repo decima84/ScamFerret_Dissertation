@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.www2.db.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if the URL is a scam website as the text extraction tool did not provide any information."
+}

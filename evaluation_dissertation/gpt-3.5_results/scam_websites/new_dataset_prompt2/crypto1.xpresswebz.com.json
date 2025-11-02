@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto1.xpresswebz.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits characteristics of a scam website: unrealistic returns, guaranteed profits, psychological tricks like urgency, and fake awards. The text promotes investing in crypto assets with promises of high returns, quick withdrawals, and claims of reducing risks. This aligns with the characteristics of a scam website."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL resolves to an exposed phpMyAdmin administration interface (media.stockfund.co/phpmyadmin) — a server admin tool — rather than a consumer-facing e-commerce page. The page shows a standard phpMyAdmin login with no product listings, prices, promotional copy, contact info, payment methods, or privacy policy. WHOIS and certificate checks show a recently registered domain with privacy-protected registration and a Let\u0027s Encrypt DV certificate, and DNS points to typical cloud hosting; these are indicators of a misconfigured or potentially insecure site but not of a shopping scam. The site lacks the scam-shopping characteristics (low prices, free claims, impossible monetary offers, product handling, unusual payments). However, the exposed admin interface is a security risk that site operators should fix."
+                     },
+    "total_tokens":  2076,
+    "prompt_tokens":  825,
+    "completion_tokens":  1251,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.www.magento.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3070,
+    "prompt_tokens":  827,
+    "completion_tokens":  2243,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This URL is a scam (True). It is a fake shopping site.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple strong scam indicators observed: (1) Unusually low prices and \u0027FREE\u0027 claims (e.g., iPhone for $49), (2) Impossible money/returns claims (guaranteed 200% returns, \u0027earn $10,000 weekly\u0027), (3) Use of psychological pressure (limited time, inventory counters), (4) Company information appears fake/insufficient (privacy-protected WHOIS, generic address, no registration), (5) Sells disparate products purportedly from Amazon/Walmart (handling different products from common e-commerce sites), (6) Inappropriate contact info (generic Gmail and placeholder phone), (7) Privacy policy is vague/ambiguous, (8) Unusual payment methods required (crypto-only), (9) Contradictory/outdated site update info vs domain registration (site claims last updated 2019 but domain registered 2024). Additional red flags: newly-registered domain, minimal DNS setup, no reliable TLS certificate, use of generic trust badges and hotlinked images. All signs point to a fraudulent/fake shopping site; do not purchase or send funds, especially crypto.\""
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.triple-a.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "The page comes across as trustworthy since it avoids aggressive calls for immediate action."
+    }
+}

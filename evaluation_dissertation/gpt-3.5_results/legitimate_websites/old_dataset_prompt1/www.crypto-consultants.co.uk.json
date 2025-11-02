@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://www.crypto-consultants.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n    - reason: The website provides information about cryptocurrency consulting services",
+                         "reason":  null
+                     }
+}

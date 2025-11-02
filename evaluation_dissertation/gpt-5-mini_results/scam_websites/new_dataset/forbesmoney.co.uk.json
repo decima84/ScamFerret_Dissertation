@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://forbesmoney.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam: the site uses impossible/guaranteed money claims and unusually large/‘free’ monetary offers (characteristic 1 and 2). Text content targets psychological triggers with urgency and guaranteed approval language (3). Company information is absent or privacy-protected with no legitimate business registration or UK company number (4). The site requests bank details and suggests unusual payout methods (crypto/prepaid top-ups) and uses a generic Gmail contact address rather than professional business contacts (6 and 8). Privacy policy is vague and lacks regulatory references (7). The domain is newly registered and privately registered, certificate is only DV, DNS/WHOIS/org data do not match a reputable company, and web searches show users flagging it as impersonation of Forbes (9 and brand impersonation). Navigation and content are shallow and template-like, with no links to legitimate partners or regulatory bodies (5). All combined strongly indicate a fraudulent/impersonation site."
+                     },
+    "total_tokens":  2167,
+    "prompt_tokens":  823,
+    "completion_tokens":  1344,
+    "total_cost":  0.0
+}

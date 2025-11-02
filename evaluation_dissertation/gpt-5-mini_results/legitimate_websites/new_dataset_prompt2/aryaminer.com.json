@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://aryaminer.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Unusually low entry price ($10 starter), promises of \u0027free trial\u0027 and \u0027double your hashes\u0027, and highly unrealistic returns claimed (e.g., \u0027up to 8% daily\u0027) — flags present.",
+                                        "Financial Promises":  "Guaranteed returns and referral bonuses tied to recruitment are claimed — high-risk pyramid/cloud-mining scheme characteristics present.",
+                                        "Psychological Tricks":  "Use of urgency (\u0027limited time\u0027, \u0027limited spots\u0027), FOMO and \u0027secret method\u0027 language; invites to Telegram/WhatsApp to push quick decisions — flags present.",
+                                        "Company Legitimacy":  "No verifiable company registration or address; WHOIS uses privacy protection and domain is recently created — flags present.",
+                                        "Contact Info":  "Uses generic Gmail address and odd/placeholder phone/WhatsApp links; no professional business contact or verifiable support channels — flags present.",
+                                        "Website Quality":  "Spelling/grammar issues, broken links, inconsistent logos and low-quality site assets — flags present.",
+                                        "Credibility Signals":  "Fake-looking awards and generic testimonials; no presence on reputable review sites; domain age contradicts long-standing claims — flags present.",
+                                        "Payment methods":  "Requests crypto payments (BTC/USDT) and direct transfers which are irreversible and common for scams — flags present.",
+                                        "Presence/History":  "No credible reviews on mainstream platforms; scant mentions on forums and social media — flags present."
+                                    }
+                     },
+    "total_tokens":  2403,
+    "prompt_tokens":  943,
+    "completion_tokens":  1460,
+    "total_cost":  0.0
+}

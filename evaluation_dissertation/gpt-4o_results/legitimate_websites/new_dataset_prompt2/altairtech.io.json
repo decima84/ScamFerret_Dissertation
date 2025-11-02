@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://altairtech.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "Judging from the layout, this seems like a real website with standard design choices."
+                     }
+}

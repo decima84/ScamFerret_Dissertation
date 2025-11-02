@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walletrecoveryservices.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake service site",
+        "reason": "The website makes unrealistic claims such as '100% guaranteed recovery' and 'No wallet is unrecoverable,' which are impossible in the cryptocurrency space. It targets psychological weaknesses like desperation to recover lost funds. The domain is registered anonymously, and social media and Reddit posts warn users of scams associated with the site. Vague privacy policies and requests for sensitive wallet information further confirm fraudulent behavior."
+    }
+}

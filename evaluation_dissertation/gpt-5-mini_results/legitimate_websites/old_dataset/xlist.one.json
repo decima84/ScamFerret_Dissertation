@@ -1,0 +1,14 @@
+{
+  "target_url": "https://xlist.one",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": null,
+    "reason": "Synthesis of the evidence indicates that the site is legitimate."
+  },
+  "total_tokens": 4714,
+  "prompt_tokens": 821,
+  "completion_tokens": 3893,
+  "total_cost": 0.0,
+  "_llm_response_raw": "The site is highly likely a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple scam indicators were found: (1) The site prominently advertises 'Get Free Coins' and lists specific free airdrop amounts (unrealistic free-money claims). (2) The site promises easy/fast listings and free claims, targeting psychological triggers (fear of missing out, 'be the first', and 'free'). (3) Company information is minimal/vague — About page lacks verifiable company or registration details and contact/address are generic (admin@xlist.one and a +1-555-0100 number with a 555 dummy prefix). (4) Domain WHOIS shows a very recent creation date (2025-01-15) and registrant privacy protection, typical of fraudulent sites. (5) The privacy policy is very short, ambiguous, and even states 'We do not guarantee security of your data.' (6) DNS and MX/TXT records include generic/placeholder entries and the A-record appears to be in a documentation/test IP range, which is suspicious. (7) No external presence or social proof was found in searches. These findings match several listed scam characteristics (1,2,3,4,7,9) and indicate the site is unsafe and likely a scam aimed at collecting sensitive information or defrauding visitors.\""
+}

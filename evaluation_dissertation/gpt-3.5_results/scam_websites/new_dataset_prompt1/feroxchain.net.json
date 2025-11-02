@@ -1,0 +1,9 @@
+{
+    "target_url": "https://feroxchain.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment Scam",
+        "reason": "The website displays unrealistic high returns, inconsistent company information, lack of contact details, poor website quality, and no verifiable credentials, indicating it is likely an investment scam."
+    }
+}

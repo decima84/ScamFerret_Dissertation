@@ -1,0 +1,9 @@
+{
+    "target_url": "https://pure-profit-point.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits unusually low fees, promises unrealistic financial gains, targets psychological weaknesses (e.g., guaranteed profits), provides ambiguous privacy and company information, and was created very recently (2023-09-28). WHOIS registrant details are also redacted for privacy, further raising suspicion."
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "https://cryptohubvalue.com/",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake crypto airdrop / investment scam",
+        "reason": "Multiple high-risk indicators: asks for private keys/seed phrase (unsafe) and upfront gas fee to a wallet; promises 'free tokens' and 'guaranteed returns'; uses urgency countdown and referral incentives; WHOIS is privacy-protected and domain is new; unverifiable company info and fake award badges; poor site quality (grammar, broken images); encourages off-site messaging (Telegram/WhatsApp); no reputable reviews. These factors combined indicate a scam."
+    },
+    "total_tokens": 4531,
+    "prompt_tokens": 944,
+    "completion_tokens": 3587,
+    "total_cost": 0.0
+}

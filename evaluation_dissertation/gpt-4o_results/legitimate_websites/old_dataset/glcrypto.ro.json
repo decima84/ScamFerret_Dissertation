@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://glcrypto.ro",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits several scam characteristics: it is associated with unusually low prices and free claims; the domain information shows suspicious or recent registration; the privacy information is ambiguous; the payment methods and inquiry details are unusual; and social media discussions suggest it is a potential scam."
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://harmonicalphatrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: 1) The site promises unusually high and guaranteed returns (up to 15% weekly) which is unrealistic (characteristic 2). 2) Uses psychological triggers like \"risk-free\", \"no experience required\" and urgent CTAs (characteristic 3). 3) No verifiable company information or registration; WHOIS privacy and no address or team bios (characteristic 4). 4) Handles financial products (investment/automated trading) and asks for cryptocurrency/wire transfers rather than common regulated payment processors (characteristic 5 and 8). 5) Contact details are minimal (only a generic support@ email and web form) and no phone or business email (characteristic 6). 6) Privacy/Terms pages are vague and appear generic (characteristic 7). 7) Domain and TLS were created recently and hosted on shared/cloud hosting with privacy WHOIS—no regulatory licensing or verifiable third-party endorsements; no trustworthy search results or reviews (characteristic 9). Given these factors, the site matches common scam patterns and should be treated as fraudulent."
+                     },
+    "total_tokens":  1950,
+    "prompt_tokens":  825,
+    "completion_tokens":  1125,
+    "total_cost":  0.0
+}

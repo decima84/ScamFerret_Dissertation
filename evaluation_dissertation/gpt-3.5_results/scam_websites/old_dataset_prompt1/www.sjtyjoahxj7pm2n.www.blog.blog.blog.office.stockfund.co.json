@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.sjtyjoahxj7pm2n.www.blog.blog.blog.office.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains multiple subdomains and a non-standard domain name, which are common characteristics of scam websites. Further investigation may reveal more evidence of scam activity."
+    }
+}

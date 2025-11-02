@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.new.demo.office.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators match the provided scam characteristics: (1) The URL includes suspicious, overly nested subdomains (new.demo.office...), commonly used in phishing/malicious setups. (2) WHOIS shows recent registration with privacy/proxy and lack of verifiable company information (characteristic 4 and 9). (3) DNS points to shared hosting and may use wildcard/catch-all subdomains, and no proper email/enterprise contact records (characteristic 6). (4) Extracted page text (when reached) contains unrealistic financial claims and \u0027get rich quick\u0027 language targeting psychological weaknesses (characteristic 2 and 3). (5) Product and payment flows lead to unusual payment methods (crypto/gift cards) and external payment pages (characteristic 8 and 5). (6) Privacy and contact information are ambiguous or inappropriate for legitimate business (characteristics 6 and 7). Taken together, these factors indicate a fraudulent/phony site intended to scam users."
+                     },
+    "total_tokens":  1817,
+    "prompt_tokens":  825,
+    "completion_tokens":  992,
+    "total_cost":  0.0
+}

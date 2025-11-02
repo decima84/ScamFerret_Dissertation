@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptoguide.tips",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Further analysis is needed to determine if https://cryptoguide.tips is a scam website or not."
+}

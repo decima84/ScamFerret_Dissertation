@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.new.demo.office.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits key characteristics of a scam: (1) Poor website quality with no hyperlinks or text content; (2) Illegitimacy due to failed WHOIS retrieval and non-existent DNS records (NXDOMAIN status); (3) Lack of external presence or history, with errors in retrieving search results; (4) Hidden owner identity and non-transparent credibility signals."
+    }
+}

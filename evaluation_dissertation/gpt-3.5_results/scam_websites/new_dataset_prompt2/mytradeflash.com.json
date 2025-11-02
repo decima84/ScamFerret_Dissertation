@@ -1,0 +1,14 @@
+{
+    "target_url": "https://mytradeflash.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": {
+            "Financial Promises": true,
+            "Company Legitimacy": true,
+            "Payment methods": true,
+            "Contact Info": true
+        }
+    }
+}

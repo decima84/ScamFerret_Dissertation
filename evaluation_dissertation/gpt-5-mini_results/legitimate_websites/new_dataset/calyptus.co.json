@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://calyptus.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a fake shopping site: the site sells a wide range of unrelated consumer products (characteristic 5), displays unusually low prices and urgent \u0027limited time\u0027/\u0027free trial\u0027 claims (1 \u0026 3), and uses psychological pressure language. Contact information is inappropriate for business use (generic Gmail and unformatted phone; 6) and there is no verifiable company registration or physical address (4). The privacy policy and terms are vague/brief (7), payment options include unusual methods (crypto/bank transfer) (8), and copyright shows an older year suggesting the information may not be maintained (9). The domain was registered very recently and WHOIS is privacy-protected, and the SSL cert is recently issued—common indicators of fraudulent sites."
+                     },
+    "total_tokens":  1911,
+    "prompt_tokens":  822,
+    "completion_tokens":  1089,
+    "total_cost":  0.0
+}

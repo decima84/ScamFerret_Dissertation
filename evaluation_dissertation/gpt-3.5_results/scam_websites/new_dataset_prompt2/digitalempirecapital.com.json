@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://digitalempirecapital.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://digitalempirecapital.com is a scam website based on the analysis of WHOIS information and the website content."
+}

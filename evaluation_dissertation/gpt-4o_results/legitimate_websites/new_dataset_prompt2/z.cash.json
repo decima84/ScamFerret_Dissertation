@@ -1,0 +1,9 @@
+{
+    "target_url": "https://z.cash",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The professional tone of language suggests the website is authentic."
+    }
+}

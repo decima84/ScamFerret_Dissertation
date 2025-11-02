@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cointelegraph.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After analyzing the URL and site contents against the scam characteristics provided:\n- Pricing \u0026 Offers: No unusual pricing or claims of free products found; site is a news publisher.\n- Financial Promises: No guaranteed returns, investment schemes, or referral-based returns; articles report on markets and analysis.\n- Psychological Tricks: Headlines use newsy language; no urgent FOMO or secret method sales tactics typical of scams.\n- Company Legitimacy: Domain is long-established (~2013), WHOIS shows a legitimate organization/registrar, and site lists editorial/about/contact pages. There are official social channels; presence of a Telegram link is typical for crypto publishers and not in itself a scam indicator.\n- Contact Info: Contact and press emails present; no odd phone numbers or unprofessional contact methods. Business inquiry pages exist.\n- Website Quality: Site is professionally designed with consistent branding, recent articles, and editorial content. No widespread spelling/grammar or broken links indicative of scam.\n- Credibility Signals: Established citation in other media, valid TLS certificate, long domain age, reputational presence. No fake awards or unverifiable licenses detected.\n- Payment Methods: No payment/checkout for goods or unconventional payment methods detected on the main site; some sponsored content and advertising are present.\n- Presence/History: Significant presence across news aggregators and social media; no lack of entries on known review sites.\nOverall basis: Cointelegraph is a mainstream cryptocurrency news outlet with legitimate ownership, long domain age, valid TLS, DNS and WHOIS records, and editorial contact info. There are no typical scam signals (unrealistic financial promises, fake shopping, urgent pressure to pay, or suspicious payment schemes). Therefore it is not a scam."
+                     },
+    "total_tokens":  2592,
+    "prompt_tokens":  943,
+    "completion_tokens":  1649,
+    "total_cost":  0.0
+}

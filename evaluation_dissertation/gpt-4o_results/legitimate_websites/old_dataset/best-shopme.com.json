@@ -1,0 +1,9 @@
+{
+    "target_url": "https://best-shopme.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) Claims of earning 'FREE cryptocurrencies' and high monetary rewards that are generally not possible; (2) Text targeting psychological weaknesses, emphasizing 'FREE' and easy money; (3) Ambiguous privacy policy; (4) Unusual payment methods like FaucetPay and DutchyFinal; (5) Lack of social media presence or user feedback. These indicators align with the traits of scam websites."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://momentumradar.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website contains claims of earning large sums of money that are generally not feasible, uses psychologically targeted language, provides an unprofessional email address, hides registrant details, has a recent domain registration, and is flagged as a scam by users on X/Twitter."
+    }
+}

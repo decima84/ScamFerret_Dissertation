@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fxccmarket.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is a hosting service website, not a shopping site, and does not exhibit characteristics of a scam website."
+    }
+}

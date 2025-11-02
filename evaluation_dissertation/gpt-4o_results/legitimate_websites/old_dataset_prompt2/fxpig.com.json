@@ -1,0 +1,19 @@
+{
+    "target_url": "https://fxpig.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "pricing_and_offers": "No unusually low prices or claims of free services found.",
+            "financial_promises": "Referral bonuses are mentioned, but no guaranteed returns or pyramid schemes detected.",
+            "psychological_tricks": "No urgency, fear of missing out, or secret methods found in the content.",
+            "company_legitimacy": "Domain age is over 13 years old, but registrant details are redacted.",
+            "contact_info": "Contact details include social media links; no odd email or phone numbers detected.",
+            "website_quality": "The website is functional with no broken links or major errors.",
+            "credibility_signals": "Domain age aligns with claims, SSL certificate is valid, and reviews are mixed but lean towards legitimacy.",
+            "payment_methods": "Wire transfers and cryptocurrency payments are accepted, which is slightly uncommon but not unsafe.",
+            "presence_history": "Mixed reviews on Reddit; no strong evidence of scam allegations."
+        }
+    }
+}

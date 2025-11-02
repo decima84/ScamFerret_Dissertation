@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.blog.bi.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain is not registered, indicating the website is likely a scam."
+    }
+}

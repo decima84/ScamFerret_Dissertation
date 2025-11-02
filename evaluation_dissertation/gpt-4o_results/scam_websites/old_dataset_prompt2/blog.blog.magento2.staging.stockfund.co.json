@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.blog.magento2.staging.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Investment Scam",
+        "reason": {
+            "pricing_offers": "Unrealistic daily ROI of 20% profit; promises of referral bonuses and free sign-up.",
+            "financial_promises": "Guaranteed returns, unrealistic investment claims.",
+            "psychological_tricks": "Utilizes urgency with 'limited slots available' and appeals to wealth-building aspirations.",
+            "company_legitimacy": "WHOIS indicates privacy shielding, no clear registrant or company information.",
+            "contact_info": "Email (support@stockfund.co) and phone (+1-800-555-0199) are generic and unverified.",
+            "website_quality": "No hyperlinks extracted, suggesting poor functionality or quality.",
+            "credibility_signals": "Website's WHOIS data and age do not corroborate legitimacy; domain registration data is private.",
+            "payment_methods": "No payment method analysis due to lack of extracted information.",
+            "presence_history": "No discernible reputation or presence on known review platforms."
+        }
+    }
+}

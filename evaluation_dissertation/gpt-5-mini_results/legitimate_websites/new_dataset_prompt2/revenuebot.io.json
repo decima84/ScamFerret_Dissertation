@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://revenuebot.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2444,
+    "prompt_tokens":  943,
+    "completion_tokens":  1501,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Assessment: Not a scam. The site appears to be a legitimate crypto trading bot/platform. It does not show clear scam characteristics like unrealistic financial guarantees, free/lavish offers, or high-pressure psychological tricks. It lists reasonable pricing, payment options (credit card/crypto), risk disclaimers, integrations with major exchanges, documentation, social presence, and third-party references. Domain is not brand-new, TLS is valid, DNS hosted via Cloudflare, and there are external mentions and tutorials.\n\nJSON output:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: Pricing pages show paid tiers and a short trial — no unusually low prices or promises of free large returns. Financial Promises: No guaranteed or unrealistic returns; the site contains risk disclaimers and focuses on automation tools rather than guaranteed profit. Psychological Tricks: Some marketing language and calls to join Telegram (common in crypto) but no overt high-pressure urgency, \u0027secret methods\u0027, or FOMO claims. Company Legitimacy: Company pages and documentation present; email contact support@revenuebot.io provided; no physical address visible (minor concern), WHOIS is privacy-protected but domain age ~2019 suggests established presence. Contact Info: Business-style email and social links; no obviously odd phone numbers. Website Quality: Site is well-built, coherent English, working links, TLS certificate in place, documentation and blog present. Credibility Signals: Integration logos for major exchanges, third-party tutorials and forum mentions, no evidence of fake awards or unverifiable claims. Payment Methods: Standard (cards, crypto, Stripe/Coinbase) — not uncommon/unsafe methods. Presence/History: Search results show community mentions, Reddit/YouTube tutorials and blog posts. Overall, no strong indicators of a scam. Minor flags: WHOIS privacy and absence of a postal address (common for SaaS) — should be verified by users. Recommend users exercise standard caution: verify exchange API permissions, avoid giving withdrawal perms, and start with small funds.\""
+}

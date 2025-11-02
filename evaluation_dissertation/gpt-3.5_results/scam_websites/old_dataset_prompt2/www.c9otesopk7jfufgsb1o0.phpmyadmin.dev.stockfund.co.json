@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.c9otesopk7jfufgsb1o0.phpmyadmin.dev.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "Insufficient information obtained from the URL to determine if it is a scam website."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://helleniccoin.org",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: (1) Promises of high financial returns that are generally not possible. (2) Mentions of partnerships with non-existent companies. (3) Ambiguous privacy policy without specifics. (4) Recently registered domain with anonymous WHOIS data. (5) Warnings from Reddit users identifying it as a scam. (6) DNS setup is limited and hosted on a low-tier provider, which is unusual for legitimate operations."
+    }
+}

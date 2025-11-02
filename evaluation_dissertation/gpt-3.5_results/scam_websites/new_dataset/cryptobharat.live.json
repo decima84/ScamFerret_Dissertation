@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptobharat.live",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website makes unrealistic claims about financial gains, targets psychological weaknesses, and offers investment workshops with promises of high returns. The contact information provided is not professional."
+    }
+}

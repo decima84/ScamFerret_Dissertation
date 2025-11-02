@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fem-invest.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website appears to be a placeholder page for hosting services, lacking any business-related information, claims, or functionalities. WHOIS data indicates legitimate registration, and no evidence of scam-related activity was found in search results or social media mentions."
+    }
+}

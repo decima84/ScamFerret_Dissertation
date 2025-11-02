@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitprimegold.org/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website promotes a legitimate trading platform called Bitpro Pulse, highlighting its advanced technology, security measures, and educational resources for traders. There are no clear indicators of a scam based on the characteristics provided."
+    }
+}

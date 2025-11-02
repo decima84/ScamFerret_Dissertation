@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.c9otesopk7jfufgsb1o0.phpmyadmin.dev.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain and URL are highly suspicious: the hostname embeds \u0027phpmyadmin\u0027 and a long random token (common in phishing/credential-harvesting URLs), the domain (stockfund.co) did not resolve and returned no WHOIS or DNS records, and no legitimate search results or presence were found. These indicate a non-existent or improperly registered site (characteristic 4 and 9). The structure is typical of malicious pages used to trick users into entering credentials (psychological targeting, characteristic 3). Because the site is unreachable and lacks legitimate registration and contact information, it matches indicators of a scam site (characteristics 4, 3, 9, and likely 6)."
+                     },
+    "total_tokens":  1823,
+    "prompt_tokens":  839,
+    "completion_tokens":  984,
+    "total_cost":  0.0
+}

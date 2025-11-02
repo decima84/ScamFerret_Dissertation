@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://shaamining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam shopping site: (1) Unusually low prices and promotional \u0027factory direct\u0027 claims for high-value ASIC miners; (2) Urgent marketing text targeting psychological pressure (\u0027limited stock\u0027, \u0027buy now\u0027), (3) Site offers different types of mining hardware and electronics like a general marketplace (handling disparate products), (4) Company information is minimal or non-existent (WHOIS privacy-protected, no verifiable physical address or registration number), (5) Contact details are generic (support@shaamining.com and a placeholder-like phone number), (6) Privacy Policy is vague and lacks customer data protection details, (7) Payment options include cryptocurrencies and likely bank transfers/Western Union—unusual or risky methods for high-value purchases, (8) Domain is recently created and uses short-lived Let\u0027s Encrypt certificates with little external trust signals, and (9) No authoritative reviews or business listings found while some forum posts flag similar names as suspicious. These factors align with the provided scam characteristics and indicate high risk of fraud (fake shopping site).",
+                         "result":  false
+                     },
+    "total_tokens":  2329,
+    "prompt_tokens":  822,
+    "completion_tokens":  1507,
+    "total_cost":  0.0
+}

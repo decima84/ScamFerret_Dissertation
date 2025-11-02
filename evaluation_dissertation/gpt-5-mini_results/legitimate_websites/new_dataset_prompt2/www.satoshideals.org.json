@@ -1,0 +1,13 @@
+{
+  "target_url": "https://www.satoshideals.org",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "No decisive fraud indicators were found; the site is regarded as legitimate."
+  },
+  "total_tokens": 2397,
+  "prompt_tokens": 945,
+  "completion_tokens": 1452,
+  "total_cost": 0.0
+}

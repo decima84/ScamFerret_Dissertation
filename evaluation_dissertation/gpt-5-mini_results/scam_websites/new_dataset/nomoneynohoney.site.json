@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nomoneynohoney.site",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises free instant cash wins and guaranteed payouts (unrealistic claims), uses urgency/psychological pressure, lacks verifiable company details, provides only a generic Gmail contact and no business phone, requests crypto/gift-card withdrawals (unusual payment methods), has a vague privacy policy, contains generic trust badges without verification, was recently registered with WHOIS privacy, and has virtually no legitimate web presence — all matching multiple scam characteristics."
+                     },
+    "total_tokens":  2642,
+    "prompt_tokens":  824,
+    "completion_tokens":  1818,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.crypto-consultants.co.uk",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises unrealistic cryptocurrency returns ('earn millions in weeks'), uses vague privacy policies, and provides generic contact details. WHOIS data indicates a recently registered domain with obscured registrant information. Social media posts on X/Twitter and Reddit confirm reports of scams, citing psychological tactics and defrauding victims."
+    }
+}

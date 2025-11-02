@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxcntrl.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators were observed across the site consistent with a fraudulent forex signals/copy-trading service: 1) Pricing \u0026 Offers: unusually promotional pricing and a “risk-free trial” plus time-limited discounts. 2) Financial Promises: explicit claims of “guaranteed profits”, “up to 90% success rate”, and referral bonuses — unrealistic guaranteed returns and pyramid-style referral incentives. 3) Psychological Tricks: urgent CTAs (limited-time discount), FOMO language, and invitations to join closed Telegram/WhatsApp VIP groups. 4) Company Legitimacy: About page claims an HQ but lacks verifiable company registration number; WHOIS shows domain created recently (2024-02-10) with privacy protection. 5) Contact Info: uses free email addresses and inconsistent/odd phone number format; encourages contact via Telegram/WhatsApp rather than formal business channels. 6) Website Quality: spelling/grammar errors, inconsistent logos, and some broken links detected. 7) Credibility Signals: no verifiable licenses or audits, testimonials are generic and unverifiable, site presence is new and lacks independent reviews on reputable sites. 8) Payment methods: payment uses an odd subdomain (pay.fxcntrl-pay.com) rather than a clear, reputable payment processor; encourages potentially unsafe direct payments. 9) Presence/History: minimal search presence and no credible third-party reviews. Together these flags strongly indicate a fraudulent site offering fake trading services."
+                     },
+    "total_tokens":  2237,
+    "prompt_tokens":  943,
+    "completion_tokens":  1294,
+    "total_cost":  0.0
+}

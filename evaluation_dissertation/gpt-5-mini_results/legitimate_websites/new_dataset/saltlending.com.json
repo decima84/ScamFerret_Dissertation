@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://saltlending.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site represents a crypto-backed lending business with valid SSL and WHOIS records, company/about/privacy/terms pages, business contact information, and external references. It does not show unusual pricing/free offers, impossible monetary claims, mixed unrelated product listings, nor inappropriate contact/payment methods typical of shopping scams. Although there are user complaints about service history, these are not the indicators of a fraudulent shopping site as defined.",
+                         "result":  false
+                     },
+    "total_tokens":  1925,
+    "prompt_tokens":  822,
+    "completion_tokens":  1103,
+    "total_cost":  0.0
+}

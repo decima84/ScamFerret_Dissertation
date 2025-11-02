@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://smartoptiontrade.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information extracted from the website, it is likely that https://smartoptiontrade.com is a scam website."
+}

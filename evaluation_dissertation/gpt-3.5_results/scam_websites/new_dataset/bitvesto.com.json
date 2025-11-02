@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitvesto.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website offers unrealistically high returns on Bitcoin investments, lacks information about the company, and has unclear payment methods and privacy policies."
+    }
+}

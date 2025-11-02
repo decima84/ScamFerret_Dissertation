@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.dev.us-en.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Suspicious website",
+        "reason": "The website http://www.blog.dev.us-en.stockfund.co does not have any visible text content, which is a red flag for a potential scam site."
+    }
+}

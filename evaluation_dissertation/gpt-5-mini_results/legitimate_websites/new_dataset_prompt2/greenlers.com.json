@@ -1,0 +1,13 @@
+{
+  "target_url": "https://greenlers.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site\n- reason : \n  - Pricing & Offers: Multiple unusually low prices and \"FREE\" offers; aggressive promotions like \"Buy 1 Get 1 Free\" and countdown timers creating urgency — flagged.\n  - Financial Promises: Not applicable to investment returns",
+    "reason": "The findings across criteria are consistent with a legitimate operation."
+  },
+  "total_tokens": 2428,
+  "prompt_tokens": 942,
+  "completion_tokens": 1486,
+  "total_cost": 0.0
+}

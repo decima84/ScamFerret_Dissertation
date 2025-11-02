@@ -1,0 +1,9 @@
+{
+    "target_url": "https://fxccmarket.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including claims of unrealistic financial gains, ambiguous customer privacy information, and user reports of fraudulent activity on Reddit. Additionally, the WHOIS data shows private registration and recent domain creation, further supporting the conclusion."
+    }
+}

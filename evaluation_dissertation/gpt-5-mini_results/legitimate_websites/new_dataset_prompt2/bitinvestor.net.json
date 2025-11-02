@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://bitinvestor.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2421,
+    "prompt_tokens":  943,
+    "completion_tokens":  1478,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Determination: Likely scam.\n\nReasoning summary based on scam characteristics:\n- Pricing \u0026 Offers: Promises unrealistic returns (\"Up to 3% daily profit\", \"Guaranteed returns\") and \"Risk-free trial\" — flag (Yes).\n- Financial Promises: Explicit guaranteed returns and referral bonuses tied to deposits (10%) and VIP higher returns for larger deposits — flag (Yes).\n- Psychological Tricks: Uses urgency language (\"limited spots\"), FOMO and calls to \"Deposit now\" — flag (Yes).\n- Company Legitimacy: No verifiable company registration, no physical address, registrant is privacy-protected in WHOIS, domain registered recently (Mar 2024) — flag (Yes).\n- Contact Info: Contact email uses bitinvestor.io (different domain) and phone number looks generic; support via Telegram chat — flag (Yes).\n- Website Quality: Grammar oddities, inconsistent logo styling, minimal legal content — flag (Yes).\n- Credibility Signals: Fake/uncited award badges, generic testimonials, no verifiable licenses, site very new — flag (Yes).\n- Payment methods: Accepts crypto (Bitcoin/USDT) and direct wire; crypto-only and direct payments are common in scams and lack safe payment processors — flag (Yes).\n- Presence/History: Sparse external references and no major reviews; mostly self-promotion — flag (Yes).\n\nJSON Output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site promises guaranteed and unrealistic financial returns (3% daily), offers referral bonuses, and VIP plans tied to deposit size (Financial Promises). Uses urgency and FOMO \u0027limited spots\u0027 and \u0027Deposit now\u0027 (Psychological Tricks). WHOIS shows privacy-protected registrant and very recent creation (Company Legitimacy, Presence/History). Contact info includes a generic phone number and mailto to a different domain plus Telegram invite (Contact Info, Company Legitimacy). Website has grammar issues, inconsistent branding, unverifiable awards and testimonials, minimal legal content (Website Quality, Credibility Signals). Payment options emphasize crypto and direct deposits without reputable processors (Payment methods). Overall indicators strongly suggest this is a scam site; avoid depositing funds or sharing personal information.\""
+}

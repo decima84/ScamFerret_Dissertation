@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoviet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website is focused on cryptocurrency and blockchain-related information. It does not display characteristics of scam websites such as unusually low prices, impossible monetary claims, psychological targeting, non-existent company information, unusual payment methods, or outdated information. The WHOIS data indicates that the domain has been active since 2018 and registered under a privacy-protection service, which is a common practice. No evidence of scam was found."
+    }
+}

@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.blog.magento.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "N/A — site unreachable, no pricing to inspect (flagged as suspicious due to domain suggesting demo/test pages which can host fake offers).",
+                                        "Financial Promises":  "N/A — no content available; \u0027stockfund\u0027 in domain is a red flag for potential financial claims if active.",
+                                        "Psychological Tricks":  "N/A — cannot verify content; the multi-subdomain pattern (blog.blog.blog...) is commonly used in phishing or leftover demo/test URLs to mask origins.",
+                                        "Company Legitimacy":  "Domain appears unregistered/unresolvable; no WHOIS, no certificate, no DNS records — indicates company does not legitimately exist at this address.",
+                                        "Contact Info":  "No site to inspect; absence of contact info (no search results) is itself suspicious.",
+                                        "Website Quality":  "Cannot access site; however the odd long subdomain and inclusion of \u0027magento.demo\u0027 implies a test/demo instance or a misconfigured/malicious clone — both poor practices.",
+                                        "Credibility Signals":  "No search engine results, no certificate, no WHOIS data — no verifiable credibility signals. Likely a nonexistent or transient malicious URL.",
+                                        "Payment methods":  "No data available.",
+                                        "Presence/History":  "No entries on search engines or certificate logs; absence implies new, inactive, or intentionally hidden domain — suspicious."
+                                    }
+                     },
+    "total_tokens":  1990,
+    "prompt_tokens":  950,
+    "completion_tokens":  1040,
+    "total_cost":  0.0
+}

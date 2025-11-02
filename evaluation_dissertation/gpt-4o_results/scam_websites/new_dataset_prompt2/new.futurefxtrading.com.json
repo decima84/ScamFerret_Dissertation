@@ -1,0 +1,9 @@
+{
+    "target_url": "https://new.futurefxtrading.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading site",
+        "reason": "The website promises unrealistic earnings like $10,000 in 24 hours with minimal investment, offers free services targeting psychological weaknesses, has ambiguous privacy policies, hidden WHOIS details, and a newly registered domain. Public sentiment on Reddit and X/Twitter confirms scam allegations, and DNS records lack security measures."
+    }
+}

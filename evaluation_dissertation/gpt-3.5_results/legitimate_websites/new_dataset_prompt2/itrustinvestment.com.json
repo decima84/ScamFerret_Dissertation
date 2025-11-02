@@ -1,0 +1,9 @@
+{
+    "target_url": "https://itrustinvestment.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website displays unrealistic financial promises, lacks transparency in company details, and provides limited verifiable information."
+    }
+}

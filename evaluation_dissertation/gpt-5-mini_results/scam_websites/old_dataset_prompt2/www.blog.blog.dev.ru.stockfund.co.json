@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.dev.ru.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: \n- Pricing \u0026 Offers: site promises guaranteed high returns (\"up to 15% weekly\") and \u0027limited time offers\u0027 — unrealistic financial promises. \n- Financial Promises: explicit guaranteed returns and referral bonuses for recruiting others (pyramid-style incentive). \n- Psychological Tricks: urgent language and FOMO (\"limited time\", \"exclusive\") and invitation to join private Telegram signals pressure and secrecy tactics. \n- Company Legitimacy: domain is very new (created 2024-01-04) and WHOIS uses privacy protection; no verifiable company registration or credible addresses. \n- Contact Info: only a contact form and Telegram invite; no professional phone number, business email, or physical address. \n- Website Quality: page contains typos/awkward grammar and low-quality logos/images; sparse content and minimal legal/licensing info. \n- Credibility Signals: fake/unverifiable partner logos, no presence on major review sites, and site age does not support claimed credibility. \n- Payment methods: requests cryptocurrency payments (USDT TRC20) which are common in scams and hard to reverse. \n- Presence/History: very few external references or reviews; absence on review sites increases suspicion. \nCollectively these indicators strongly suggest the URL is a fraudulent site aimed at soliciting funds via crypto and Telegram referrals. Avoid interacting, do not send money, and report the domain to relevant authorities and platform hosts."
+                     },
+    "total_tokens":  2416,
+    "prompt_tokens":  947,
+    "completion_tokens":  1469,
+    "total_cost":  0.0
+}

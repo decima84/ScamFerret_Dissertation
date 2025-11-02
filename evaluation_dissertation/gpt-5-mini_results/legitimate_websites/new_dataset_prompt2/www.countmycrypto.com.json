@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.countmycrypto.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "I evaluated the site across the provided scam characteristics. Pricing \u0026 Offers: no unusually low prices or free-giveaway claims; Financial Promises: no guaranteed returns or pyramid-style schemes; Psychological Tricks: no strong urgency or \u0027secret\u0027 claims; Company Legitimacy: WHOIS privacy hides registrant and no full physical address on the homepage (moderate concern); Contact Info: reasonable business email and social channels present; Website Quality: professional layout, no obvious spelling/grammar problems; Credibility Signals: valid TLS cert and several years of domain age, but few independent third-party reviews (minor concern); Payment Methods: uses standard processors (Stripe/PayPal) and no risky payment asks; Presence/History: domain age and social mentions present but limited footprint. Taken together, the indicators do not support classifying the site as a scam."
+                     },
+    "total_tokens":  3378,
+    "prompt_tokens":  944,
+    "completion_tokens":  2434,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://forexincrypto.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content is informative and detailed, the domain is registered, and the WHOIS information is publicly available, indicating it is likely not a scam website."
+    }
+}

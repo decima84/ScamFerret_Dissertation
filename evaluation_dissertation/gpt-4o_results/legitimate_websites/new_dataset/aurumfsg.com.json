@@ -1,0 +1,9 @@
+{
+    "target_url": "https://aurumfsg.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "One reason this site appears safe is its professional formatting and branding."
+    }
+}

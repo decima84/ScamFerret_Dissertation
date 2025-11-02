@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://supertradeway.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays unusually low prices, promises instant money, and uses vague privacy language. WHOIS information reveals a recent registration with hidden registrant details. Search results indicate reports of fraudulent transactions, and DNS records lack security measures. These factors strongly suggest it is a scam website."
+                     }
+}

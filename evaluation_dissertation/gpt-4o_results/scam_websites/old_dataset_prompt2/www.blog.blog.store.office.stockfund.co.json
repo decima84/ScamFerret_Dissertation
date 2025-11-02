@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.store.office.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No pricing or offers were observable, but the domain complexity suggests deceptive intent.",
+            "Financial Promises": "No content related to financial promises extracted.",
+            "Psychological Tricks": "No psychological trigger content was identified.",
+            "Company Legitimacy": "The WHOIS data shows redacted registrant details and no clear company identity; the domain structure is overly complex.",
+            "Contact Info": "No contact information was visible or extracted.",
+            "Website Quality": "The website has no hyperlinks and no discernible text, which is highly unusual for legitimate sites.",
+            "Credibility Signals": "The domain structure and lack of substantial content or identifiable purpose are major red flags.",
+            "Payment Methods": "No payment methods were observable.",
+            "Presence/History": "No presence or history of the website could be determined from the extracted data."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitgainscapital.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: unrealistic financial claims (earn up to $10,000 weekly), free sign-ups and minimal investment requirements targeting psychological weaknesses, reliance on cryptocurrency payment methods (unusual), anonymous domain registration with no organization listed (non-existent company), flagged as a scam by tracking websites, and hosted on a low-cost shared hosting service."
+    }
+}

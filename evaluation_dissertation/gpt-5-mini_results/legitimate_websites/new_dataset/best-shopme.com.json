@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://best-shopme.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found consistent with fake shopping sites: (1) Unusually low prices and aggressive discount claims (70–90% off, \u0027Free\u0027 items, countdown timers) creating urgency and exploiting psychological pressure. (2) Product mix includes many brand-name items at unrealistic prices and claims of free shipping with long delivery times (30–60 days), suggesting fulfillment issues. (3) Contact info is inappropriate for legitimate business use: generic Gmail address, placeholder-like phone number, no verifiable physical address or company registration. (4) About/Terms/Privacy pages are vague, generic, contain grammatical errors, and lack clear privacy/data-handling policies. (5) Product descriptions and images appear aggregated/mismatched and lack authorized brand reseller statements. (6) Payment methods include unusual options (Bitcoin alongside cards) and site shows non-verifiable \u0027Secure Checkout\u0027 badges without links to real payment processors. (7) WHOIS uses privacy protection, domain is relatively recent and hosted on generic cloud hosting; TLS cert is basic Let\u0027s Encrypt (not proof of legitimacy). (8) Search yields minimal legitimate reviews and several complaint-like mentions. These factors align with characteristics 1, 3, 4, 5, 6, 7, and 9 from the provided scam characteristics, supporting the determination that best-shopme.com is a fake shopping site scam.",
+                         "result":  false
+                     },
+    "total_tokens":  2516,
+    "prompt_tokens":  822,
+    "completion_tokens":  1694,
+    "total_cost":  0.0
+}

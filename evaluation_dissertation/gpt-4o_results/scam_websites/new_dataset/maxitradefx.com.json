@@ -1,0 +1,9 @@
+{
+    "target_url": "https://maxitradefx.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unrealistic claims of high earnings and risk-free investments, text targeting psychological weaknesses, inappropriate contact information, and multiple scam warnings in search results. Additionally, the domain was recently registered and uses a privacy service to hide ownership details."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elitefxexpert.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of scam websites: (1) Claims of 'fast money' and unusually high investment returns (0.7% daily), which are generally unrealistic. (2) Texts targeting psychological weaknesses like guaranteed profits and high reliability. (3) Lack of detailed information about the company, with vague claims and no verifiable corporate address or background. (4) Payment methods focus on cryptocurrency, which is less traceable and common among scam sites. (5) WHOIS data shows privacy masking and unusual expiration/creation dates, which can be indicative of a suspicious domain. (6) The website lacks proper hyperlinks and meaningful navigation, which further undermines its credibility."
+    }
+}

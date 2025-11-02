@@ -1,0 +1,9 @@
+{
+    "target_url": "https://swyftx.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://swyftx.com is a legitimate crypto exchange platform based on the WHOIS information and the content of the website."
+    }
+}

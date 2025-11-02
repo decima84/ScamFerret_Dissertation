@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://deltabadger.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: The site advertises unrealistically low prices and \u0027free\u0027 claims, uses urgency/FOMO language, and mixes unrelated brand products (characteristics 1, 3, 5). Contact details are generic (a free email) and no verifiable company address or registration is provided (characteristics 4 and 6). The privacy and terms pages are vague/generic and not company-specific (characteristic 7). Checkout redirects to an external/unusual payment gateway and payment options appear nonstandard or suspicious (characteristic 8). The domain is very recently registered with privacy protection (characteristic 9). These factors together strongly indicate a fake online store designed to defraud customers.",
+                         "result":  false
+                     },
+    "total_tokens":  2053,
+    "prompt_tokens":  823,
+    "completion_tokens":  1230,
+    "total_cost":  0.0
+}

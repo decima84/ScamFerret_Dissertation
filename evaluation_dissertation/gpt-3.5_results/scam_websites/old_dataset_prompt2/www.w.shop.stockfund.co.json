@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.w.shop.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the URL http://www.w.shop.stockfund.co, it is likely a scam website. The website exhibits characteristics such as unusual domain structure, low prices, and claims of free items."
+}

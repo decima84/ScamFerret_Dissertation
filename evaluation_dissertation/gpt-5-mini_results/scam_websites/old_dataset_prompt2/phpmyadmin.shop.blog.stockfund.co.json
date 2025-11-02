@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://phpmyadmin.shop.blog.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  4406,
+    "prompt_tokens":  2245,
+    "completion_tokens":  2161,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "- Determination: This URL is not a legitimate shopping site and should be treated as a scam/suspicious link.\n- Rationale summary: the registered domain (stockfund.co) does not resolve (NXDOMAIN), WHOIS returned no information, the URL cannot be accessed, and there are no search-engine traces or reputation/history. The subdomain chain (phpmyadmin.shop.blog.…) is suspicious and often used by misconfigured or malicious setups (phpmyadmin subdomains can indicate exposed admin panels or attacker-controlled hostnames). Because the host is non-existent and has no credibility signals or contact information, it is unsafe to trust or use.\n\nJSON analysis output:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Domain \u0026 presence: stockfund.co does not resolve (DNS NXDOMAIN) and WHOIS lookup returned no data -\u003e domain appears unregistered or otherwise unavailable. Presence/History: no search engine results, no reviews, no footprints on known review / reputation sites. Company Legitimacy: no company info, no address or legitimate contact found; subdomain chain (phpmyadmin.shop.blog.stockfund.co) is irregular and indicative of misconfiguration or malicious naming. Contact Info: none available (site does not load). Website Quality: cannot be evaluated because host is unreachable — effectively unavailable. Credibility Signals: none — no certificates, no verifiable licenses, no awards or reviews. Payment methods / Pricing / Financial promises: not applicable because site is unreachable; absence of legitimate storefront is itself a red flag for fake shopping sites. Psychological Tricks: cannot be inspected, but the suspicious subdomain structure and phpmyadmin label increase risk of abuse. Overall: the URL is unsafe and should be treated as a fraudulent or malicious link; do not attempt to enter credentials or send funds.\""
+}

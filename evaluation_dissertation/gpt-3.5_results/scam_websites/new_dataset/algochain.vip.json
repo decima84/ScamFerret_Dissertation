@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://algochain.vip/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None\n    - reason: The website https://algochain.vip appears to be a legitimate AI crypto investment platform with detailed information",
+                         "reason":  null
+                     }
+}

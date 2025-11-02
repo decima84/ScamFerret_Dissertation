@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.altercap.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis shows the site is an established domain (created 2014), returns HTTP 200, has valid TLS certificates, social media presence, an About and Contact page with business address in Barcelona, payment methods include common options (credit cards, PayPal), privacy and terms pages are present, and there are third-party listings/reviews. No signs of typical scam characteristics: no unrealistic \u0027free\u0027 or impossible money claims, no pressure or manipulative language, product offerings are plausible (custom caps), contact and payment methods are appropriate for business, and WHOIS/DNS/hosting are consistent with a real small business. Therefore it does not meet the scam criteria."
+                     },
+    "total_tokens":  2048,
+    "prompt_tokens":  824,
+    "completion_tokens":  1224,
+    "total_cost":  0.0
+}

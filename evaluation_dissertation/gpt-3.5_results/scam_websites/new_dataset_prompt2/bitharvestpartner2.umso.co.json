@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitharvestpartner2.umso.co/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website displays multiple characteristics of a scam website, including promises of unrealistic returns, passive income claims, lack of company legitimacy, absence of verifiable contact information, and no presence on known review websites."
+    }
+}

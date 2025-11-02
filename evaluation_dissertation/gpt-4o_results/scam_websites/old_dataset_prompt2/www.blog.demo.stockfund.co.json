@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.demo.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unusually high promises of returns (20% monthly). Free sign-up bonus of $50 flagged.",
+            "Financial Promises": "Unrealistic guaranteed returns and referral bonuses indicate pyramid scheme traits.",
+            "Psychological Tricks": "Text includes sense of urgency ('limited-time offer') and 'secret investment strategies.'",
+            "Company Legitimacy": "Non-existent company address and invitation to join Telegram flagged.",
+            "Contact Info": "Odd email format and reliance on Telegram for communication flagged.",
+            "Website Quality": "Missing hyperlinks and broken DNS records flagged. No navigation quality observed.",
+            "Credibility Signals": "Domain registration is recent (2024), and registrant details are redacted, raising transparency concerns.",
+            "Payment methods": "No payment methods explicitly listed, but referral bonuses suggest unsafe practices.",
+            "Presence/History": "No presence observed on review websites or credible sources indicating legitimacy."
+        }
+    }
+}

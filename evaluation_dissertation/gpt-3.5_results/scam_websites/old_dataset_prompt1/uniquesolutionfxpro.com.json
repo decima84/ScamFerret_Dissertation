@@ -1,0 +1,9 @@
+{
+    "target_url": "https://uniquesolutionfxpro.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website is expired, and the text is vague, indicating potential scam activity."
+    }
+}

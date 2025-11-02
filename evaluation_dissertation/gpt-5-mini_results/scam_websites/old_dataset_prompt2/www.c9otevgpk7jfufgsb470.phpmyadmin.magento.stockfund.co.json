@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.c9otevgpk7jfufgsb470.phpmyadmin.magento.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2051,
+    "prompt_tokens":  959,
+    "completion_tokens":  1092,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is a scam or malicious site (True).\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags consistent with scam/fraud: (1) Pricing \u0026 Offers: cannot verify content but domain name suggests a financial/shop context with no legitimate presence. (2) Financial Promises: domain name \u0027stockfund\u0027 hints at finance; no trustworthy information found and may be used for misleading financial claims. (3) Psychological Tricks: hostname uses long random subdomain and \u0027phpmyadmin\u0027/\u0027magento\u0027 tokens—common in phishing to mimic admin panels or e-commerce platforms to create urgency or credibility. (4) Company Legitimacy: WHOIS shows recent registration and obscured registrant; no trace of a real company or address. (5) Contact Info: no legitimate contact or business listings found. (6) Website Quality: direct access failed and search engines return no credible pages—site appears new or inactive; hostname itself is suspicious. (7) Credibility Signals: no verifiable certificates or trustworthy references; certificate transparency shows few/no legitimate certs; website age and claims mismatch. (8) Payment methods: unavailable—site likely designed to collect credentials or lure users rather than provide secure payments. (9) Presence/History: absence from review sites and search results indicates either very new or malicious site. Additionally, embedding \u0027phpmyadmin\u0027 and \u0027magento\u0027 in the subdomain strongly suggests phishing, credential harvesting, or a misconfigured/exposed admin interface. Overall, the combination of obscured WHOIS, suspicious subdomain structure, lack of web presence, and failed access indicates a high likelihood of scam or malicious intent.\""
+}

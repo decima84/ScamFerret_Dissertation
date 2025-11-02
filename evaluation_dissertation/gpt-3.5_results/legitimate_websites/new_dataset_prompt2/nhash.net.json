@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nhash.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "After analyzing the website https://nhash.net based on the characteristics of a scam website, it does not exhibit any clear signs of being a scam. The website provides transparent information, reasonable pricing, and appropriate contact details."
+    }
+}

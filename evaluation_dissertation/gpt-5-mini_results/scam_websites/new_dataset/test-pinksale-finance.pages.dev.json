@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://test-pinksale-finance.pages.dev",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The page is a copycat PinkSale-style token presale hosted on a pages.dev subdomain with generic hosting certificate, no verifiable company/contact information, ambiguous or placeholder privacy/terms and audit links, urgent messaging, and an unusual payment flow (wallet connect). These indicators match multiple listed scam characteristics (psychological targeting, non-existent company info, unusual payment methods, ambiguous privacy, placeholder information) and imply a phishing/fake token presale designed to trick users into connecting wallets or approving malicious transactions."
+                     },
+    "total_tokens":  3465,
+    "prompt_tokens":  826,
+    "completion_tokens":  2639,
+    "total_cost":  0.0
+}

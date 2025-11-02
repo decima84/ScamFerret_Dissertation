@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.old.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The URL provided contains multiple subdomains and a suspicious \".co\" domain. The website has a status code of 200",
+                         "reason":  null
+                     }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptoviet.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information extracted from the website https://cryptoviet.com, it does not exhibit clear characteristics of a scam website. The content appears to be related to cryptocurrency and blockchain technology, with articles and information on various projects and developments in the field. Therefore, the website is not flagged as a scam based on the provided characteristics."
+}

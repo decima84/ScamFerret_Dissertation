@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitinvestor.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential cryptocurrency scam",
+        "reason": "The website offers unusually low fees, claims a high number of customers without proof, mentions regulatory bodies without evidence, and lacks detailed information on payment security."
+    }
+}

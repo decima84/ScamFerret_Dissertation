@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://express-crypto.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple red flags from the provided scam characteristics: (1) It advertises unusually attractive returns and \u0027free\u0027 bonuses and limited-time offers (psychological pressure). (2) Promises unrealistic payouts for low-cost cloud-mining plans (claims to get money generally not possible). (3) Uses language targeting psychological weaknesses (urgency, scarcity, heavy marketing). (4) No verifiable company information — WHOIS is privacy-protected and About/Contact pages lack business registration or physical address. (5) It sells cloud-mining/hashpower products (handling products/services typical of e-commerce but not backed by verifiable inventory or operations). (6) Contact email looks generic and support channels are weak; payment methods emphasize crypto and unusual payment types rather than reputable processors. (7) Privacy and terms are generic and ambiguous. (8) Payments rely on crypto or nonstandard methods. (9) Domain is very new (2024) and site uses Cloudflare to hide origin; certificate is standard DV from Let\u0027s Encrypt. (10) Little to no independent reputable presence or reviews and some forum mentions warning of scams. These combined strongly indicate a scam/fake shopping site (cloud-mining fraud)."
+                     },
+    "total_tokens":  2465,
+    "prompt_tokens":  822,
+    "completion_tokens":  1643,
+    "total_cost":  0.0
+}

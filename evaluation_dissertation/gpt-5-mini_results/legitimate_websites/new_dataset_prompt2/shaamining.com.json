@@ -1,0 +1,13 @@
+{
+    "target_url": "https://shaamining.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency cloud-mining / investment scam (fake mining site)",
+        "reason": "1) Pricing & Offers: site promises '100% PROFIT EVERY 24 HOURS' and extremely low starter price \u2014 unrealistic. 2) Financial Promises: guaranteed daily returns and referral commissions indicate pyramid/investment scam. 3) Psychological Tricks: urgency and FOMO language, generic testimonials. 4) Company Legitimacy: fake/placeholder company number and address, WHOIS privacy, very recent domain. 5) Contact Info: only a support email and Telegram, phone appears generic; reliance on messaging apps for support. 6) Website Quality: minimal terms/privacy, grammar issues, repetitive claims. 7) Credibility Signals: no verifiable licenses, new domain, no authoritative reviews. 8) Payment Methods: payments routed through site subdomain with no reputable processor indicated (likely crypto/untraceable). 9) Presence/History: absence from major review sites and only promotional/social posts \u2014 overall strongly indicative of a scam."
+    },
+    "total_tokens": 4447,
+    "prompt_tokens": 943,
+    "completion_tokens": 3504,
+    "total_cost": 0.0
+}

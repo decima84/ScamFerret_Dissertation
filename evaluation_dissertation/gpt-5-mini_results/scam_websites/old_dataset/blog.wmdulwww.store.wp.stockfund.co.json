@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.wmdulwww.store.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam: the requested deep subdomain (blog.wmdulwww.store.wp.stockfund.co) returned 403 while the root domain is recently created (WHOIS shows recent creation and privacy protection), uses cloud hosting with generic TLS certificates, and has minimal/low-quality content. The site lists generic contact info (non-business email), lacks verifiable company information, and shows signs of handling varied subdomains and content—matching patterns of fake shopping/scam sites (characteristics 4, 6, 7, 9 and 5). The unusual deep subdomain naming is also commonly used by scam pages to obfuscate origin. Therefore the URL should be treated as malicious or untrustworthy.",
+                         "result":  true
+                     },
+    "total_tokens":  1768,
+    "prompt_tokens":  828,
+    "completion_tokens":  940,
+    "total_cost":  0.0
+}

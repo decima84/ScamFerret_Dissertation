@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cf247trades.cfxdictionary.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes exaggerated/guaranteed high-return claims and uses urgency/psychological targeting (characteristic 1 and 3). Company information is missing or uses WHOIS privacy (characteristic 4). The site handles trading/payment methods with nonstandard or crypto methods and lacks credible payment processors (characteristic 8 \u0026 5). Contact details are generic or inappropriate for business use (characteristic 6). Privacy and terms are vague and not specific (characteristic 7). Domain and certificate are recently created and hosted on shared/cloud IPs with privacy-protected WHOIS (characteristic 9). Overall indicators match common scam patterns."
+                     },
+    "total_tokens":  1923,
+    "prompt_tokens":  826,
+    "completion_tokens":  1097,
+    "total_cost":  0.0
+}

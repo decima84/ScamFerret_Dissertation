@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptonest.co.uk",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website content does not show unusually low prices, unrealistic money claims, or ambiguous privacy notations. Cryptonest.co.uk sells cryptocurrency hardware wallets and related products, with verified WHOIS registration details and Shopify integration for e-commerce functionality. There are no apparent signs of scam characteristics."
+                     }
+}

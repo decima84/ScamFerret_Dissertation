@@ -1,0 +1,5 @@
+{
+    "target_url": "https://21bitcoin.app/en",
+    "analysis_llm": "gpt-4o",
+    "llm_response": "The website does not exhibit scam characteristics and appears to be legitimate.\n\n```json\n{\n  \"result\": False,\n  \"scam_type\": None,\n  \"reason\": \"The website exhibits transparency in its operations, regulatory compliance, partnerships with established entities (e.g., Volksbank Bayern Mitte), appropriate contact information, and safe payment methods. There are no signs of manipulative psychological tricks, unrealistic financial promises, or other scam-related attributes typically associated with fake websites. Although WHOIS information could not be retrieved, the website's regulatory claims and credibility signals (Trustpilot reviews, banking partnerships) support its legitimacy.\"\n}\n```"
+}

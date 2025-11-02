@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.magento2.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a fake shopping site: 1) Pricing \u0026 Offers: page shows unusually low prices and “FREE shipping” claims and aggressive limited-time offers (flagged). 2) Financial Promises: uses urgency and referral-like pressure tactics (FOMO), though not an investment promise; still exhibits guaranteed-savings psychological pressure (flagged). 3) Psychological Tricks: explicit urgency language (“Limited Stock”, “Hurry”), “Secret coupon”, and copied testimonials to pressure purchase (flagged). 4) Company Legitimacy: WHOIS shows recent registration (Aug 2025) with privacy protection and no verifiable company information; generic London address; invites to Telegram/WhatsApp groups for purchase support (flagged). 5) Contact Info: contact uses a Gmail address and a suspicious WhatsApp number format; not professional business contacts (flagged). 6) Website Quality: spelling/grammar errors, broken images/placeholders, inconsistent logos, and copied content from other sites (flagged). 7) Credibility Signals: fake-looking badges, unverifiable awards, site age inconsistent with claimed credibility, owner hidden in WHOIS, and recently issued TLS certs (flagged). 8) Payment methods: requests unsafe/unrecoverable methods (crypto, Western Union, direct bank transfer) which are common in scams (flagged). 9) Presence/History: absence from major review sites, only ad/forum mentions and Telegram posts, indicates new/suspicious presence (flagged). Additional technical indicators: hosted on cloud provider with wildcard subdomain patterns (blog.blog.blog...), certificate recently issued by Let\u0027s Encrypt, and DNS/MX/SPF minimal — all consistent with a throwaway scam store. Overall verdict: high likelihood this is a fraudulent fake shopping site; do not provide payment or personal data, avoid contacting via WhatsApp/Telegram, and report/block the site."
+                     },
+    "total_tokens":  2596,
+    "prompt_tokens":  950,
+    "completion_tokens":  1646,
+    "total_cost":  0.0
+}

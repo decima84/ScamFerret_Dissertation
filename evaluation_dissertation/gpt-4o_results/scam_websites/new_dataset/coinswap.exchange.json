@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinswap.exchange",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: (1) Claims of free coins and unusually high rewards, (2) Psychological targeting via promises of $500 in free coins, (3) Generic and unprofessional contact details, (4) Domain registration is recent and privacy is redacted, (5) Public discussions on X/Twitter highlight complaints and label the site as a scam."
+    }
+}

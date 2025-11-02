@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://xlist.one",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Offers a free tier and modest paid plan ($2.99/month) — not unusually low or ‘too good to be true’. No promises of free high-value items. Financial Promises: No guarantees of financial returns, no referral pyramid schemes. Psychological Tricks: No urgent countdowns, ‘secret methods’, or fear-of-missing-out prompts found. Company Legitimacy: Provides company name (xList Labs) and an address on the site; WHOIS shows privacy protection (Registrant hidden) which is common for small businesses and is a mild caution but not conclusive of fraud. Contact Info: business email (contact@xlist.one) and contact form present; no odd phone numbers. Website Quality: Clean design, functioning links (Terms, Privacy, Blog), no obvious spelling/grammar errors, active GitHub and social links. Credibility Signals: No fake awards or flashy unverifiable claims; domain is relatively new (created 2023) which increases risk slightly, but presence of GitHub repo and social posts support legitimacy. Payment Methods: Uses Stripe (secure and common). Presence/History: Limited third-party reviews or listings (no Trustpilot/major reviews), indicating a small/new service but not necessarily a scam. Overall: No substantial red flags matching the scam characteristics provided."
+                     },
+    "total_tokens":  2234,
+    "prompt_tokens":  942,
+    "completion_tokens":  1292,
+    "total_cost":  0.0
+}

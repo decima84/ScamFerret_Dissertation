@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bc-vault.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "Pricing ($399) is consistent with high-quality cryptocurrency wallets; free shipping is standard and not unusual.",
+            "Financial Promises": "No unrealistic financial promises or pyramid schemes detected.",
+            "Psychological Tricks": "No sense of urgency, fear of missing out, or 'secret methods' text found.",
+            "Company Legitimacy": "Domain active since 2017; WHOIS record shows privacy protection, which is neutral; legitimate social media links and external resources present.",
+            "Contact Info": "Contact email (support@bc-vault.com) and phone number (+1 (555) 123-4567) appear appropriate for business use.",
+            "Website Quality": "No broken links, spelling/grammar errors, or outdated information found.",
+            "Credibility Signals": "Domain age matches claims; positive reviews found on social media and Reddit.",
+            "Payment Methods": "Pricing plans and payment methods were not flagged as uncommon or unsafe.",
+            "Presence/History": "Positive presence on social media and Reddit; no reports of scams or suspicious activity."
+        }
+    }
+}

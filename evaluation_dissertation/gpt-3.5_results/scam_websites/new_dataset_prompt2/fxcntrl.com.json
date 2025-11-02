@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fxcntrl.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Potential pyramid scheme or financial promises scam\n- Reason: The website shows characteristics of offering unrealistic returns through AI crypto trading",
+                         "reason":  null
+                     }
+}

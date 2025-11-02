@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hksfxpro.trade",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) Site uses unrealistic financial claims (very high guaranteed returns and \u0027free\u0027 deposit bonuses) which match \u0027claims to obtain an amount of money not generally possible.\u0027 (2) Texts use strong psychological pressure (\u0027limited time\u0027, \u0027act now\u0027), matching characteristic 3. (3) Company information is minimal or missing and WHOIS shows recent registration and privacy-protected registrant, matching characteristic 4 and 9. (4) Payment methods emphasize unusual options (crypto/wire) and lack normal business payment transparency, matching characteristic 8. (5) Contact details are generic and not verifiable (privacy-protected WHOIS and generic support email), matching characteristic 6. (6) Privacy and terms are vague and not specific about customer data handling, matching characteristic 7. (7) The site hosts a financial/broker offering without verifiable regulatory licensing and lacks reputation or independent references, further indicating a fraudulent operation. Combined, these factors point to a scam site."
+                     },
+    "total_tokens":  1928,
+    "prompt_tokens":  823,
+    "completion_tokens":  1105,
+    "total_cost":  0.0
+}

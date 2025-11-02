@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses an abnormal multi-level subdomain pattern (blog.blog.etcurblog.magento.staging...) including \u0027magento\u0027 and \u0027staging\u0027, which is characteristic of exposed development/staging or spoofed e-commerce pages. The exact host does not resolve (NXDOMAIN/unreachable), preventing retrieval of site content. WHOIS shows privacy-obscured registration and no identifiable corporate ownership, and general web searches return no legitimate business presence. These facts match multiple scam indicators: unusual domain naming and handling of e-commerce platform strings (5), ambiguous or missing business contact information (6), lack of updated or verifiable information (9), and overall high risk for being a fake shopping/phishing site (result true).",
+                         "result":  true
+                     },
+    "total_tokens":  1652,
+    "prompt_tokens":  831,
+    "completion_tokens":  821,
+    "total_cost":  0.0
+}

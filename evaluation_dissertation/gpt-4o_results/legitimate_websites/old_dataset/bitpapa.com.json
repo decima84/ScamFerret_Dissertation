@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitpapa.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website exhibits legitimate characteristics: valid WHOIS domain registration, active Let\u0027s Encrypt certificates, and credible content. It does not contain unusually low prices, impossible claims, psychological manipulation texts, or unusual payment methods. The privacy policy and payment options are appropriate, and the information is up-to-date."
+                     }
+}

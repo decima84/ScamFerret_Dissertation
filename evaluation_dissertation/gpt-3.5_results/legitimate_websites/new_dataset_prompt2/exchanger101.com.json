@@ -1,0 +1,9 @@
+{
+    "target_url": "https://exchanger101.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any clear signs of being a scam based on the absence of typical scam characteristics such as unusually low prices, unrealistic financial promises, psychological tricks, fake company legitimacy, odd contact info, poor website quality, lack of credibility signals, or questionable payment methods."
+    }
+}

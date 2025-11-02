@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitvesto.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The site https://bitvesto.com is a scam website based on the limited information obtained."
+}

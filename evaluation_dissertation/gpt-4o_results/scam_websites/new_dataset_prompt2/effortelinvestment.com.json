@@ -1,0 +1,9 @@
+{
+    "target_url": "https://effortelinvestment.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website guarantees unrealistic returns (up to 65% per month), uses psychological targeting language, lacks clear privacy policies, provides dubious company information, and has inconsistencies between its claimed operational time and domain registration details."
+    }
+}

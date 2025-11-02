@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "\\\\http://kmtxoenlqmhr9as.www.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1875,
+    "prompt_tokens":  957,
+    "completion_tokens":  918,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is very likely a scam/fake site.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags found: 1) Pricing \u0026 Offers: site unreachable but hostname structure mimics legitimate commerce/blog subdomains (e.g., magento, blog) which is often used to trick users into trusting offers — indicative of potential fake shopping or phishing. 2) Financial Promises: not directly visible due to unreachable content, but domain ‘stockfund’ plus multi-level subdomain could be used to promote investment scams. 3) Psychological Tricks: hostname tries to abuse trusted tokens (\u0027www\u0027, \u0027blog\u0027, \u0027magento\u0027) to create urgency/trust. 4) Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant (no legitimate company info). 5) Contact Info: no reachable site — no valid business contact info. 6) Website Quality: host unreachable and hostname malformed (many subdomain levels), suggesting a disposable or malicious setup. 7) Credibility Signals: no entries on reputable review sites; certificate and DNS records either absent or recently created; owner hidden. 8) Payment methods: cannot be verified but likely to request unsafe/uncommon payments if live. 9) Presence/History: absence from review sites and recent registration indicate suspicious/new site. Overall, the domain and fully-qualified hostname are highly suspicious and should be treated as a scam/phishing/fake shopping site. Do not visit or provide any personal/financial information.\""
+}

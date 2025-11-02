@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://changeangel.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Potentially Fake Shopping or Cryptocurrency Exchange Site",
+                         "reason":  "The website exhibits several suspicious characteristics: limited extracted content, absence of hyperlinks, private domain registration, DNS setup issues, and lack of external reviews/search results. While the website claims to be a cryptocurrency exchange, there is insufficient evidence to confirm its authenticity, and its setup raises concerns."
+                     }
+}

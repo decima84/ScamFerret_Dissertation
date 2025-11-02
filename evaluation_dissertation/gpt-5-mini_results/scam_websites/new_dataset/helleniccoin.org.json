@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://helleniccoin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple indicators consistent with a scam/fraudulent crypto project and potential fake shopping/payment site: (1) Very recent domain registration (created Feb 2024) with WHOIS privacy — domain age is very short, common in scam sites. (2) Contact uses a generic Gmail address (helleniccoin@gmail.com) and no verifiable business phone or physical address, matching characteristic #6. (3) Privacy policy and terms are minimal and ambiguous about customer data handling, matching characteristic #7. (4) Team information is vague/generic with no verifiable company registration or credible bios, matching characteristic #4. (5) The site focuses on selling/issuing a token (presale/cheap token claims and promotional language) — crypto presales/promises often claim unrealistic gains (characteristic #2) and target psychological weaknesses with promotional language (characteristic #3). (6) Payment and purchase flow centered on crypto wallets and presale mechanics (not standard e-commerce payment methods), aligning with characteristic #8 (unusual payment methods). (7) Content appears generic and possibly copied, and there is no clear, maintained legal/business information or long history — content is recent and minimal (characteristic #9). (8) While some technical links exist (an Etherscan contract link and working social links), these alone do not establish legitimacy; token contracts can be created easily and are often used by fraudulent projects. (9) Hosting and TLS are standard (Let’s Encrypt), but that is common and not proof of legitimacy.\nGiven the combination of a very new domain, opaque ownership, generic contact details, ambiguous privacy, vague team and corporate info, presale token promotions (potentially promising unrealistic returns), and non-standard payment/purchase mechanics, the site exhibits multiple red flags consistent with a scam. I therefore classify it as a scam (result=true).",
+                         "result":  true
+                     },
+    "total_tokens":  2181,
+    "prompt_tokens":  822,
+    "completion_tokens":  1359,
+    "total_cost":  0.0
+}

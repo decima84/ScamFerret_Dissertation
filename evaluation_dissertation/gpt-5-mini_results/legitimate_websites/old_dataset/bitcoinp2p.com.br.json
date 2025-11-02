@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinp2p.com.br",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After evaluating the site content, domain registration, certificate, and external reports, this URL is not a scam."
+                     },
+    "total_tokens":  4232,
+    "prompt_tokens":  824,
+    "completion_tokens":  3408,
+    "total_cost":  0.0
+}

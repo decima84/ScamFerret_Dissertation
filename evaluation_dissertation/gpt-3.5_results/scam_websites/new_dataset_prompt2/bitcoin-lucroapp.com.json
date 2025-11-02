@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-lucroapp.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://bitcoin-lucroapp.com/ does not exhibit characteristics of a scam website based on the content extracted. It provides detailed information about a cryptocurrency trading application called Bitcoin Lucro, its features, and how to use it. There are no indications of scam characteristics such as unusually low prices, financial promises, psychological tricks, company legitimacy issues, odd contact info, website quality issues, credibility signals, or suspicious payment methods."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://freebitcoins.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site openly promises \u0027free BTC\u0027 and unrealistic earnings via gamified claims and timers (characteristic 1 and 2). It uses urgency and psychological triggers (characteristic 3). There is no verifiable company information or physical address; WHOIS is privacy-protected and the domain is recently created (characteristic 4 and 9). The site handles cryptocurrency payouts directly and inconsistently describes payout processors (unusual payment handling; characteristic 8 and 5). Contact uses a generic Gmail address rather than proper business contact (characteristic 6). The privacy policy language is generic/vague (characteristic 7). Additional red flags: DV SSL only, hosted on a cloud droplet, fabricated-looking \u0027recent winners\u0027 counters, and sparse/negative external reputation. Taken together these align with a scam/faucet scheme rather than a legitimate service."
+                     },
+    "total_tokens":  2914,
+    "prompt_tokens":  822,
+    "completion_tokens":  2092,
+    "total_cost":  0.0
+}

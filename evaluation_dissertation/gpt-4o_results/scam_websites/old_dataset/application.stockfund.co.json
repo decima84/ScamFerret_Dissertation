@@ -1,0 +1,9 @@
+{
+    "target_url": "http://application.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website makes unrealistic financial claims ('Earn $5,000 daily with minimal investment'), uses psychological tactics ('Get rich quick!'), has non-functional company-related links, hides registrant information in WHOIS, uses a shared hosting platform, and has been flagged by users on Reddit as a scam."
+    }
+}

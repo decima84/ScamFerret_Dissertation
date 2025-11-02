@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptocointalk.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No clear signs of scam based on the content extracted. Further analysis may be required to confirm legitimacy."
+    }
+}

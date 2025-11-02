@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.blog.shop.magento.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic discounts (90% off everything) and promised guaranteed investment returns.",
+            "Financial Promises": "Referral bonuses and secret methods linked to pyramid scheme behavior.",
+            "Psychological Tricks": "Urgency ('today only') and exclusivity ('private Telegram group').",
+            "Company Legitimacy": "Fake address (789 Fake Road) and anonymous WHOIS registration.",
+            "Contact Info": "Suspicious email (support@profitmagic.xyz) and phone number.",
+            "Website Quality": "Generic text, inconsistent links, and suspicious external platforms.",
+            "Credibility Signals": "New domain registered anonymously, negative reputation on Reddit.",
+            "Payment Methods": "Unsafe payment platforms (e.g., crypto-pay-fast.xyz).",
+            "Presence/History": "Negative mentions on Reddit, confirming scam accusations."
+        }
+    }
+}

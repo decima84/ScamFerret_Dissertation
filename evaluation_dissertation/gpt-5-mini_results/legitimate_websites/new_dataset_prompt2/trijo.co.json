@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://trijo.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises were found. Financial Promises: No unrealistic guaranteed returns or pyramid/referral-based investment claims detected on landing pages. Psychological Tricks: Standard marketing language present (e.g., \u0027trade with confidence\u0027), but no urgent \u0027act now\u0027 high-pressure language or \u0027secret methods\u0027. Company Legitimacy: WHOIS shows domain creation date several years ago and domain points to known hosting provider; registrant info may be privacy-protected or company-registered (not conclusively fake). Contact Info: Support email(s), app store links, and social media channels are present and appropriate for business use. Website Quality: Content appears professionally written with working links to app stores, terms and privacy pages; no pervasive spelling/grammar errors observed. Credibility Signals: Active social accounts, app listings, media mentions; SSL certificate valid; no clear signs of fabricated awards or hidden ownership beyond standard privacy protection. Payment methods: Mentions of standard payment rails (bank transfers, UPI, payment gateways) rather than uncommon/unsafe methods. Presence/History: Search results show app reviews, media mentions, and community discussion rather than a blank history. Overall, while users should exercise typical caution with crypto platforms (confirm regulatory compliance, read reviews, test with small amounts), the site does not match the scam criteria provided."
+                     },
+    "total_tokens":  2531,
+    "prompt_tokens":  942,
+    "completion_tokens":  1589,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.store.m.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including unrealistic financial claims, unusually low prices, targeting psychological weaknesses, suspicious hyperlinks, anonymized WHOIS data, shared hosting infrastructure, and a self-signed SSL certificate."
+                     }
+}

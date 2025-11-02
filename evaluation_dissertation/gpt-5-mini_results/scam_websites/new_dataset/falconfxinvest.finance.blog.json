@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://falconfxinvest.finance.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promises guaranteed high returns and free bonuses, uses urgency/psychological pressure, has vague company details and placeholder contact info, prefers crypto/wire payments, has unclear privacy/terms, domain recently registered with WHOIS privacy, and links/socials are placeholders — matching multiple scam indicators."
+                     },
+    "total_tokens":  2229,
+    "prompt_tokens":  824,
+    "completion_tokens":  1405,
+    "total_cost":  0.0
+}

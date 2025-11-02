@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.cryptodispensers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2522,
+    "prompt_tokens":  946,
+    "completion_tokens":  1576,
+    "total_cost":  0.0
+}

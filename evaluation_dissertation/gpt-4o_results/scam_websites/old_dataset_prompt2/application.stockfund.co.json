@@ -1,0 +1,19 @@
+{
+    "target_url": "http://application.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": {
+            "Pricing & Offers": "The website promises unusually high returns (20% daily, double investment in 7 days).",
+            "Financial Promises": "Claims guaranteed returns and unrealistic performance (e.g., $10 to $5000 in 30 days).",
+            "Psychological Tricks": "Uses urgency ('limited-time offer') and exclusivity ('join our Telegram group for secret tips').",
+            "Company Legitimacy": "No verifiable company details; generic claims of being 'globally registered.'",
+            "Contact Info": "The email provided is unrelated to the domain and unprofessional.",
+            "Website Quality": "Hyperlinks are generic; content is suspicious, and the company name is inconsistent.",
+            "Credibility Signals": "Domain registered recently (1 month ago); WHOIS details are private.",
+            "Payment Methods": "Not analyzed directly, but promises of low investment align with unsafe payment methods.",
+            "Presence/History": "Multiple scam reports found in search results; no legitimate history or reviews."
+        }
+    }
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://mysql.new.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1754,
+    "prompt_tokens":  823,
+    "completion_tokens":  931,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is likely a scam/untrustworthy.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The target URL uses a suspicious subdomain (mysql.new...), is unreachable (404 / no content), and the parent domain (stockfund.co) shows risk signals: recent registration, privacy-protected WHOIS, Cloudflare-proxied hosting with no clear business presence or reputable references online. No valid customer-facing content, contact details, or privacy/payment information were found. These match multiple scam characteristics: information on a non-existent company, inquiry/contact details absent or inappropriate, ambiguous privacy information, and likely handling of unrelated products. Overall the domain lacks legitimate evidence and is unsafe to trust.\""
+}

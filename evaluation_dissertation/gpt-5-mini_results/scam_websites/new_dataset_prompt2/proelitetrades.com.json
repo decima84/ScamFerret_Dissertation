@@ -1,0 +1,13 @@
+{
+    "target_url": "https://proelitetrades.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with scam characteristics detected:\n- Pricing & Offers: Promises 'free bonus', 'limited time offer', and implied unusually high returns for deposits; promotional CTAs push deposits without clear fees or realistic pricing.\n- Financial Promises: Claims of 'high returns', 'guaranteed profit', 'earn daily passive income', and tiered returns tied to larger deposits \u2014 typical fraudulent financial promise/pyramid-style inducements.\n- Psychological Tricks: Heavy urgency language ('Limited time', 'Don't miss out'), 'secret strategies', and push to 'start trading now' to exploit FOMO.\n- Company Legitimacy: No verifiable corporate address; WHOIS shows privacy-protected registrant and very recent domain registration; 'licensed and regulated' claims are not substantiated with regulator names or license numbers.\n- Contact Info: Only a generic support email and chat invites (Telegram/WhatsApp); phone number is embedded in images and social links point to newly created profiles \u2014 not appropriate for established financial business.\n- Website Quality: Grammatical errors, promotional copy, generic testimonials, unverifiable 'As seen on' logos and images; site design consistent with common scam templates.\n- Credibility Signals: New domain age, recent TLS certificate, absence from reputable review sites, likely shared hosting with other suspicious domains; no verifiable third-party endorsements or license details.\n- Payment methods: Requests deposits via crypto and non-traceable channels (Bitcoin/USDT) and bank transfers \u2014 high-risk payment methods favored by scams.\n- Presence/History: Minimal to no independent online presence or credible reviews; search results mainly show the site and sparse forum questions indicating suspicion.\nOverall conclusion: The combination of financial guarantees, urgency tactics, unverifiable company information, privacy-protected WHOIS, recent domain registration, and poor transparency indicate this is a scam site; users should avoid depositing funds or sharing personal information."
+    },
+    "total_tokens": 2349,
+    "prompt_tokens": 944,
+    "completion_tokens": 1405,
+    "total_cost": 0.0
+}

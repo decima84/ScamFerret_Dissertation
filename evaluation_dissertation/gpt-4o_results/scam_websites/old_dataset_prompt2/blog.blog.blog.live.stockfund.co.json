@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.blog.blog.live.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promises of guaranteed profits and unrealistic returns were found.",
+            "Financial Promises": "Financial promises such as 'unlimited earning potential' and 'secret investment strategy' are present.",
+            "Psychological Tricks": "The website uses urgency tactics like 'Limited time offer!' and 'Don't miss out!'",
+            "Company Legitimacy": "The domain's WHOIS information is hidden, and the website claims expertise inconsistent with its domain age.",
+            "Contact Info": "Links to Telegram and WhatsApp groups raise suspicions.",
+            "Website Quality": "Broken links and redirects were observed.",
+            "Credibility Signals": "Domain registered recently, and registrant's identity is hidden.",
+            "Payment Methods": "No specific payment methods were found, but the emphasis on referrals suggests a pyramid scheme.",
+            "Presence/History": "No reviews or public mentions on Reddit or other known platforms were found."
+        }
+    }
+}

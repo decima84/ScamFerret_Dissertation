@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mildwest-trade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: domain is very new (created 2024-03-02) and WHOIS is privacy-protected; site content contains unusually large discounts and \u0027free samples\u0027 claims; inconsistent brand spelling (MildWelst vs MildWest) and many grammatical errors; contact uses a generic Gmail address and a generic phone number format rather than business email/phone; site asks users to submit sensitive information via a Google Form; payment methods include Western Union and cryptocurrency (unusual for legitimate e-commerce) and lack common trusted payment processors; privacy policy is vague and terms lack business identifiers; no independent reviews, company registration, or verifiable external listings found. These match the provided scam characteristics (1,3,4,6,7,8,9,5)."
+                     },
+    "total_tokens":  2304,
+    "prompt_tokens":  824,
+    "completion_tokens":  1480,
+    "total_cost":  0.0
+}

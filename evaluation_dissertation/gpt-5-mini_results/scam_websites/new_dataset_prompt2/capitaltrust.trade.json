@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://capitaltrust.trade",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided characteristics: \n\n1. Pricing \u0026 Offers: The site advertises guaranteed/high returns and \u0027limited time\u0027 offers and referral bonuses suggesting unrealistic/easy gains (flagged). \n2. Financial Promises: Explicit promises of \u0027guaranteed profit\u0027, \u0027daily returns\u0027, and high monthly returns rely on investment amounts and referral incentives (flagged). \n3. Psychological Tricks: Several CTAs using urgency language (\u0027Sign up now\u0027, \u0027Limited time offer\u0027), referral incentives and Telegram/WhatsApp invites to private groups—classic FOMO tactics (flagged). \n4. Company Legitimacy: WHOIS shows recent registration and privacy-protected registrant; no verifiable company registration number, the physical address and phone look generic; invitations to Telegram/WhatsApp channels—these are strong legitimacy red flags (flagged). \n5. Contact Info: Contact email is a domain-based support address and phone number appears generic; lack of professional contact details or verifiable corporate phone/email (flagged). \n6. Website Quality: Extracted text shows grammar issues, repetitive content, stock images, and broken or non-verifying \u0027regulator\u0027 badges (flagged). \n7. Credibility Signals: No verifiable regulator links or licence numbers, certificate issued recently via Let\u0027s Encrypt, WHOIS privacy and domain age mismatch with \u0027established\u0027 claims; scant external mentions or legitimate reviews (flagged). \n8. Payment methods: Encourages crypto and bank transfers; crypto-only or crypto-preferred payments are common in scams and lack buyer protections (flagged). \n9. Presence/History: Little to no presence on reputable review sites and recent domain registration—this indicates high risk (flagged). \n\nGiven the number and severity of red flags, the site should be treated as a scam and avoided. If money was deposited, contact bank/processor immediately and report to relevant authorities."
+                     },
+    "total_tokens":  2547,
+    "prompt_tokens":  942,
+    "completion_tokens":  1605,
+    "total_cost":  0.0
+}

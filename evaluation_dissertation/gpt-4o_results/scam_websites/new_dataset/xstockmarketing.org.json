@@ -1,0 +1,9 @@
+{
+    "target_url": "https://xstockmarketing.org",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of a scam: it promotes risk-free gambling and easy wins, uses psychological triggers, lacks verifiable company information, has ambiguous privacy notation, and shows technical irregularities such as inaccessible WHOIS details and unresolved DNS records. These factors strongly suggest fraudulent activity."
+    }
+}

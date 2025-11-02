@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "http://blog.qa.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake/rogue investment platform (crowdfunding/investment scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Flagged — site advertises \u0027low minimum investments\u0027 and featured offerings with optimistic \u0027projected returns 30% in 12 months\u0027 (promotional projections). While small print disclaims guarantees, high projected returns are a red flag.",
+                                        "Financial Promises":  "Flagged — featured offerings show high return projections that may be unrealistic. No authoritative regulatory disclosures or verifiable investment track record present.",
+                                        "Psychological Tricks":  "Partially flagged — marketing emphasizes access to \u0027curated deals\u0027 and \u0027low minimums\u0027 (FOMO/appeal). No strong countdown/urgent text observed on sampled pages, but promotional tone exists.",
+                                        "Company Legitimacy":  "Flagged — domain is very new (registered 2024-03-05), WHOIS is privacy-protected, claimed address is generic without verification, and no clear regulatory license or registration details are provided.",
+                                        "Contact Info":  "Suspicious — email looks plausible (support@stockfund.co) and phone is a generic toll-free format (+1 800 ...). However, these can be spoofed or fabricated; no independent verification of phone/address found.",
+                                        "Website Quality":  "Mixed — site pages load and are styled, but testimonials appear generic/stock-image-like; blog subdomain variant in question (blog.qa.stockfund.co) returns 404, indicating inconsistent or incomplete infrastructure.",
+                                        "Credibility Signals":  "Flagged — no presence on major review sites (Trustpilot/BBB) or press; social accounts minimal; certificate from Let\u0027s Encrypt (normal for small sites) and wildcard exists but domain age and WHOIS privacy reduce credibility.",
+                                        "Payment methods":  "Not explicitly shown in extracted pages; no immediate evidence of unsafe payment channels, but lack of transparent payment/regulatory detail is concerning.",
+                                        "Presence/History":  "Flagged — new domain with scant third-party coverage or verifiable track record; few forum mentions only expressing skepticism."
+                                    }
+                     },
+    "total_tokens":  4301,
+    "prompt_tokens":  944,
+    "completion_tokens":  3357,
+    "total_cost":  0.0
+}

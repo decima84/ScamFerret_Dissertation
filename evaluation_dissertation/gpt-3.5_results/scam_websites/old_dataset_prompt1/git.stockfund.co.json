@@ -1,0 +1,9 @@
+{
+    "target_url": "http://git.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website lacks text content and hyperlinks, indicating a potential scam. This aligns with the characteristics of a scam website."
+    }
+}

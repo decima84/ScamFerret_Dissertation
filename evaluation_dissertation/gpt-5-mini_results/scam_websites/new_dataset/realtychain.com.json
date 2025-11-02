@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://realtychain.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2341,
+    "prompt_tokens":  822,
+    "completion_tokens":  1519,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is likely a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Site exhibits multiple scam indicators: (1) Uses psychological triggers (FOMO, promises of high ROI and \u0027exclusive deals\u0027); (2) Accepts unusual payment methods (crypto and wire transfers) instead of standard e-commerce processors; (3) Contact info is vague/placeholder-like (phone number appears generic, no verifiable physical address, and only an info@ email), and WHOIS uses privacy protection; (4) Company information is incomplete — team profiles lack verifiable social links and no corporate registration data; (5) Privacy policy is generic and not clearly dated; (6) Partner and social links are broken or missing; (7) Content includes outdated roadmap items and lacks signs of recent legitimate updates. These factors together indicate a high risk of fraudulent operation or a fake investment/marketplace site.\""
+}

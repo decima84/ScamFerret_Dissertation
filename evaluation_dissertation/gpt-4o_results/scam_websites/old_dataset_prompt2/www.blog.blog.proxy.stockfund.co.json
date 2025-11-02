@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.proxy.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unusually low prices and promises of free secret trading strategies.",
+            "Financial Promises": "Guaranteed high returns and unrealistic referral bonuses.",
+            "Psychological Tricks": "Use of urgency and exclusivity tactics ('Limited time only!').",
+            "Company Legitimacy": "No identifiable company name, fake contact information, Telegram invite.",
+            "Contact Info": "Odd inquiry email (support@stockscheme.biz) and phone number (+1-800-FAKE-NUMBER).",
+            "Website Quality": "Broken links and inconsistent hyperlinks.",
+            "Credibility Signals": "Domain registered anonymously, less than one month old.",
+            "Payment Methods": "Details not directly visible but likely unsafe based on site theme.",
+            "Presence/History": "Negative user feedback and absence of credible reviews."
+        }
+    }
+}

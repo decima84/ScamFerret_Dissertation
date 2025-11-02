@@ -1,0 +1,9 @@
+{
+    "target_url": "https://norwegianblockexchange.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://norwegianblockexchange.net is not a scam website based on the lack of scam characteristics in the content."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://the-bitcoinaussiesystem.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple scam characteristics: unrealistic financial claims such as 'Earn $1000 per day,' absence of legitimate company information, psychological manipulation triggers like urgency and life-changing promises, ambiguous payment methods focused on Bitcoin wallets, and warnings from search results, social media, and Reddit about fraudulent activity."
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "target_url": "https://earnio.se",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Financial Promises": "The website promises unrealistic returns on investment.",
+            "Company Legitimacy": "The company information is not verifiable.",
+            "Website Quality": "The website has spelling errors and outdated information.",
+            "Credibility Signals": "There are fake awards and unverifiable licenses mentioned."
+        }
+    }
+}

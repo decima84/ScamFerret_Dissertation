@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.blog.magento2.test.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic pricing and promotional offers promising high returns based on the amount invested.",
+            "Financial Promises": "Guaranteed and unrealistic returns on investments, including pyramid scheme-like incentives.",
+            "Psychological Tricks": "Use of urgency, fear of missing out, and secret methods to entice users.",
+            "Company Legitimacy": "No legitimate company information, privacy-redacted registrant details, and invitations to Telegram for exclusive tips.",
+            "Contact Info": "No appropriate contact email or business phone number listed.",
+            "Website Quality": "Grammar errors in content, absence of hyperlinks, and inconsistent website structure.",
+            "Credibility Signals": "Domain is relatively new and registrant identity is hidden, further raising suspicions.",
+            "Payment Methods": "Uncommon or unsafe payment methods emphasized in promotional text.",
+            "Presence/History": "No links, reviews, or evidence of legitimacy found during analysis."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam indicators: unusually low prices and unrealistic promises (Pricing & Offers), guaranteed returns and psychological tricks like urgency and exclusivity (Financial Promises, Psychological Tricks), hiding registrant identity and inviting users to Telegram (Company Legitimacy), odd email and phone number (Contact Info), broken links and inconsistent information (Website Quality), flagged as scam by Reddit and X/Twitter users (Presence/History), unsafe payment methods (Payment Methods)."
+    }
+}

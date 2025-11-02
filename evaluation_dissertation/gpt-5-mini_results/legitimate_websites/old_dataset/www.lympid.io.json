@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.lympid.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a SaaS enterprise product (AI assistant) rather than a shopping storefront. The page is reachable (HTTP 200), contains coherent marketing copy and product documentation, links to privacy policy and terms, and includes company social profiles (LinkedIn, Twitter). SSL certificate is valid and issued to the domain. WHOIS shows a relatively recent registration with privacy protection (common for startups) and hosting on reputable infrastructure. No unusually low/free pricing claims, no unrealistic money promises, no handling of unrelated consumer products, no inappropriate contact (no suspicious payment methods or absent terms), and search results show legitimate references. While the domain is relatively new and WHOIS is privacy-protected, these facts alone do not meet the scam characteristics provided."
+                     },
+    "total_tokens":  2386,
+    "prompt_tokens":  823,
+    "completion_tokens":  1563,
+    "total_cost":  0.0
+}

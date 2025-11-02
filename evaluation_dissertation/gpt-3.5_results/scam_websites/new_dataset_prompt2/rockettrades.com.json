@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rockettrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://rockettrades.com provides detailed information about stock futures research and analysis services, mentions regulatory compliance with SEBI, and offers fee-only services. It does not exhibit any characteristics of a scam website."
+    }
+}

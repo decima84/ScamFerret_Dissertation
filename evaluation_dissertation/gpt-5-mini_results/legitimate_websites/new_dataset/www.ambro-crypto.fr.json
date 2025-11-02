@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.ambro-crypto.fr",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unusually high guaranteed returns (e.g., 30% per month) and uses urgent, emotion-targeting language; domain is very new (registered 2024-01-10) with registrant privacy enabled and no verifiable company information; contact details are limited to a generic support email and non-credible social links; payments are requested in cryptocurrency wallet addresses (unusual, irreversible payment methods); privacy/terms pages are vague and not updated; limited or negative search presence and forum mentions label it suspicious. These match multiple scam characteristics: 1 (claims of free/unusually favorable returns), 2 (claims of impossible amounts), 3 (psychological targeting), 4 (no real company info), 5/8 (handling crypto payments rather than normal business methods), 7/9 (ambiguous privacy, recent dates)."
+                     },
+    "total_tokens":  2015,
+    "prompt_tokens":  825,
+    "completion_tokens":  1190,
+    "total_cost":  0.0
+}

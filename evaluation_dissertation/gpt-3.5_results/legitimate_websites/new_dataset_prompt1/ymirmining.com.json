@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ymirmining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "There are no clear indicators of a scam present based on the information available on the website. The website provides detailed information about the company, their services, mission, values, projects, and contact information."
+    }
+}

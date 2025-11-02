@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nexacryptogroup.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website uses psychological targeting language, has inconsistencies in company location (UK address with Iceland registrant), newly registered domain (August 2023), generic contact details not appropriate for business use, and lacks transparency regarding customer privacy and payment security policies. These factors align with common scam website traits."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://relayprime.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is recently registered with WHOIS privacy and a short domain age; website content is generic with unusually strong discount marketing (\u0027limited time\u0027, \u0027only a few left\u0027), product descriptions appear stock/generic, and prices are aggressively low compared with claimed \u0027compare at\u0027 prices. Contact details lack a verifiable business address (only a generic support email and toll-free number), privacy policy is generic and sparse, payment options include unusual methods (Bitcoin) alongside typical cards which is often used by scams, there are few or no external reviews or authoritative mentions, hosting and SSL are recently issued and non-differentiating, and DNS/WHOIS show privacy/short-term setup. These characteristics match multiple scam indicators: unusually low prices/urgent pressure, ambiguous company information, unusual payment option, vague privacy notation, and recent/opaque registration."
+                     },
+    "total_tokens":  2109,
+    "prompt_tokens":  821,
+    "completion_tokens":  1288,
+    "total_cost":  0.0
+}

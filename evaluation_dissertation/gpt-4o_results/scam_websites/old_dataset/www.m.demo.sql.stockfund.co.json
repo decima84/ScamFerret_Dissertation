@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of scam sites: unusually high monetary claims ($10,000 instantly), targeting psychological weaknesses (free sign-ups), ambiguous privacy notations, inappropriate contact information (demo123@gmail.com), links to suspicious domains (fakecompany.info), newly registered domain with no organization details, suspicious DNS configurations, and user reports on Reddit confirming it as a scam."
+    }
+}

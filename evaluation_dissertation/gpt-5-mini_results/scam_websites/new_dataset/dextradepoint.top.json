@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://dextradepoint.top",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (crypto investment/exchange scam)",
+                         "reason":  "Newly registered domain with privacy-protected WHOIS; unrealistic \u0027guaranteed 20% APY\u0027 and free airdrop claims (targets greed); psychological triggers like referral commissions; vague/fake company address and no named team; minimal ambiguous privacy policy; only domain email and Telegram contact, no verifiable business registration or phone; no third-party reviews or social proof; unclear payment/deposit details. These match multiple listed scam characteristics (1,2,3,4,6,7,8,9).",
+                         "result":  true
+                     },
+    "total_tokens":  3548,
+    "prompt_tokens":  822,
+    "completion_tokens":  2726,
+    "total_cost":  0.0
+}

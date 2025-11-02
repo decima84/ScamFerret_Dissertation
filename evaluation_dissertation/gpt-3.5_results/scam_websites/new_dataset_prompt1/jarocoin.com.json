@@ -1,0 +1,9 @@
+{
+    "target_url": "https://jarocoin.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website content contains promises of guaranteed returns and investment opportunities, which are characteristics of a potential scam website. Additionally, the WHOIS information shows the domain was created in 2017, adding to the suspicion of the website being a scam."
+    }
+}

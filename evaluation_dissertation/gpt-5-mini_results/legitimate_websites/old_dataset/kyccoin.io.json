@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://kyccoin.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site promotes a new crypto token presale with typical scam indicators: unusually high/guaranteed returns and \u0027free tokens\u0027 claims (characteristics 1 and 2), marketing urgency targeting psychological weaknesses (3), WHOIS privacy and no verifiable company or physical address (4), site handles crypto token sales rather than normal e-commerce goods (5), only generic contact email and no business phone (6), privacy policy present but sparse/ambiguous (7), payment via wallet/crypto rather than common methods (8), and very recent domain registration with little external validation or updates (9). These combined point to a high likelihood of scam or fraudulent token sale.",
+                         "result":  false
+                     },
+    "total_tokens":  2058,
+    "prompt_tokens":  822,
+    "completion_tokens":  1236,
+    "total_cost":  0.0
+}

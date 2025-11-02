@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinbrain.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website exhibits characteristics such as financial promises, psychological tricks, lack of company legitimacy, and offering free access to tools without verifiable information, indicating it may be a scam."
+    }
+}

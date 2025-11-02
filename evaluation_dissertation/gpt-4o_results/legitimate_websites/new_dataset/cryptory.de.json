@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptory.de",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page comes across as trustworthy since it avoids aggressive calls for immediate action."
+                     }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://trijo.co appears to be a legitimate cryptocurrency exchange platform based in Sweden. There are no clear indications of scam characteristics based on the extracted text and WHOIS information. The website seems to offer various cryptocurrencies for trading and investment, and it is registered with the relevant authorities."
+    }
+}

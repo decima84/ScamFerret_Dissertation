@@ -1,0 +1,9 @@
+{
+    "target_url": "https://lv-ex.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency exchange scam",
+        "reason": "The website displays unprofessional contact information, lacks details on payment methods, and relies on non-standard communication channels like Telegram."
+    }
+}

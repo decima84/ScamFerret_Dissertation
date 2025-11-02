@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://altairtech.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2718,
+    "prompt_tokens":  943,
+    "completion_tokens":  1775,
+    "total_cost":  0.0
+}

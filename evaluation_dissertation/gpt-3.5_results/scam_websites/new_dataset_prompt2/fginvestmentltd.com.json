@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://fginvestmentltd.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site\n- reason: The analysis of the domain through WHOIS information showed that the domain was created recently in 2021 and the registrant details are obscured",
+                         "reason":  null
+                     }
+}

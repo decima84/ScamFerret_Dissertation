@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.sesterce.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or free promises found. Financial Promises: No guaranteed returns, pyramid/referral schemes, or investment-return promises tied to recruitment. Psychological Tricks: No urgent \u0027act now\u0027 or FOMO language detected. Company Legitimacy: Website lists team/partners, links to a custodial partner, and has social profiles; no obvious fake company claims. Contact Info: Contact page exists; no odd phone numbers displayed; email is via contact form, reasonable for fintech. Website Quality: Professional copy, legal/terms/privacy pages present, no glaring spelling or broken links observed. Credibility Signals: Domain created in 2021, TLS certificates valid, LinkedIn and press mentions found; WHOIS uses privacy protection which is common for companies but noted. Payment methods: Not shown on front page; nothing unsafe is advertised. Presence/History: Site and company appear in industry press and LinkedIn; absence of scam reports in top searches. Overall, indicators point to a legitimate startup fintech marketplace rather than a scam. Flagged notes: WHOIS uses privacy protection (minor flag), limited third-party reviews (site is relatively new/small), and lack of visible phone/address (common for modern fintech but worth verifying)."
+                     },
+    "total_tokens":  2393,
+    "prompt_tokens":  944,
+    "completion_tokens":  1449,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "\\\\https://durangomerchantservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a merchant services/payment processing business site offering standard payment solutions and contact information. It does not advertise unusually low/free prices, make impossible money claims, use high-pressure psychological tactics, or sell unrelated consumer products. Contact phone is a local number and a privacy policy is present. WHOIS shows domain privacy and the TLS certificate is from Let\u0027s Encrypt (common for legitimate small sites), and there are directory listings for the business. No complaints or scam reports were found. Overall, the site lacks the listed scam characteristics and appears legitimate."
+                     },
+    "total_tokens":  2225,
+    "prompt_tokens":  825,
+    "completion_tokens":  1400,
+    "total_cost":  0.0
+}

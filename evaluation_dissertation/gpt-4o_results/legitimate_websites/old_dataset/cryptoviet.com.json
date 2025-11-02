@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoviet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website 'CryptoViet' provides information about cryptocurrency, blockchain technology, and decentralized finance. It lacks any characteristics of scam websites such as unrealistic monetary claims, manipulative texts, or unusual payment methods. WHOIS data confirms the domain is registered and maintained by a reputable registrar. The content on the site is regularly updated and focuses on technology and finance."
+    }
+}

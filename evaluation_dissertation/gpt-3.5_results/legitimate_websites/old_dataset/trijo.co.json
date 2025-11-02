@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://trijo.co does not exhibit any characteristics typically associated with scam websites. It is a cryptocurrency trading platform based in Sweden, mentioning registration with the Swedish Financial Supervisory Authority (Finansinspektionen)."
+    }
+}

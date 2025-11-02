@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1770,
+    "prompt_tokens":  824,
+    "completion_tokens":  946,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is a scam (result True) — It\u0027s a fake/demo shopping/investment scam site.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The page is a demo/staging subdomain with generic/sample content that makes unrealistic financial claims (e.g., extremely high returns, \u0027free\u0027 reports), uses psychological CTAs urging quick action, lacks verifiable company information or authoritative contact details (WHOIS privacy, no corporate address), contains ambiguous privacy text and placeholder terms, and shows recent registration and limited certificate history — all consistent with scam characteristics (1,2,3,4,7,9). Although no direct unusual payment methods were observed, the overall indicators support treating the site as fraudulent or untrustworthy.\""
+}

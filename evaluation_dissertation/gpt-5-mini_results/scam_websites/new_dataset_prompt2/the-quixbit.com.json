@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://the-quixbit.com/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2315,
+    "prompt_tokens":  944,
+    "completion_tokens":  1371,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The website https://the-quixbit.com/ appears to be a small personal or technology blog (WordPress) rather than an e-commerce or investment site. Based on the content and checks, there are no indicators of a scam of the \"fake shopping site\" type. It does not offer products, pricing, financial promises, referral schemes, or payment methods. The site is reachable (HTTP 200), uses a valid Let\u0027s Encrypt certificate, and the domain was registered in 2020. WHOIS is privacy-protected. No contact info or company details are present on the front page, which is a minor legitimacy concern but common for small blogs. No urgency/psychological tricks, no fake awards or customer reviews, and no suspicious payments. Therefore this URL is not a scam shopping site.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusual prices or claims of free items detected (no e-commerce present). Financial Promises: No investment, financial returns, or referral schemes found. Psychological Tricks: No urgency, scarcity, or \u0027secret method\u0027 language detected. Company Legitimacy: Domain registered in 2020; WHOIS is privacy-protected (registrant hidden) which is a minor concern but common for personal blogs. No company address or phone on site. Contact Info: No visible business phone/email on homepage; only WordPress footer. Website Quality: Appears to be a basic WordPress blog; content present, no major broken links visible; editorial quality seems acceptable. Credibility Signals: No fake awards or obvious false claims; site has a valid SSL certificate issued by Let\u0027s Encrypt. Payment methods: No payment methods or pricing plans present. Presence/History: Limited web presence beyond its own posts; no scam reports found. Overall assessment: site is a small tech blog, not a fake shopping/scam site.\""
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://test.info.stockfund.co",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website displays unusually high returns and guarantees profits (Characteristic 2), offers free registration (Characteristic 1), has vague privacy information (Characteristic 7), mentions non-existent companies (Characteristic 4), uses unusual payment methods like cryptocurrency only (Characteristic 8), and has broken links and no references to legitimate resources (Characteristic 3). WHOIS and DNS records further support suspicion with anonymous registration and hosting on low-reputation servers."
+                     }
+}

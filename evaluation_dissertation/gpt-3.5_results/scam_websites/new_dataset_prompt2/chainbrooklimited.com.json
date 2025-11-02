@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://chainbrooklimited.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "While the website does not show clear signs of being a scam based on the characteristics provided, it is important to note that the promises of high returns and the lack of specific company information raise red flags. Therefore, further investigation and due diligence are recommended before considering any investment with this platform."
+}

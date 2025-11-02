@@ -1,0 +1,9 @@
+{
+    "target_url": "https://miningfarmltd.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website makes unrealistic claims of high returns across multiple sectors, lacks detailed company information, and uses psychological tactics to attract users, indicating it may be a scam."
+    }
+}

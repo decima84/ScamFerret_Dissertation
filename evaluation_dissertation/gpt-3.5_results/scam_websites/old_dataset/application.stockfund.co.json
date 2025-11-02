@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://application.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Financial Promises\n    - reason: The website http://application.stockfund.co exhibits characteristics of a scam website based on the unrealistic financial promises it makes. The website may be promoting stock funds with guaranteed or unrealistic returns",
+                         "reason":  null
+                     }
+}

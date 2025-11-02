@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://goexme.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site displays multiple scam indicators: (4) no verifiable company information or team details and use of WHOIS privacy; (3) marketing language exploiting FOMO and promising unusually high yields or exclusive token access; (6) no business email or phone—support is via Telegram; (7) privacy policy is generic and lacks detailed protections or contacts; (8) payment/interaction relies solely on crypto wallets (direct on-chain interactions) which, combined with anonymity, increases risk; additional red flags: very recent domain registration, hosted on generic cloud services, minimal social proof and no reputable third-party mentions. These factors together indicate high risk of being a fraudulent/rogue crypto project (common rug-pull/exit-scam behavior)."
+                     },
+    "total_tokens":  2371,
+    "prompt_tokens":  822,
+    "completion_tokens":  1549,
+    "total_cost":  0.0
+}

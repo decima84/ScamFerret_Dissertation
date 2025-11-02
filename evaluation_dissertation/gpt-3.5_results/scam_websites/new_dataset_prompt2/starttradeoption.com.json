@@ -1,0 +1,9 @@
+{
+    "target_url": "https://starttradeoption.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website displays unrealistic financial promises, hides its true identity in WHOIS, has odd contact information, and features generic testimonials."
+    }
+}

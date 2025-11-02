@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elementscapital.us",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: claims involvement in unrelated industries, unprofessional contact details, ambiguous privacy notations, hyperlinks to unrelated domains, and outdated information. Additionally, DNS records are missing or misconfigured."
+    }
+}

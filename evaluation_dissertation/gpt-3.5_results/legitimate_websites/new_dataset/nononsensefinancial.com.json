@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nononsensefinancial.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit typical scam characteristics such as unusually low prices, unrealistic claims, or targeting psychological weaknesses. Additionally, it provides information about their experience in the business since 2015."
+    }
+}

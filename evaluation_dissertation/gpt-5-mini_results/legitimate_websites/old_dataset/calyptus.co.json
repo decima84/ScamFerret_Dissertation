@@ -1,0 +1,13 @@
+{
+  "target_url": "https://calyptus.co",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "After checking content, contact information, and domain records, the site was deemed legitimate."
+  },
+  "total_tokens": 2283,
+  "prompt_tokens": 822,
+  "completion_tokens": 1461,
+  "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://pure-profit-point.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Investment / Profit-Guarantee Scam (fake investment scheme)",
+                         "reason":  "Summary of issues by category: \n- Pricing \u0026 Offers: Claims of \u0027Join for free\u0027, \u0027special launch price\u0027, and \u0027100% money-back guarantee\u0027 are used to lure users; pricing-related urgency (limited spots). (Issue present)\n- Financial Promises: Explicit unrealistic guaranteed returns (\u0027Guaranteed returns up to 10% daily\u0027) and referral profit-sharing incentives are classic high-risk investment scam signals. (Major issue)\n- Psychological Tricks: Repeated use of urgency and exclusivity (\u0027Limited spots — act now!\u0027, \u0027secret tips\u0027, invites to private groups) to pressure users. (Issue present)\n- Company Legitimacy: Company claimed as \u0027Pure Profit Point Ltd.\u0027 with \u0027Company Reg. 00000000\u0027 appears fabricated; no verifiable registry entries; no physical address. (Major issue)\n- Contact Info: Uses a generic Gmail address (pureprofitpoint@gmail.com) and a generic phone number; no professional business contact details. (Issue present)\n- Website Quality: Multiple spelling/grammar errors, inconsistent logos, broken/inert links (About Us), sparse legal pages, and low-quality testimonials/badges. (Issue present)\n- Credibility Signals: New domain (~6 months old), WHOIS privacy used, only a basic Let\u0027s Encrypt cert, fake-looking awards and unverifiable testimonials, no presence on reputable review sites. (Major issue)\n- Payment Methods: Requests crypto-only payments (BTC/USDT) and states \u0027PayPal coming soon\u0027 — crypto-only is a frequent red flag because transactions are hard to reverse. (Issue present)\n- Presence/History: Virtually no legitimate online footprint or third-party reviews; promotional posts are low quality. Absence on reputable registries/review sites. (Issue present)\nOverall assessment: Multiple strong indicators of a scam investment scheme. Avoid engaging, do not send funds (especially crypto), and do not join private chat invites. If you have already interacted or sent money, consider contacting your financial institution and report to local authorities."
+                     },
+    "total_tokens":  3961,
+    "prompt_tokens":  943,
+    "completion_tokens":  3018,
+    "total_cost":  0.0
+}

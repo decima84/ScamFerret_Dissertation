@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptowilow.online",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website displays characteristics such as unrealistic returns, psychological targeting, lack of company information, non-standard payment methods, and vague privacy policies, indicating it is likely a scam."
+    }
+}

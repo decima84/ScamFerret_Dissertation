@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://crypto-highschool.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website focuses on cryptocurrency trading education and coaching. The claims are not overly exaggerated or impossible, and there is no evidence of unusually low prices, problematic payment methods, or non-existent companies. WHOIS data indicates the domain is registered and maintained properly. Privacy protection is in place, but this is not inherently suspicious."
+                     }
+}

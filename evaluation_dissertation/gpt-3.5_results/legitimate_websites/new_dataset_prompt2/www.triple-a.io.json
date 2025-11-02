@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.triple-a.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.triple-a.io does not exhibit any of the characteristics of a scam website. It provides information about the company, their services, licensing details, and contact information. The website seems to be legitimate."
+    }
+}

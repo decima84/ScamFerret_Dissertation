@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://calyptus.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2404,
+    "prompt_tokens":  943,
+    "completion_tokens":  1461,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, the site is highly suspicious and likely a scam (fake shopping site). It exhibits multiple scam characteristics: urgency/psychological pressure (countdown timers, limited stock), promotional pricing and bundle offers with \"free shipping\" and low prices, unverifiable claims (\"clinically tested\", \"doctor recommended\") without citations, vague or proxy WHOIS ownership and very recent domain registration, minimal company contact details with possible placeholder phone/address, standard DV TLS certificate only, lack of credible third-party reviews or presence on review sites, and low-quality signals (minor grammar errors, inconsistent/missing social links). Payment methods list common cards and PayPal but verification is limited; presence of urgency and low prices plus privacy-protected WHOIS and new domain strongly indicate a fraudulent shopping site or at least highly untrustworthy.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: multiple unusually low bundle prices and claims of free shipping and limited-time discounts with countdown timers (flagged). Financial Promises: N/A (not investment), but uses promotional pricing (flagged). Psychological Tricks: strong urgency cues—countdown timers, \u0027limited stock\u0027, \u0027hurry\u0027 messages (flagged). Company Legitimacy: WHOIS shows privacy-protected registrant and very recent creation date; vague footer address and potential placeholder phone number (flagged). Contact Info: uses a generic support email and a dubious/placeholder phone number; no verifiable corporate contact (flagged). Website Quality: minor spelling/grammar issues, sparse \u0027about\u0027 content, inconsistent/broken or low-quality social links and trust badges (flagged). Credibility Signals: fake/unverified claims (doctor recommended, clinically tested) without citations, no credible external reviews, new domain age, privacy-protected WHOIS (flagged). Payment methods: shows common card logos and PayPal, but no verifiable payment processor details (caution). Presence/History: little to no presence on trusted review sites or forums; few social signals (flagged). Overall, multiple high-risk indicators consistent with a fake shopping site scam.\""
+}

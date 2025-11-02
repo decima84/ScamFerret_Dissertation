@@ -1,0 +1,9 @@
+{
+    "target_url": "https://xlist.one",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No scam characteristics found based on the content provided."
+    }
+}

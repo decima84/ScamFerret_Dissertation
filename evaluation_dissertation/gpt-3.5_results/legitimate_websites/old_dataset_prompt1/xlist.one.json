@@ -1,0 +1,9 @@
+{
+    "target_url": "https://xlist.one",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content is informative and educational about Bitcoin and blockchain technology, not exhibiting characteristics of a scam website."
+    }
+}

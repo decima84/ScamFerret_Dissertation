@@ -1,0 +1,9 @@
+{
+    "target_url": "http://passport.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The lack of text and hyperlinks on the website, combined with the redacted registrant information in the WHOIS data, suggests that the website http://passport.stockfund.co is likely a fake shopping site."
+    }
+}

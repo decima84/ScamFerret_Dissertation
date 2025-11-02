@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://growbtc.us.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Investment scam\n- reason: The website makes unrealistic financial promises",
+                         "reason":  null
+                     }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalmining-vault.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam: Pricing \u0026 Offers: site advertises unusually high, guaranteed returns (e.g., small investment promises large daily returns), urgent limited-time language, and \u0027join now\u0027 pressure. Financial Promises: explicit guaranteed/high-yield returns and referral/earn promises typical of crypto cloud-mining scams. Psychological Tricks: uses urgency (\u0027Only a few spots left\u0027), FOMO and guaranteed language. Company Legitimacy: registrant info is privacy-protected; domain is very new and site content lists a generic/fake address and only a Telegram contact which is commonly used by scams. Contact Info: uses a generic Gmail address and an odd phone number format. Website Quality: grammar issues, short/poorly-detailed terms/privacy pages, badges/images that do not link to verifiable authorities. Credibility Signals: fake/unverifiable badges and testimonials, no presence on reputable review sites, certificate and domain are newly issued. Payment methods: asks for crypto deposits to wallet addresses (irreversible, unsafe for disputed transactions). Presence/History: minimal external mentions and no trustworthy reviews. DNS hosting on cloud provider with other similar domains on same IP strengthens suspicion. All factors together indicate this is a fraudulent cloud-mining/investment site and should be treated as a scam."
+                     },
+    "total_tokens":  2485,
+    "prompt_tokens":  945,
+    "completion_tokens":  1540,
+    "total_cost":  0.0
+}

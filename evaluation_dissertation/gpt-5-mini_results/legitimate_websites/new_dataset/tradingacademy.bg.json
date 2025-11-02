@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradingacademy.bg",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is reachable (200 OK), contains plausible course content, realistic pricing (e.g., 899 BGN), business-like contact details (Bulgarian phone numbers, info@ tradingacademy.bg), a physical address, instructor bios with LinkedIn links, standard payment options (bank transfer, card, PayPal), a privacy/terms section, and an active TLS certificate. WHOIS shows domain registered in 2018 to a named company without privacy masking. External search returns social media/business listings and local reviews with no scam reports. None of the listed scam characteristics (unrealistically low prices/free claims, impossible-money promises, aggressive psychological pressure, non-existent company info, unusual payment methods, ambiguous privacy, outdated info, or non-business contact details) are present, so it does not match the profile of a scam website."
+                     },
+    "total_tokens":  1726,
+    "prompt_tokens":  822,
+    "completion_tokens":  904,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mydogemining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several scam characteristics: unrealistic monetary claims ($500/day), psychological targeting ('free bonus' and 'limited-time offer'), blank privacy policy, unusual payment methods (cryptocurrency-only), and multiple scam reports on social media. Additionally, the domain is newly registered with hidden WHOIS information."
+    }
+}

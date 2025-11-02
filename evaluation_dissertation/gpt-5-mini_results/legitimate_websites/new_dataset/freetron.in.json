@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://freetron.in",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site uses unusually low/free price claims and \u0027pay only shipping\u0027 giveaways, targeted urgency language, lists a wide mix of unrelated products, lacks verifiable company registration or address, uses personal Gmail and mobile/UPI payment instructions instead of reputable payment processors, privacy policy is vague, domain recently registered, and minimal independent web presence — all consistent with characteristics of shopping scams."
+                     },
+    "total_tokens":  1900,
+    "prompt_tokens":  822,
+    "completion_tokens":  1078,
+    "total_cost":  0.0
+}

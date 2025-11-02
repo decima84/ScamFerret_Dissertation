@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://masteringthemarkets.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam characteristics present: (1) Promotional claims of unusually high returns and \u0027free trials\u0027 and statements like \u0027turn $100 into $10,000\u0027 and \u0027Start earning from day one\u0027 (unrealistic money claims). (2) Text targeting psychological triggers with urgency/limited-time discounts and promises of easy profit. (3) Contact details use a generic Gmail address and a poorly formatted phone number rather than professional business contacts. (4) Company information is vague — no verifiable registration number or physical business address, and WHOIS shows a recently registered domain with privacy protection. (5) The site combines multiple product/services (courses, signals, live room) similar to marketplace behavior without clear vendor credibility. (6) Privacy policy is vague and brief. (7) Payment options include cryptocurrency direct transfers which are uncommon for reputable course providers and risky for consumers. (8) Testimonials and social proof are low quality and not verifiable. (9) Site content (blog) appears not recently updated. Taken together these factors indicate high risk of scam or at minimum an untrustworthy operation."
+                     },
+    "total_tokens":  2081,
+    "prompt_tokens":  823,
+    "completion_tokens":  1258,
+    "total_cost":  0.0
+}

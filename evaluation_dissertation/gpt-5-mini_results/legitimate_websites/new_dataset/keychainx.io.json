@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://keychainx.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2297,
+    "prompt_tokens":  822,
+    "completion_tokens":  1475,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, keychainx.io shows multiple high-risk indicators consistent with a scam site (specifically a fake NFT shopping/minting site). I assess this URL as a scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam characteristics present: (1) Claims of \u0027free mint\u0027 and \u0027limited edition worth $200 for free\u0027 — unusually low / free price claims; (2) Promises of high-value items for minimal payment (only gas fees) and scarcity/urgency messaging to exploit psychological FOMO; (3) Targeted psychological text (countdowns, \u0027only 100 left\u0027, \u0027exclusive\u0027, \u0027whitelist\u0027) to pressure quick action; (4) No verifiable company information or physical address; WHOIS shows recent registration with privacy protection; (5) Site handles NFT minting like common e-commerce but lacks reputable marketplace links or audits; (6) Contact email is a generic Gmail (keychainx@gmail.com) and only Telegram for support — not appropriate for legitimate business operations; (7) Privacy notice is short/ambiguous and legal info is minimal; (8) Payment via wallet approvals (crypto) which are common in scams and lacks alternative trusted payment methods; (9) Footer shows \u0027© 2023\u0027 though domain created in 2024 — site information not reliably updated. Additional technical signals: recent registration, privacy-protected WHOIS, Cloudflare proxying, no independent reviews or reputable third-party validation. Together these indicate high risk of scam—users should avoid connecting wallets or approving transactions on this site.\""
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bestcripto.xyz",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong scam indicators match the provided characteristics: (1) The site advertises unusually large and \u0027free\u0027 cryptocurrency giveaways (unusually low cost / free claims). (2) It promises guaranteed payouts (an unrealistic amount of money, e.g., 0.5 BTC for free). (3) Content uses urgency and psychological triggers (\u0027Limited Time\u0027, \u0027Only for first 100 visitors\u0027) to pressure visitors. (4) The domain is privacy-registered with no legitimate company information and no verifiable business presence. (5) It mimics a service (crypto distribution) that legitimate exchanges handle; it also pushes external survey/offer pages rather than selling real products. (6) Contact details are an unprofessional Gmail address and only a Telegram handle (not appropriate business contact). (7) The privacy notice is minimal and ambiguous. (8) There are no normal payment flows because the scheme requires \u0027human verification\u0027 redirects to third-party survey/offer sites (unusual and suspicious payment/verification methods). (9) The site was recently registered and uses short-lived certificates and generic hosting; footer dates and content appear inconsistent. Additionally, external searches show warnings and no credible reviews. All indicators align with a giveaway/offer scam designed to harvest data or trick users into offers—thus it is fraudulent."
+                     },
+    "total_tokens":  2021,
+    "prompt_tokens":  822,
+    "completion_tokens":  1199,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://maticwealth.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site promises unrealistically high returns (up to 120% APY), uses urgency/FOMO language, lacks verifiable company registration or physical address, provides only a Gmail and Telegram for contact, accepts crypto-only payments (irreversible), has vague privacy/terms, and shows minimal external reputation or audits — matching multiple listed scam characteristics (2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  3639,
+    "prompt_tokens":  821,
+    "completion_tokens":  2818,
+    "total_cost":  0.0
+}

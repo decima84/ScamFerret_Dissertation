@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitpapa.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Assessment based on multiple red flags across stated scam characteristics: 1) Pricing \u0026 Offers: Offers unrealistic guaranteed returns and unusually high daily percentage profits (flags present). 2) Financial Promises: Explicit guaranteed/too-good-to-be-true returns and investment plans tied to deposit size and duration (flags present). 3) Psychological Tricks: Uses urgency language (\u0027limited spots\u0027, \u0027limited time offer\u0027) and invites to private Telegram signals to pressure users (flags present). 4) Company Legitimacy: Minimal or fake company information, no verifiable registration, WHOIS is privacy-protected and domain is recently registered (flags present). 5) Contact Info: Uses generic Gmail address and vague/odd phone formatting; no legitimate business contact details (flags present). 6) Website Quality: Spelling/grammar issues, generic badges, inconsistent branding and some broken links (flags present). 7) Credibility Signals: Fake awards and testimonials, absence from reputable review sites, recent domain age inconsistent with claims (flags present). 8) Payment methods: Requests cryptocurrency deposits and wallet transfers (unsafe/non-reversible; flag). 9) Presence/History: Little to no credible history or third-party reviews; scattered warnings on forums (flag). Combined, these indicators strongly suggest a fraudulent investment/scam site; avoid depositing funds or providing personal information."
+                     },
+    "total_tokens":  2102,
+    "prompt_tokens":  943,
+    "completion_tokens":  1159,
+    "total_cost":  0.0
+}

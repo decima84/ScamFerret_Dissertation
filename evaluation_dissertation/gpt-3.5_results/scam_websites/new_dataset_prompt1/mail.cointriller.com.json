@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://mail.cointriller.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n    - reason: The website is flagged as suspicious due to the non-existent page (404 status code)",
+                         "reason":  null
+                     }
+}

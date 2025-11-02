@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://effortelinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2558,
+    "prompt_tokens":  824,
+    "completion_tokens":  1734,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, this site is a scam (False legitimate). The site displays multiple red flags consistent with a fake investment/shopping scam.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple strong indicators of a fraudulent investment site: 1) The site promises unusually high returns (\u00273% daily\u0027, \u00275% daily\u0027) and \u0027Guaranteed profits\u0027—unrealistic financial claims (characteristic 2). 2) Text uses psychologically targeted appeals like \u0027instant withdrawals\u0027, \u0027risk-free\u0027, and referral bonuses to stimulate urgency/greed (characteristic 3). 3) No verifiable company information or registration details; WHOIS shows privacy-protected registrant and recent registration date (2023) indicating possible anonymity and lack of legitimate company identity (characteristic 4 \u0026 9). 4) The site handles financial investments/crypto payments directly and requires cryptocurrency/manual transfers rather than standard regulated payment processors (characteristic 5 \u0026 8). 5) Contact uses a generic Gmail address (effortel2023@gmail.com) and a simple phone link; no corporate email or verifiable business phone—unprofessional contact channels (characteristic 6). 6) Privacy and terms pages are minimal and ambiguous; no robust privacy protections, no DMARC/SPF for mail—privacy and trust signals are weak (characteristic 7). 7) Hosting on a recent domain, DigitalOcean droplet with privacy WHOIS and Let’s Encrypt cert are common in quickly created scam sites. 8) Sparse web footprint and lack of independent reviews or verifiable trust signals completes the pattern. Taken together these meet multiple listed scam characteristics, so mark as a scam.\""
+}

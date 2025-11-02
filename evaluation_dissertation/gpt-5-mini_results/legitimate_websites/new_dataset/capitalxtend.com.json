@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://capitalxtend.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (4) WHOIS registrant is privacy-protected (no transparent company registration), (7) site shows minimal regulatory detail (logos only) with no license numbers and no clear registration on FCA/CySEC/ASIC registers, (6) contact is a generic support@ email and phone numbers only (no verifiable corporate filings), (1) promotional claims (very high leverage up to 1:500 and marketing language like \u0027award winning\u0027) that can target psychological weaknesses, (8) accepts crypto payments (common in scam brokers), (9) site content not recently updated (footer ©2022, blog posts 2021–2022), and user reports found online (reviews and social posts) alleging withdrawal problems and account freezes — consistent with scam broker behavior. The site is reachable and uses a valid Let\u0027s Encrypt certificate, but that alone does not indicate legitimacy. These factors together indicate a likely fraudulent site."
+                     },
+    "total_tokens":  3518,
+    "prompt_tokens":  822,
+    "completion_tokens":  2696,
+    "total_cost":  0.0
+}

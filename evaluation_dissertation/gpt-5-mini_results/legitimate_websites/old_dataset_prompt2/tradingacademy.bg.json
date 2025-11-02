@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://tradingacademy.bg",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2266,
+    "prompt_tokens":  943,
+    "completion_tokens":  1323,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence, tradingacademy.bg appears to be a legitimate-looking education/training website rather than an obvious scam. It is reachable (200 OK), has a valid TLS certificate, an established domain (registered ~2021) with WHOIS registrant details that are not hidden, provides contact email and phone, and shows social media presence. However, there are some potential red flags to watch for: the site uses psychological triggers (free webinars, \"start with a free demo\"), invites users to join Telegram (external chat invitations can be used in scams), and makes promotional claims about profit potential which are common in trading-related promotions and can be risky. There are limited independent third-party reviews, which reduces external credibility but does not prove it is a scam. No evidence of guaranteed unrealistic financial returns, pyramid schemes, or requests for unsafe payment methods were observed on the main pages.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: Offers free webinars and demo — promotional but not unusually low prices; Financial Promises: marketing mentions profit potential but no clear guaranteed or pyramid-style returns observed; Psychological Tricks: uses free webinar/demo and urgency-style marketing (minor red flag); Company Legitimacy: WHOIS shows domain registered since 2021 with registrant details in Bulgaria (not hidden); Contact Info: valid business email and Bulgarian phone present; Website Quality: site is functional, TLS certificate valid, minor language issues but generally coherent; Credibility Signals: limited independent third-party reviews (few external mentions), but no clear fake awards or fabricated licenses detected; Payment methods: no unusual or unsafe payment methods visible on main pages; Presence/History: relatively young (~4 years) and limited reviews, which is a cautionary signal. Overall, insufficient evidence to label the site as a scam, but exercise caution with any financial training products and verify instructors and payment terms before purchasing.\""
+}

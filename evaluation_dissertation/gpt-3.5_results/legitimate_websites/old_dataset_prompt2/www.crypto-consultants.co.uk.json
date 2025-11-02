@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.crypto-consultants.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://www.crypto-consultants.co.uk does not show any clear signs of being a scam website based on the extracted text and WHOIS information."
+}

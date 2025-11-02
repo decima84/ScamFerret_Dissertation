@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://saltlending.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://saltlending.com does not appear to be a scam website."
+}

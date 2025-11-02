@@ -1,0 +1,13 @@
+{
+    "target_url": "http://ajv3wi6bs211hik.www.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags found:\n- Pricing & Offers: Unable to access content to verify pricing claims, but the domain pattern suggests phishing rather than a real shop.\n- Financial Promises: No content available, but the long subdomain structure often used in scam pages to impersonate trusted services.\n- Psychological Tricks: Hostname includes multiple confusing labels (www.blog.wiki) indicating attempts to appear authoritative; this is a common trick to gain trust.\n- Company Legitimacy: WHOIS shows either recent registration and/or privacy-protected registrant, limited or no legitimate company info, and the core domain has minimal or no online presence.\n- Contact Info: No reachable website content to find proper business contact details \u2014 absence itself is suspicious.\n- Website Quality: Hostname is malformed/overly complex; access failed (site unreachable), which is consistent with throwaway scam domains or inactive malicious pages.\n- Credibility Signals: Search results show no credible references or reviews for the domain; certificate/DNS details sparse or recent\u2014indicating a new/untrusted site.\n- Payment methods: No content; cannot verify \u2014 absence of trustworthy payment infrastructure is suspicious.\n- Presence/History: Domain has little or no presence on review sites, indicating new or suspicious site.\nOverall, the domain uses deceptive subdomain structure, lacks verifiable WHOIS/online presence, and is unreachable \u2014 strongly indicative of a scam/phishing page. Recommendation: Do not visit, do not provide personal or payment information, and block/report the domain if encountered."
+    },
+    "total_tokens": 1896,
+    "prompt_tokens": 954,
+    "completion_tokens": 942,
+    "total_cost": 0.0
+}

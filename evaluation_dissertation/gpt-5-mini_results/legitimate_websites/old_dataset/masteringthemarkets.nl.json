@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://masteringthemarkets.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong scam indicators match the provided characteristics: (1) Unusually low prices and \u0027Start for free\u0027 / heavy discounts (€9.99/month, one-time €19.99, \u0027Start for free\u0027, \u002790% off\u0027). (2) Implausible financial claims including \u0027guaranteed 200% annual returns\u0027, \u0027make $50k in 3 months\u0027 and \u0027money-back guarantee if not profitable in 30 days\u0027. (3) Psychological targeting: limited-time offers, FOMO language, \u0027Join thousands\u0027 and big-earning testimonials. (4) Company information is vague — only \u0027based in Amsterdam\u0027 with no registration number, no physical address, and WHOIS shows a recent registration with privacy-protected registrant. (5) Mixed offerings (courses, mentorship, signals, direct trade recommendations) and generic testimonials point to a fake shopping/education site. (6) Contact uses a generic Gmail address (masteringthemarkets.help@gmail.com) and a generic-looking mobile number, not professional business contacts. (7) Privacy/terms are ambiguous and minimal. (8) Payment methods include unusual options: direct cryptocurrency wallet payments on checkout (high risk), alongside PayPal/Stripe icons (which may be fake). (9) Site content and blog updates are sparse/dated; domain is recent (Nov 2023). Combined evidence makes the site highly suspicious and likely fraudulent; avoid purchasing or sending funds, especially via crypto wallet."
+                     },
+    "total_tokens":  2264,
+    "prompt_tokens":  823,
+    "completion_tokens":  1441,
+    "total_cost":  0.0
+}

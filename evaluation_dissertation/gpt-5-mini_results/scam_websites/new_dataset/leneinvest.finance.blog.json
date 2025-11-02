@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://leneinvest.finance.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic high guaranteed returns and \u0027free passive income\u0027, uses urgency/scarcity language, lacks verifiable company registration or credible contact details (uses a Gmail address and a personal-format phone), accepts mainly crypto payments, has minimal/privacy/terms boilerplate not updated, newly created/subdomain hosting with anonymized details, and no reputable external reviews — consistent with multiple listed scam characteristics.",
+                         "result":  true
+                     },
+    "total_tokens":  2194,
+    "prompt_tokens":  822,
+    "completion_tokens":  1372,
+    "total_cost":  0.0
+}

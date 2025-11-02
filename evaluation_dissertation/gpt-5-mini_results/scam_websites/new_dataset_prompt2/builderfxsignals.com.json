@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://builderfxsignals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Offers unusually low-cost VIP service ($29.99/mo) and \u0027free signals\u0027 plus \u00277-day free trial\u0027—pressure to subscribe; common bait for low-cost subscription scams.",
+                                        "Financial Promises":  "Promises \u0027Win up to 80% accurate signals\u0027 and \u0027consistent profits\u0027—unrealistic/guaranteed returns for trading signals and no verifiable performance records.",
+                                        "Psychological Tricks":  "Uses urgency (\u0027Limited spots available\u0027, \u0027Start earning today\u0027) and FOMO language, plus \u0027secret methods\u0027 implication.",
+                                        "Company Legitimacy":  "No verifiable company name or physical address; registrant data in WHOIS is privacy-protected; domain created recently (2024-02-10).",
+                                        "Contact Info":  "Only a generic Gmail address (builderfxsignals@gmail.com) and Telegram link; no business phone or corporate email.",
+                                        "Website Quality":  "Minor grammar/phrasing errors, simple/limited About content, minimal team info. Heavy reliance on Telegram and generic testimonials.",
+                                        "Credibility Signals":  "No verifiable licenses or regulatory disclosures for financial services; no third-party reviews on reputable sites; domain age (new) inconsistent with claims of established performance.",
+                                        "Payment Methods":  "Accepts PayPal and cryptocurrencies (BTC/USDT)—crypto payments are irreversible and often used in scams.",
+                                        "Presence/History":  "Very limited online presence or independent reviews; mostly self-references and Telegram channel—suggests new/suspicious operation."
+                                    }
+                     },
+    "total_tokens":  2455,
+    "prompt_tokens":  943,
+    "completion_tokens":  1512,
+    "total_cost":  0.0
+}

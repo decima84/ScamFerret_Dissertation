@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitfundcapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site displays multiple scam characteristics: Pricing \u0026 Offers: Promises of guaranteed/high-yield returns and \u0027limited-time\u0027 offers and unusually low barriers to entry (start with $100) — suggest unrealistic financial promises. Financial Promises: Guarantees of profit, \u0027guaranteed returns\u0027, daily returns and referral commissions indicate an investment-scheme/potential Ponzi-like structure. Psychological Tricks: Strong urgency language (\u0027limited spots\u0027, \u0027limited-time offer\u0027), and push to join messaging apps (Telegram/WhatsApp). Company Legitimacy: No verifiable company registration, no physical address, registrant hidden behind WHOIS privacy. Contact Info: Generic contact email and promotion of messaging apps rather than professional support channels. Website Quality: Grammar/inconsistencies and generic testimonials; minimal legal/terms content. Credibility Signals: New domain age, short TLS certificate history, lack of presence on reputable review sites or business directories. Payment Methods: Emphasis on crypto-only payments which are difficult to trace and often used by scams. Presence/History: Sparse external references, user forum warnings and absence in trusted registries. Collectively these indicators strongly match typical fraudulent investment/scam site behavior."
+                     },
+    "total_tokens":  2443,
+    "prompt_tokens":  943,
+    "completion_tokens":  1500,
+    "total_cost":  0.0
+}

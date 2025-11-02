@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.alpha.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment (Ponzi/referral) site",
+                         "reason":  "Unrealistic guaranteed returns (20% monthly), referral bonuses, urgency/FOMO language, generic testimonials, invitation to Telegram, use of generic Gmail contact and odd phone/address, privacy-protected and very recent WHOIS, recent TLS cert, DNS misconfiguration (placeholder/test hosts), external/third-party payment endpoints and crypto/WU options, fake/unverifiable regulator badge, spelling/grammar errors, no authoritative reviews — all indicate a high-likelihood scam."
+                     },
+    "total_tokens":  4116,
+    "prompt_tokens":  944,
+    "completion_tokens":  3172,
+    "total_cost":  0.0
+}

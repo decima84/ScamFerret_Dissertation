@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://investpca.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple strong indicators of a scam: 1) The homepage promises unrealistic and guaranteed high returns (e.g., up to 15% monthly) and \u0027risk-free\u0027 / \u0027guaranteed profit\u0027 phrasing — an implausible financial claim (characteristics 1 and 2). 2) Urgency and referral incentives target psychological weaknesses (limited time offers, \u0027join thousands\u0027, referral rewards) (characteristic 3). 3) The About/Contact information is vague and lacks any corporate registration or verifiable company details; contact is a generic Gmail address and WhatsApp number (characteristics 4 and 6). 4) Payment options emphasize cryptocurrency and wire transfer rather than common trusted processors (characteristic 8). 5) Privacy policy is minimal and ambiguous; terms conflict with marketing claims (characteristic 7). 6) Technical signals: domain was recently registered and WHOIS uses privacy protection; site uses a free Let\u0027s Encrypt cert and is hosted on a generic cloud provider with no business email MX records — typical of throwaway scam sites (characteristic 9). 7) No links to regulatory authorities, verifiable team, or trusted third-party logos; no social proof or verifiable records. Taken together, these factors indicate investpca.com is almost certainly a fraudulent investment/scam site and should be avoided."
+                     },
+    "total_tokens":  2379,
+    "prompt_tokens":  822,
+    "completion_tokens":  1557,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.m.demo.relay.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Access and reconnaissance failed: the host www.m.demo.relay.stockfund.co did not respond to HTTP(S) requests, DNS resolution failed for stockfund.co, WHOIS lookup returned no data, and certificate transparency returned no entries. Evidence by categories: Pricing & Offers: cannot evaluate (no content). Financial Promises: cannot evaluate (no content). Psychological Tricks: cannot evaluate (no content). Company Legitimacy: domain lacks DNS/WHOIS records and public presence, indicating a non-existent or abandoned domain. Contact Info: absent (site unreachable). Website Quality: unreachable/non-existent. Credibility Signals: none found (no reviews, no certificates, no WHOIS). Payment methods: cannot evaluate. Presence/History: absence on known review sites and search engines indicates a new, inactive, or deliberately hidden domain. Given the multiple-subdomain demo-style hostname and complete lack of public records, the resource is effectively non-existent or intentionally obscured \u2014 treat as suspicious and do not trust or interact with it."
+    },
+    "total_tokens": 1928,
+    "prompt_tokens": 947,
+    "completion_tokens": 981,
+    "total_cost": 0.0
+}

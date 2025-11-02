@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bitcoinvn.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or unrealistic offers detected.",
+            "Financial Promises": "No guaranteed or unrealistic returns mentioned.",
+            "Psychological Tricks": "No sense of urgency or psychological manipulation detected.",
+            "Company Legitimacy": "Domain registered since 2019, no fake company info found.",
+            "Contact Info": "Contact email and phone number appear appropriate for business use.",
+            "Website Quality": "No broken links, spelling errors, or outdated information detected.",
+            "Credibility Signals": "Domain has valid SSL certificate, and WHOIS registration is privacy-protected but not suspicious.",
+            "Payment Methods": "No unsafe or uncommon payment methods mentioned.",
+            "Presence/History": "Positive reputation on Reddit and X/Twitter, active since 2019."
+        }
+    }
+}

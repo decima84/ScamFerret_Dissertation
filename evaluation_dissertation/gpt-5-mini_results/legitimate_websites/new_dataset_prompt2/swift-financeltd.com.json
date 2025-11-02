@@ -1,0 +1,13 @@
+{
+  "target_url": "https://swift-financeltd.com/home.php",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "After checking content, contact details, and domain records, the website was deemed legitimate."
+  },
+  "total_tokens": 2363,
+  "prompt_tokens": 946,
+  "completion_tokens": 1417,
+  "total_cost": 0.0
+}

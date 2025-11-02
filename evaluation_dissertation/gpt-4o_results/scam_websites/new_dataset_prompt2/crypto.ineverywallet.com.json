@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto.ineverywallet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: exaggerated claims of returns (12%), psychological manipulation targeting human weaknesses, reliance on referral links, lack of information on any legitimate company, missing registrant details in WHOIS data, and an NXDOMAIN status in DNS records, indicating the domain is not properly configured or legitimate."
+    }
+}

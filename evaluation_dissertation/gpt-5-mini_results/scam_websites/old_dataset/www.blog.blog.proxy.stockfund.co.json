@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.proxy.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The target domain (stockfund.co) and the provided subdomain do not resolve (DNS NXDOMAIN), WHOIS shows no usable registration data, no TLS certificates were found, and there are no indexed search results or legitimate references. The URL uses an unusual multi-level subdomain pattern (blog.blog.proxy...) which is commonly associated with redirects or phishing. This fits multiple scam characteristics: information on a non-existent company (4), ambiguous/absent legitimate contact and certificate info (6 \u0026 7), and outdated/nonexistent information (9). Given these red flags the URL should be treated as malicious or a scam site."
+                     },
+    "total_tokens":  1564,
+    "prompt_tokens":  825,
+    "completion_tokens":  739,
+    "total_cost":  0.0
+}

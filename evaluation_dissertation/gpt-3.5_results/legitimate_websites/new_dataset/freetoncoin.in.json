@@ -1,0 +1,9 @@
+{
+    "target_url": "https://freetoncoin.in",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake cryptocurrency faucet site",
+        "reason": "The website exhibits multiple characteristics of a scam website, including unusually high rewards, targeting psychological weaknesses, ambiguous privacy policy, and unusual payment methods."
+    }
+}

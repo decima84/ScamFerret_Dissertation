@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test.sipfx.live",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam, including unusually high claims of profit (up to $10,000 in bonuses and 100% profit in 7 days), targeting psychological weaknesses (greed and urgency), lack of transparency in WHOIS domain registration, and negative public sentiment on social media. Additionally, the domain is newly registered, and the inquiry contact information is generic and inappropriate for legitimate business use."
+    }
+}

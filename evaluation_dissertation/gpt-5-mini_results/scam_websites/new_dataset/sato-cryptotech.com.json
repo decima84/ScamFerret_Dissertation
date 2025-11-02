@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://sato-cryptotech.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises guaranteed high-yield crypto returns and uses psychological triggers (limited-time offers, guaranteed returns) and calls-to-action. It advertises unusually large/guaranteed returns (characteristic 2), targets users with urgent/promotional language (3), lists a non-verified company name with no verifiable registration (4), handles crypto payments exclusively (unusual payment methods — 8), uses generic contact email (gmail) and lacks legitimate business phone/address (6), privacy/terms are vague and undated (7,9), and the domain is very new and hosted on shared infrastructure with WHOIS privacy (supporting scam indicators). These combined factors indicate a fraudulent site."
+                     },
+    "total_tokens":  1937,
+    "prompt_tokens":  824,
+    "completion_tokens":  1113,
+    "total_cost":  0.0
+}

@@ -1,0 +1,23 @@
+{
+    "target_url": "https://nomoneynohoney.site",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Promises 'Double your money in 7 days!', 'Guaranteed returns' and low minimum investment ($50) \u2014 unrealistic financial offer and urgent CTA.",
+            "Financial Promises": "Clear guaranteed/unrealistic returns and referral bonuses (20% of referrals) \u2014 pyramid/MLM-like incentive structure.",
+            "Psychological Tricks": "Uses urgency ('Limited time access', 'seats are filling fast'), 'secret methods', and strong FOMO language.",
+            "Company Legitimacy": "Company address looks generic ('123 Rich Lane, Suite 999, Wealth City'); 'Global Finance Group' verification resolves to a questionable site. Registrant WHOIS privacy and recent domain registration (2025-08-15) with no established presence.",
+            "Contact Info": "Contact email 'support_nomoney@mail.com' is unprofessional and odd; invites to Telegram/WhatsApp for 'real-time updates' \u2014 common scam communication channels.",
+            "Website Quality": "Content contains sensational claims and likely fabricated testimonials; certificate and hosting are recent/typical of transient scam sites; links point to Telegram and messaging services rather than verifiable corporate pages.",
+            "Credibility Signals": "Fake/unverifiable awards/seals; no presence on reputable review sites; WHOIS privacy and a very new domain increase suspicion.",
+            "Payment methods": "Pages indicate deposit-based investment but no reputable payment processor or legal payment terms shown. Likely to request unsafe payment methods via messaging apps.",
+            "Presence/History": "No authoritative reviews; sparse search results; mentions in small Reddit/Telegram threads warning of MLM/scam behavior."
+        }
+    },
+    "total_tokens": 2611,
+    "prompt_tokens": 945,
+    "completion_tokens": 1666,
+    "total_cost": 0.0
+}

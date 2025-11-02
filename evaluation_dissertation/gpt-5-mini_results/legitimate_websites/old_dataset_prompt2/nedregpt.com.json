@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://nedregpt.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2321,
+    "prompt_tokens":  943,
+    "completion_tokens":  1378,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Result: Likely scam / suspicious (high risk). The website exhibits multiple red flags: brand-new domain with privacy protection, minimal web presence and no third-party reviews, generic testimonials, low-priced plan claims, \"free access — no credit card required\" plus very low \"reasonably priced plans starting at $2.99/month\", generic company info and a likely fake-looking phone number, and no business email infrastructure (uses generic hello@ with Mailgun indicated, no MX records). These align with scam characteristics: Pricing \u0026 Offers (unusually low price, free claims); Company Legitimacy (private registrant, fake/unspecific address); Contact Info (generic email, placeholder-like phone); Website Quality (sparse content, generic testimonials, little external credibility); Credibility Signals (no history, new cert \u0026 domain); Presence/History (no reviews). Payment methods aren\u0027t shown, but low price + privacy are concerning.\n\nJSON result:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators found: Pricing \u0026 Offers - claims of free access and very low-priced premium plans ($2.99/month) which can be used to lure users; Financial Promises - (not applicable beyond low-price lure); Psychological Tricks - language like \u0027Get Started\u0027 and \u0027Free Access — No credit card required\u0027 aimed at lowering guard; Company Legitimacy - domain created recently (2025-06-10) with WHOIS privacy and a generic address \u0027123 Main Street, Springfield\u0027 and company name \u0027Nedre Labs\u0027 that cannot be verified; Contact Info - generic email hello@nedregpt.com and a placeholder-style phone +1 (555) 123-4567; Website Quality - sparse content, generic testimonials without verifiable sources, minimal pages; Credibility Signals - no historic certificates beyond a single Let\u0027s Encrypt cert, no presence on review sites, no social proof or verified accounts; Payment methods - not displayed (absence is also a risk); Presence/History - no reputable reviews or mentions. Overall, the site is high-risk and likely a scam or phishing site. Recommend avoiding providing personal or payment information and reporting/blocking the domain.\""
+}

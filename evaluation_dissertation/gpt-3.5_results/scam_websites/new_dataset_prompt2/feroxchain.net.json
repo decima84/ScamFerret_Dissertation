@@ -1,0 +1,15 @@
+{
+    "target_url": "https://feroxchain.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake Investment Site",
+        "reason": {
+            "Financial Promises": "Unrealistic returns of over 2000% in 6 months, investment returns based on how much is invested.",
+            "Company Legitimacy": "Non-existent company address and odd phone number.",
+            "Contact Info": "Inquiry phone number and email address are not appropriate for business use.",
+            "Website Quality": "Spelling/grammar errors, inconsistent logos.",
+            "Credibility Signals": "Unverifiable information, website's age doesn't match its claims."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.morpher.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website offers cryptocurrency-based virtual futures trading and provides detailed explanations about its services and instruments. While it makes bold claims like zero fees and infinite liquidity, these are supported by blockchain technology. The company is transparent about its offerings, has a maintained domain registration, and provides clear privacy and payment policies."
+    }
+}

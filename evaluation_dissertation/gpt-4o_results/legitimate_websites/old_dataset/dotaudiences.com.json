@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dotaudiences.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) Unusually low prices and claims of free rewards ($500 for signing up, everything for $1); (2) Claims of money that is generally not possible; (3) Mentions of fake companies like MegaCorp Inc.; (4) Inquiry contact info is generic and inappropriate; (5) Payment methods are unusual (cryptocurrency, gift cards, and wire transfers); (6) WHOIS information shows the domain was recently created and has private ownership; (7) Reddit discussions confirm it as a scam."
+    }
+}

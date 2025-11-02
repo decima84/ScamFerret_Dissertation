@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://solidecn.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices, no promises of free items detected. Financial Promises: No investment, referral, or guaranteed-return schemes present. Psychological Tricks: No urgency, FOMO, or \u0027secret methods\u0027 language observed. Company Legitimacy: Company name, physical Hsinchu (Taiwan) address, and local phone number provided; WHOIS shows registrant organization and 2020 creation date—consistent with a real business. Contact Info: Business-format phone and email (info@solidecn.com) provided; contact form present. Website Quality: Site content is coherent, internal links OK, product pages and downloads exist; no obvious broken links or major grammar issues in extracted content. Credibility Signals: Certificates valid (Let\u0027s Encrypt), WHOIS not privacy-protected, LinkedIn and distributor listings found, trade-show/product mentions present. Payment Methods: No payment methods or pricing plans shown (typical for B2B industrial product site). Presence/History: Domain registered in 2020 and appears on external sites; no scam reports found. Overall, no red flags matching the listed scam characteristics were found."
+                     },
+    "total_tokens":  2600,
+    "prompt_tokens":  943,
+    "completion_tokens":  1657,
+    "total_cost":  0.0
+}

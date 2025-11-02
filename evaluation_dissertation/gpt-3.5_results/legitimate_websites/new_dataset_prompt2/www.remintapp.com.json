@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.remintapp.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website is a loyalty card rewards app that offers a clear explanation of how users can earn points and redeem rewards. Legal information such as Terms of Use and Privacy Policy is provided, indicating transparency and legitimacy."
+    }
+}

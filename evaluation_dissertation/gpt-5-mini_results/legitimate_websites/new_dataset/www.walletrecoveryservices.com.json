@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walletrecoveryservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators: (1) Strong marketing claims of recovering extremely large sums and \u0027No recovery, no fee\u0027 — potentially unrealistic guarantees; (2) Psychological targeting language (fear of permanent loss, urgent calls to act) and \u0027free estimate\u0027 messages; (3) No verifiable company registration or clear business address despite claims of being registered, and WHOIS privacy masking; (4) Handles sensitive crypto recovery services (similar to selling services across categories) and asks for sensitive info—many user reports warn that giving seed phrases is risky; (5) Contact details are minimal and include only a generic email and privacy-masked phone details; (6) Privacy policy language is generic and not clearly reassuring about customer data; (7) Payment methods include non-standard crypto payments and bank transfers without clear escrow or consumer protections; (8) Mixed/negative user reports and lack of authoritative verification or business credentials. These factors together indicate high risk and likely scam."
+                     },
+    "total_tokens":  2391,
+    "prompt_tokens":  824,
+    "completion_tokens":  1567,
+    "total_cost":  0.0
+}

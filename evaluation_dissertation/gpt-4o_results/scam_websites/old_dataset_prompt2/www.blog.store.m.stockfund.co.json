@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.store.m.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Unable to verify due to lack of content, but convoluted URL suggests phishing.",
+            "Financial Promises": "No evidence of financial promises found, but lack of clear content raises suspicion.",
+            "Psychological Tricks": "No explicit tricks identified, but URL structure and lack of content may attempt to deceive users.",
+            "Company Legitimacy": "WHOIS information heavily redacted; no company details provided on the website.",
+            "Contact Info": "No contact information was extracted from the website content.",
+            "Website Quality": "Website content could not be extracted; structure and DNS records are highly suspicious.",
+            "Credibility Signals": "WHOIS data is redacted, DNS records are invalid, and no identifiable credibility signals are present.",
+            "Payment Methods": "Unable to verify due to lack of content.",
+            "Presence/History": "Domain has no valid DNS records, and no meaningful content was found during analysis."
+        }
+    }
+}

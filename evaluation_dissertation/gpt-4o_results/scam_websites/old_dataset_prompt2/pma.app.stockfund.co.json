@@ -1,0 +1,19 @@
+{
+    "target_url": "http://pma.app.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of high returns based on investment level.",
+            "Financial Promises": "Guaranteed and unrealistic returns, pyramid scheme characteristics.",
+            "Psychological Tricks": "Urgency phrases like 'limited opportunity' and 'act now.'",
+            "Company Legitimacy": "Invite to join Telegram group, domain registered anonymously.",
+            "Contact Info": "Odd email: 'support@investreturns.xyz.'",
+            "Website Quality": "No credible signals, promoted unsafe payment methods.",
+            "Credibility Signals": "Warnings from Reddit users, newly registered domain hiding ownership.",
+            "Payment Methods": "Cryptocurrency wallets, unsafe transaction methods.",
+            "Presence/History": "Negative reviews on Reddit, no legitimate presence on review sites."
+        }
+    }
+}

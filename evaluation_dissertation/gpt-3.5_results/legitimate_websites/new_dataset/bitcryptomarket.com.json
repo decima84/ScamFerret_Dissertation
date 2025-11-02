@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcryptomarket.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the analysis of the website content and WHOIS information, there are no clear indications of a scam. The website offers a wide range of products, accepts cryptocurrency payments, provides free shipping, and has a customer-friendly refund policy."
+    }
+}

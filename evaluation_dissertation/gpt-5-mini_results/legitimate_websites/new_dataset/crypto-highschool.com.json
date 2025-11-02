@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-highschool.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: (1) The site advertises \u0027Start for free\u0027 and unrealistic high returns/guarantees (\u0027guaranteeing results\u0027, testimonials claiming huge profits), matching unusual free/too-good-to-be-true claims. (2) The site promises money-making signals and mentorship with guaranteed results and testimonials claiming impossible rapid gains, matching claims of unrealistically large money. (3) The text uses psychological triggers (limited spots, guarantees, success stories) to pressure users. (4) Company information is vague: minimal address (\u0027123 Market St\u0027 without city/ZIP), WHOIS uses privacy protection, and no verifiable corporate registration or LinkedIn presence. (5) The site sells/handles services (courses, signals) similar to common e-commerce offerings but with no clear provenance or refund policy. (6) Contact details are generic (support@crypto-highschool.com and a suspicious generic US phone number with no area context) and no verifiable business email or support infrastructure; DNS shows no MX record. (7) Privacy statement is minimal/ambiguous (\u0027We value your privacy... agree to our terms\u0027 with no link to full policy). (8) Payment methods are not shown on the site (only prices listed), suggesting nonstandard or opaque payment flows. (9) Domain is very new (created Nov 2024), WHOIS privacy used, and scarce/negative third-party references (forum/Reddit posts alleging charge and disappearance). Combined, these factors strongly indicate a fraudulent site purporting to sell crypto trading services/signals rather than a legitimate business.",
+                         "result":  false
+                     },
+    "total_tokens":  2583,
+    "prompt_tokens":  822,
+    "completion_tokens":  1761,
+    "total_cost":  0.0
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unusually low investment amounts ($50) and unrealistic promises (200% returns within 24 hours).",
+            "Financial Promises": "Guaranteed and unrealistic returns, pyramid-like referral schemes via Telegram.",
+            "Psychological Tricks": "Sense of urgency ('limited-time offer') and exclusivity ('secret strategies').",
+            "Company Legitimacy": "Fake company information (address at '123 Fake Street, Nowhere, USA') and odd contact info (+12345678900).",
+            "Contact Info": "Suspicious email (support@moneyfastreturns.xyz) and phone number (+12345678900).",
+            "Website Quality": "No major web quality issues observed, but overall content aligns with scams.",
+            "Credibility Signals": "New domain registration (2023-09-15), privacy-hidden WHOIS, and basic SSL certificate.",
+            "Payment Methods": "Unclear payment methods, likely unsafe.",
+            "Presence/History": "Warnings on Reddit describing the site as a scam."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://paydepot.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A",
+                         "reason":  "The site looks proper because it uses normal email addresses and contact forms."
+                     }
+}

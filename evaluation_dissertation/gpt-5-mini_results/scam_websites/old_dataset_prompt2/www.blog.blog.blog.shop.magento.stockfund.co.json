@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.shop.magento.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses an implausible and deceptive sequence of subdomains (blog.blog.blog.shop.magento.stockfund.co) likely intended to impersonate legitimate ecommerce/Magento branding. DNS/HTTP access failed (site not reachable / NXDOMAIN), WHOIS shows no reliable registration data or is missing, and search engines have no legitimate references or reviews. This indicates absence of legitimate presence (Presence/History), hidden owner/WHOIS (Credibility Signals), and deceptive naming (Company Legitimacy). The site exhibits classic scam signals: nonexistent site, no contact info, no verifiable credibility, and probable use to host phishing or fraudulent pages. Flagged categories: Presence/History (no entries), Company Legitimacy (deceptive subdomains), Website Quality (unreachable/broken), Credibility Signals (no WHOIS/age/records), Contact Info (none)."
+                     },
+    "total_tokens":  1674,
+    "prompt_tokens":  949,
+    "completion_tokens":  725,
+    "total_cost":  0.0
+}

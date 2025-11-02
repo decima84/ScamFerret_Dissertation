@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptobharat.live",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam. It promises unrealistic financial gains, such as making $1 million in 1000 days, and high ROI percentages (5-35%), preying on psychological fears like financial instability. The company's claims of legitimacy are ambiguous, with no verifiable information about its affiliations or operations. The inquiry contact details are generic and unprofessional. There is a lack of transparency regarding customer privacy protection, and external searches on Reddit reveal concerns about similar scams linked to cryptocurrency investment schemes."
+    }
+}

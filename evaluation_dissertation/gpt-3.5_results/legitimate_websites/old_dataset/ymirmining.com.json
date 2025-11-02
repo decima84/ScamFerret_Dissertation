@@ -1,0 +1,9 @@
+{
+    "target_url": "https://ymirmining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://ymirmining.com does not exhibit any characteristics of a scam website based on the provided criteria. It provides detailed information about a cryptocurrency mining company in the Middle East without any red flags present."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://thriven.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam, including unusually low product prices, claims of free shipping and \u20ac500 bonus credit (targeting psychological weaknesses), vague privacy statements, lack of legitimate business information for 'Thriven BV,' hidden WHOIS details, and warnings on social media from users alleging unfulfilled orders and no refunds."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://usdtportal.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "No clear indications of scam characteristics based on accessibility, text content, website quality, and credibility signals."
+    }
+}

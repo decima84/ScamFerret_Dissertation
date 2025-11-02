@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-highschool.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the WHOIS information and content of the website, there are no clear indications that https://crypto-highschool.com is a scam website."
+    }
+}

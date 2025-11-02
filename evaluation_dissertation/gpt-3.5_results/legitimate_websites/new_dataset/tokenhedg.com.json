@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tokenhedg.com/index",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website promises unusually high returns, lacks detailed information on the company, and includes testimonials, which are common characteristics of fake investment site scams."
+    }
+}

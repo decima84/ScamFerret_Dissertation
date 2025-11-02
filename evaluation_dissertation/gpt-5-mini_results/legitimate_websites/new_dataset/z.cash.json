@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://z.cash",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is the official Zcash cryptocurrency project site. It returns HTTP 200, has valid TLS certificates, WHOIS shows long-term registration, links to recognized organizations (Electric Coin Company, Zcash Foundation), open-source GitHub, official exchanges and wallets. Content focuses on cryptocurrency, privacy, developer resources, and community; it does not advertise unusually low prices or impossible monetary gains, does not use manipulative urgency/psychological targeting, does not list non-existent companies, and provides a privacy policy. Contact and community channels are standard for crypto projects (no suspicious phone numbers or unusual payment methods for a shopping site). While phishing sites may impersonate z.cash, the tested site shows no characteristics of a scam shopping website per the provided criteria.",
+                         "result":  false
+                     },
+    "total_tokens":  2073,
+    "prompt_tokens":  820,
+    "completion_tokens":  1253,
+    "total_cost":  0.0
+}

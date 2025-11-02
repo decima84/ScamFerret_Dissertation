@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://blog.shop.test.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2257,
+    "prompt_tokens":  824,
+    "completion_tokens":  1433,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is a scam website.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple strong indicators of fraud were found: the site (domain stockfund.co) was registered very recently and uses WHOIS privacy; it makes unrealistic financial claims (guaranteed, risk-free, double your money), uses psychological urgency (act now, limited spots), and offers unrelated products/services. Contact info is inappropriate for business (generic Gmail and short/non-geographic phone), privacy policy is vague, and payment methods emphasize crypto and wire transfers (unusual/non-standard). Social links are placeholders and company registration/address is absent. The specific subdomain in the question returned 404, but the root site is live and exhibits the above scam characteristics.\""
+}

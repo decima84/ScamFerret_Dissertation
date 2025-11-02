@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mycryptoparadise.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website displays characteristics such as promises of guaranteed returns, free memberships, psychological tricks to lure individuals, lack of company information, odd contact info, website quality issues, and unverifiable claims, indicating a potential scam."
+    }
+}

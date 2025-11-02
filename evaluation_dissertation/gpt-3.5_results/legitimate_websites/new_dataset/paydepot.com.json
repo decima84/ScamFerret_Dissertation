@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paydepot.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about legitimate financial products and services, does not have unusually low prices or claims of free, and does not exhibit other characteristics of a scam website."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://masteringthemarkets.nl",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website provides detailed and realistic information about mentorship programs for trading without making exaggerated claims. It explicitly denies offering \u0027get-rich-quick\u0027 schemes or financial advice, and no suspicious activity was found in its WHOIS data or Reddit discussions. Hyperlinks point to legitimate platforms such as Trustpilot, Instagram, and YouTube, and the content appears genuine."
+                     }
+}

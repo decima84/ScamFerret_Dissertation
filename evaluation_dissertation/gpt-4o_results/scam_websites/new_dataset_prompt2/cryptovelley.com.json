@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptovelley.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics including unrealistic promises of returns (up to 300%), claims of 'no risk,' unusual payment methods (cryptocurrency only), ambiguous privacy policy, outdated information (last updated in 2021), hidden registrant identity in WHOIS data, and negative user feedback on Reddit indicating fraud."
+    }
+}

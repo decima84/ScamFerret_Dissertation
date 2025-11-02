@@ -1,0 +1,9 @@
+{
+    "target_url": "https://rockettrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides legitimate research recommendations for stock futures trading, emphasizes risk management, and provides detailed information about the analyst and regulatory compliance."
+    }
+}

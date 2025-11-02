@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madhedgetrader.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several characteristics of a scam, including unrealistic return claims (characteristic #2), psychological targeting (characteristic #3), ambiguous disclaimers about privacy (characteristic #7), and anonymized WHOIS registration. Additionally, it solicits personal information without clear privacy protections."
+    }
+}

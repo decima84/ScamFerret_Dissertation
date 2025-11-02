@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fem-invest.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple red flags consistent with scam: 1) Site claims unusually high returns (staking up to 20% APR) and easy earnings, which is a common lure. 2) Newly registered domain (Oct 15, 2024) with only short-lived Let\u0027s Encrypt certificates and minimal web presence. 3) Contact details are suspicious — generic phone number pattern, public tourist address (Dam Square) with no verifiable company registration in the Dutch Chamber of Commerce, and no corporate profiles (LinkedIn). 4) Lack of independent reviews on major platforms; only sparse forum mentions alleging withdrawal issues. 5) Privacy/Legal information is minimal and ownership is redacted in WHOIS. These satisfy the provided scam characteristics: unusually high financial claims, targeting trust/greed, ambiguous company information, inappropriate contact details, and out-of-date/new information."
+                     },
+    "total_tokens":  2178,
+    "prompt_tokens":  822,
+    "completion_tokens":  1356,
+    "total_cost":  0.0
+}

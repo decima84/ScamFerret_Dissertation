@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://passport.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3182,
+    "prompt_tokens":  822,
+    "completion_tokens":  2360,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the available evidence, this URL does not exhibit the typical characteristics of a fake shopping site scam. The page is a simple login portal (passport subdomain) with no promotional claims of unrealistic money or free/low-price offers, no product listings, no unusual payment methods, and no overt psychological pressure content. There are potential concerns: the parent domain is recently registered and has WHOIS privacy (characteristics 4 and 9 can be flagged), and the page shows minimal company/contact information (characteristic 6) — these are cautionary signs but not definitive proof of a scam. No widespread external reports or abnormal technical indicators (malicious redirects, external credential-posting destinations) were found in this check.\n\nJSON result:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The URL is a login portal rather than a shopping page. It does not show hallmark shopping-scam signs such as unusually low or free prices, impossible money claims, product listings from different marketplaces, unusual payment methods, or aggressive psychological messaging. Concerning items: the parent domain is recent and WHOIS registrant is privacy-protected and the page lacks visible business contact details or marketing transparency (characteristics 4, 6, 9). However, the site uses standard hosting and a valid TLS certificate, the form posts to the same domain, and no external reports of scam/phishing were found. Overall, insufficient evidence to classify this as a fake shopping scam.\""
+}

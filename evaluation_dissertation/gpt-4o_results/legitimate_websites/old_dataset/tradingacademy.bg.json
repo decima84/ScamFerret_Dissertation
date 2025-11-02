@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradingacademy.bg",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of profit (e.g., earning $500 daily from $50), references to non-existent companies, vague privacy policy, inappropriate contact information, unusual payment methods such as cryptocurrency-only, and hosting on a shared server. Additionally, the domain was recently registered and its ownership is hidden."
+    }
+}

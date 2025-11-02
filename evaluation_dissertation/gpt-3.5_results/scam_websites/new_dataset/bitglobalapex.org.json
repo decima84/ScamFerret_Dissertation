@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitglobalapex.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website offers high daily returns on investments, lacks transparency in domain information, and there is no information indicating legitimacy on social media platforms."
+    }
+}

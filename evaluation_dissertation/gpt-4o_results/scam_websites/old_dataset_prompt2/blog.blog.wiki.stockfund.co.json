@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.blog.wiki.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promises of guaranteed returns and low investment requirements.",
+            "Financial Promises": "Unrealistic returns (200% in 30 days).",
+            "Psychological Tricks": "Urgent calls to action and 'secret methods.'",
+            "Company Legitimacy": "Broken links, Telegram invite, and missing 'About Us' page.",
+            "Contact Info": "Odd email domain and phone number.",
+            "Website Quality": "Broken links and misleading content.",
+            "Credibility Signals": "New domain registration and privacy protection.",
+            "Payment methods": "Payment link leads to an unsafe provider.",
+            "Presence/History": "Social media posts confirm scam reports."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://docs.tradefi.bot",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit typical scam characteristics such as unusually low prices, unrealistic financial promises, psychological tricks, company legitimacy issues, credibility signals, or questionable payment methods. The content seems to be related to AI-powered trading bots, passive income generation, and market analysis tools in a transparent and informative manner."
+    }
+}

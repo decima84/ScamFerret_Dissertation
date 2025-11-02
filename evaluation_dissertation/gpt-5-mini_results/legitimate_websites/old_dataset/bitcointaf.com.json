@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcointaf.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises guaranteed and unrealistic high returns."
+                     },
+    "total_tokens":  2296,
+    "prompt_tokens":  823,
+    "completion_tokens":  1473,
+    "total_cost":  0.0
+}

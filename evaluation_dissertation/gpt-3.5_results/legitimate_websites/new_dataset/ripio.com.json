@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://ripio.com/br/ripiotrade",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A\n    - reason: The website does not exhibit characteristics typical of a scam website based on the analysis of its content.",
+                         "reason":  null
+                     }
+}

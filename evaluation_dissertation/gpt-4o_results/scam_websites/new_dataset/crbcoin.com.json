@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crbcoin.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website displays multiple scam indicators, including unusually low pricing for cryptocurrency, psychological targeting using environmental causes and celebrity endorsements, unclear company legitimacy, ambiguous privacy policies, and newly registered domain. The combination of these factors suggests it may be a fake investment website."
+    }
+}

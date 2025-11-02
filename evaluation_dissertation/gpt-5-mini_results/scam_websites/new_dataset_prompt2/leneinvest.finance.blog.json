@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://leneinvest.finance.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis flagged multiple scam characteristics:\n- Pricing \u0026 Offers: Promises of unusually high returns (\"Earn up to 20% weekly\"), \u0027start with $10\u0027 low-entry bait, urgent limited spots—classic unrealistic offers and pressure tactics.\n- Financial Promises: Explicit guaranteed/high returns and referral bonuses (\"Guaranteed returns\", \"Refer friends and earn 10%\"), indicating investment/pyramid-type mechanics.\n- Psychological Tricks: Urgency and FOMO language (\"Limited spots - act now!\"), \u0027guaranteed\u0027 claims, and \u0027secret\u0027/easy money messaging.\n- Company Legitimacy: No verifiable company registration or license details, vague/generic office address, only a blog-powered theme noted; WHOIS shows base domain is new and privacy-protected—owner identity hidden.\n- Contact Info: Business email is a generic Gmail address (leneinvestofficial@gmail.com) and main contact is a Telegram handle — not appropriate for legitimate regulated investment firms.\n- Website Quality: Multiple spelling/grammar errors, inconsistent content, generic testimonials with stock-image style claims, stubbed Terms/FAQ pages — low-quality site.\n- Credibility Signals: No verifiable licenses, no presence on reputable review sites, domain is recent, automated Let’s Encrypt cert (domain-validated) only; overall low credibility.\n- Payment Methods: Emphasis on crypto payments and unusual methods (crypto/gift cards), which are typical of scam operations due to irreversibility.\n- Presence/History: Minimal external presence or reputable mentions; primarily site self-promotion and Telegram channel — suggests new/suspicious operation.\nGiven these multiple red flags across categories, this URL should be considered a fraudulent investment scam website."
+                     },
+    "total_tokens":  2456,
+    "prompt_tokens":  943,
+    "completion_tokens":  1513,
+    "total_cost":  0.0
+}

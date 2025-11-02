@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://itrustinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site uses urgency and psychological triggers, provides vague or false company information (no verifiable registration number or address), relies on cryptocurrencies/unusual payment methods, contact uses generic email and WHOIS is privacy-protected, privacy and terms are generic and not specific about customer data protection, footer and site details appear outdated."
+                     },
+    "total_tokens":  2363,
+    "prompt_tokens":  823,
+    "completion_tokens":  1540,
+    "total_cost":  0.0
+}

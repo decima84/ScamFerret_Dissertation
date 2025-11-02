@@ -1,0 +1,9 @@
+{
+    "target_url": "https://freetron.in",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website displays unrealistic financial promises, and may use psychological tricks to engage users. However, WHOIS information is legitimate."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://velas.com/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content is focused on blockchain technology, dApps, NFTs, and DeFi without exhibiting typical scam characteristics."
+    }
+}

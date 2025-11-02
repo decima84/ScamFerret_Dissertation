@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chartchampions.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site sells music chart/streaming promotion services with guaranteed fast charting (improbable) and pressure language; offers many different platform services (streams, views, playlists) typical of scam operators; contact uses generic Gmail and a placeholder-style phone number; WHOIS shows recent registration with privacy protection; privacy policy vague; SSL is a basic DV cert; external search shows user complaints and promotional accounts with low credibility. These align with listed scam characteristics: (1) guaranteed/too-good claims, (3) psychological pressure, (4) minimal/obscured company info, (5) handling many products/services across platforms, (6) inappropriate contact info, (7) ambiguous privacy notation, (9) recent domain/unclear updates.",
+                         "result":  false
+                     },
+    "total_tokens":  2193,
+    "prompt_tokens":  822,
+    "completion_tokens":  1371,
+    "total_cost":  0.0
+}

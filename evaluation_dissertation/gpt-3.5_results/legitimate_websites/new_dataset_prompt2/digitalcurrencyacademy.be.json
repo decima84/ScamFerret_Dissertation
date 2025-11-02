@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digitalcurrencyacademy.be",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any clear scam characteristics based on the content, domain registration information, and registrar details."
+    }
+}

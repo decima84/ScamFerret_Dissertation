@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://git.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site content is a simple git/repository placeholder with no product listings, prices, payment methods, or claims of free/large money. WHOIS is privacy-protected and domain is recent (a risk indicator), and the site lacks contact and privacy policy (suspicious for a commercial site), but there is no evidence of e-commerce activity or shopping fraud. Thus it is not a fake shopping site."
+                     },
+    "total_tokens":  2920,
+    "prompt_tokens":  822,
+    "completion_tokens":  2098,
+    "total_cost":  0.0
+}

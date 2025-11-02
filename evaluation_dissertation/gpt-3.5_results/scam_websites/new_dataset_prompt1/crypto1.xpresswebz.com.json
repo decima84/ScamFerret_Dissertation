@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto1.xpresswebz.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential Investment Scam",
+        "reason": "The website displays financial promises of guaranteed returns, uses psychological tricks to entice quick trading, lacks verifiable company legitimacy, and provides limited contact information."
+    }
+}

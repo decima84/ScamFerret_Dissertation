@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://ifx4crypto.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Recent domain with WHOIS privacy protection, standard free SSL certificate, and absence of verifiable company or regulatory information; site copy contains urgency/psychological targeting and promises of guaranteed returns; contact details are generic (no business phone/email); privacy and terms are vague; payment methods emphasize crypto and lack mainstream processors; no trustworthy third-party reviews or regulator listings—consistent with common characteristics of scam crypto broker websites."
+                     },
+    "total_tokens":  2013,
+    "prompt_tokens":  823,
+    "completion_tokens":  1190,
+    "total_cost":  0.0
+}

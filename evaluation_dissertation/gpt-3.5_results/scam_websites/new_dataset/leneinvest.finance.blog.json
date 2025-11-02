@@ -1,0 +1,9 @@
+{
+    "target_url": "https://leneinvest.finance.blog",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit characteristics typically associated with scam websites, such as unusually low prices, unrealistic claims, or lack of company information."
+    }
+}

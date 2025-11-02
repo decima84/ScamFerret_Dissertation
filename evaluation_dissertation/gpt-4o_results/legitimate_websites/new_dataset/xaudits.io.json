@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://xaudits.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "It seems reliable as the company’s information can be independently verified."
+                     }
+}

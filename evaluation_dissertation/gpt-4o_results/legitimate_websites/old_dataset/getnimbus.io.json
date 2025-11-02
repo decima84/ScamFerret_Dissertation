@@ -1,0 +1,9 @@
+{
+    "target_url": "https://getnimbus.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides legitimate software-related content without any indications of unusually low prices, psychological targeting, fake companies, or unusual payment methods. WHOIS and DNS records confirm legitimacy, and user reviews on Reddit validate the website."
+    }
+}

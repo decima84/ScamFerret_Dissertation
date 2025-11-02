@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://koinx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2317,
+    "prompt_tokens":  943,
+    "completion_tokens":  1374,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the inspection, koinx.com shows multiple warning signs consistent with a potentially suspicious crypto platform. While the site is reachable (HTTP 200) and uses valid TLS, the domain is very recently registered (Jan 2024) with WHOIS privacy, hosted on cloud hosting (DigitalOcean), and lacks verifiable company details or physical address. The site prominently advertises \"Earn up to 20% APY\" and staking/yield features (financial promises), which are common in crypto scams. Contact details are minimal (no business email or phone), and social links point to Telegram/Discord invites — another risk factor. There are few or no independent third-party references or reputable listings, and no verifiable licenses. These factors together make the site high risk and potentially a scam.\n\nJSON Analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: site advertises \u0027Earn up to 20% APY\u0027 and promotional yields (flagged as unrealistic financial promise). Financial Promises: guaranteed high returns and staking/yield claims present. Psychological Tricks: promotional CTAs like \u0027Start trading now\u0027 and social FOMO via Telegram/Discord; urgency cues on app launch. Company Legitimacy: WHOIS shows recent registration (2024-01-15) with privacy-protected registrant and no verifiable company/address. Contact Info: no business phone or public email; contact only via form and chat apps. Website Quality: generally functional but minimal team/company info and lightweight content; cloud hosting and new domain. Credibility Signals: no entries on reputable crypto trackers or review sites; unverifiable licenses; Let\u0027s Encrypt certificate valid but common for any site. Payment methods: crypto-only interactions likely; no traditional business payment safeguards. Presence/History: sparse external references and low social proof. Overall, multiple red flags consistent with a suspicious or potentially scam crypto site; exercise extreme caution and avoid depositing funds.\""
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.phpmyadmin.dev.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "Promises of guaranteed high returns.",
+            "Financial Promises": "Claims of unrealistic investment returns and referral bonuses.",
+            "Psychological Tricks": "Uses urgency tactics like 'limited time offer' to manipulate users.",
+            "Company Legitimacy": "Fake Telegram/WhatsApp contact invites, broken links, and no verifiable company details.",
+            "Contact Info": "Non-standard email address (support@fastmoneyreturns.biz).",
+            "Website Quality": "Broken links and inconsistent content.",
+            "Credibility Signals": "Domain is less than 1 month old, WHOIS ownership is hidden, and flagged as a scam on forums.",
+            "Payment Methods": "Not explicitly found but likely unsafe based on context.",
+            "Presence/History": "No credible review history; flagged as a scam on multiple forums."
+        }
+    }
+}

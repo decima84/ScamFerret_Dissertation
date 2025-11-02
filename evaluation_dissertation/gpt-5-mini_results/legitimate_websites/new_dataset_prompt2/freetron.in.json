@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://freetron.in",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Promises of free TRX via faucet claims and high payouts (flags unrealistic free/too-good-to-be-true offers). Financial Promises: Referral program promising percentage earnings from invited users (pyramid/referral incentive present). Psychological Tricks: Uses urgency and limited-time bonuses and \u0027secret\u0027 style wording to push claims. Company Legitimacy: No verifiable company information or physical address; domain recently registered (2024-02-10) and WHOIS privacy used. Contact Info: Only generic contact form and Telegram link; no business email or phone. Website Quality: Incomplete terms/privacy, awkward phrasing, minimal credibility signals. Credibility Signals: New domain, short-lived Let\u0027s Encrypt cert, no verifiable third-party reviews or verifiable licenses. Payment methods: Uses cryptocurrency wallet connection (unsafe practice for novices) and referral tracking. Presence/History: Absence of entries on reputable review sites; few independent mentions. These factors collectively indicate a high likelihood of a scam site and users should avoid connecting wallets, authorizing transactions, or depositing funds."
+                     },
+    "total_tokens":  2092,
+    "prompt_tokens":  943,
+    "completion_tokens":  1149,
+    "total_cost":  0.0
+}

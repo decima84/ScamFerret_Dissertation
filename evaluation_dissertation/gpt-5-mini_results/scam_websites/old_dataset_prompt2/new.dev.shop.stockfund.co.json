@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://new.dev.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present:\n- Pricing \u0026 Offers: Unusually low prices and promotional claims (items offered for $1.00, 90% OFF, \u0027Limited Time Offer\u0027). These bait pricing tactics are common in scam storefronts.\n- Financial Promises: The site makes explicit guaranteed returns and \u0027Our algorithms never lose\u0027 and promotes \u0027secret trading strategy\u0027 and referral commissions (30% for referrals). Guarantees of returns and referral-based income are classic financial scam signals.\n- Psychological Tricks: Uses urgency/FOMO (countdown timer, \u0027seats limited!\u0027, \u0027Limited Time Offer\u0027), and language promising \u0027secret\u0027 methods.\n- Company Legitimacy: Domain is very new (created 2025-01-02) and WHOIS is privacy-protected; the site presents a generic-sounding company name and a possibly generic address. The subdomain (new.dev.shop) suggests a development or placeholder environment. Also invites users to join a Telegram group for signals (common in scam operations).\n- Contact Info: Only an email (support@stockfund.co) and no verifiable phone number; registrant data is redacted via privacy service.\n- Website Quality: Grammatical oddities and bold unverifiable claims; some links are internal but badges/awards are generic and unverifiable.\n- Credibility Signals: Fake/unverified awards and no presence on known review sites; certificate issued recently by Let’s Encrypt; very short history of domain and certificates.\n- Payment methods: Accepts crypto and wire transfers and states \u0027no refunds\u0027—risky and common for scams.\n- Presence/History: Almost no search engine, Reddit or Twitter presence and no reviews found; this indicates a new/unknown site with little trust history.\nOverall, the combination of guaranteed returns, referral commissions, urgent limited offers, new/hidden registration, crypto/wire payments, and lack of independent reputation strongly indicate a scam/fraudulent site. I recommend not providing personal or payment information and reporting the domain to relevant authorities and hosting/CDN provider if fraud is suspected."
+                     },
+    "total_tokens":  2678,
+    "prompt_tokens":  945,
+    "completion_tokens":  1733,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.news.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The URL is malicious/suspicious based on multiple indicators:\n- Pricing \u0026 Offers: The site (stockfund.co) promises unusually high guaranteed returns (e.g., \"Earn 3% daily\"), and a free sign-up bonus — classic unrealistic offer. (Flagged)\n- Financial Promises: Explicit guaranteed/unrealistic returns and multi-level referral bonuses (pyramid-like referral structure) are present. (Flagged)\n- Psychological Tricks: Language uses urgency and FOMO (\"Limited time launch offer\", \"Guaranteed returns\"), inviting users to act quickly and join Telegram support (pressures users). (Flagged)\n- Company Legitimacy: Company uses a generic-sounding name, a vague address (likely virtual), no verifiable license number despite claiming to be \"Licensed by StockFund Ltd.\", and WHOIS shows privacy-protected registrant — all red flags. (Flagged)\n- Contact Info: Contact email is generic (support@stockfund.co) and phone is a generic US number; encourages joining Telegram (messaging apps are commonly used in scams). (Flagged)\n- Website Quality: The site contains grammatical errors, broken social links, generic/possibly fake award images, and low content credibility. (Flagged)\n- Credibility Signals: Domain was created recently (2024-11-02), WHOIS privacy used, no credible third-party reviews or presence on reputable sites. (Flagged)\n- Payment methods: Requests risky/unusual payment methods (cryptocurrency, gift cards, wire transfer instructions) which are common in scams. (Flagged)\n- Presence/History: No authoritative listings or reviews; the specific long URL provided (news.gzrbablog.shop.ru.stockfund.co) does not resolve (NXDOMAIN), indicating either a malformed/misleading link or ad/spam use.\nOverall, the site exhibits multiple high-risk scam characteristics (financial promises, referral pyramid signals, urgency, unverifiable company/licensing info, unsafe payment options), so treat it as a scam and do not provide funds or personal information."
+                     },
+    "total_tokens":  2611,
+    "prompt_tokens":  950,
+    "completion_tokens":  1661,
+    "total_cost":  0.0
+}

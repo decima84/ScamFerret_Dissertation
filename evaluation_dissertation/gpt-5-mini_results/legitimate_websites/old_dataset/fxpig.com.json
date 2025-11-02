@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fxpig.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a B2B financial services / prime brokerage website (FXPIG) rather than a consumer shopping site. Key scam characteristics are not present: there are no unusually low prices or \u0027free\u0027 consumer offers (1), no claims promising impossible amounts of money (2), the textual tone is professional without strong psychological pressure tactics (3), company information and history appear present rather than nonexistent (4), the site does not handle diverse common e-commerce products (5), contact emails and phone numbers conform to business formats and MX/SPF records exist (6), privacy and terms pages are present (7), payment methods for retail purchases are not relevant or unusual (8), and the site has been maintained/registered since ~2010 with valid TLS and DNS records (9). Therefore it does not match the fake shopping site scam profile."
+                     },
+    "total_tokens":  2340,
+    "prompt_tokens":  821,
+    "completion_tokens":  1519,
+    "total_cost":  0.0
+}

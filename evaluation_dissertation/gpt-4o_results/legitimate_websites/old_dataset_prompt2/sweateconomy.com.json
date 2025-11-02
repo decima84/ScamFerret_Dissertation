@@ -1,0 +1,19 @@
+{
+    "target_url": "https://sweateconomy.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices, claims of free, or unrealistic offers were identified.",
+            "Financial Promises": "The website discusses cryptocurrency rewards for physical activity, but no guaranteed or unrealistic financial returns, pyramid schemes, or referral bonuses were found.",
+            "Psychological Tricks": "No evidence of urgency, fear of missing out, or secret methods was found.",
+            "Company Legitimacy": "The site provides information about its cryptocurrency and wallet but uses privacy-protected WHOIS details. This is common in the cryptocurrency space.",
+            "Contact Info": "No odd or inappropriate contact information was identified.",
+            "Website Quality": "The website appears professionally designed with no major spelling errors or broken links.",
+            "Credibility Signals": "The domain has existed since 2022, and there is a significant online presence with active Reddit discussions and Medium articles.",
+            "Payment Methods": "No unsafe or uncommon payment methods were identified.",
+            "Presence/History": "The website is well-represented on social media and review platforms, with no significant red flags."
+        }
+    }
+}

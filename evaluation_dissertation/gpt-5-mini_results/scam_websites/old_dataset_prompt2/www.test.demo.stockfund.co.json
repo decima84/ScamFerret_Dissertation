@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.test.demo.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain and subdomain do not resolve (DNS and HTTP requests failed), WHOIS lookup returned no data, and there are no search results or presence on the web. Flags: Company Legitimacy (non-existent domain), Presence/History (no entries on known review sites or search engines), Website Quality (site unreachable\u2014broken), Contact Info (no contact info available), Credibility Signals (no verifiable info). These indicate the URL is not a legitimate website and is consistent with scam/fake site behavior."
+    },
+    "total_tokens": 1460,
+    "prompt_tokens": 945,
+    "completion_tokens": 515,
+    "total_cost": 0.0
+}

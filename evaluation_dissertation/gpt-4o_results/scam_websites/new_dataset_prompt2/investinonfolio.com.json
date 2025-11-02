@@ -1,0 +1,9 @@
+{
+    "target_url": "https://investinonfolio.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: (1) Unusual claims of earning $500 daily with zero investments, (2) Text targeting human psychological weaknesses, (3) Inappropriate contact information, (4) Recently registered domain with privacy-protected WHOIS data, and (5) Multiple complaints on social media accusing the website of scamming users."
+    }
+}

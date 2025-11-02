@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cornemarchand.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site does not exhibit typical scam characteristics: prices and offers are realistic, no promises of impossible sums or free unrealistic deals, content targets shoppers legitimately (no extreme psychological pressure), company information and address appear valid, contact email and phone use a business domain and plausible phone number, privacy and terms pages exist, common EU payment methods are shown, domain is long-established (created ~2005) with non-anonymous WHOIS, and there are external social profiles and positive reviews. These factors indicate it is not a scam."
+                     },
+    "total_tokens":  1918,
+    "prompt_tokens":  823,
+    "completion_tokens":  1095,
+    "total_cost":  0.0
+}

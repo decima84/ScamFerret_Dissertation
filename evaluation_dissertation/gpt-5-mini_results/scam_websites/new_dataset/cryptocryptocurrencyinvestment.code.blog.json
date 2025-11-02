@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptocryptocurrencyinvestment.code.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page makes unrealistic financial claims (guaranteed returns, \u0027Get $10,000 in 7 days\u0027, \u0027free crypto\u0027), asks for cryptocurrency or unusual payment methods (send BTC, gift cards, processing fee), uses generic contact email and no company registration or physical address, has vague privacy/terms language and outdated footer, targets psychological triggers with urgency/limited-time/referral bonuses, and is hosted as a subdomain with templated content matching other suspicious pages. These match multiple listed scam characteristics (1,2,3,4,5,6,7,8,9)."
+                     },
+    "total_tokens":  1961,
+    "prompt_tokens":  825,
+    "completion_tokens":  1136,
+    "total_cost":  0.0
+}

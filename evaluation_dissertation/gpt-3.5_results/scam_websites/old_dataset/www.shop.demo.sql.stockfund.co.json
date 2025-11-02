@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "Based on the analysis of the website content and WHOIS information, there are no clear indications of scam characteristics present on the website."
+    }
+}

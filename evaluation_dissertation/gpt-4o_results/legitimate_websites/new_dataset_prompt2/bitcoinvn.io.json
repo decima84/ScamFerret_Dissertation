@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None",
+                         "reason":  "The domain appears correct and trustworthy since it matches the brand name without suspicious variations."
+                     }
+}

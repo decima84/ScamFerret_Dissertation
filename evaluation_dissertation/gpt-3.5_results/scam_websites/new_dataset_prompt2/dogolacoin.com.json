@@ -1,0 +1,19 @@
+{
+    "target_url": "https://dogolacoin.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment scheme",
+        "reason": {
+            "Pricing & Offers": true,
+            "Financial Promises": true,
+            "Psychological Tricks": true,
+            "Company Legitimacy": false,
+            "Contact Info": false,
+            "Website Quality": false,
+            "Credibility Signals": true,
+            "Payment methods": false,
+            "Presence/History": true
+        }
+    }
+}

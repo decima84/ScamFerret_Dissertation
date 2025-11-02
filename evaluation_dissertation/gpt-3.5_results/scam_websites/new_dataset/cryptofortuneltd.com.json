@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptofortuneltd.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the observations and characteristics found on the website, it is highly likely that https://cryptofortuneltd.com is a scam website."
+}

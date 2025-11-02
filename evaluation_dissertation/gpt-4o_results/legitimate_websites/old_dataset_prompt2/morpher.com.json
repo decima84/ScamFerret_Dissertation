@@ -1,0 +1,10 @@
+{
+    "target_url": "https://morpher.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason":"```json\n{\n  \"result\": False,\n  \"scam_type\": None,\n  \"reason\": \"The website provides clear information about its offerings without making unrealistic financial promises. It appears professionally designed, includes company details, and matches its operational claims with WHOIS data. While some marketing language may target psychological triggers, this is common for legitimate platforms. No evidence of unsafe payment methods or fake company information was found.\"\n}\n```"
+
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nurucoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present for this crypto token website:\n- Pricing \u0026 Offers: No traditional product pricing, but promotes easy buying of a memecoin via DEX; tokenomics and large implied gains are typical of speculative token schemes (flag: promises of community-driven value and incentivized buying).\n- Financial Promises: Typical memecoin messaging (implied community gains, roadmap tied to price or listings); referral/guaranteed returns not explicit but token launches often imply quick profit — high risk.\n- Psychological Tricks: Heavy community/identity appeals (\"Shia-centric\"), FOMO-style calls-to-action to buy now, Telegram invites — uses social urgency and group identity.\n- Company Legitimacy: WHOIS shows privacy-protected registration and short domain age (recently created). No verifiable company registration or physical address; hosting behind Cloudflare hides origin.\n- Contact Info: Primary contact channels are Telegram and Twitter; no professional business email or phone number; contact likely via in-app/Telegram.\n- Website Quality: Site is functional and uses valid TLS, but offers limited verifiable credibility (audit link unclear/possibly self-hosted). Graphics and copy are marketing-heavy; no major spelling errors but lack of verifiable credentials.\n- Credibility Signals: No major exchange listings or independent reviews found in search results; potential self-hosted audit but unverifiable; new domain and hidden registrant.\n- Payment methods: Encourages buying via PancakeSwap (DEX) which is common for memecoins but is higher risk and irreversible — underscores unsafe payment context.\n- Presence/History: Sparse presence on reputable review sites and Reddit; mostly promotional posts. Absence of established listings or trusted third-party coverage.\nGiven these factors — new domain, privacy WHOIS, reliance on Telegram and DEX for purchases, marketing/identity psychology, and lack of verifiable third-party credibility — the site and token are high-risk and likely part of speculative/memory coin scams. Users should treat it as potentially fraudulent and avoid investing or sending funds."
+                     },
+    "total_tokens":  2793,
+    "prompt_tokens":  943,
+    "completion_tokens":  1850,
+    "total_cost":  0.0
+}

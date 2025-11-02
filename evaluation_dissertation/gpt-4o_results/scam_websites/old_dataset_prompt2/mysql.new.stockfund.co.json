@@ -1,0 +1,9 @@
+{
+    "target_url": "http://mysql.new.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website makes impossible claims of earning $20,000 in 7 days (Characteristic #2), targets psychological weaknesses with 'free' and 'unlimited earning potential' (Characteristic #3), references a non-existent company 'StockFund Inc.' (Characteristic #4), has vague privacy information (Characteristic #7), unusual DNS infrastructure (Characteristic #8), and user-reported complaints confirm fraudulent activity."
+    }
+}

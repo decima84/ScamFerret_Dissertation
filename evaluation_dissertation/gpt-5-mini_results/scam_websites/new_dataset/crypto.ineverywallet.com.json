@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto.ineverywallet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site presents a crypto \u0027giveaway\u0027 promising impossibly large payouts (e.g., thousands of BTC) and uses urgent, psychologically manipulative language (\u0027Congratulations\u0027, \u0027Limited time\u0027, \u0027Claim now\u0027). It prompts dangerous actions typical of crypto scams (asking to enter wallet secrets or to sign transactions/connect wallet in a way that can exfiltrate funds). There is no verifiable company information or social proof, contact information is generic (support@ineverywallet.com) and there is no appropriate business contact or corporate registration visible. Domain WHOIS shows recent registration with privacy protection and short certificate history, consistent with fraudulent sites. Privacy and terms are vague and the overall template and imagery are generic. These map to multiple listed scam characteristics (1,2,3,4,6,7,9).",
+                         "result":  true
+                     },
+    "total_tokens":  1935,
+    "prompt_tokens":  824,
+    "completion_tokens":  1111,
+    "total_cost":  0.0
+}

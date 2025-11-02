@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nedregpt.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake earning site",
+        "reason": "The website makes unrealistic claims of high earnings with no deposit or referrals needed, which is a common characteristic of scam websites. Additionally, the website targets human psychological weaknesses by luring users with the promise of easy money through tasks and investments."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://masteringthemarkets.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The domain is registered and active, and the website is accessible with a status code of 200. No immediate red flags or characteristics of a scam website were identified."
+    }
+}

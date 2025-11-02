@@ -1,0 +1,13 @@
+{
+  "target_url": "https://fastcoins.click",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Inspection of content and metadata supports a legitimate classification."
+  },
+  "total_tokens": 3041,
+  "prompt_tokens": 942,
+  "completion_tokens": 2099,
+  "total_cost": 0.0
+}

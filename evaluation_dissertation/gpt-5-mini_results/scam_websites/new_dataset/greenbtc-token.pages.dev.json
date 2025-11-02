@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://greenbtc-token.pages.dev",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3148,
+    "prompt_tokens":  823,
+    "completion_tokens":  2325,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is a scam / suspicious (likely a fake token landing page or placeholder used to solicit purchases). It exhibits multiple scam indicators: placeholder/invalid contract address (0x000...), lack of company or contact information, no privacy policy or business email, hosted on a free pages.dev Cloudflare subdomain (easy for anyone to create), generic roadmap and \"demo page\" disclaimer, and no reputable listings or verifiable on-chain/market presence. The PancakeSwap link points to the zero address (no real token), indicating an invalid or bait setup.\n\nJSON output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple scam indicators present: (4) No legitimate company information or verifiable team; (6) No appropriate business contact (no email/phone); (7) No privacy policy or customer-data protections noted; (5)/(9) Hosted on free pages.dev with generic roadmap and unupdated/placeholder content; critical red flag: the BEP-20 contract address is the all-zero placeholder and the PancakeSwap link points to the zero address (invalid), so the token is not real or not properly published; (1)/(3) Calls to \u0027BUY NOW\u0027 and social links with minimal verifiable presence act as psychological prompts to purchase. Combined, these indicate a fraudulent or at-best placeholder/demo page that should not be trusted for purchases.\""
+}

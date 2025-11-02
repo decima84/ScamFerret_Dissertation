@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://test.gzrbablog.shop.ru.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site promotes investment returns and possibly \u0027plans\u0027 with unrealistic returns and referral bonuses (Financial Promises). Financial Promises: The content promises high/guaranteed returns and referral commissions, consistent with pyramid-style incentives. Psychological Tricks: The site uses promotional language and urgency/limited plans to pressure users (FOMO). Company Legitimacy: WHOIS shows a very recent registration and privacy-protected registrant; no verifiable company details or regulatory licenses. Contact Info: Uses a generic mailto and Telegram channel for support rather than credible corporate contact information. Website Quality: The site contains grammatical issues, generic copy and seems template-based. Credibility Signals: No verifiable licenses, no presence in reputable review sites, and domain age is very recent. Payment methods: Uses cryptocurrency and non-standard payment processors, which are common on scam sites. Presence/History: Limited web presence and no authoritative reviews; the long multi-level subdomain (test.gzrbablog.shop.ru.stockfund.co) looks manufactured and unusual. Overall, the combination of new domain, privacy protection, unrealistic financial claims, referral incentives, emphasis on crypto payments, poor content quality, and lack of verifiable trust signals indicate a likely scam."
+                     },
+    "total_tokens":  2036,
+    "prompt_tokens":  949,
+    "completion_tokens":  1087,
+    "total_cost":  0.0
+}

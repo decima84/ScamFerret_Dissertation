@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptory.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information and resources related to cryptocurrency trading and investing, offering education and training services. There are no evident characteristics of a scam website based on the content analyzed."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://new.futurefxtrading.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with a scam broker site across the stated categories: 1) Pricing \u0026 Offers: Promises \u0027Start with $250\u0027 and unusually high/guaranteed returns (\"Guaranteed daily returns\", \"Earn up to 3% daily\"). 2) Financial Promises: Explicit guaranteed/unrealistic returns and referral bonuses (10%) that resemble pyramid-style incentives. 3) Psychological Tricks: Urgency messages, countdown timers, \"Limited spots\", and \"secret institutional strategies\" to create FOMO. 4) Company Legitimacy: Company name shown but no verifiable registration number or verifiable business address; WHOIS uses privacy protection; domain was created recently (Mar 2024) which conflicts with award claims. 5) Contact Info: Phone link and email provided but look generic; invites to Telegram/WhatsApp groups (common in scams). 6) Website Quality: Grammar issues, broken images/placeholders, inconsistent logos, thin Terms \u0026 Conditions. 7) Credibility Signals: Fake/unverifiable awards and no presence on reputable review sites; sparse/negative forum mentions and reports of withdrawal problems. 8) Payment methods: Requests deposits via crypto and local wire agents — risky/anonymous options often used by scams. 9) Presence/History: New domain with WHOIS privacy and minimal independent reviews; forum complaints. Overall, these characteristics strongly indicate a fraudulent investment/broker website. Immediate caution is advised; do not deposit funds or share personal/financial information."
+                     },
+    "total_tokens":  2694,
+    "prompt_tokens":  945,
+    "completion_tokens":  1749,
+    "total_cost":  0.0
+}

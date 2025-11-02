@@ -1,0 +1,9 @@
+{
+    "target_url": "https://petrocoin.net/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the accessible website content and WHOIS information, there are no clear indicators of scam characteristics present."
+    }
+}

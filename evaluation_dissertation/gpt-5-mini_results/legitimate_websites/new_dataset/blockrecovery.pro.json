@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://blockrecovery.pro",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays multiple scam indicators: (1) Unverifiable company information and privacy-protected WHOIS with recent creation date; (2) Unrealistic claims and guarantees of recovering any cryptocurrency and quick guaranteed timelines (psychological targeting); (3) Ambiguous, minimal privacy/terms and contact details that look like placeholders (phone/email not professional or verifiable); (4) Usage of law enforcement logos without links or verification; (5) Requests for unusual payment methods (crypto/gift cards) and mixed messaging about fees; (6) No credible third-party reviews or registration; (7) Hosted on shared/CDN IP and certificate issued at domain creation — all consistent with a fake recovery service scam."
+                     },
+    "total_tokens":  2529,
+    "prompt_tokens":  822,
+    "completion_tokens":  1707,
+    "total_cost":  0.0
+}

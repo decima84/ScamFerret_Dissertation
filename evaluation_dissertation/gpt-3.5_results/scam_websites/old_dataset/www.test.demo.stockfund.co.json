@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.test.demo.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits characteristics of a scam site including unusually low prices, promises of free offers, broken links, spelling errors, and outdated information."
+    }
+}

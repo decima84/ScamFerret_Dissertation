@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cardanos.ai",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site\n- reason: Although the site uses a generic domain and was created relatively recently with WHOIS privacy enabled (characteristic 4)",
+                         "reason":  null
+                     },
+    "total_tokens":  2404,
+    "prompt_tokens":  821,
+    "completion_tokens":  1583,
+    "total_cost":  0.0
+}

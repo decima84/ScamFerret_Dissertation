@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.www.magento.wp.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: cannot evaluate due to no reachable site content, but pattern suggests possible spoofing. Financial Promises: no content found. Psychological Tricks: the URL uses deceptive nested subdomains (blog.www.magento.wp...) that mimic trusted platforms (Magento, WP/blog) to create false trust and likely induce clicks. Company Legitimacy: domain (stockfund.co) appears non-responsive or non-existent in DNS/WHOIS lookups; no legitimate company information or verifiable contact found. Contact Info: no contact information available because site is unreachable. Website Quality: site is inaccessible (no HTTP response), indicating either a dead domain or a maliciously constructed link; this is a strong negative signal. Credibility Signals: no entries on review sites, no verifiable certificates or WHOIS data, and no search results—suspicious for a purportedly established service. Payment methods: cannot evaluate. Presence/History: absence from search engines and reputation databases indicates the domain is new, inactive, or deliberately hidden—common in scam operations. Overall: the malformed subdomain structure combined with lack of DNS/WHOIS resolution and absence from search results makes this URL highly suspicious and likely malicious/scam; do not visit or provide any information."
+                     },
+    "total_tokens":  1768,
+    "prompt_tokens":  948,
+    "completion_tokens":  820,
+    "total_cost":  0.0
+}

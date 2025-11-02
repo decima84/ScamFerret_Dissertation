@@ -1,0 +1,9 @@
+{
+    "target_url": "https://oicoin.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website offers unrealistic investment returns tied to Osmium sales and invites users to join a Telegram chat, which are common characteristics of scam websites."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://proelitetrades.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple characteristics of a scam, including improbable claims of wealth generation, testimonials targeting psychological vulnerabilities, unusual payment methods (cryptocurrencies only), lack of external hyperlinks, and privacy-protected WHOIS registration. Additionally, the domain is newly created, and the content is designed to exploit trust and entice investment with unrealistic results."
+    }
+}

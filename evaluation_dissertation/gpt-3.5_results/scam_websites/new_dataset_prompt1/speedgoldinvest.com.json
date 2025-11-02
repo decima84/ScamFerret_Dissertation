@@ -1,0 +1,9 @@
+{
+    "target_url": "https://speedgoldinvest.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises unrealistic returns, provides fake address, mentions uncommon payment methods, uses potentially fake testimonials, and employs psychological tricks."
+    }
+}

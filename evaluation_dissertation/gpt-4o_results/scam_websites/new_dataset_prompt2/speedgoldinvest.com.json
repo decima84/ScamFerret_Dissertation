@@ -1,0 +1,9 @@
+{
+    "target_url": "https://speedgoldinvest.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of high returns, psychological targeting, ambiguous company information, unusual payment methods, lack of transparency in WHOIS and DNS records, and promotion of multi-level referral bonuses indicative of pyramid schemes. Additionally, no credible social discussions or reviews were found to validate its legitimacy."
+    }
+}

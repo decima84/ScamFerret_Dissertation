@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitraxcapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site advertises unrealistically high fixed returns and investment plans promising guaranteed profits (flagged). Financial Promises: Provides guaranteed/unrealistic ROI and referral bonuses, typical of Ponzi/pyramid-style schemes (flagged). Psychological Tricks: Uses urgency language (\u0027limited slots\u0027, \u0027join now\u0027) and FOMO tactics (flagged). Company Legitimacy: No verifiable company registration, no physical address or registration numbers; WHOIS is privacy-protected and domain is recently registered (flagged). Contact Info: Only generic support email and chat/Telegram invites; no business phone or verifiable contact (flagged). Website Quality: Template-like site with grammatical issues, stock images, and lack of transparent legal/risk documents (flagged). Credibility Signals: Generic awards/partner logos and no verifiable licenses; certificate is standard DV and provides no organizational validation; few independent reviews and no regulator listings (flagged). Payment Methods: Encourages cryptocurrency payments, which are hard to trace and typical for scams (flagged). Presence/History: Domain is new and there are few reliable third-party reviews or credible history (flagged). Overall, multiple scam indicators are present across categories, so the URL is likely fraudulent and should be avoided."
+                     },
+    "total_tokens":  2028,
+    "prompt_tokens":  943,
+    "completion_tokens":  1085,
+    "total_cost":  0.0
+}

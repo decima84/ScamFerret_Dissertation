@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://blockearner.com.au",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam characteristics: (1) Promises exaggerated earnings and \u0027guaranteed profits\u0027 and offers unusually low/free access to premium crypto signals and courses (characteristic 1 and 2). (2) Uses urgent, psychologically manipulative language (\u0027limited spots\u0027, \u0027act now\u0027), targeting human weaknesses (characteristic 3). (3) No verifiable company information or ABN; contact is a generic Gmail and Telegram only (characteristics 4 and 6). (4) Handles payments primarily via crypto or nonstandard methods with little consumer protections (characteristic 8). (5) Privacy policy and terms are generic and vague about customer data and refunds (characteristic 7). (6) Domain is newly registered and certificate is basic; minimal web presence and no independent reviews (characteristic 9). Combined, these indicators strongly suggest the site is fraudulent and should be treated as a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  1819,
+    "prompt_tokens":  823,
+    "completion_tokens":  996,
+    "total_cost":  0.0
+}

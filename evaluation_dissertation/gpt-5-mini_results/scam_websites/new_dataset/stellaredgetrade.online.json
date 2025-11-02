@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stellaredgetrade.online",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators match the provided characteristics: (1) The site makes unrealistic financial promises (\"Guaranteed returns up to 20% monthly\", \"Risk-free investment\"), matching characteristic 2 and 3 (psychological pressure with urgency: \"Limited time offer\", \"Act now\"). (2) Domain is very new and privacy-protected via WHOIS guard (characteristic 9 and 4 — information on company is vague: claimed operator \u0027StellarEdge Global Ltd.\u0027 with no verifiable registration or physical address). (3) Contact details look placeholder-like and use a generic domain email and a dubious phone number (characteristic 6). (4) Payment methods are unusual/crypto-only (Bitcoin, Ethereum, USDT) and lack common trusted processors (characteristic 8). (5) Privacy and terms pages are minimal and vague (characteristic 7). (6) No verifiable external links, regulatory disclosures, or third-party reviews/trust signals; hosting is on generic cloud infrastructure and TLS is a short-lived Let’s Encrypt cert (fast setup) which are common for scam sites. Combined, these signs strongly indicate this is a fraudulent site."
+                     },
+    "total_tokens":  2294,
+    "prompt_tokens":  823,
+    "completion_tokens":  1471,
+    "total_cost":  0.0
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cashinout.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Without sufficient evidence from the limited information available on the website and no additional hyperlinks to analyze, it is inconclusive whether https://cashinout.io is a scam website."
+}

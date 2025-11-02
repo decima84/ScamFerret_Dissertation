@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://smartoptiontrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n- reason: The site exhibits multiple scam indicators: guarantees unrealistic returns and \"free\" trials (characteristics 1 \u0026 2)",
+                         "reason":  null
+                     },
+    "total_tokens":  2285,
+    "prompt_tokens":  822,
+    "completion_tokens":  1463,
+    "total_cost":  0.0
+}

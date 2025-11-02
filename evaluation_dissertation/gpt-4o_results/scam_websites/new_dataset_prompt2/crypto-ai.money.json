@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://crypto-ai.money",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: (1) Unusually high claims of earning $10,000 daily and guaranteed profits with zero risk, which are unrealistic; (2) Text targeting psychological weaknesses with offers of free sign-up and disproportionate returns; (3) New domain registration with an unknown registrar; (4) Inquiry email and phone number are generic and not appropriate for business use. These factors strongly indicate that the website is a scam."
+                     }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://yourcryptocoach.co.uk",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website shows some characteristics of a potential scam, such as promises of guaranteed returns and psychological tricks, but the domain is registered and valid until 2026, indicating some legitimacy."
+    }
+}

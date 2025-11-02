@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.nto.demo.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The website lacks content",
+                         "reason":  null
+                     }
+}

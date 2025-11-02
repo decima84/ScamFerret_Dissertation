@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www2.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL does not resolve (DNS lookup fails) and there is no accessible content. The domain stockfund.co has minimal or privacy-protected registration info and little to no legitimate web presence. The host uses multiple nested subdomains including \u0027staging\u0027 and \u0027magento\u0027 which are commonly used in test or spoofed URLs to mimic real e-commerce platforms. These indicators match scam characteristics: ambiguous/hidden company information (4), handling unrelated e-commerce claims via \u0027magento\u0027 subdomain (5), and no updated/accessible information (9). The inability to contact or verify business details (6,7) and lack of indexed/legitimate presence strongly suggest the URL is a fraudulent or non-operational scam site."
+                     },
+    "total_tokens":  1719,
+    "prompt_tokens":  831,
+    "completion_tokens":  888,
+    "total_cost":  0.0
+}

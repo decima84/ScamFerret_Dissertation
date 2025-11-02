@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptostoker.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://cryptostoker.com/ is likely a scam cryptocurrency trading platform and not a scam website based on the positive testimonials, information about cryptocurrency trading services, and the legitimate domain registration details."
+}

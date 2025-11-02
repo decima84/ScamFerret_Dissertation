@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://feroxchain.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the defined categories: Pricing \u0026 Offers — site advertises unusually high/guaranteed returns and limited-time offers; Financial Promises — guarantees of specific high returns (e.g., daily percentages, \u0027120% in 30 days\u0027) and referral bonuses (pyramid-style incentives); Psychological Tricks — urgency language (\u0027Limited spots\u0027, countdowns), FOMO messaging, and \u0027secret/high yield\u0027 framing; Company Legitimacy — WHOIS privacy-protected domain registered recently, no verifiable company registration or physical address, invites to join Telegram; Contact Info — only free webmail/contact form and Telegram, no professional business contact number or corporate email; Website Quality — awkward phrasing, generic stock photos and inconsistent badges; Credibility Signals — fake-looking award badges and unverifiable testimonials, no regulatory/licensing info, site age is recent yet claims long-term credibility; Payment methods — requests payment in cryptocurrencies (untraceable/unsafe for consumer recourse); Presence/History — minimal presence on review sites and social platforms, no authoritative reviews and only promotional posts. Each flagged category matches characteristics you provided, indicating a high risk of fraud."
+                     },
+    "total_tokens":  2147,
+    "prompt_tokens":  943,
+    "completion_tokens":  1204,
+    "total_cost":  0.0
+}

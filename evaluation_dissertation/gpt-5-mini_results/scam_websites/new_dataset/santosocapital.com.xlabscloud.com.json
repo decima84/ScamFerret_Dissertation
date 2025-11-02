@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://santosocapital.com.xlabscloud.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page promotes guaranteed high investment returns and unrealistic earnings, uses urgency and testimonials to manipulate users, lacks verifiable company registration or address, provides only generic contact (Gmail) and privacy text, pushes uncommon payment channels (crypto/wire), and is hosted as a disposable subdomain on a generic cloud host. These match multiple scam characteristics (1,2,3,4,6,7,8,9), indicating a scam."
+                     },
+    "total_tokens":  2324,
+    "prompt_tokens":  827,
+    "completion_tokens":  1497,
+    "total_cost":  0.0
+}

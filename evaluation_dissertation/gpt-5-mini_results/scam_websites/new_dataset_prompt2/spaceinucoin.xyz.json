@@ -1,0 +1,13 @@
+{
+    "target_url": "https://spaceinucoin.xyz",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple high-risk indicators consistent with crypto presale scams: Pricing & Offers: presale pricing framed as low 'buy now' tiers and promises of large multipliers (100x potential). Financial Promises: unrealistic return promises, staking/lottery schemes, referral bonuses tied to recruitment. Psychological Tricks: strong FOMO language ('presale', 'limited', 'to the moon', stage-based increasing price) and CTAs urging immediate purchase. Company Legitimacy: no verifiable company registration, team entries are generic/unverifiable, domain WHOIS privacy and very recent registration. Contact Info: only Telegram and a generic Gmail address are provided. Website Quality: grammatical awkwardness, inconsistent elements, and lack of verifiable audit documents. Credibility Signals: no independent reviews on reputable sites, certificates are newly issued (Let's Encrypt), social accounts are new and low credibility. Payment Methods: requires direct crypto wallet interactions (high risk, irreversible) during presale. Presence/History: new domain and scarce web presence. All these flags together indicate a high likelihood of a scam (common pattern for crypto rug-pull/presale scams)."
+    },
+    "total_tokens": 1978,
+    "prompt_tokens": 943,
+    "completion_tokens": 1035,
+    "total_cost": 0.0
+}

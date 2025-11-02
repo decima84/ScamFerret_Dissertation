@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.uat.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1891,
+    "prompt_tokens":  945,
+    "completion_tokens":  946,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL http://www.uat.stockfund.co appears to be suspicious and potentially unsafe. The uat subdomain does not resolve (404/unreachable), the domain is newly registered with privacy-protected WHOIS details, there are no certificates or public content, and there is no presence on review sites. Because of this lack of legitimacy signals and the presence of red flags (privacy WHOIS, new domain, no content or verifiable company info), treat it as potentially a scam or at least not a trustworthy live service.\n\nJSON Result:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No content available to evaluate offers (flagged as unknown). Financial Promises: No content to evaluate (unknown). Psychological Tricks: No content to evaluate (unknown). Company Legitimacy: Domain is new and WHOIS is privacy-protected; no legitimate company information found. Contact Info: No contact info available. Website Quality: Subdomain returned 404/unreachable; no site content; likely a staging \u0027uat\u0027 environment not intended for public use. Credibility Signals: No presence on review sites, no certificates found, domain age is recent — credibility missing. Payment methods: No info. Presence/History: Absence from search engines and review sites indicates a new or suspicious site. Overall, the site shows multiple legitimacy and credibility red flags; treat as potentially fraudulent or unsafe.\""
+}

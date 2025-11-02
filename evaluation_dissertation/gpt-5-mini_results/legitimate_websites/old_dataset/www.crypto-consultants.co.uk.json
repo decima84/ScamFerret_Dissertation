@@ -1,0 +1,13 @@
+{
+  "target_url": "https://www.crypto-consultants.co.uk",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Overall analysis results in a legitimate classification for this domain."
+  },
+  "total_tokens": 2318,
+  "prompt_tokens": 825,
+  "completion_tokens": 1493,
+  "total_cost": 0.0
+}

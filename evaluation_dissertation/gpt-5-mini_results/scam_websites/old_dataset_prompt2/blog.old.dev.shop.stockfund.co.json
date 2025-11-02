@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://blog.old.dev.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2499,
+    "prompt_tokens":  946,
+    "completion_tokens":  1553,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL appears to be a development placeholder rather than an active shopping or investment site. It does not present offers, pricing, payment methods, contact info, or financial promises. However, the domain is newly registered (recent creation date), hosted on generic cloud hosting (DigitalOcean), and only has a simple directory index and placeholder files. There is no evidence of a scam site actively trying to defraud users (no unrealistic claims, no pricing, no referral or investment schemes, no contact solicitations). Because it has no business content and is a dev placeholder, it is potentially suspicious to be used later for scams if content is added, but as-is it is not an active scam.\n\nJSON result:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Observed issues by category:\\n- Pricing \u0026 Offers: No pricing or promotional offers present.\\n- Financial Promises: No investment or return claims found.\\n- Psychological Tricks: No urgency/FOMO language present.\\n- Company Legitimacy: Domain is recently registered and uses generic cloud hosting (DigitalOcean); registrant details partly redacted—this is a sign to be cautious but not definitive fraud. No fake address or chat invites found.\\n- Contact Info: No contact phone/email found on the page.\\n- Website Quality: The site is a bare development placeholder (directory index, README, simple index.php), indicating lack of production content. That suggests poor quality but not active scam content.\\n- Credibility Signals: No reviews, awards, licenses, or verifiable company info; site appears new and unestablished.\\n- Payment Methods: None present.\\n- Presence/History: No entries on review sites or complaints; appearance consistent with a new/development domain.\\nConclusion: The page is a development placeholder and not currently an active scam page. It should be treated with caution if it later hosts e-commerce or financial content due to the new domain, generic hosting, and lack of verifiable company information.\""
+}

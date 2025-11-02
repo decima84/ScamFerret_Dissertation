@@ -1,0 +1,13 @@
+{
+  "target_url": "https://greenlers.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "A full assessment of content, identity, and policies indicates legitimacy."
+  },
+  "total_tokens": 2487,
+  "prompt_tokens": 942,
+  "completion_tokens": 1545,
+  "total_cost": 0.0
+}

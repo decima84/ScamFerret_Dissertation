@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://apex-investment.ltd",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason:\n  - High-risk investment promises and implausible claims: the site advertises guaranteed high daily returns (\"up to 6% daily\"",
+                         "reason":  null
+                     },
+    "total_tokens":  2208,
+    "prompt_tokens":  824,
+    "completion_tokens":  1384,
+    "total_cost":  0.0
+}

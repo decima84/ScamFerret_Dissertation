@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.shop.etcurwww.blog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL is a deeply nested subdomain containing ecommerce-related keywords (shop, magento, staging) commonly used to imitate legitimate platforms. The domain stockfund.co is newly registered (Mar 2024) with privacy-protected WHOIS, has no public A records or TLS certificates for the subdomain, and the URL does not resolve or return content. There are no search index results, no company information, no contact details, and no privacy/business policies available. These factors match multiple scam characteristics: likely fake company info (4), likely handling pretend ecommerce storefronts (5), ambiguous privacy and contact data (6 and 7), recently created/unstable info (9), and overall high risk of being a fake shopping/scam site."
+                     },
+    "total_tokens":  1904,
+    "prompt_tokens":  831,
+    "completion_tokens":  1073,
+    "total_cost":  0.0
+}

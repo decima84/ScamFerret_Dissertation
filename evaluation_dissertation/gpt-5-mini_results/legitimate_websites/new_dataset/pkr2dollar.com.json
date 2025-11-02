@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://pkr2dollar.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a simple currency converter with no product listings, pricing claims, or payment methods. It does not exhibit core scam traits: no unusually low prices or free offers, no promises of impossible money, no multiple-product storefront, no odd payment channels, and no overtly manipulative text. Minor concerns: domain is recently created and WHOIS is privacy-protected; privacy policy is brief and lacks detail; no business address or phone number. These reduce trust but do not indicate an active shopping scam."
+                     },
+    "total_tokens":  2115,
+    "prompt_tokens":  824,
+    "completion_tokens":  1291,
+    "total_cost":  0.0
+}

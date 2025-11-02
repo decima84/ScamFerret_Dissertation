@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://legal-kornet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators were identified: (1) Unusually low prices and free offer (\u0027Prices start from $1.99\u0027, \u0027first document free\u0027), (2) Overbroad claims (\u0027AI-Powered Legal Documents\u0027, \u0027No lawyers required\u0027, \u0027Money-back guarantee\u0027) that imply unrealistic guarantees, (3) Psychological triggers (\"Limited Time Offer\" urgency), (4) Lack of verifiable company information (no registration number, short about text, WHOIS privacy), (5) Handling services that should be provided by licensed professionals with no credentials shown, (6) Inappropriate business contact details (Gmail address legalkornet@gmail.com, generic phone +1-555-0123, vague address \u0027123 Main St, Suite 100\u0027 with no city/state), (7) Privacy policy is generic and vague, (8) Emphasis on unusual payment (direct crypto payments and \u0027contact for crypto\u0027) which is atypical for reputable legal services, (9) No historical updates or external reputation (domain registered ~8 months ago, no third-party reviews). Hosting on a droplet with WHOIS privacy and short-lived Let\u0027s Encrypt cert further reduce trust. All factors combined indicate the site is likely fraudulent or at high risk of being a scam.",
+                         "result":  false
+                     },
+    "total_tokens":  2408,
+    "prompt_tokens":  823,
+    "completion_tokens":  1585,
+    "total_cost":  0.0
+}

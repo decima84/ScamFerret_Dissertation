@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://itrustinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple red flags per the provided characteristics: (1) The site promises unusually high guaranteed returns (e.g., 20% monthly, daily ROI plans) which are unrealistic. (2) Uses urgency/psychological triggers (\u0027Limited Time\u0027, \u0027Hurry up—spots running out\u0027) to pressure users. (3) Contact information is unprofessional (a gmail address and WhatsApp link, no verifiable business phone or corporate email). (4) Company information is vague and lacks verifiable registration details. (5) Payments emphasize cryptocurrency and non-standard methods (no reputable payment processors). (6) Testimonials look generic/stock-image based. (7) WHOIS shows recent domain registration with privacy protection and no organization info. (8) Privacy/terms are vague and not detailed. (9) No credible external references, limited search results, and some user forum warnings. These collectively match characteristics of a scam (likely fake investment/Ponzi site)."
+                     },
+    "total_tokens":  2452,
+    "prompt_tokens":  823,
+    "completion_tokens":  1629,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bithunter.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "bithunter.io is a crypto analytics/SaaS website reachable (HTTP 200) with valid TLS certs, active social links, a privacy policy and terms pages, and no obvious unrealistic offers or claims to create impossible money. It advertises token research, rug-pull detection, and portfolio tools rather than selling wide-ranging consumer goods at too-good-to-be-true prices. The domain is relatively recent and uses WHOIS privacy (common in crypto projects) and no phone number is listed, but payment methods referenced are standard (Stripe/credit card and optional crypto). There are no prominent indicators from the provided scam characteristics such as unusually low/free consumer goods, promises of impossible returns, nonexistent company info (although registrant privacy is enabled), inappropriate inquiry contacts, or suspicious payment methods. Based on these checks (site content, links, WHOIS, certificate, and web search), it does not match the given scam criteria and is likely legitimate."
+                     },
+    "total_tokens":  2264,
+    "prompt_tokens":  822,
+    "completion_tokens":  1442,
+    "total_cost":  0.0
+}

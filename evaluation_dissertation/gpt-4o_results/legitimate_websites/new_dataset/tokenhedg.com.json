@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tokenhedg.com/index",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": "It seems reliable as the company’s information can be independently verified."
+    }
+}

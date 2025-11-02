@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://afxcapitalmarkets.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None",
+                         "reason":  "The website is currently inactive, displaying only boilerplate hosting setup instructions. No scam characteristics such as unusually low prices, dubious claims, or ambiguous privacy policies were found."
+                     }
+}

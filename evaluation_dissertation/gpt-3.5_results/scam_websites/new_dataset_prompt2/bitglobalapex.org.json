@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitglobalapex.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website exhibits characteristics of a potential scam, including unrealistic financial promises, lack of company legitimacy, odd contact info, and fake credibility signals."
+    }
+}

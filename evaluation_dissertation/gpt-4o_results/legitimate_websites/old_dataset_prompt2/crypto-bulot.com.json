@@ -1,0 +1,19 @@
+{
+    "target_url": "https://crypto-bulot.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No pricing or offers were visible, as the site is incomplete.",
+            "Financial Promises": "No unrealistic financial promises were directly observed, but the incomplete state of the site obscures potential claims.",
+            "Psychological Tricks": "Mentions of redirecting users to Trustpilot reviews could be used to manipulate trust.",
+            "Company Legitimacy": "The claimed 'Flow Corporation' lacks verifiable details; WHOIS data is privacy masked.",
+            "Contact Info": "No contact information is provided on the website.",
+            "Website Quality": "The site is incomplete ('Coming Soon'), lacks hyperlinks, and demonstrates poor design.",
+            "Credibility Signals": "WHOIS privacy masking and frequent certificate renewals raise concerns about legitimacy.",
+            "Payment Methods": "No payment methods or plans were visible due to the incomplete site.",
+            "Presence/History": "The site lacks hyperlinks, reviews, or entries on known platforms, raising suspicion."
+        }
+    }
+}

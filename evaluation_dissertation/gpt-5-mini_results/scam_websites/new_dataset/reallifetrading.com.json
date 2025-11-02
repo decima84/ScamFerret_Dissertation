@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://reallifetrading.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays unusually low prices on high-value items, uses urgency and promotional psychological triggers, handles diverse unrelated product categories, provides vague/about information with privacy-protected WHOIS and no verifiable business registration, uses generic personal email contact and ambiguous privacy/return policies, offers or suggests non-standard payment channels, is recently registered and lacks reputable online reviews — all consistent with characteristics of a fake shopping site.",
+                         "result":  true
+                     },
+    "total_tokens":  2718,
+    "prompt_tokens":  824,
+    "completion_tokens":  1894,
+    "total_cost":  0.0
+}

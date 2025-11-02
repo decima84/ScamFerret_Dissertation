@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitvesto.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators of a scam/HYIP: site promises unusually high guaranteed returns (up to 10% per month) and \u0027risk-free\u0027 daily payouts (characteristic 1 and 2); uses psychological triggers like \u0027join now\u0027, referral bonuses and \u0027limited\u0027 pitches (characteristic 3); lacks verifiable company information or registration, no physical address, and WHOIS uses privacy protection (characteristic 4); handles only cryptocurrency payments and exclusively asks for direct BTC transfers (unusual payment methods — characteristic 8); contact options are only an email and Telegram handle, no phone or business-grade contact (characteristic 6); privacy policy and terms are generic, minimal, and dated (2020) suggesting ambiguous privacy (characteristic 7 and 9); site resembles known high-yield investment program scams (HYIPs) and search/forum results show user skepticism and complaints. Overall risk is high."
+                     },
+    "total_tokens":  2159,
+    "prompt_tokens":  822,
+    "completion_tokens":  1337,
+    "total_cost":  0.0
+}

@@ -1,0 +1,19 @@
+{
+    "target_url": "https://gigahash-coin.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": true,
+            "Financial Promises": true,
+            "Psychological Tricks": false,
+            "Company Legitimacy": true,
+            "Contact Info": true,
+            "Website Quality": false,
+            "Credibility Signals": true,
+            "Payment": true,
+            "Presence/History": true
+        }
+    }
+}

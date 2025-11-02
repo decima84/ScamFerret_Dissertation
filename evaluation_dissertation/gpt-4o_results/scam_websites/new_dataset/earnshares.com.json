@@ -1,0 +1,9 @@
+{
+    "target_url": "https://earnshares.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: 1) It claims guaranteed daily profit from investments, which is generally not possible, 2) Psychological targeting through promises of high returns and bonuses, 3) Ambiguous company information with no verifiable details, 4) Minimal WHOIS information, which lacks transparency, 5) Referral bonus schemes often associated with pyramid-style scams, and 6) Use of unusual payment methods like Perfect Money."
+    }
+}

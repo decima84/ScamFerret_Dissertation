@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.earncrypto.com/crypto/free-crypto/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Site promises \u0027free crypto\u0027 via tasks and offers — common bait but not direct purchase scams. (flag: unusual promise of free crypto, low earnings) | Financial Promises: No guaranteed investment returns or pyramid payouts, but has a referral program (flag: referral bonus present) | Psychological Tricks: Uses calls-to-action and limited/featured offers to encourage participation (flag: FOMO/urgency language) | Company Legitimacy: Domain is long-lived (~2013) but WHOIS privacy enabled and no clear physical address (flag: masked registrant, no address) | Contact Info: Provides support email (support@earncrypto.com) and social accounts; no odd phone numbers (no major flag) | Website Quality: Site is well-structured with functioning links; contains third-party offerwall links (flag: external offers/ads) | Credibility Signals: Mixed user reviews, small payouts confirmed by users, no major scam alerts; certificates valid (flag: mixed reputation) | Payment methods: Crypto payouts and third-party offer providers; no upfront payment requested (no major flag) | Presence/History: Domain age and indexation present; some user complaints but not widespread scam reports (flag: mixed presence). Conclusion: Not an overt scam, but high-risk/low-pay reward site that can have payout delays and dependence on third-party offerwalls; proceed with caution."
+                     },
+    "total_tokens":  2591,
+    "prompt_tokens":  949,
+    "completion_tokens":  1642,
+    "total_cost":  0.0
+}

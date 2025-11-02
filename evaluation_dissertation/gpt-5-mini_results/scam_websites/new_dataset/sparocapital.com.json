@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://sparocapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2004,
+    "prompt_tokens":  822,
+    "completion_tokens":  1182,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the investigation, sparocapital.com exhibits multiple red flags consistent with a potential scam. I conclude it is likely a scam (result True).\n\nJSON analysis output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site offers unusually high/guaranteed investment returns and targets psychology of passive income (characteristic 1 and 3). The domain is recently registered and WHOIS uses privacy protection (characteristic 9 and 4). Contact details are minimal (generic info@ email and phone) and lack business registration or regulator references (characteristics 4 and 6). Privacy policy is vague and payment methods include crypto (unusual/non-reversible; characteristic 8 and 7). There are no authoritative external reviews or regulatory listings; social accounts are sparse/low trust. Use of Cloudflare and Let\u0027s Encrypt indicates typical hosting but not legitimacy. Overall several scam characteristics are present (high guaranteed returns, vague company info, unusual payment options, poor external validation) supporting a determination of likely scam.\""
+}

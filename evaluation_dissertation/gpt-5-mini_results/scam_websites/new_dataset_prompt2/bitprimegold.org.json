@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitprimegold.org/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site promises unusually high guaranteed daily returns (5–10% daily) and time-limited large deposit bonuses (50% first deposit), which are unrealistic and typical of investment scams. Financial Promises: Clear unrealistic guaranteed returns and automated trading \u0027AI\u0027 bots promising consistent earnings; tiered plans that tie returns to deposit amounts (Starter $250 -\u003e 5% daily, Pro $1,000 -\u003e 8% daily, Elite $2,500 -\u003e 10% daily) mirror Ponzi/pyramid reward structures. Psychological Tricks: Uses urgency (\"Offer expires in 2 hours\"), scarcity/FOMO messaging and testimonial quotes to pressure signups. Company Legitimacy: WHOIS shows recent domain (Mar 2024) and privacy-protected registrant (WhoisGuard) with no verifiable company registration, vague offshore regulation claims, and a partial/missing street address. Contact Info: Phone number is obfuscated/odd and the email is a generic support@ domain; invitations to join Telegram and WhatsApp groups (common tactic for fraud). Website Quality: Uses stock images, generic logos, many broken or non-verifiable badge links, and repeated unverifiable claims. Credibility Signals: Fake-looking awards/badges that don\u0027t link to verifiable third-party recognition; no authoritative news, poor presence on review sites, site is new, certificate only Let\u0027s Encrypt with short history. Payment Methods: Site pushes deposits (non-standard methods via chat) and referral/bonus incentives; payment details unclear. Presence/History: Very few search engine mentions beyond low-quality posts and scam watchlists; no TrustPilot or regulatory entries. Overall, the site displays multiple high-risk indicators for a scam/fraud investment site and should be avoided."
+                     },
+    "total_tokens":  3788,
+    "prompt_tokens":  1980,
+    "completion_tokens":  1808,
+    "total_cost":  0.0
+}

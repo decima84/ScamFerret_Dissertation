@@ -1,0 +1,13 @@
+{
+  "target_url": "https://chainmyne.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "On balance, the findings point to a legitimate website."
+  },
+  "total_tokens": 2641,
+  "prompt_tokens": 943,
+  "completion_tokens": 1698,
+  "total_cost": 0.0
+}

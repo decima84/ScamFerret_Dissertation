@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.walletrecoveryservices.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Niche recovery service (potentially risky)",
+        "reason": "The website has been active since 2013 and has mixed reviews from users. It provides wallet recovery services, but its use of a generic Gmail contact, lack of transparency in registrant details, and targeting of vulnerable individuals raise concerns. While it may not be a full-fledged scam, there is risk involved."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": "The lack of transparency in WHOIS information, absence of significant text content, and unconventional domain structure raise red flags about the legitimacy of the website."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.capitalta.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential scam website promoting crypto signals",
+        "reason": "The website offers free crypto signals with high accuracy claims, lacks proper registration as an investment advisor, and uses Telegram channels for communication, raising concerns about legitimacy."
+    }
+}

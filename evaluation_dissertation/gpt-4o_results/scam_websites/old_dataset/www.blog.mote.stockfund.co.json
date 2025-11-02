@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.mote.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including claims of unusually high earnings ($10,000 daily), free products, ambiguous privacy guarantees, unusual payment methods (cryptocurrency only), links to non-existent companies, recent domain registration with privacy-protected WHOIS information, hosting infrastructure commonly associated with scams, and user reports on Reddit identifying it as a scam."
+    }
+}

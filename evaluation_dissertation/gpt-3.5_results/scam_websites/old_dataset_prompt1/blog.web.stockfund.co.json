@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://blog.web.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information retrieved from WHOIS, the domain \"stockfund.co\" is registered but the specific URL \"http://blog.web.stockfund.co\" does not seem to exist. Therefore, it is likely a scam website as it may be using a non-existent URL to deceive users."
+}

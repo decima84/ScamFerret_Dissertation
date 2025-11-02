@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://madelonvos.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a personal coaching/therapy practice (Madelon Vos) with normal business information (about, contact, tariffs, privacy policy), LinkedIn/Instagram presence, valid TLS certificate, and WHOIS showing an established domain. No indicators of scam characteristics such as abnormally low prices, impossible monetary claims, unusual payment methods, ambiguous contact info, or resale of varied ecommerce products were found."
+                     },
+    "total_tokens":  2327,
+    "prompt_tokens":  823,
+    "completion_tokens":  1504,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://officialbtc360ai.law.blog",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page is a landing page hosted as a subdomain on a blog platform with no verifiable company information, uses generic Gmail contact and no business phone/address, contains unrealistic guaranteed profit claims (e.g., turn small investments into large guaranteed returns), uses urgent/psychological pressure (limited time, first 100 users), requests unusual payments (crypto wallet transfers) rather than standard processors, has ambiguous/poor privacy and policy pages, and is part of many duplicated/mirrored scam landing pages across free hosts. These align with the listed scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2538,
+    "prompt_tokens":  825,
+    "completion_tokens":  1713,
+    "total_cost":  0.0
+}

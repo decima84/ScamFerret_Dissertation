@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.m.demo.relay.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site promises guaranteed high returns (30% monthly) and free enrollment (characteristic 1 and 2), uses language that targets urgency/psychology (\u0027Limited time offer\u0027) (3), provides no verifiable company registration and WHOIS shows privacy-protected recent registration (4), accepts only cryptocurrency and transfers (8), has an outdated privacy notice (2010) (7 and 9), uses generic contact details (support@stockfund.co and a placeholder US phone) (6), and the page content is minimal/demo-style with few legitimate links or product details (5). These indicators together point to a scam site."
+                     },
+    "total_tokens":  2434,
+    "prompt_tokens":  826,
+    "completion_tokens":  1608,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoguide.tips",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is an informational cryptocurrency guide using affiliate links; it does not sell goods, promise unrealistic returns, or request unusual payments. No unusually low prices, no free-claims, no product listings from common e-commerce sites, and no inappropriate contact/payment details. Concerns: WHOIS uses privacy protection, privacy policy is generic, and affiliate links may earn commissions. These are cautionary but not proof of a scam per the listed characteristics."
+                     },
+    "total_tokens":  2529,
+    "prompt_tokens":  823,
+    "completion_tokens":  1706,
+    "total_cost":  0.0
+}

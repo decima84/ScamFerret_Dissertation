@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.coca.xyz",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.coca.xyz does not exhibit characteristics commonly found in scam websites. The content is related to financial services and rewards programs without any red flags."
+    }
+}

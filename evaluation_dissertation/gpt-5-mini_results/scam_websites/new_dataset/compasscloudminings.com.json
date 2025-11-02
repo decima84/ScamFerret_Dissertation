@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://compasscloudminings.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises unrealistic guaranteed daily returns (up to 15% daily), uses pressure CTAs and testimonials, provides no verifiable company registration or address, has generic contact details, emphasizes cryptocurrency payments, contains vague privacy/terms, is recently registered with WHOIS privacy, and shows minimal credible external validation — all matching common scam characteristics.",
+                         "result":  true
+                     },
+    "total_tokens":  2755,
+    "prompt_tokens":  824,
+    "completion_tokens":  1931,
+    "total_cost":  0.0
+}

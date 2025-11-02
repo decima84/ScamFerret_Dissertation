@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://www.cryptodispensers.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3123,
+    "prompt_tokens":  825,
+    "completion_tokens":  2298,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is very likely a scam.\n\nJSON:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple scam indicators found: (1) The site prominently claims \u0027free crypto\u0027 and \u0027Receive up to $500 worth of tokens\u0027 — unusually large free monetary promises; (2) Uses urgency and psychological triggers (\u0027Limited-time bonuses\u0027, \u0027Hurry — spots fill fast!\u0027); (3) No verifiable company or About/business registration information; (4) Domain was created recently (2024-03-02) and registered via a privacy service, hiding the owner; (5) Contact details are generic/inappropriate (support@cryptodispensers.com and a suspicious +1 (555) 123-4567 number); (6) Privacy Policy shows \u0027Last updated: 2019\u0027 despite the domain being created in 2024 (stale/copied content); (7) Site offers a mix of faucet/airdrop claims without legitimate payment or business processes; (8) Hosted behind generic Cloudflare IPs and uses a Let\u0027s Encrypt cert — typical for small scam sites. These match the provided scam characteristics (1, 2, 3, 4, 5, 6, 7, 9). Overall evidence strongly suggests this is a fraudulent/fake site attempting to lure users with free crypto promises.\""
+}

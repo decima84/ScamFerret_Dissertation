@@ -1,0 +1,9 @@
+{
+    "target_url": "http://new.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits several suspicious characteristics: (1) An unusual domain structure ('new.dev.shop.stockfund.co'), which is atypical for legitimate e-commerce sites; (2) WHOIS data lacks registrant organization details, indicating possible anonymity; (3) DNS records show technical setups that can be associated with phishing activities (e.g., SPF record); (4) Attempts to extract website content or hyperlinks failed, which could indicate deliberate obfuscation or technical issues to prevent scrutiny."
+    }
+}

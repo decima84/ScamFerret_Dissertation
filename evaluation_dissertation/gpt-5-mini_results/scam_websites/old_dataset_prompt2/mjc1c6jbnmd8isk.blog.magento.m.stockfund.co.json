@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://mjc1c6jbnmd8isk.blog.magento.m.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags matching scam characteristics: (1) Pricing \u0026 Offers: while the target URL was unreachable, associated social posts promote unrealistic financial returns and referral bonuses (Financial Promises). (2) Financial Promises: social media promotions include guaranteed/high returns and referral incentives. (3) Psychological Tricks: social posts use urgency and FOMO language. (4) Company Legitimacy: domain is very new (created 2024-06-05) and WHOIS is privacy-protected; no legitimate business presence or verifiable corporate information was found. The long nested subdomain (mjc1c6jbnmd8isk.blog.magento.m...) appears randomly generated and did not resolve, consistent with phishing or disposable subdomains. (5) Contact Info: WHOIS privacy hides registrant; no reputable contact details discovered. (6) Website Quality: the specific URL was unreachable; base domain has minimal online footprint and site content appears newly created. (7) Credibility Signals: no credible reviews, certificates are recent Let\u0027s Encrypt entries only, and the domain\u0027s short lifespan conflicts with any long-term credibility claims. (8) Payment methods: not observed on the unreachable page, but promotional posts ask for deposits/referrals (unsafe). (9) Presence/History: absence from reputable review sites and minimal search presence indicate a new/suspicious site. Overall assessment: high risk of scam/phishing; do not visit or provide personal/financial information."
+                     },
+    "total_tokens":  2139,
+    "prompt_tokens":  956,
+    "completion_tokens":  1183,
+    "total_cost":  0.0
+}

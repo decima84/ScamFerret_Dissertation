@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://tokensinvaders.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://tokensinvaders.com does not exhibit clear signs of being a scam based on the provided characteristics."
+}

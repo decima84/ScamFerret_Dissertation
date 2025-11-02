@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptoviet.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://cryptoviet.com does not exhibit characteristics of a scam website based on the information analyzed."
+}

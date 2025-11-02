@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.phpmyadmin.aaa.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No pricing or offer details were found due to incomplete text extraction.",
+            "Financial Promises": "No evidence of financial promises or schemes was found.",
+            "Psychological Tricks": "No specific psychological triggers were identified.",
+            "Company Legitimacy": "WHOIS data is heavily redacted, and the subdomain structure is suspicious and likely illegitimate.",
+            "Contact Info": "No legitimate contact information was observed.",
+            "Website Quality": "No meaningful content or hyperlinks were extracted from the site, suggesting poor or incomplete website design.",
+            "Credibility Signals": "The domain's registrant information is hidden, and the DNS record indicates the subdomain does not exist.",
+            "Payment methods": "Not applicable due to lack of extracted content.",
+            "Presence/History": "No presence or credibility signals were observed, and the site's domain and subdomain structure seem suspicious."
+        }
+    }
+}

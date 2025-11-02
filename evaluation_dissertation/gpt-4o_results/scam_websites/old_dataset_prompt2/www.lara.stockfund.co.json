@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.lara.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "pricing_offers": "Unusually low prices and unrealistic financial promises (500% returns, $50 bonus).",
+            "financial_promises": "Guaranteed, unrealistic returns (500% in 48 hours).",
+            "psychological_tricks": "Urgency tactics ('Limited-time offer,' 'act fast') and 'secret methods.'",
+            "company_legitimacy": "False claims of 20 years of operation; WHOIS data shows domain created in 2024.",
+            "contact_info": "Odd email and phone number provided.",
+            "website_quality": "No hyperlinks, poor quality text.",
+            "credibility_signals": "Website's age contradicts claims; registrant details hidden.",
+            "payment_methods": "Not explicitly verified, but promises suggest unsafe practices.",
+            "presence_history": "No evidence of credible history; false claims of long-term operation."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptofrontline.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides cryptocurrency-related content and educational materials without overt indications of fraud. No exaggerated claims, unusual payment methods, or inappropriate contact information were identified. The domain is registered with privacy protection, which is common but not inherently suspicious. No user complaints or reviews suggest fraudulent activities."
+    }
+}

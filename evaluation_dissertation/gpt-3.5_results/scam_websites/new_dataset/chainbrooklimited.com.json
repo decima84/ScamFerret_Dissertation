@@ -1,0 +1,9 @@
+{
+    "target_url": "https://chainbrooklimited.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://chainbrooklimited.com provides information about trading services related to cryptocurrency and financial investments, along with testimonials and a physical address in London, United Kingdom. There are no clear signs of scam characteristics based on the content analyzed."
+    }
+}

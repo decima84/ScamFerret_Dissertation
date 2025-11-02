@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoinbrain.org",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic financial claims ('Make 10x your money in 1 week'), psychological targeting ('Join the elite Bitcoin investors club now for free!'), hidden domain ownership from WHOIS lookup, shared hosting infrastructure, and multiple user reports on social media and Reddit confirming fraudulent activity."
+    }
+}

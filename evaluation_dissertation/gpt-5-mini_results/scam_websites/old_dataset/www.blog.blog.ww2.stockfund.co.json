@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2766,
+    "prompt_tokens":  827,
+    "completion_tokens":  1939,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "- Determination: This URL is highly suspicious and should be treated as a scam. The specific subdomain does not resolve, the base domain is newly registered and privacy-protected, and there is no verifiable business presence or trustworthy metadata — all strong red flags.\n\nJSON analysis:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple strong indicators of a scam: (4) registrant/company information is privacy-protected and not verifiable; (9) domain was created recently (2024) and lacks long-term history or updates; (6) no public business contact information or appropriate inquiry channels found; (7) no clear privacy or business policy presence indexed; (5) domain name (stockfund) and the deeply nested subdomain structure (www.blog.blog.ww2...) are characteristic of opportunistic/malicious use to mimic legitimate sites or host diverse spoofed offerings; hosting on a generic cloud droplet with automated certificates and lack of trusted organizational data is commonly used by fraudulent sites; the specific URL does not resolve (DNS failure), indicating either transient malicious hosting or a staged/phishing URL. Given these factors, treat the URL as a scam (likely a fake shopping/offer site or phishing page) and do not provide personal or payment information if encountered.\""
+}

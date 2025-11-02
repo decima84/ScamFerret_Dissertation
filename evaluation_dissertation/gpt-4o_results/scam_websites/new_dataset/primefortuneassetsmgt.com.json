@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://primefortuneassetsmgt.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment platform",
+                         "reason":  "The website claims guaranteed high returns and risk-free investment opportunities, which are unrealistic and target psychological weaknesses. The payment methods are unusual (cryptocurrency only), the company information is ambiguous and unverifiable, the domain was registered recently and anonymously, and multiple user reports on X/Twitter and Reddit identify it as a scam."
+                     }
+}

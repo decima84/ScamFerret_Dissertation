@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.schaumrosende.xn--kfzdiagnosegert-elb.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "No DNS records or WHOIS registration were found; no TLS certificates; site is unreachable and has no web presence. This absence of legitimacy and credibility signals, combined with the suspicious multi-label/punycode domain, indicates the URL is unsafe/untrustworthy. Contact information, pricing/offers, payment methods, and content quality cannot be verified and are absent — matching several scam indicators (Company Legitimacy, Presence/History, Credibility Signals, Website Quality)."
+                     },
+    "total_tokens":  2033,
+    "prompt_tokens":  957,
+    "completion_tokens":  1076,
+    "total_cost":  0.0
+}

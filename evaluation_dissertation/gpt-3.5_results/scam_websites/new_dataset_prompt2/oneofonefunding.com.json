@@ -1,0 +1,9 @@
+{
+    "target_url": "https://oneofonefunding.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial scam",
+        "reason": "The website promises unrealistic returns, lacks clear company legitimacy information, uses unprofessional email address, contains spelling errors, and includes potentially falsified information."
+    }
+}

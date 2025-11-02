@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://swift-financeltd.com/home.php",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site is a newly registered domain with WHOIS privacy, uses generic hosting and a free TLS cert, contains unrealistic guaranteed high-yield investment claims, uses urgency and testimonials, lacks verifiable company registration and business contact information (uses Gmail and WhatsApp), requests crypto payments, and has vague privacy/terms — matching multiple scam characteristics listed."
+                     },
+    "total_tokens":  2263,
+    "prompt_tokens":  825,
+    "completion_tokens":  1438,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://itez.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site sells many brand electronics at unusually low prices and frequent \u0027free\u0027/\u0027limited time\u0027 claims (characteristic 1). The site uses urgency/scarcity psychology in banners (3). Company information is vague/generic with WHOIS privacy protection and no verifiable business registration (4). It handles many different branded products like common e-commerce retailers (5). Contact information is generic and privacy policy language is vague (6 and 7). Payment options include unusual methods like bank transfers, Western Union, and cryptocurrency (8). Blog and site updates appear sparse or outdated (9). External user reports mention delayed/non-delivery and poor support, supporting suspicion. Combined indicators strongly suggest a fake/ scam shopping website."
+                     },
+    "total_tokens":  2156,
+    "prompt_tokens":  820,
+    "completion_tokens":  1336,
+    "total_cost":  0.0
+}

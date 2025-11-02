@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cashinout.io",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on accessing the URL https://cashinout.io and receiving a status code of 200, this website does not exhibit any obvious signs of being a scam site."
+}

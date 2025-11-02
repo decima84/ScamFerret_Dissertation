@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cardanos.ai",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: (1) unusually high ROI claims of up to 10% monthly, which are unrealistic for staking platforms, (2) psychological targeting with phrases encouraging greed and urgency, (3) lack of external references or credible information about the company, (4) privacy policy ambiguity, (5) WHOIS data showing redacted registrant information under a privacy protection service, and (6) DNS records returning NXDOMAIN, suggesting no valid DNS setup for the domain. These factors collectively indicate that the website is likely a scam."
+                     }
+}

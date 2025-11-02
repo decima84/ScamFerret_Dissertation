@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site (financial scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Present — marketing promises of high/guaranteed returns and referral bonuses; unusual/too-good-to-be-true financial claims.",
+                                        "Financial Promises":  "Present — language implying guaranteed or unrealistic returns and referral/investment incentives.",
+                                        "Psychological Tricks":  "Present — urgent CTAs (e.g., \u0027Invest now\u0027), referral bonuses, and FOMO-style pushes to join Telegram/instant chats.",
+                                        "Company Legitimacy":  "Flagged — registrant identity hidden via WHOIS privacy; no verifiable company address or regulator/license information shown on the site.",
+                                        "Contact Info":  "Flagged — contact uses generic email (e.g., Gmail) and lacks professional phone/address; invites to Telegram/WhatsApp observed.",
+                                        "Website Quality":  "Flagged — minimal site content, some grammar/formatting issues, and shallow pages consistent with hastily made landing pages.",
+                                        "Credibility Signals":  "Flagged — recent registration date, WHOIS privacy, few/no trustworthy third-party reviews, unverifiable license/claims.",
+                                        "Payment methods":  "Potentially unsafe — site encourages direct investment and signups; payment methods not clearly professional or regulated.",
+                                        "Presence/History":  "Flagged — little to no presence on reputable review sites or consumer protection forums; domain is new."
+                                    }
+                     },
+    "total_tokens":  3618,
+    "prompt_tokens":  948,
+    "completion_tokens":  2670,
+    "total_cost":  0.0
+}

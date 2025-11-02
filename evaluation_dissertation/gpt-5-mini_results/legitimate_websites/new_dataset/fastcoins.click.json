@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://fastcoins.click",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promises large amounts of \u0027free coins\u0027 and uses urgency and limited-spot messaging (psychological triggers). It requests unusual verification steps (gift card verification, surveys, wallet address) and uses non-business contact info (gmail) and a generic phone number. There is no verifiable company information or physical address, privacy policy is vague, external links include URL shorteners and third-party survey pages, and WHOIS shows a recently registered domain with privacy protection. These match multiple scam characteristics: claims of free/unrealistic amounts, targeting psychological weaknesses, inappropriate contact info, ambiguous privacy notation, unusual payment/verification methods, and new/untrustworthy domain.",
+                         "result":  false
+                     },
+    "total_tokens":  1905,
+    "prompt_tokens":  821,
+    "completion_tokens":  1084,
+    "total_cost":  0.0
+}

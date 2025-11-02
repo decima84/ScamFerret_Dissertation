@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://swift-financeltd.com/home.php",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://swift-financeltd.com/home.php does not appear to be a scam website based on the analysis. The website is related to financial services with no obvious signs of scam characteristics such as unusually low prices, unrealistic money-making promises, or non-existent company information. The WHOIS information also indicates a registered domain with legitimate details."
+}

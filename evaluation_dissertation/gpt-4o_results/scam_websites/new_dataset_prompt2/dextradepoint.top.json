@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dextradepoint.top",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of earning $10,000 monthly, vague privacy guarantees, and free enrollment. WHOIS data shows a recently registered domain with redacted information. The SSL certificate lacks organizational details. DNS records lack email authentication infrastructure. Lastly, Reddit posts confirm user complaints about financial losses and scam tactics."
+    }
+}

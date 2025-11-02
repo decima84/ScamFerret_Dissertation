@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptocurrencyspace.code.blog",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Potential cryptocurrency investment scam\n- reason: The website content mentions Bitcoin mining and investing",
+                         "reason":  null
+                     }
+}

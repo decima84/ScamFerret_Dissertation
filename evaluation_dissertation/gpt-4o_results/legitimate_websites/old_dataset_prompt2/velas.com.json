@@ -1,0 +1,19 @@
+{
+    "target_url": "https://velas.com/en",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices or unrealistic offers were observed.",
+            "Financial Promises": "No guaranteed financial returns or pyramid schemes were detected.",
+            "Psychological Tricks": "No use of urgency, fear of missing out, or secret methods was found.",
+            "Company Legitimacy": "The website references Velas Network AG, claims partnerships with credible organizations (e.g., Ferrari), and mentions a registered mainnet since 2020. However, WHOIS data is privacy-protected, which is common for blockchain projects.",
+            "Contact Info": "Contact details appear appropriate for business use, including Telegram and Discord for community engagement.",
+            "Website Quality": "The website is professionally designed without broken links or significant errors.",
+            "Credibility Signals": "Velas claims to be a top blockchain firm and has external endorsements from Bloomberg and Cointelegraph. Discussions on Reddit validate its recognition in the blockchain space.",
+            "Payment Methods": "Standard payment methods for blockchain environments (e.g., exchanges and wallets) are listed.",
+            "Presence/History": "The website has active discussions on Reddit, indicating community involvement and public awareness."
+        }
+    }
+}

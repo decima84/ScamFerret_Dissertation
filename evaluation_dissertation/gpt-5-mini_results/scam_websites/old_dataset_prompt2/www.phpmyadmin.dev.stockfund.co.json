@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.phpmyadmin.dev.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site (specific type of scam)",
+        "reason": "Subdomain phpmyadmin.dev.stockfund.co is not a normal consumer-facing site and returns 404/no content; WHOIS shows recent or privacy-protected registration; main domain lacks credible presence or verifiable company details; no legitimate contact info; no credibility signals or reviews; possible exposed admin panel or crafted technical-sounding URL to trick users. These factors indicate a high risk that the URL is malicious or part of a scam."
+    },
+    "total_tokens": 2308,
+    "prompt_tokens": 947,
+    "completion_tokens": 1361,
+    "total_cost": 0.0
+}

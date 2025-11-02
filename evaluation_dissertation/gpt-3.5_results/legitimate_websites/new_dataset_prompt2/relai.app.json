@@ -1,0 +1,9 @@
+{
+    "target_url": "https://relai.app",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://relai.app does not exhibit any of the characteristics of a scam website. It provides transparent information about Bitcoin purchasing, security measures, regulatory compliance, and transparent fees."
+    }
+}

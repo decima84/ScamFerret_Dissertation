@@ -1,0 +1,13 @@
+{
+  "target_url": "https://nedregpt.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site (specific type of scam)",
+    "reason": "No conclusive indicators of fraud were found; the website is treated as legitimate."
+  },
+  "total_tokens": 3517,
+  "prompt_tokens": 822,
+  "completion_tokens": 2695,
+  "total_cost": 0.0
+}

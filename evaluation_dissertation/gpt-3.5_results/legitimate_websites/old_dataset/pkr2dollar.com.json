@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://pkr2dollar.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information extracted from the website https://pkr2dollar.com, it does not exhibit characteristics commonly found in scam websites. The website appears to be a legitimate digital currency exchange platform in Pakistan."
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "https://tradermake.money",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Pricing & Offers: Promises of guaranteed/double returns, '100% profit', 'no fees', 'start with $10' (flagged). Financial Promises: Unrealistic guaranteed returns and referral bonuses encouraging recruitment (flagged). Psychological Tricks: Uses urgency and FOMO language ('limited time', 'VIP Telegram') (flagged). Company Legitimacy: No verifiable company registration, WHOIS shows privacy-protected registration and very recent creation date (flagged). Contact Info: Only Telegram and web form shown; no professional business email or physical address (flagged). Website Quality: Grammar/phrasing errors, stock/testimonial images, inconsistent trust badges without verifiable license numbers (flagged). Credibility Signals: Fake/unverifiable awards and testimonials, no presence on established review sites, recent domain age inconsistent with claims (flagged). Payment methods: Encourages crypto (USDT) and prepaid vouchers\u2014risky/untraceable methods (flagged). Presence/History: Very new domain, minimal external references and only small social posts raising suspicion (flagged). Overall assessment: multiple high-risk indicators consistent with scam investment/trading sites. Take caution: do not deposit funds, do not join Telegram for deposits or referrals, and report site to relevant authorities."
+    },
+    "total_tokens": 2032,
+    "prompt_tokens": 943,
+    "completion_tokens": 1089,
+    "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://xlist.one",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site displays unusually low-priced offers, uses urgency language, lacks verifiable company registration and professional contact details, employs generic/free email contacts, has an ambiguous privacy policy, does not show reputable payment processors, is recently registered with WHOIS privacy protection, and has minimal online reputation—consistent with a fake shopping site scam."
+                     },
+    "total_tokens":  2480,
+    "prompt_tokens":  821,
+    "completion_tokens":  1659,
+    "total_cost":  0.0
+}

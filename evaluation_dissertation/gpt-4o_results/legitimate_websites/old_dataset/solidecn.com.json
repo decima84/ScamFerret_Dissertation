@@ -1,0 +1,9 @@
+{
+    "target_url": "https://solidecn.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Scam financial service provider",
+        "reason": "The domain is anonymously registered, lacks regulatory oversight or certification links, and has raised concerns in online discussions about its legitimacy. While the site claims to offer financial trading services, its transparency and credibility are questionable."
+    }
+}

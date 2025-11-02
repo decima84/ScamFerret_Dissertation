@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL contains multiple subdomains and unusual extensions. The domain was registered recently, and the WHOIS information is redacted, indicating potential lack of transparency. These characteristics align with those of a scam website."
+    }
+}

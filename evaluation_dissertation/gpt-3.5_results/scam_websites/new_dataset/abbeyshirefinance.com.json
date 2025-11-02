@@ -1,0 +1,9 @@
+{
+    "target_url": "https://abbeyshirefinance.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about the company, services related to cryptocurrency investment, and displays client reviews. The contact information provided seems legitimate."
+    }
+}

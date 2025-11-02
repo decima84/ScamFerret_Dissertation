@@ -1,0 +1,9 @@
+{
+    "target_url": "http://shop.dev.shop.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website lacks content, the domain is not registered, and the WHOIS information indicates potential red flags like outdated details and lack of ownership transparency."
+    }
+}

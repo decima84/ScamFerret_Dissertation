@@ -1,0 +1,9 @@
+{
+    "target_url": "http://pma.app.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website http://pma.app.stockfund.co returned a status code of 200, indicating it is live. However, the lack of text content and hyperlinks on the site raises suspicion. This, coupled with the unusual domain name and lack of information on the site, suggests it may be a scam fake shopping site."
+    }
+}

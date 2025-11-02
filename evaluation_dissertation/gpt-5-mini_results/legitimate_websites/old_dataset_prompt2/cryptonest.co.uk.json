@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptonest.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices or promises of free; displayed market rates and explicit fee (1.5%) — no issue flagged. Financial Promises: No guaranteed returns, pyramid/referral scheme language found. Psychological Tricks: Some marketing language such as \u0027Fast onboarding\u0027 and \u0027Low fees\u0027 but no extreme urgency or \u0027secret methods\u0027. Company Legitimacy: Red flags — site lists an address and company name \u0027CryptoNest Ltd\u0027 but there is no clear Companies House registration; WHOIS data is privacy-protected and domain is relatively new (created 2023-08-15). Contact Info: Business-format email (support@cryptonest.co.uk) and a UK phone number format are present; social links include Telegram (invites to Telegram are a moderate risk factor). Website Quality: Layout and grammar are professional; terms, privacy, fees pages present. Credibility Signals: TLS certificate valid (Let\u0027s Encrypt), hosting on DigitalOcean; limited external reviews and no strong presence on major review sites. Payment methods: Appears to use standard payment processors (Stripe) and bank transfer. Presence/History: Limited footprint and few reviews — a potential risk because of newness. Overall, while there are no direct scam indicators on the site content (no guaranteed returns, no implausible offers), the combination of recent domain, WHOIS privacy, lack of Companies House registration for the listed company, and presence of Telegram contact are moderate red flags. Recommend further vetting (attempt small transactions, verify company registration with Companies House, contact support and assess responses, confirm regulatory status) before significant use."
+                     },
+    "total_tokens":  2596,
+    "prompt_tokens":  944,
+    "completion_tokens":  1652,
+    "total_cost":  0.0
+}

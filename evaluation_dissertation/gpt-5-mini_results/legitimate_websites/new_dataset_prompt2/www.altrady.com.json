@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.altrady.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment across the provided scam characteristics:\n- Pricing \u0026 Offers: Pricing is transparent (tiered subscription plans), with a 14-day free trial and standard discounts for yearly plans. No unrealistic \"free forever\" claims or unusually low pricing. (No issue)\n- Financial Promises: The site offers a trading terminal and tools but does not promise guaranteed returns, pyramid schemes, or referral-based guaranteed earnings. (No issue)\n- Psychological Tricks: There are standard CTAs and occasional promotional/limited-time banners, typical for SaaS marketing; no extreme urgency or \"secret method\" claims. (Minor: standard marketing tactics only)\n- Company Legitimacy: Company name (Altrady BV) and a Netherlands address are provided; domain WHOIS shows creation in 2018 and hosted via reputable providers. Some WHOIS privacy is used (common practice). Presence of legal pages and VAT number supports legitimacy. (No major issue)\n- Contact Info: Appropriate business contact channels: support@altrady.com, Help Center, and active social channels (Twitter, Telegram, YouTube, Discord). (No issue)\n- Website Quality: Professional site design, functional links, blog, help center, and few noticeable spelling/grammar errors. (No issue)\n- Credibility Signals: Presence on review platforms (Trustpilot), community discussions (Reddit, YouTube), valid TLS certificates, and established domain age consistent with claims. (No issue)\n- Payment methods: Uses standard subscription billing; no unusual or unsafe payment methods identified. (No issue)\n- Presence/History: Multiple independent reviews and community mentions indicate presence and history. (No issue)\nOverall, the site shows legitimate SaaS behavior for a crypto trading tool. No strong indicators of scam per the listed characteristics. Minor concerns: WHOIS privacy (common) and occasional billing complaints on reviews (typical for subscription services) but not sufficient to label as scam."
+                     },
+    "total_tokens":  2265,
+    "prompt_tokens":  944,
+    "completion_tokens":  1321,
+    "total_cost":  0.0
+}

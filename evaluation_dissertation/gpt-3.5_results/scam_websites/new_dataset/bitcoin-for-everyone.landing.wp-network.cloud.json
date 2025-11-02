@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam website",
+        "reason": "The website exhibits multiple characteristics of a scam website, including unrealistic claims, targeting psychological weaknesses, and lack of appropriate business information."
+    }
+}

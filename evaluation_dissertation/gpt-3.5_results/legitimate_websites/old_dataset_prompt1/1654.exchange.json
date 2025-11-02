@@ -1,0 +1,9 @@
+{
+    "target_url": "https://1654.exchange",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://1654.exchange is likely legitimate as it appears to be a cryptocurrency exchange service and the domain is registered."
+    }
+}

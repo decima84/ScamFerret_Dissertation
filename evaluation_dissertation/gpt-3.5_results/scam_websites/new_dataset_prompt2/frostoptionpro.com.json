@@ -1,0 +1,9 @@
+{
+    "target_url": "https://frostoptionpro.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits characteristics of a scam site including unrealistic returns, psychological tricks, vague company information, uncommon payment methods, and spelling errors."
+    }
+}

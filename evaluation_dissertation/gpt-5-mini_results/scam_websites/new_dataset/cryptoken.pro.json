@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoken.pro",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site promotes a \u0027free crypto generator\u0027 promising unrealistic amounts (up to multiple BTC/ETH/USDT) and instant transfers—an impossible claim. It uses psychological triggers (urgent limited claims, fake recent activity, testimonials). There is no verifiable company information or business contact (WHOIS shows recent registration with privacy protection; no address/phone/email for business). Privacy and terms are vague, and the process asks only for a wallet address with no legitimate payment or verification—typical of scam collectors. The TLS cert and domain age are recent and there are no reputable external references, all consistent with a scam/fraud landing page.",
+                         "result":  true
+                     },
+    "total_tokens":  1810,
+    "prompt_tokens":  821,
+    "completion_tokens":  989,
+    "total_cost":  0.0
+}

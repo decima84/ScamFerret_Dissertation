@@ -1,0 +1,11 @@
+﻿{
+  "result": true, 
+    "target_url":  "https://www.ambro-crypto.fr",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL is not a scam website.  \n\n```json\n{\n  \"result\": False,\n  \"scam_type\": None,\n  \"reason\": \"The content of the website is transparent, with no indications of unusually low prices, unrealistic claims, or ambiguous privacy policies. The company is registered with the AMF, a legitimate regulatory body in France, and provides appropriate business contact details. It links to official platforms like the App Store and Google Play, suggesting legitimacy.\"\n}\n```"
+}

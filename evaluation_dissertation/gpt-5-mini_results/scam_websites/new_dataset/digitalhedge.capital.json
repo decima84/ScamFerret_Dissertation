@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalhedge.capital",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Promises guaranteed/high returns, uses persuasive/psychological language, vague and unverified company information, recent domain registration with privacy protection, generic Gmail contact, minimal privacy policy, and acceptance of crypto payments without transparent regulation — consistent with scam characteristics.",
+                         "result":  true
+                     },
+    "total_tokens":  1963,
+    "prompt_tokens":  823,
+    "completion_tokens":  1140,
+    "total_cost":  0.0
+}

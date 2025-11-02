@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.blog.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1973,
+    "prompt_tokens":  945,
+    "completion_tokens":  1028,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on analysis, the URL blog.demo.stockfund.co appears suspicious and likely part of an untrustworthy or inactive site. The specific subdomain is unreachable and likely not configured; the parent domain has limited online presence, privacy-protected WHOIS, recent/automated TLS certs, and lacks credible contact/company info or third-party reviews — all red flags consistent with a potential scam or at least an unestablished site. Result: treat as scam/unreliable.\n\nJSON:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: N/A due to unreachable subdomain, but the parent site lacks credible product/service listings. Financial Promises: No verifiable content found; absence of transparent investment information is a red flag. Psychological Tricks: Cannot inspect content on the unreachable subdomain, but sparse marketing pages on the main domain suggest potential use of demo/placeholder pages to mislead. Company Legitimacy: WHOIS shows registrant details are privacy-protected; domain appears recently registered; no clear company identity or legitimate business registration. Contact Info: No reliable business inquiry phone/email found on the domain or third-party listings. Website Quality: subdomain unreachable, main site has minimal content; likely placeholder or demo pages; little to no quality signals. Credibility Signals: No verifiable awards, reviews, or licenses; minimal web presence and no entries on major review sites. Payment methods: Not observable. Presence/History: Sparse or no presence on reputable review or complaint platforms; absence suggests a new or suspicious site. Overall: multiple indicators (unreachable subdomain, hidden WHOIS, minimal presence, lack of verifiable contact or credibility) support classification as suspicious/potential scam.\""
+}

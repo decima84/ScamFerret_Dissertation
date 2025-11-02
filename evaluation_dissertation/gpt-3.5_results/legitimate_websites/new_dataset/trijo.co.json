@@ -1,0 +1,9 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://trijo.co provides legitimate information about cryptocurrency trading, guides, customer service contact information, and is registered with the Swedish financial regulator. It appears to be a genuine website with no clear indications of being a scam."
+    }
+}

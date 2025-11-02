@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://freetoncoin.in",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics. It makes unrealistic monetary claims (earning free TON cryptocurrency every hour and multiplying earnings through games). It targets psychological weaknesses by promising rewards through \u0027provably fair games,\u0027 \u0027generous referral programs,\u0027 and \u0027weekly contests.\u0027 The privacy policy is ambiguous, and the site uses unusual payment methods (cryptocurrency TON). Additionally, associated entities (\u0027FreeTON Faucet\u0027) and websites (\u0027FreeARB.in\u0027) lack verifiable legitimacy, indicating non-existent companies. WHOIS data retrieval failed, further suggesting a lack of transparency."
+                     }
+}

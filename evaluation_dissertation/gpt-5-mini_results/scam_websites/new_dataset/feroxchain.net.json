@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://feroxchain.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3796,
+    "prompt_tokens":  822,
+    "completion_tokens":  2974,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is highly suspicious and appears to be a scam. I classify feroxchain.net as a fraudulent crypto/token sale site (scam). It exhibits multiple red flags consistent with scam characteristics.\n\nJSON analysis output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple scam indicators found: (1) Unrealistic financial claims (\\\"Guaranteed 200% APY\\\", \\\"1,000,000 TPS\\\") and time-limited \u0027exclusive bonuses\u0027 which target psychological pressure; (2) Recently registered domain with WHOIS privacy (no verifiable company registration or real-world contact); (3) Contact uses a generic Gmail and Telegram only (no business phone or address); (4) Audit is an unverified image and whitepaper contains grammatical errors—no verifiable third-party audits or partner links; (5) Payments require direct crypto transfers/wallet connect (irreversible, common in crypto rug/scam projects) and no standard payment processors; (6) Privacy policy is vague; (7) Social presence and token contract/explorer proof are minimal or missing; (8) Hosting on a generic VPS and only DV TLS—no institutional transparency. These map directly to the provided scam characteristics (1,2,3,4,6,7,8,9). Overall behavior and missing verification strongly indicate a fraudulent token sale scam rather than a legitimate project.\""
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://invoice.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website http://invoice.stockfund.co exhibits characteristics of a scam website including unusually low prices and promises of free items, as well as psychological tricks such as sense of urgency. Additionally, the website lacks credibility signals and has odd contact information."
+    }
+}

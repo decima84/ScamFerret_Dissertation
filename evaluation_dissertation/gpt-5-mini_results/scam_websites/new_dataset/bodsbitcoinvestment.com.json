@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bodsbitcoinvestment.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) Unrealistic high returns promised (3–15% daily ROI) — impossible and classic Ponzi/crypto scam sign. (2) Claims of being a registered London company without verifiable registration details or company number — information on non-existent company. (3) Site is very new (domain created 2023-11-02) and uses privacy-protected WHOIS — typical of scam setups. (4) Uses urgency/psychological lure (high ROI, \u0027instant withdrawals\u0027, \u0027no KYC\u0027) targeting user weaknesses. (5) Payment methods include cryptocurrency and wire services (Perfect Money, Western Union), which are commonly requested by scammers and are unusual for legitimate regulated investment firms. (6) Contact info is a generic support email at the domain and a US phone number that appears generic; social links are broken or inactive — inquiry channels are not appropriate for a serious business. (7) Privacy policy is vague and minimal; site contains spelling/grammar mistakes and lacks verifiable corporate credentials. (8) SSL is only basic Let\u0027s Encrypt and no organizational validation. (9) No reputable third-party reviews or presence in business registries. Combining these factors, the domain demonstrates hallmark signs of an investment/scam site rather than a legitimate business.",
+                         "result":  true
+                     },
+    "total_tokens":  1951,
+    "prompt_tokens":  824,
+    "completion_tokens":  1127,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.blog.imap.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain does not resolve (DNS NXDOMAIN) and WHOIS returns no registration information, and there are no search engine results for the domain or hostname. The URL uses suspicious repeated subdomains (blog.blog.blog.imap...) indicative of obfuscation. These facts match scam characteristics: information on a non-existent company (characteristic 4), ambiguous/absent site information and no updates (9), and the URL pattern is commonly used by fraudulent or phishing pages (supporting characteristics 3 and 5). Because the site is unreachable and appears nonexistent, it should be treated as a fake/scam site."
+                     },
+    "total_tokens":  1567,
+    "prompt_tokens":  827,
+    "completion_tokens":  740,
+    "total_cost":  0.0
+}

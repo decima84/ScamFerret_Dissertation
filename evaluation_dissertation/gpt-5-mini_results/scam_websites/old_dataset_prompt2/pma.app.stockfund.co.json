@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://pma.app.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No pricing/offers present on the public login page (unable to verify), so no direct flag here. Financial Promises: The site name suggests finance/investment (StockFund) but the public page is a blank login without transparent investment product info — absence of information combined with a new domain increases risk. Psychological Tricks: No explicit urgency or FOMO observed on the login page. Company Legitimacy: WHOIS shows privacy protection, domain created recently (2024), no clear registrant or legitimate company details — red flag. Contact Info: No visible business phone or email on the public page. Website Quality: The page is minimal but functional; TLS is via Let\u0027s Encrypt (normal). Credibility Signals: No verifiable reviews, awards, or presence on known review sites; site is new. Payment Methods: No payment details visible. Presence/History: Little to no indexed presence or reputation online. Overall: a newly created, privacy-protected domain hosting a financial-sounding portal with no verifiable company info or contact details — consistent with characteristics of scam or fraudulent sites. Recommend treating as suspicious, do not enter credentials or send funds, and perform further verification with the organization through independently verified channels before any interaction."
+                     },
+    "total_tokens":  2101,
+    "prompt_tokens":  945,
+    "completion_tokens":  1156,
+    "total_cost":  0.0
+}

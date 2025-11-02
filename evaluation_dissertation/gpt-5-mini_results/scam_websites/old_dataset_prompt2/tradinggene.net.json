@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://tradinggene.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specifically a fake trading signals/membership scam)\n- Reason:\n  - Pricing \u0026 Offers: The site advertises unrealistically low prices and conflicting claims of \"free\" access and extremely cheap subscription/lifetime deals — flagged.\n  - Financial Promises: Explicit claims of \"guaranteed profits\"",
+                         "reason":  null
+                     },
+    "total_tokens":  2395,
+    "prompt_tokens":  943,
+    "completion_tokens":  1452,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://elementscapital.us",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present: (1) The website makes implausible investment promises (guaranteed/high returns, \u0027double your investment\u0027, \u0027no risk\u0027)—characteristic #2 and #3. (2) Contact details are incomplete/untrustworthy: only a generic email at the site domain and a toll-free placeholder phone number, no physical address or verifiable company registration—characteristic #4 and #6. (3) Social links are placeholders and the team section uses generic/stock-like profiles; privacy policy is minimal/ambiguous—characteristic #7 and #9. (4) Payment methods include wire transfer and cryptocurrency requests, which are unusual and common in scams—characteristic #8. (5) Domain WHOIS is privacy-protected and very recently registered; TLS certificate is basic domain-validated—signals of a newly created site with privacy hiding registrant details. (6) Search results show no reputable listings or verifiable business registration and some forum warnings. Taken together, the site exhibits multiple red flags consistent with fraudulent investment schemes rather than a legitimate business."
+                     },
+    "total_tokens":  2076,
+    "prompt_tokens":  822,
+    "completion_tokens":  1254,
+    "total_cost":  0.0
+}

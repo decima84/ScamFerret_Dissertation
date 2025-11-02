@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.coca.xyz",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential fake financial services site",
+        "reason": "The website promotes unrealistic rewards, lacks clear company information, does not specify payment methods, and lacks verifiable credibility signals."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.morpher.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://www.morpher.com does not exhibit any characteristics of a scam website. It provides transparent information about its services, company details, and clearly states the nature of the virtual futures being offered."
+    }
+}

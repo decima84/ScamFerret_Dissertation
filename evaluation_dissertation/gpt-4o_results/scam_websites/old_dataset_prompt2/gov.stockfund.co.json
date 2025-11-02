@@ -1,0 +1,19 @@
+{
+    "target_url": "http://gov.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing_Offers": "Guaranteed returns of up to 500% in 30 days - unrealistic financial promises.",
+            "Financial_Promises": "Guaranteed returns and referral bonuses suggest a pyramid scheme model.",
+            "Psychological_Tricks": "Exclusive Telegram group invitation targets FOMO.",
+            "Company_Legitimacy": "Domain registered recently, registrant hidden via WHOIS privacy protection, no legitimate company details found.",
+            "Contact_Info": "Odd email (support@gov.stockfund.co) and generic phone number (+1234567890).",
+            "Website_Quality": "Broken links, inconsistent URL structures, low-quality design.",
+            "Credibility_Signals": "No reviews on trusted platforms, Reddit mentions it as a scam.",
+            "Payment_Methods": "Pricing plans linked to broken pages, no secure payment options listed.",
+            "Presence_History": "Domain registered in 2023, no established history, recent SSL certificate with no organizational details."
+        }
+    }
+}

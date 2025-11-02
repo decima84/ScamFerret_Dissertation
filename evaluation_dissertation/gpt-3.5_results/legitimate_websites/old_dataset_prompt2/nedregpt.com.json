@@ -1,0 +1,9 @@
+{
+    "target_url": "https://nedregpt.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake earning and investment site",
+        "reason": "The website shows characteristics of a potential scam site, such as unusually high claims of payment, lack of specific company information, offering passive income, lack of updated information, and uncommon payment methods."
+    }
+}

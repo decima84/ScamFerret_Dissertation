@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.altercap.com/en",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site content indicates an IP/patent marketplace rather than a consumer retail shop. It does not show hallmark scam features: no unusually low prices or free offers, no claims to make impossible sums of money, no exploitative psychological pressure, and it provides business information including About, Terms, Privacy Policy, and LinkedIn social link. The domain has multi-year registration, uses valid TLS certificates, and contact email (info@altercap.com) is a standard business address. While WHOIS is privacy-protected and no phone number is visible, these alone are insufficient to label it a scam. Overall the site matches legitimate specialized marketplace behavior rather than the listed scam characteristics."
+                     },
+    "total_tokens":  1953,
+    "prompt_tokens":  824,
+    "completion_tokens":  1129,
+    "total_cost":  0.0
+}

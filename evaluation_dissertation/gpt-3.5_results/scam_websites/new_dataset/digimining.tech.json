@@ -1,0 +1,9 @@
+{
+    "target_url": "https://digimining.tech",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency mining scam",
+        "reason": "The website displays signs of being a scam, including unrealistic promises of free mining, high affiliate bonuses, lack of company information, and targeting psychological weaknesses of users."
+    }
+}

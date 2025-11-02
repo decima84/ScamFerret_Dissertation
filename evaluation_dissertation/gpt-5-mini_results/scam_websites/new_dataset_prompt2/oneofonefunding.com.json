@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://oneofonefunding.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Pricing \u0026 Offers: Promises of \u0027same day funding\u0027 and \u0027no credit check\u0027 with large funding amounts up to $500,000 without transparent fees or APRs — indicates unrealistic/too-good-to-be-true offers. Financial Promises: Guarantees and speedy approvals for large advances without clear underwriting criteria; funding tied to vague terms. Psychological Tricks: Strong urgency in CTAs (\u0027Apply today and get funded now\u0027, \u0027Don\u0027t miss out\u0027) and repeated \u0027fast approvals\u0027 language. Company Legitimacy: WHOIS shows privacy-protected registration and a very recent creation date (2024-01-05), hosted on a cloud VPS—limited verifiable company information. Contact Info: Phone is a generic toll-free number and email is a domain address (apply@oneofonefunding.com) hosted via third-party mailing service; no physical address or verifiable business registration shown. Website Quality: Basic site with generic testimonials, few verifiable details, and lack of detailed legal/fee disclosures. Credibility Signals: No presence on established review platforms (BBB, Trustpilot), no verifiable licenses or awards, recent certificate from Let\u0027s Encrypt only; owner identity hidden—reduces trust. Payment methods: Not explicitly shown; absence of transparent payment/pricing structure. Presence/History: Very limited third-party mentions or reviews; largely new and unverified online footprint. Given these factors, the site is high-risk and likely a scam or predatory lender. Recommended action: Do not provide sensitive personal or financial information; avoid applying or wiring funds. Seek established, licensed lenders with transparent fee disclosures and verifiable reviews."
+                     },
+    "total_tokens":  2472,
+    "prompt_tokens":  945,
+    "completion_tokens":  1527,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The domain has suspicious characteristics and lacks updated information, indicating a potential scam."
+    }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://chartchampions.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The website provides detailed and professional information about trading education services, free from unrealistic claims or ambiguous policies. Links to legitimate social media platforms further reinforce its credibility, and there are no indications of suspicious practices or scam characteristics."
+                     }
+}

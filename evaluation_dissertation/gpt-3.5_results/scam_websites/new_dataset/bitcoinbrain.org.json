@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcoinbrain.org",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content extracted from the URL https://bitcoinbrain.org, the website exhibits characteristics of a scam website, specifically a fake investment site. The website makes claims of high returns and exclusive trading education, which are common tactics used by scam websites to lure in users. Additionally, the website does not provide clear information on the company or the individuals behind it, and the payment methods and privacy policies are not detailed enough. Overall, the website shows signs of being a potential scam."
+}

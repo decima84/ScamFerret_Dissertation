@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://eternalyst.ai",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a legitimate SaaS product offering AI storytelling tools. Evidence: reachable site (200), product descriptions, demo and app subdomain, valid TLS certificates, WHOIS listing under Eternalyst, Inc., active social profiles (Twitter, GitHub, LinkedIn), public demo and signup, and no signs of scam characteristics such as unrealistic pricing, promises of impossible monetary gains, manipulative language, nonexistent company, inappropriate contact info, ambiguous privacy policy, unusual payment methods, or stale content."
+                     },
+    "total_tokens":  3786,
+    "prompt_tokens":  1702,
+    "completion_tokens":  2084,
+    "total_cost":  0.0
+}

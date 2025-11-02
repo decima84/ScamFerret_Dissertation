@@ -1,0 +1,19 @@
+{
+    "target_url": "http://blog.qa.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promotional content includes unrealistic offers like guaranteed profits and referral bonuses.",
+            "Financial Promises": "Promises of high returns, pyramid schemes, and secret investment methods.",
+            "Psychological Tricks": "Uses psychological triggers such as urgency and fear of missing out.",
+            "Company Legitimacy": "Domain registrant information is redacted, and no valid company details are provided.",
+            "Contact Info": "No credible contact information is listed.",
+            "Website Quality": "Broken links and limited internal navigation, suggesting poor quality and lack of legitimacy.",
+            "Credibility Signals": "Domain created recently and ownership is hidden; DNS setup is invalid.",
+            "Payment Methods": "Not analyzed due to lack of explicit payment details on the site.",
+            "Presence/History": "No external links to review sites or credible references, indicating suspicious activity."
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-consultants.co.uk",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple traits of a scam, including unusually low investment claims ('start with as little as \u00a350'), guaranteed high profits, ambiguous company information, lack of credible reviews online, generic contact details inappropriate for business use, hidden registrant details, and recent domain registration. Additionally, psychological triggers targeting human weaknesses are evident throughout the site."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.w.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags: (Company Legitimacy) The exact domain/subdomain does not resolve and WHOIS shows no public registration details or the domain appears nonexistent — no legitimate company information. (Presence/History) There are no search engine results, reviews, or reputation entries for the domain, indicating no presence or a newly created or malicious site. (Website Quality \u0026 Access) The URL could not be accessed (DNS resolution failure) so content cannot be verified; often scammers use non-resolving or cloaked subdomains. (Contact Info \u0026 Credibility Signals) No contact info, awards, licenses, or verifiable business data were found. Because the site is unreachable and has no online footprint, it should be treated as fraudulent/potential scam, especially given the suspicious multi-level subdomain \u0027www.w.shop.\u0027 which is unusual and commonly used in phishing/malicious setups."
+                     },
+    "total_tokens":  1639,
+    "prompt_tokens":  945,
+    "completion_tokens":  694,
+    "total_cost":  0.0
+}

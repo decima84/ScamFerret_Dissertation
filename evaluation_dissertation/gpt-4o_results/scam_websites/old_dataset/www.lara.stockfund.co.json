@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.lara.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: fake claims of earning $10,000 in 24 hours, targeting psychological weaknesses, ambiguous privacy policies, unusual payment methods (e.g., cryptocurrency wallets), WHOIS data with private registration and no legitimate company information, lack of trusted certificates, and multiple warnings on social media indicating it is a scam."
+    }
+}

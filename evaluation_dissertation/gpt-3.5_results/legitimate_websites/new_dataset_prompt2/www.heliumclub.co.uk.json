@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.heliumclub.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://www.heliumclub.co.uk exhibits some characteristics of a scam website, particularly in terms of financial promises and psychological tricks, but also provides legitimacy through company information and contact details."
+}

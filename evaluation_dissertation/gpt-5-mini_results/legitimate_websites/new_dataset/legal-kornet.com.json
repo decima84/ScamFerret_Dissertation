@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://legal-kornet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site displays hallmark scam indicators: unrealistically low prices and \u0027free\u0027 shipping; heavy urgency/scarcity messaging; sells diverse unrelated products; lacks verifiable company registration or corporate contact (uses a generic Gmail); privacy policy is vague; checkout pushes cryptocurrency-only payment to direct wallet addresses; domain is newly registered with WHOIS privacy; site has no reputable external reviews. These collectively indicate a fraudulent shopping site."
+                     },
+    "total_tokens":  3161,
+    "prompt_tokens":  823,
+    "completion_tokens":  2338,
+    "total_cost":  0.0
+}

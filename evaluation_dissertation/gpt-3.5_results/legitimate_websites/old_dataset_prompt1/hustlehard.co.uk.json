@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://hustlehard.co.uk",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if https://hustlehard.co.uk is a scam website without further information."
+}

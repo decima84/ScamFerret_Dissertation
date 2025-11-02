@@ -1,0 +1,9 @@
+{
+    "target_url": "https://test.sipfx.live",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website https://test.sipfx.live exhibits characteristics of a scam website such as unrealistic profit claims, lack of transparency, and promises of quick and high returns in cryptocurrency trading."
+    }
+}

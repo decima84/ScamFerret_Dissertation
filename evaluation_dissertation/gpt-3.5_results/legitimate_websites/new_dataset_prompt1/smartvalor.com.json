@@ -1,0 +1,9 @@
+{
+    "target_url": "https://smartvalor.com/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content does not exhibit typical characteristics of a scam website. It focuses on digital asset investment, AI market intelligence solutions, and a regulated crypto investment platform. There are no signs of scam-related issues."
+    }
+}

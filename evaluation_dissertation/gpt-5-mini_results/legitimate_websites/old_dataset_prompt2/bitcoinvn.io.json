@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: Claims \u0027best price\u0027 and \u0027low fees\u0027 without verification — flagged.\nFinancial Promises: No explicit guaranteed returns, so not flagged.\nPsychological Tricks: Encourages joining Telegram (encourages offsite chat) and \u0027instant\u0027 claims — mild urgency/pressure.\nCompany Legitimacy: WHOIS privacy enabled, domain created recently (2024-03-10), no verifiable company registration or physical address — flagged.\nContact Info: Primary contact via Telegram and domain-based email; no business phone or address — flagged.\nWebsite Quality: Functional but with minor grammar issues and simple design; no verifiable trust seals — mild concerns.\nCredibility Signals: No third-party reviews on major review sites, no regulatory disclosures, TLS via Let’s Encrypt only, little certificate history — flagged.\nPayment methods: Lists local bank transfers and P2P; payment methods not unusual but lack of escrow or verifiable safeguards — caution.\nPresence/History: Sparse online presence and few external mentions — flagged.\nOverall: Multiple red flags (new domain, privacy, Telegram contact, lack of licensing/reviews), so treat site as high-risk and potentially scam."
+                     },
+    "total_tokens":  2460,
+    "prompt_tokens":  942,
+    "completion_tokens":  1518,
+    "total_cost":  0.0
+}

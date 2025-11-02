@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://afxcapitalmarkets.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple red flags consistent with scams: (4) WHOIS shows recent registration (2023) and WHOIS privacy — no verifiable company ownership; (7) privacy and legal information exist as small links but lack verifiable company registration number or regulator details and are ambiguous; (6) contact details appear as a generic support email and a phone number that may be a virtual/placeholder UK number and the address is a known virtual office (common tactic); (9) content and certificate are recent and there is no long-standing history or independent reviews; (3) marketing-targeted psychological language (tight spreads, high leverage up to 1:500, \u0027join thousands\u0027) aims to entice; (5) handling regulated financial products (Forex/leverage) without verifiable regulatory registration found in searches — offering unusually high leverage (characteristic of fraudulent brokers); (1/2/8) while not selling physical goods, it makes financially unrealistic high-leverage promises and lacks clear, standard payment/withdrawal transparency. Overall, insufficient third-party verification, privacy-protected WHOIS, new domain, lack of regulator listing or credible reviews indicate high risk of scam."
+                     },
+    "total_tokens":  2038,
+    "prompt_tokens":  822,
+    "completion_tokens":  1216,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.jira.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unrealistic claims of earning $10,000 weekly without investment, psychological targeting through 'free bonuses,' ambiguous privacy policies, unprofessional contact information, recently registered domain with privacy-protected registrant details, and warnings from social media users citing monetary losses and fraud."
+    }
+}

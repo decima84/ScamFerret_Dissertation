@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stockcaptialtrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators across the provided criteria were found.\n\n1. Pricing \u0026 Offers: Site pushes \u0027Free signals\u0027 and \u0027free trial\u0027 with obscured pricing and unusually high returns. Flags: promises of free and very low/unclear pricing until signup.\n\n2. Financial Promises: Explicit claims of \u0027Guaranteed returns\u0027, \u0027Earn up to 20% weekly\u0027, and referral bonuses tied to recruitment — all classic unrealistic financial promises and pyramid-style incentives.\n\n3. Psychological Tricks: Uses urgency language (\u0027Limited slots — Act Now!\u0027), FOMO, and \u0027secret\u0027 hedging system claims to push users to act quickly.\n\n4. Company Legitimacy: Company name is misspelled on the site (Captial vs Capital). Company address is generic and incomplete, no company registration number, and heavy push to join Telegram — all suggest the company is not verifiable.\n\n5. Contact Info: Uses a generic Gmail address for business contact and a phone number that appears odd/partially masked on the site; reliance on Telegram invites is suspicious for a legitimate financial service.\n\n6. Website Quality: Multiple spelling/grammar errors (including brand misspelling), inconsistent logos, broken links (privacy policy 404), and newly created site — evidence of low quality and possible deception.\n\n7. Credibility Signals: Fake/unverifiable award images and testimonials, no verifiable licenses, certificate issued recently by Let\u0027s Encrypt with no organization details, WHOIS shows recent creation and privacy-protected registrant — all undermine credibility.\n\n8. Payment methods: Encourages cryptocurrency payments and shows referral/pricing tiers; crypto payments are common for scams because they are hard to reverse.\n\n9. Presence/History: Very recent domain registration, no presence on major review sites, only sparse social mentions (some warnings), consistent with a newly created or fraudulent site.\n\nTaken together these indicators strongly suggest the site is fraudulent and should be treated as a scam. Recommended actions: Do not provide personal information, do not send funds, report the domain to relevant authorities, and avoid joining the Telegram or providing phone numbers or wallet addresses."
+                     },
+    "total_tokens":  2430,
+    "prompt_tokens":  945,
+    "completion_tokens":  1485,
+    "total_cost":  0.0
+}

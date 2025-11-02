@@ -1,0 +1,9 @@
+{
+    "target_url": "https://paydepot.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit any characteristics of a scam. Pricing and offers are transparent, with no unusually low prices or unrealistic claims. Financial promises are not mentioned. The website avoids psychological tricks like urgency or fear of missing out. The company provides consistent information, including a valid contact email and phone number. The site structure is professional, with no broken links or outdated content. WHOIS data indicates the domain has been active since 2017. There are no scam reports on Reddit, and the SSL certificate is valid. Overall, the website appears legitimate."
+    }
+}

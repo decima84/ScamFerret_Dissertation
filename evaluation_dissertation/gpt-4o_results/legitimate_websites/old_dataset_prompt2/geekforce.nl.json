@@ -1,0 +1,19 @@
+{
+    "target_url": "https://geekforce.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": {
+            "Pricing & Offers": "No unusually low prices, free claims, or unrealistic offers detected.",
+            "Financial Promises": "No guarantees, pyramid schemes, or referral bonuses observed.",
+            "Psychological Tricks": "No urgency, fear of missing out, or 'secret methods' found.",
+            "Company Legitimacy": "WHOIS and DNS records are consistent. Reviews indicate legitimacy.",
+            "Contact Info": "Contact details are appropriate and match business use.",
+            "Website Quality": "Website design and text are professional with no errors or inconsistencies.",
+            "Credibility Signals": "Website age matches claims, and external reviews support credibility.",
+            "Payment Methods": "No unsafe or uncommon payment methods observed.",
+            "Presence/History": "Found positive mentions on reputable platforms indicating a good presence."
+        }
+    }
+}

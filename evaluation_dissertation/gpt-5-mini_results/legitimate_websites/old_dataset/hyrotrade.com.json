@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hyrotrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Company information is vague/nonexistent (no physical address, no verifiable company registration, WHOIS hides registrant via privacy and domain registered recently in 2023); (5) Contact details are minimal and generic (single support email and ambiguous phone number)."
+                     },
+    "total_tokens":  1875,
+    "prompt_tokens":  822,
+    "completion_tokens":  1053,
+    "total_cost":  0.0
+}

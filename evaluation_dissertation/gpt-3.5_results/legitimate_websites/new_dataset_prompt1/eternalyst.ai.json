@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://eternalyst.ai",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Company legitimacy issue\nreason: The domain eternalyst.ai is not registered",
+                         "reason":  "The domain eternalyst.ai is not registered, which raises concerns about the legitimacy of the company behind the website."
+                     }
+}

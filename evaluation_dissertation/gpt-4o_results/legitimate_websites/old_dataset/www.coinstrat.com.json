@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.coinstrat.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website exhibits multiple scam indicators including unrealistic claims of '25% annual returns' and 'guaranteed profits,' appeals to psychological weaknesses with 'free money on sign-up,' a recently registered domain with redacted WHOIS details, and negative community sentiment labeling it as a scam."
+    }
+}

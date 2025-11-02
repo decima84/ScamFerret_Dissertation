@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalempirecapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site makes implausible high-return investment promises (e.g., up to 2% daily), targets psychological vulnerabilities with \u0027passive income\u0027 and referral bonuses, requests low minimum investments and crypto payments, and uses generic contact details. The domain was created recently (Feb 2024) with WHOIS privacy protection, has only short-lived Let\u0027s Encrypt certificates, is hosted on a generic cloud IP, and lacks verifiable company registration or regulatory listings. Privacy and legal information are minimal/ambiguous. Search results show no reputable presence and forum warnings; content mirrors templates used by known scams. These match multiple provided scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2297,
+    "prompt_tokens":  823,
+    "completion_tokens":  1474,
+    "total_cost":  0.0
+}

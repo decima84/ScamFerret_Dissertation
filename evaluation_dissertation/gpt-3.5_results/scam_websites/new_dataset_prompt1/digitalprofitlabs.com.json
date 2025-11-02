@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://digitalprofitlabs.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "None\n    - reason: The website https://digitalprofitlabs.com does not exhibit any of the characteristics of a scam website. The content on the website does not show any signs of unusually low prices",
+                         "reason":  null
+                     }
+}

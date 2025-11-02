@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://krypto-guru.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  3540,
+    "prompt_tokens":  823,
+    "completion_tokens":  2717,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "This site is a scam.\n\nJSON output with analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site (specific type of scam)\",\n  \"reason\": \"Multiple scam indicators were observed: (1) The site promises high/quick returns and offers \u0027kostenlos\u0027 trials and low monthly fees (unrealistic profit claims). (2) Marketing uses psychological triggers (urgent CTAs, glowing testimonials that appear generic). (3) Domain is recent and WHOIS uses privacy protection — no verifiable company registration details. (4) Contact uses a generic Gmail address and an ambiguous phone number rather than professional business contacts. (5) Privacy policy and legal pages are generic/ambiguous and not clearly dated. (6) Payment flow includes unusual requests to transfer cryptocurrency to provided addresses (non-standard for legitimate, regulated investment firms) and reliance on crypto payments to ‘activate’ services. (7) Few or no trustworthy third-party references; search results and social posts show user complaints about withdrawals and suspicious behavior. (8) Standard DV SSL (Let’s Encrypt) only — no organization validation. These factors map to the provided scam characteristics (1,2,3,4,6,7,8,9) and together strongly indicate a fraudulent site posing as a crypto service.\""
+}

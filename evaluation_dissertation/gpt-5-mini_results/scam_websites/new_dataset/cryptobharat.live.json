@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptobharat.live",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a recent domain with privacy-protected WHOIS and a short-lived Let\u0027s Encrypt certificate, hosted on cloud IPs shared with other landing pages. The content makes unlikely and guaranteed financial claims (large signup bonuses, guaranteed returns, \u0027free\u0027 money), uses urgency and psychological pressure (\u0027Limited offer\u0027, countdowns), lacks legitimate company information or business contact details, offers unconventional payment methods (crypto deposits) and has vague/insufficient privacy/terms info. These match multiple scam indicators: 1, 2, 3, 4, 6, 7, 8, and 9 from the provided characteristics."
+                     },
+    "total_tokens":  2211,
+    "prompt_tokens":  823,
+    "completion_tokens":  1388,
+    "total_cost":  0.0
+}

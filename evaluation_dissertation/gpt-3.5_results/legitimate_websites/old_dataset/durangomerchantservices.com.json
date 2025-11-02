@@ -1,0 +1,9 @@
+{
+    "target_url": "https://durangomerchantservices.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the WHOIS information and the content of the website, there are no indicators of a scam. The website appears to be related to legitimate merchant services and payment processing."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.support.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": "The website http://www.support.stockfund.co displays characteristics of a scam website such as financial promises of guaranteed returns, unrealistic investment opportunities, and odd contact information. These are red flags indicating it may be a scam."
+    }
+}

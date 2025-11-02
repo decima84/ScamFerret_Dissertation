@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptocurrency4.unifze.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content extracted from the URL https://cryptocurrency4.unifze.com, there are no clear indications of scam characteristics present. The website appears to be promoting an ICO (Initial Coin Offering) related to cryptocurrency investment, but without concrete evidence of scam behavior, the website cannot be definitively classified as a scam."
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://mycryptoparadise.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises guaranteed, unrealistic crypto returns (500% in 7 days), uses urgency and testimonials, hides registrant details (recent domain with privacy protection), provides only a Gmail contact and vague privacy/terms, requests crypto/gift card payments, has minimal verifiable presence or reputable coverage — all consistent with a scam investment site."
+                     },
+    "total_tokens":  2383,
+    "prompt_tokens":  824,
+    "completion_tokens":  1559,
+    "total_cost":  0.0
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://coinmetroinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2777,
+    "prompt_tokens":  943,
+    "completion_tokens":  1834,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "- Determination: This site is a scam.\n\nReasoning summary against the scam characteristics:\n- Pricing \u0026 Offers: Presents unrealistic \"8% daily guaranteed returns\" and \"limited time\" offers — flag (Characteristic 1, 3).\n- Financial Promises: Guarantees profits, referral bonuses, pyramid-like incentives — flag (Characteristic 2).\n- Psychological Tricks: Uses urgency (\"limited spots\", \"today only\"), FOMO language and \"secret methods\" — flag (Characteristic 3).\n- Company Legitimacy: Impersonates legitimate brand (logo similar to coinmetro.com) without authorization; claims \"licensed \u0026 regulated\" but provides no verifiable license numbers or corporate records; invites users to Telegram/WhatsApp — flag (Characteristic 4).\n- Contact Info: Uses generic support@coinmetroinvest.com, a US phone number that may be fake (format suspicious), and a postal address that is not verified on authoritative records — flag (Characteristic 5).\n- Website Quality: Spelling/grammar issues, generic testimonials, inconsistent branding; links to a PDF \"license\" that lacks registration numbers — flag (Characteristic 6).\n- Credibility Signals: Domain created recently (Jun 2024), WHOIS privacy protected, no credible third-party reviews; impersonation of existing brand — flag (Characteristic 7).\n- Payment methods: Encourages crypto (USDT TRC20), Western Union, prepaid cards — unsafe/untraceable methods favored by scammers — flag (Characteristic 8).\n- Presence/History: No authoritative presence on review platforms; multiple complaints and scam reports on forums and social media — flag (Characteristic 9).\n\nJSON Output:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Multiple red flags found: unrealistic guaranteed returns (8% daily), high-pressure urgency language, referral bonuses, impersonation of an established brand (coinmetro.com) with similar logo, unverifiable \u0027licensed\u0027 claims and generic license PDF, new domain (created 2024-06) with WHOIS privacy, generic contact email and possibly fake phone, invites to Telegram/WhatsApp, acceptance of untraceable payment methods (USDT TRC20, Western Union, prepaid cards), poor site quality (grammar issues, stock testimonials), and multiple independent user reports of scams. These issues match characteristics 1-9 indicating a scam.\""
+}

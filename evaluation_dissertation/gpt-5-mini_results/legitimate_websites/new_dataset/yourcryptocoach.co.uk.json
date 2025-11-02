@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://yourcryptocoach.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes unrealistic money claims and guarantees, advertises free/very low-cost offers, uses urgent/psychological pressure, provides only a generic Gmail contact and privacy policy is vague, domain is recently registered and WHOIS is privacy-protected, payments requested in crypto only, and there are no verifiable company details or independent reviews."
+                     },
+    "total_tokens":  2165,
+    "prompt_tokens":  824,
+    "completion_tokens":  1341,
+    "total_cost":  0.0
+}

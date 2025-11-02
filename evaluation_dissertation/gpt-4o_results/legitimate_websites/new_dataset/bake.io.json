@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bake.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Evidence suggests this is a genuine site since it does not request unusual personal or financial details."
+    }
+}

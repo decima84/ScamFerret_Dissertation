@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://earnio.se",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a prize/claim scam: it uses urgent, psychologically targeted language and countdown timers to pressure users; it promises improbable monetary rewards and instructs users to pay a small \u0027shipping/processing\u0027 fee to claim the prize (unusually low or free then asks for payment); company ownership and contact details are absent or generic (support@earnio.se and privacy text is minimal); domain is recently registered with privacy/redacted WHOIS and only a domain-validated TLS certificate (Let\u0027s Encrypt); payment form endpoints point to nonstandard endpoints and payment methods; external search shows similar reports/complaints. These findings match multiple scam characteristics: claims of free/unusually large amounts, psychological targeting, ambiguous privacy, inappropriate contact info, unusual payment handling, and a recently registered domain with no verifiable business information.",
+                         "result":  true
+                     },
+    "total_tokens":  1905,
+    "prompt_tokens":  821,
+    "completion_tokens":  1084,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://harmonicalphatrade.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website promises unrealistic profits through cryptocurrency mining and trading bots, targets psychological weaknesses with vague claims of happiness and financial security, has ambiguous company information, relies on cryptocurrency payments, and heavily promotes referral commissions, which align with scam characteristics."
+    }
+}

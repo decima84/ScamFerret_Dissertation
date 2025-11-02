@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://nedregpt.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://nedregpt.com exhibits characteristics of a potential scam website based on the information provided."
+}

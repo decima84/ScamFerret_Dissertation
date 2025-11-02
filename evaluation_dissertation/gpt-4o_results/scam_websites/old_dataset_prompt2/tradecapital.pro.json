@@ -1,0 +1,9 @@
+{
+    "target_url": "https://tradecapital.pro",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website promises unrealistic returns on investments (up to 12.5% hourly for 24 hours, 120% after 24 hours), uses psychological tricks such as urgency and guaranteed profits, provides inconsistent company information (claims Panama registration but uses UK company number), relies on unprofessional contact methods (Telegram and WhatsApp), blocks WHOIS details, and has been online for only two days according to its own claims."
+    }
+}

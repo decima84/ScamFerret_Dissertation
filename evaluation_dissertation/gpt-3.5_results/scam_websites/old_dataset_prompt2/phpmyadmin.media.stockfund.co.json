@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://phpmyadmin.media.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n    - reason: The URL contains the subdomain \"phpmyadmin\" which is commonly associated with scam websites. Additionally",
+                         "reason":  null
+                     }
+}

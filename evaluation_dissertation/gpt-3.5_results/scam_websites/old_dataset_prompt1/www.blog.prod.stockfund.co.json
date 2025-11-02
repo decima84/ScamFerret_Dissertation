@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "http://www.blog.prod.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Unable to determine if the URL http://www.blog.prod.stockfund.co is a scam website as the text extraction was unsuccessful due to an invalid or incomplete response."
+}

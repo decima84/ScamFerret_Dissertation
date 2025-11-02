@@ -1,0 +1,9 @@
+{
+    "target_url": "https://accessbasetrade.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website displays multiple characteristics of scam websites, including unrealistic investment claims (up to 200% returns), psychological targeting (promises of instant and secure transactions), ambiguous company information (unverifiable claims of regulation), non-existent contact details, unusual payment methods, and privacy-obscured WHOIS registration under a privacy service. These factors collectively indicate that this URL is highly likely to be a scam website."
+    }
+}

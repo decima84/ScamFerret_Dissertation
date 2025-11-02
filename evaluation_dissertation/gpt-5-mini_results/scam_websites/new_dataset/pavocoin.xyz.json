@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://pavocoin.xyz",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Site is a newly created promotional page for a meme token with private WHOIS, minimal contact information, sparse privacy/terms details, strong FOMO marketing language, reliance on direct crypto-only purchase (PancakeSwap), lack of verifiable listings on major aggregators, and general indicators (urgent buy language, new domain, minimal transparency) consistent with scam/fraudulent token launches.",
+                         "result":  true
+                     },
+    "total_tokens":  2628,
+    "prompt_tokens":  823,
+    "completion_tokens":  1805,
+    "total_cost":  0.0
+}

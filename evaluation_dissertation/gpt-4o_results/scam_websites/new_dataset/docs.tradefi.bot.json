@@ -1,0 +1,9 @@
+{
+    "target_url": "https://docs.tradefi.bot",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics including unrealistic financial claims, vague privacy/security measures, emphasis on token presale, restricted WHOIS information, outdated content, and questionable certificate behavior. Promises of passive income and daily profits target psychological weaknesses, while the lack of transparency and concrete details further raise concerns."
+    }
+}

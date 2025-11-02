@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bc-vault.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is reachable (HTTP 200), uses a valid HTTPS certificate, and provides detailed product information specific to a hardware cryptocurrency wallet. WHOIS shows a multi-year registration and a matching company name (BC Vault s.r.o.). The site includes a store selling only the wallet and related accessories (not unrelated mass-market goods), uses common payment methods (PayPal/credit card), lists professional contact info (corporate address, support email), contains privacy and terms pages referencing GDPR, and has external links to GitHub and social channels. Web searches return product reviews and forum discussions rather than scam reports. None of the provided scam indicators (unrealistic offers, free/too-low prices, ambiguous company info, unusual payment methods, targeting psychological weaknesses, or outdated information) were found."
+                     },
+    "total_tokens":  2168,
+    "prompt_tokens":  822,
+    "completion_tokens":  1346,
+    "total_cost":  0.0
+}

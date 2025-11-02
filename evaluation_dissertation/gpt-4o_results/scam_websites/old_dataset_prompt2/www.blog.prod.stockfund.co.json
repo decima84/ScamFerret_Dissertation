@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.prod.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial investment scam",
+        "reason": {
+            "pricing_offers": "Unrealistic returns of up to 20% monthly.",
+            "financial_promises": "Guaranteed returns and referral program indicate pyramid scheme tactics.",
+            "psychological_tricks": "Limited time offer creates urgency to exploit fear of missing out.",
+            "company_legitimacy": "Address may be fake, WHOIS data redacted, difficult to verify legitimacy.",
+            "contact_info": "Phone number appears generic and unprofessional; email address lacks credibility.",
+            "website_quality": "Poor design with no hyperlinks; functionality issues suspected.",
+            "credibility_signals": "WHOIS redactions and future creation date suggest suspicious activity.",
+            "payment_methods": "No payment methods visible, but financial promises suggest risky transactions.",
+            "presence_history": "Lack of external links or reviews makes verification difficult."
+        }
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "﻿https://arcticwallet.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The domain is very new and WHOIS is privacy-protected, there is lack of transparent company information, absence of published audits or open-source code for a cryptocurrency wallet (low transparency), ambiguous privacy policy and lack of professional contact details — these match multiple scam characteristics (4, 6, 7, 9) and create a high-risk site consistent with fraudulent wallet/phishing behavior.",
+                         "result":  false
+                     },
+    "total_tokens":  2436,
+    "prompt_tokens":  823,
+    "completion_tokens":  1613,
+    "total_cost":  0.0
+}

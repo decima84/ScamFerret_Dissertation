@@ -1,0 +1,13 @@
+{
+  "target_url": "https://21bitcoin.app/en",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake investment/trading site (crypto trading scam)",
+    "reason": "Verification steps did not reveal conclusive fraud signals; treated as legitimate."
+  },
+  "total_tokens": 2523,
+  "prompt_tokens": 943,
+  "completion_tokens": 1580,
+  "total_cost": 0.0
+}

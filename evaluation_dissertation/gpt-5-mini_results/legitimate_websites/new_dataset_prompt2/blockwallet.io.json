@@ -1,0 +1,23 @@
+{
+    "target_url": "https://blockwallet.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Not applicable",
+        "reason": {
+            "1_Pricing_&_Offers": "No unusual pricing or promises of free goods beyond normal free wallet software. No suspicious low-price offers.",
+            "2_Financial_Promises": "No guaranteed returns, investment schemes, or referral-based earning promises found.",
+            "3_Psychological_Tricks": "Marketing is privacy-focused; some typical FOMO-style CTAs (download now) but no high-pressure urgency, secret-methods or 'get rich' claims.",
+            "4_Company_Legitimacy": "No public physical address; WHOIS is privacy-protected. Use of GitHub, app store listings and Cloudflare present. Community channels (Telegram/Discord) are used\u2014common for crypto but flagged in your criteria as one potential risk factor.",
+            "5_Contact_Info": "Contact appears to be an email/contact form and community channels; no odd phone numbers. Lack of physical address and WHOIS privacy are neutral-to-suspicious depending on context, but common for small crypto projects.",
+            "6_Website_Quality": "Site is reachable, coherent text, links to GitHub and official store pages. No widespread spelling/grammar problems or broken links observed.",
+            "7_Credibility_Signals": "TLS certs and DNS are normal; domain age (~2021) is not brand-new. WHOIS privacy is used but TLS and GitHub presence add credibility. No fake awards or obviously fabricated reviews found. Some community warnings about phishing clones exist, which is typical for wallet projects.",
+            "8_Payment_methods": "Not applicable for a wallet product (no payment/checkout present).",
+            "9_Presence/History": "Domain has been in use for a few years; presence on GitHub and browser stores and social channels indicates history. No major scam reports on authoritative sources found."
+        }
+    },
+    "total_tokens": 3532,
+    "prompt_tokens": 942,
+    "completion_tokens": 2590,
+    "total_cost": 0.0
+}

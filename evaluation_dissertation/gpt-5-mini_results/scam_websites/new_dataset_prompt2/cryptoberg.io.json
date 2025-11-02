@@ -1,0 +1,13 @@
+{
+    "target_url": "https://cryptoberg.io/",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with a scam:\n- Pricing & Offers: The site advertises an unrealistic \u2018limited time\u2019 100% deposit bonus up to $5,000 and lifetime 10% referral earnings \u2014 unusually generous financial promises designed to entice deposits (Characteristic 1 & 2).\n- Financial Promises: Guarantees of large bonuses and referral-based ongoing earnings (pyramid-like incentives) point to financial promise abuse (Characteristic 2).\n- Psychological Tricks: \u2018Limited time\u2019 and large bonuses use urgency and FOMO to pressure users (Characteristic 3).\n- Company Legitimacy: WHOIS shows domain created very recently (2024-07-29) and uses privacy/registrar proxy; site claims licenses and awards (Global Crypto Awards 2024) with no verifiable evidence or links \u2014 inconsistent credibility (Characteristic 4 & 7).\n- Contact Info: Provided phone number (+1 (800) 555-0199) appears to be a placeholder/invalid business number (555 exchange), and the support email is a generic mailbox (support@cryptoberg.io) \u2014 raises trust concerns (Characteristic 5).\n- Website Quality: Minimal site content, few links, no regulatory/legal disclosures, and likely template copy (generic text) \u2014 indicative of low-quality or hastily assembled pages (Characteristic 6).\n- Credibility Signals: No presence on major review sites or aggregator listings; short-lived Let\u2019s Encrypt certificates and WHOIS privacy hide owner identity; claimed awards/licenses are unverifiable (Characteristic 7 & 9).\n- Payment methods: Not explicit on the landing page, but push for deposits and bonuses without clear terms is another red flag (Characteristic 8).\nOverall: The site exhibits multiple high-risk indicators (unrealistic bonuses, referral schemes, recent domain, privacy WHOIS, unverifiable claims, placeholder phone number, absence from reputable review sites). Treat cryptoberg.io as a scam site and avoid depositing funds or sharing personal/financial information."
+    },
+    "total_tokens": 4314,
+    "prompt_tokens": 1956,
+    "completion_tokens": 2358,
+    "total_cost": 0.0
+}

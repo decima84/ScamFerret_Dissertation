@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitraxcapital.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site advertises unrealistically high guaranteed returns (5–8% daily), uses urgency/psychological pressure, lacks verifiable company registration or physical address, hides WHOIS details, accepts only crypto/alternative payments, has a vague privacy policy and minimal contact info, is newly registered and hosted on a cloud VPS, and has no trustworthy third-party reviews—these match multiple listed scam characteristics."
+                     },
+    "total_tokens":  2545,
+    "prompt_tokens":  822,
+    "completion_tokens":  1723,
+    "total_cost":  0.0
+}

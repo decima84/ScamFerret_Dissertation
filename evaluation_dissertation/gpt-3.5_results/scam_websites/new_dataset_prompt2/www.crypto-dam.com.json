@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.crypto-dam.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not display any characteristics of a scam website based on the analysis conducted."
+    }
+}

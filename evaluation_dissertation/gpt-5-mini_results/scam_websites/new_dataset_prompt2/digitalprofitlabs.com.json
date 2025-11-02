@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalprofitlabs.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: The site uses \u0027Start for Free\u0027/\u0027Pay once — keep profits\u0027 and \u0027special early-bird pricing\u0027 with urgency messaging — unusual pricing tactics and promises of easy/free access. Financial Promises: Explicit guaranteed/unrealistic returns and claims of consistent daily profits from automated trading — classic investment scam signals. Psychological Tricks: Strong urgency language (\u0027limited spots\u0027, \u0027special pricing ends soon\u0027), FOMO, and \u0027no experience required\u0027 messaging. Company Legitimacy: WHOIS shows recent domain registration and privacy-protected registrant; no verifiable corporate registration or physical address. Contact Info: Only an info@ email and contact form; no business phone or verifiable company contact. Website Quality: Several awkward phrasings and minor grammar issues; lightweight terms/privacy pages and heavy promotional content. Credibility Signals: Testimonials are generic/unverifiable; no legitimate third-party coverage; TLS certificate is standard (Let\u0027s Encrypt) with no organization validation; site is new which contradicts claims of proven long-term track record. Payment methods: Logos shown but no clear payment flow or merchant validation; presence of Telegram/WhatsApp invites which is a risk factor. Presence/History: Sparse external reviews, mostly affiliate promotions and user skepticism on social media. Taken together these characteristics indicate a high risk of being a scam."
+                     },
+    "total_tokens":  2245,
+    "prompt_tokens":  943,
+    "completion_tokens":  1302,
+    "total_cost":  0.0
+}

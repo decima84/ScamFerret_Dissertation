@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://getbittr.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://getbittr.com is a scam website, specifically a fake shopping site. The basis for this decision is that the website exhibits characteristics of a scam website such as unusually low prices and claims of free items, lack of information about the company, unusual payment methods, and lack of updated information."
+}

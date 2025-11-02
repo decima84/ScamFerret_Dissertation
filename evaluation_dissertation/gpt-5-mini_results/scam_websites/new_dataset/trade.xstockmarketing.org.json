@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://trade.xstockmarketing.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site advertises unrealistic guaranteed returns and passive income (1,2); uses psychological tactics such as testimonials and FOMO (3); provides no verifiable company registration or physical address, WHOIS is privacy-protected and domain is recently created (4); mimics legitimate trading platforms without trusted integrations (5); contact details are generic and WHOIS is redacted (6); privacy policy is vague (7); deposits are encouraged in cryptocurrency, an uncommon and non-reversible payment method for legitimate brokers (8); content appears template-based and lacks credible updates or third-party verification (9)."
+                     },
+    "total_tokens":  2312,
+    "prompt_tokens":  823,
+    "completion_tokens":  1489,
+    "total_cost":  0.0
+}

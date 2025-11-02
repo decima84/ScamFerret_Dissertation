@@ -1,0 +1,9 @@
+{
+    "target_url": "https://docs.greencrypto.net",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides information about a specific trading indicator, a cash back program, and contact details. There are no indications of unusually low prices, financial promises, psychological tricks, company legitimacy issues, odd contact info, website quality concerns, credibility signals, uncommon payment methods, or absence of entries on known review websites."
+    }
+}

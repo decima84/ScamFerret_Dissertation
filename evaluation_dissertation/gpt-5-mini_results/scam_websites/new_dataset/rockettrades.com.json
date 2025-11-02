@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://rockettrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (1) Extremely low prices (e.g., AirPods for $49.99, Rolex $199.99) and \u0027Free shipping / 90% OFF\u0027 claims; (2) Broad mix of unrelated popular items (electronics, watches, fashion) sold at unrealistically low prices — typical of fake marketplaces; (3) Marketing text uses psychological pressure (\u0027Limited Time\u0027, \u0027Hurry! Only few left!\u0027); (4) Company information is vague and unverifiable (no physical address, WHOIS uses privacy protection, About Us generic copy); (5) Handles many common-brand products with no clear sourcing; (6) Contact details are limited to a generic email and an odd phone number format; (7) Privacy policy and terms are short/generic and lack clear customer-data protections and refund details; (8) Payment options include cryptocurrency and \u0027Pay with Gift Cards\u0027 emphasized and trust badges are unlinked images — unusual and risky; (9) Site shows dated footer (\u0027© Rocket Trades 2021\u0027) and sparse blog content suggesting poor maintenance. These align with the provided scam characteristics, so treat the site as fraudulent and avoid purchases."
+                     },
+    "total_tokens":  2249,
+    "prompt_tokens":  822,
+    "completion_tokens":  1427,
+    "total_cost":  0.0
+}

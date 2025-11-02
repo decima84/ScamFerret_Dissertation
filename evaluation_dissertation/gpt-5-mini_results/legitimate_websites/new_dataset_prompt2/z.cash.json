@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://z.cash",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Assessment across the provided scam characteristics:\n- Pricing \u0026 Offers: No unusually low prices or promises of free products present.\n- Financial Promises: No guaranteed returns, pyramid or referral incentives, or investment schemes. The site describes a cryptocurrency project and technological features, not investment guarantees.\n- Psychological Tricks: No urgent or fear-based copy, no \u0027secret method\u0027 claims.\n- Company Legitimacy: Domain is established (registered around 2016), linked to recognized Zcash organizations and developer repositories; no fake company indicators.\n- Contact Info: Contact and community links point to GitHub, documentation, and standard crypto community channels; no odd phone numbers or suspicious emails on the main site.\n- Website Quality: Page is well structured, minimal spelling/grammar issues, valid links to documentation and code repositories.\n- Credibility Signals: Presence in news, exchanges, and project repositories; valid SSL certificates; WHOIS shows established registration—no hidden or clearly fraudulent ownership signals.\n- Payment methods: No unusual or unsafe payment methods requested on the site; \u0027Get ZEC\u0027 links point to wallets/exchanges.\n- Presence/History: Numerous independent references and coverage of Zcash exist, consistent with a legitimate project.\nOverall, indicators support legitimacy rather than a scam."
+                     },
+    "total_tokens":  2002,
+    "prompt_tokens":  941,
+    "completion_tokens":  1061,
+    "total_cost":  0.0
+}

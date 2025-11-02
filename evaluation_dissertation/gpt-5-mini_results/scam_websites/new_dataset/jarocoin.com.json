@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://jarocoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: site advertises \u0027free tokens\u0027 and airdrops (unusually free/too-good-to-be-true), asks users to complete tasks and provide wallet information (psychological targeting and potentially soliciting sensitive data), site lists generic/unverifiable team members and no corporate registration (information on non-existent company), social links and Github are inactive or empty (no real social proof), contact info includes a generic placeholder phone number and only an email (inappropriate for real business), privacy policy is vague, roadmap entries are outdated and site shows inconsistent domain WHOIS data with privacy protection and suspicious expiry, accepted payment/interaction methods (crypto transfers, airdrop requiring private info) are risky and uncommon for legitimate businesses, and web search yields forum warnings and no reputable listings. These issues collectively indicate a scam."
+                     },
+    "total_tokens":  2017,
+    "prompt_tokens":  822,
+    "completion_tokens":  1195,
+    "total_cost":  0.0
+}

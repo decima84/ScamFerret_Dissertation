@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://getnimbus.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a SaaS product site rather than a shopping storefront; it shows normal pricing tiers (no unrealistically low prices or \u0027free\u0027 promises), coherent company information (founded 2020, San Francisco, Nimbus, Inc.), valid WHOIS contact, standard business email, plausible phone number, working integrations, privacy and terms pages, active social accounts, valid TLS certs, and DNS/hosting records on known providers. No indications of typical scam markers: no impossible money claims, no ambiguous privacy, no unusual payment methods, no non-existent company info, and the site has been maintained/updated. Overall the characteristics listed for scams are not met.",
+                         "result":  false
+                     },
+    "total_tokens":  2315,
+    "prompt_tokens":  822,
+    "completion_tokens":  1493,
+    "total_cost":  0.0
+}

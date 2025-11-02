@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptocharged.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2336,
+    "prompt_tokens":  823,
+    "completion_tokens":  1513,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on analysis, cryptocharged.com is not a scam website.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site makes unrealistic claims of guaranteed/free large earnings (claims of $250 free at signup, up to $1,000 daily), targets psychological weaknesses with urgency and \u0027limited spots\u0027, offers withdrawals only via crypto/gift cards (unusual payment methods), lists vague company information and uses privacy-protected WHOIS (no verifiable business registration), presents outdated site information (last updated 2021), uses generic support contact (support@cryptocharged.com and a placeholder toll-free number), and links to low-quality third‑party offer/survey networks. Domain is recently registered (2023) and there are forum reports of non-payment. These factors match the scam characteristics provided.\""
+}

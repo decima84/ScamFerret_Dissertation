@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL http://www.m.demo.sql.stockfund.co exhibits characteristics of a scam website, including suspicious subdomains, potential fake company legitimacy, and the possibility of offering unrealistic pricing or financial promises."
+    }
+}

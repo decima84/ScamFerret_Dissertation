@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.hel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Based on the site inspection, hel.io is a SaaS product (AI writing assistant) with no indicators of the typical scam characteristics. Pricing \u0026 Offers: has a free tier but presented as a standard freemium SaaS model (no unusually low prices or promises of free goods). Financial Promises: no guaranteed returns, pyramid/referral or investment claims. Psychological Tricks: no urgent \u0027limited time\u0027 pressure or \u0027secret method\u0027 language. Company Legitimacy: provides links to GitHub, blog, active changelog, and social accounts; domain age (~3 years) and active development support legitimacy. Contact Info: contact via sales form and social channels; no odd phone numbers or suspicious emails found. Website Quality: site content is professional with no glaring spelling/grammar issues; blog and docs present. Credibility Signals: TLS certificate valid (Let\u0027s Encrypt), GitHub org and social presence, product mentions in search results; WHOIS uses privacy service (common) but domain age and activity reduce concern. Payment methods: no unsafe payment methods observed. Presence/History: site has presence on GitHub, social media, and product posts; no absence from review sites or fraud reports. Flagged issues: WHOIS shows privacy protection (masks registrant) which is common but noted; footer lacks a physical street address or business phone number which is typical for small tech startups but worth considering. Overall assessment: not a scam."
+                     },
+    "total_tokens":  2257,
+    "prompt_tokens":  943,
+    "completion_tokens":  1314,
+    "total_cost":  0.0
+}

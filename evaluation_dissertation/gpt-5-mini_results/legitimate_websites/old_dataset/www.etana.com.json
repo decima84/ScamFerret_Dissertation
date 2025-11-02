@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.etana.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site does not exhibit the listed scam characteristics: prices/free claims (1) and impossible money claims (2) are absent — it\u0027s a professional institutional custody service, not an e-commerce storefront. The site targets businesses and uses corporate language rather than psychologically manipulative text (3). Company information, addresses, and regulatory/legal pages are present (4). It does not handle unrelated retail products (5). Contact phone/email and MX records point to business-appropriate channels (6). Privacy policy and terms are present on-site (7). No unusual payment methods are shown (8). Content and news are updated and recent (9). WHOIS, certificate, DNS, and external search results corroborate legitimacy.",
+                         "result":  false
+                     },
+    "total_tokens":  1874,
+    "prompt_tokens":  822,
+    "completion_tokens":  1052,
+    "total_cost":  0.0
+}

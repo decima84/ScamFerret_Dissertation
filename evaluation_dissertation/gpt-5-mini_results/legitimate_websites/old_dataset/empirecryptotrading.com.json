@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://empirecryptotrading.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple red flags matching the provided scam characteristics: unusually high/guaranteed returns (claims of up to 300% ROI and \u0027guaranteed profits\u0027) and \u0027risk-free\u0027 promises (item 2); psychologically targeted text using urgent CTAs and promises of easy money (item 3); no verifiable company information or registration, WHOIS uses privacy protection and gives no business contact (item 4 and 6); handles crypto deposits but lacks common payment options and relies on crypto-only deposits (item 8); privacy and legal pages are vague and minimal (item 7); content appears generic and possibly reused (item 9); and the site mixes financial services while lacking evidence of regulated operations (item 5). Additionally, domain is newly registered and uses standard DV certificate and generic hosting, which increases risk. These factors collectively indicate a likely scam."
+                     },
+    "total_tokens":  2308,
+    "prompt_tokens":  824,
+    "completion_tokens":  1484,
+    "total_cost":  0.0
+}

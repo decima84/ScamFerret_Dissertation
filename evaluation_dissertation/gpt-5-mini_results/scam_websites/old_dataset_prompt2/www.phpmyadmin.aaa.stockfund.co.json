@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.phpmyadmin.aaa.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL does not host a shopping site but exposes a phpMyAdmin admin interface on a recently created, privacy-protected domain with little to no online presence. Flags found: Company Legitimacy - registrant is privacy-protected and no verifiable company info; Contact Info - none provided; Website Quality - exposed admin interface (misconfiguration), no marketing content; Credibility Signals - new domain, wildcard TLS from Let's Encrypt and no reputation entries; Pricing & Offers - none (not applicable); Financial Promises - none; Psychological Tricks - none detected; Payment methods - none. The presence of an exposed phpMyAdmin login on a subdomain of an obscure domain is a high-risk misconfiguration that can be used for credential harvesting or unauthorized DB access. Treat as suspicious/malicious and do not interact."
+    },
+    "total_tokens": 2363,
+    "prompt_tokens": 948,
+    "completion_tokens": 1415,
+    "total_cost": 0.0
+}

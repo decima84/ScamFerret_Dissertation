@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.sesterce.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low prices, no promise of free items or pricing shown. Financial Promises: No guaranteed returns, investment schemes, or referral reward claims. Psychological Tricks: No urgency/FOMO or \u0027secret methods\u0027 marketing. Company Legitimacy: Site lists team, partnerships, press coverage; no obviously fake company info. Contact Info: Uses a professional email (hello@sesterce.com), no odd phone numbers. Website Quality: Professional copy, working links, blog and legal pages present, no major spelling/grammar issues. Credibility Signals: Domain registered since ~2021, press mentions and social profiles; WHOIS shows privacy service (minor flag but common). Payment methods: No unusual/unsafe payment options visible. Presence/History: Presence on news sites, LinkedIn and Twitter, no scam reports. Overall assessment: Not a scam based on reviewed characteristics."
+                     },
+    "total_tokens":  2577,
+    "prompt_tokens":  944,
+    "completion_tokens":  1633,
+    "total_cost":  0.0
+}

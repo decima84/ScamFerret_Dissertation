@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptomainia.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website provides detailed information about their services, investment plans, team members, and FAQs, claiming to be a licensed and authorized online investment platform. There are no clear indicators of a scam based on the characteristics provided."
+    }
+}

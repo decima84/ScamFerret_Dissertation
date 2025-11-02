@@ -1,0 +1,9 @@
+{
+    "target_url": "https://sapphirecrypto.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://sapphirecrypto.org does not exhibit any of the common scam characteristics such as unusually low prices, financial promises, psychological tricks, company legitimacy issues, odd contact info, website quality issues, lack of credibility signals, suspicious payment methods, or absence of entries on known review websites."
+    }
+}

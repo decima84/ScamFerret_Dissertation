@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madelonvos.nl",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website does not exhibit any characteristics of a scam website based on the content extracted. It seems to be a legitimate site focused on financial education and services provided by Madelon Vos."
+    }
+}

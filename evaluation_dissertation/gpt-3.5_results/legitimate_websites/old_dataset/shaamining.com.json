@@ -1,0 +1,9 @@
+{
+    "target_url": "https://shaamining.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website displays unrealistic financial promises, offers unusually high returns, lacks detailed company information, uses psychological tricks, contains spelling and grammar errors, provides generic reviews, and offers uncommon payment methods."
+    }
+}

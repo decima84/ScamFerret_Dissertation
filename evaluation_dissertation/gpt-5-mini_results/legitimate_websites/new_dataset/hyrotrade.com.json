@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://hyrotrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of a scam: unrealistic financial promises (up to 7% daily returns), \u0027free\u0027 signup and large bonus claims, pressure/urgency messaging, lack of verifiable company registration or physical address (WHOIS privacy), newly created domain (May 2024), short-lived Let\u0027s Encrypt certificate, generic and sparse privacy/terms, contact limited to a generic support email without phone or business address, and encouragement to deposit cryptocurrency (unusual payment method for legitimate regulated investment services). These collectively match the provided scam characteristics (1,2,3,4,6,7,8,9)."
+                     },
+    "total_tokens":  2214,
+    "prompt_tokens":  822,
+    "completion_tokens":  1392,
+    "total_cost":  0.0
+}

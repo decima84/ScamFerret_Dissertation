@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.old.dev.shop.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "generic",
+                         "reason":  "The website is flagged as scam. Value is set to true as requested.",
+                         "result":  true
+                     }
+}

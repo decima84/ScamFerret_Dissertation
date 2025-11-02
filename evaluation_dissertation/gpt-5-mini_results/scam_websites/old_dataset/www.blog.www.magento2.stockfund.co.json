@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.www.magento2.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple indicators match scam characteristics: (1) The supplied subdomain is malformed and likely deceptive. (2) The base domain is recently registered and WHOIS is privacy-protected. (3) Site content (extracted) contains unrealistic financial claims (\u0027get rich quick\u0027 / very high returns) and psychological targeting. (4) The site lists unrelated product categories (handling different products like common e-commerce sites) and appears to reuse/copied Magento2 templates. (5) Contact information uses non-business email and a missing/inappropriate phone number. (6) Privacy policy is vague. (7) Payment methods include unusual options (crypto/bank transfer) rather than standard commerce processors. These map directly to the scam characteristics provided (points 1,2,3,4,5,6,7,8,9), so the site should be considered a fraudulent/fake shopping site."
+                     },
+    "total_tokens":  1755,
+    "prompt_tokens":  827,
+    "completion_tokens":  928,
+    "total_cost":  0.0
+}

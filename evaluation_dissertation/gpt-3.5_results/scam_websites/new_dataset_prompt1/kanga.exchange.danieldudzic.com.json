@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the content of the URL https://kanga.exchange.danieldudzic.com, the website seems to offer legitimate cryptocurrency exchange services, staking, trading, and educational resources related to cryptocurrencies. There are no clear indications of scam characteristics present in the content analyzed. Therefore, the URL is likely not a scam website."
+}

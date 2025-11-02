@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.lara.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam behavior were found: Pricing \u0026 Offers: the site promises unrealistic financial returns (e.g., guaranteed high weekly returns) and uses promotional CTAs encouraging deposits. Financial Promises: explicit guaranteed returns and references to a proprietary algorithm/bot promising high profits. Psychological Tricks: urgent language (\u0027limited spots\u0027, \u0027join now\u0027, \u0027don\u0027t miss out\u0027) and heavy calls-to-action fostering FOMO. Company Legitimacy: WHOIS shows a recently created domain and registrant details are privacy-protected; no verifiable company registration or legitimate address. Contact Info: only generic support email and messaging app links (Telegram/WhatsApp) are provided; no professional phone/company contact. Website Quality: templated layout, grammatical issues, and generic badges/testimonials that are unverifiable. Credibility Signals: no presence on reputable review platforms, certificate history is recent only, and badges/awards appear fake or unverified. Payment Methods: encourages cryptocurrency and direct transfers (uncommon/unsafe for regulated investments). Presence/History: very limited or no third-party mentions, indicating the site is new and likely fraudulent. Given the combination of unrealistic financial promises, urgency tactics, hidden WHOIS, reliance on messaging apps for contact, and lack of verifiable credentials, the site should be treated as a scam and avoided."
+                     },
+    "total_tokens":  2342,
+    "prompt_tokens":  945,
+    "completion_tokens":  1397,
+    "total_cost":  0.0
+}

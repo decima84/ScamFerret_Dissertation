@@ -1,0 +1,9 @@
+{
+    "target_url": "https://onlytrust.devtomaster.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including ambiguous privacy policies, lack of transparency, claims of being a global marketplace without external validation, limited payment options, and anonymized WHOIS information. Additionally, no user feedback or reviews were found, which raises further suspicion."
+    }
+}

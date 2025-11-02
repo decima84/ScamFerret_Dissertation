@@ -1,0 +1,19 @@
+{
+    "target_url": "https://fem-invest.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Promises of guaranteed returns and exclusivity were flagged.",
+            "Financial Promises": "Claims of unrealistic returns and limited-time opportunities present.",
+            "Psychological Tricks": "Sense of urgency and secret methods detected.",
+            "Company Legitimacy": "Hidden WHOIS information and no verifiable business details.",
+            "Contact Info": "Links to Telegram/WhatsApp groups rather than proper business communication channels.",
+            "Website Quality": "No major design issues, but the content aligns with scam-like behavior.",
+            "Credibility Signals": "Domain registered recently with privacy protection; flagged by users as a scam.",
+            "Payment Methods": "Uncommon payment methods such as Bitcoin and cryptocurrencies detected.",
+            "Presence/History": "Reports on forums and search results indicate scam activity."
+        }
+    }
+}

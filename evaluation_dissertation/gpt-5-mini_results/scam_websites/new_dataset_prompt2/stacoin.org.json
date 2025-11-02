@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stacoin.org",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (token presale / crypto shopping token scam)",
+                         "reason":  "Multiple high-risk indicators: new domain with WHOIS privacy, heavy reliance on Telegram and connect-wallet presale CTAs, unrealistic guaranteed returns (e.g., \u002710x after listing\u0027), promotion of very low presale prices, unverifiable team and partner claims, lack of third-party coverage or listing on major aggregators, and use of irreversible crypto payments. These match the listed scam characteristics across Pricing \u0026 Offers, Financial Promises, Psychological Tricks, Company Legitimacy, Contact Info, Website Quality, Credibility Signals, Payment Methods, and Presence/History."
+                     },
+    "total_tokens":  3603,
+    "prompt_tokens":  943,
+    "completion_tokens":  2660,
+    "total_cost":  0.0
+}

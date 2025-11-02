@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.qa.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promotes unrealistic investment returns and free guides, uses urgency/psychological tactics, lacks verifiable company details or professional contact info, has privacy-masked WHOIS and recent domain creation, minimal/placeholder privacy policy and scant external reputation — consistent with scam/fraud indicators.",
+                         "result":  true
+                     },
+    "total_tokens":  2468,
+    "prompt_tokens":  823,
+    "completion_tokens":  1645,
+    "total_cost":  0.0
+}

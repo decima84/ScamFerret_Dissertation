@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://blockwallet.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a crypto wallet service (no product listings or low-price claims), uses professional contact email (support@blockwallet.io), has an accessible privacy policy and terms, valid TLS certificate, established domain (created ~2021), official links to browser extension stores and GitHub, and community references. No unrealistic money claims, psychological pressure, ambiguous privacy notice, or unusual payment methods were found. Community warnings relate to phishing impostor extensions (typical risk for wallets) rather than the official blockwallet.io site itself."
+                     },
+    "total_tokens":  3513,
+    "prompt_tokens":  821,
+    "completion_tokens":  2692,
+    "total_cost":  0.0
+}

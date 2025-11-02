@@ -1,0 +1,9 @@
+{
+    "target_url": "https://mytradeflash.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "The website shows financial promises of guaranteed profits, lacks company legitimacy information, has unprofessional contact info, offers unrealistic payment plans, has website quality issues, and lacks credibility signals."
+    }
+}

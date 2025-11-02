@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.test.demo.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL\u0027s host (www.test.demo.stockfund.co) is unreachable and the base domain (stockfund.co) is newly registered (2024-03-02) with WHOIS privacy enabled and no public business information. DNS points to a cloud host (DigitalOcean) but the site returns no HTTP content. There are no search engine references, no contact or company details found, and no accessible privacy/payment information to evaluate. These factors match common scam indicators: newly created domain with privacy protection, absence of legitimate company data, lack of contact/business information, and no evidence of normal e-commerce operations. Because the site cannot be accessed, I cannot verify textual claims (prices, payment methods, psychological prompts), but infrastructure and information absence strongly suggest it is fraudulent or inactive.",
+                         "result":  true
+                     },
+    "total_tokens":  1715,
+    "prompt_tokens":  824,
+    "completion_tokens":  891,
+    "total_cost":  0.0
+}

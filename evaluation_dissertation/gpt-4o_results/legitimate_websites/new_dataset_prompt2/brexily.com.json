@@ -1,0 +1,9 @@
+{
+    "target_url": "https://brexily.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "The platform seems safe since it links to known external resources and official platforms."
+    }
+}

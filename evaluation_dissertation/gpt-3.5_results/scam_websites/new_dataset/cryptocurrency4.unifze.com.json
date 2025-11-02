@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptocurrency4.unifze.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content provided and the lack of specific characteristics of a scam website, the URL https://cryptocurrency4.unifze.com is not a scam website."
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.library.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website claims unusually high returns (500% within 30 days) and offers free membership, targeting psychological weaknesses. It mentions a non-existent company ('StockFund LLC') without providing valid contact information, privacy policy, or updated details. Payment methods include cryptocurrency and wire transfers to personal accounts, which are unusual for legitimate businesses. The absence of hyperlinks and the lack of registrant transparency further indicate fraudulent activity."
+    }
+}

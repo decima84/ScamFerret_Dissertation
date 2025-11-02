@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bancaprofilo.tinaba.it",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The page is an official-branded service page for Tinaba and Banca Profilo returning HTTP 200, with valid TLS certificate for the tinaba.it domain, WHOIS records showing corporate registrants for tinaba.it and bancaprofilo.it, legitimate links to tinaba.it and bancaprofilo.it, legal and privacy documents (recently dated), and no signs of scam characteristics: no unusually low prices or ‘free’ offers, no impossible-money claims, no manipulative psychological text, no non-existent company info, no mixed consumer e-commerce products, appropriate corporate contact links, clear privacy/legal notices, standard banking procedures and no unusual payment methods, and up-to-date information. No external reports or warnings were found in searches.",
+                         "result":  false
+                     },
+    "total_tokens":  2089,
+    "prompt_tokens":  827,
+    "completion_tokens":  1262,
+    "total_cost":  0.0
+}

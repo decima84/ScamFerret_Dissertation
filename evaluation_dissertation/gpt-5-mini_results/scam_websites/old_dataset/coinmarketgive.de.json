@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://coinmarketgive.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators: promises of unusually large ‘free’ crypto (claiming up to BTC/ETH), psychological pressure with \u0027limited time\u0027 and \u0027guaranteed rewards\u0027, asks for wallet connection and/or addresses (risk to drain funds), uses generic/free contact emails and Telegram only, lacks verifiable company information or physical address, privacy/terms are minimal or placeholders, payment model is unconventional (asks to \u0027connect wallet\u0027 and may request a small transfer), site is newly registered and uses short-lived Let\u0027s Encrypt certificates, and external searches show user reports/complaints. These align with characteristics 1,2,3,4,6,7,8 and 9 indicating a scam."
+                     },
+    "total_tokens":  1904,
+    "prompt_tokens":  822,
+    "completion_tokens":  1082,
+    "total_cost":  0.0
+}

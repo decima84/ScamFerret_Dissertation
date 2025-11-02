@@ -1,0 +1,23 @@
+{
+    "target_url": "https://trijo.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A - Not a fake shopping site (legitimate design agency)",
+        "reason": {
+            "Pricing & Offers": "No unusually low pricing or free/promotional claims found. Pricing described as custom quotes; no suspicious offers.",
+            "Financial Promises": "No investment returns, referral schemes, guaranteed/unsustainable returns, or pyramid-like structures present.",
+            "Psychological Tricks": "No urgency, scarcity, or FOMO language detected; site copy is professional and portfolio-focused.",
+            "Company Legitimacy": "Provides a physical location (Kuala Lumpur) and team bios. Domain is new (2024) and WHOIS privacy is enabled \u2014 minor caution but not conclusive of fraud.",
+            "Contact Info": "Business email (hello@trijo.co) and contact form present. No odd phone numbers or invitations to join unofficial messaging apps.",
+            "Website Quality": "Site loads correctly, contains About/Services/Contact/Privacy pages, coherent copy, and social links. No obvious spelling/grammar or broken-link issues.",
+            "Credibility Signals": "SSL certificate present (Let's Encrypt). Limited external reviews due to newness; Instagram portfolio exists. No fake awards or unverifiable claims observed.",
+            "Payment Methods": "No payment flow or unusual payment methods present on the site (design agencies commonly quote and invoice).",
+            "Presence/History": "Limited third-party listings and no complaints found \u2014 consistent with a new small agency but monitor for future reviews."
+        }
+    },
+    "total_tokens": 3716,
+    "prompt_tokens": 942,
+    "completion_tokens": 2774,
+    "total_cost": 0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://durangomerchantservices.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  "Fake shopping site (specific type of scam)\n\nReason (details mapped to the supplied scam characteristics):\n1. Pricing \u0026 Offers:\n   - Issue: No transparent pricing; site repeatedly uses \"Low rates\"",
+                         "reason":  null
+                     },
+    "total_tokens":  4883,
+    "prompt_tokens":  945,
+    "completion_tokens":  3938,
+    "total_cost":  0.0
+}

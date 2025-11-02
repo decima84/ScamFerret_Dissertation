@@ -1,0 +1,9 @@
+{
+    "target_url": "https://highpeakfinance.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits numerous characteristics of a scam: Unrealistic claims of earnings through cryptocurrency and Bitcoin mining, ambiguous company information claiming involvement in multiple unrelated sectors, psychological targeting with promises of financial success, vague contact information and placeholders like 'coming soon,' unusual payment methods linked to cryptocurrency, no clear privacy or data protection notation, and limited WHOIS information lacking transparency."
+    }
+}

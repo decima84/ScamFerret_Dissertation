@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto-bulot.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website is not fully functional, redirects to Trustpilot reviews, domain created recently in 2021, and registrant details are redacted."
+    }
+}

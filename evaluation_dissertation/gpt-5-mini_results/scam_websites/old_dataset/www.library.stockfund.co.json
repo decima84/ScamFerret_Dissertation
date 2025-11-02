@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.library.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1935,
+    "prompt_tokens":  823,
+    "completion_tokens":  1112,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The site is likely a scam.\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The domain is very new (created 2024-06-17) and uses WHOIS privacy (no transparent company info), the site returns HTTP 403 (no public content) and has no legitimate external references or business presence. Hosting on generic cloud (AWS) and use of Amazon SES for mail, combined with lack of contact details, suggests non-existent or opaque company and ambiguous privacy/contact information. Given these factors (characteristics 4 and 7: non-existent company and ambiguous privacy; plus 9: no maintained/updated public information; and general red flags of new domain and lack of reputation), the URL is likely part of a scam operation.\""
+}

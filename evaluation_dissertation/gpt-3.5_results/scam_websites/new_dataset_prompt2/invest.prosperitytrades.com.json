@@ -1,0 +1,9 @@
+{
+    "target_url": "https://invest.prosperitytrades.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit typical scam characteristics such as unrealistic promises, financial schemes, psychological tricks, fake company information, or odd contact info. It provides transparency about the program and does not ask for funds for investment."
+    }
+}

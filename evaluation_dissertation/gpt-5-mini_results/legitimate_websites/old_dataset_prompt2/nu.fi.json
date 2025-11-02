@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://nu.fi",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Evaluation against defined scam characteristics:\n- Pricing \u0026 Offers: Pricing is visible and normal (e.g., around €6.99/year) and includes standard first-year offers; no unusually low or \u0027free\u0027 promises flagged.\n- Financial Promises: No investment or guaranteed-return claims, no pyramid/referral schemes.\n- Psychological Tricks: No urgent language, FOMO, or secret-method claims detected.\n- Company Legitimacy: WHOIS shows long-standing registration and legitimate registry/registrar details; contact email is a business support address. No fake address or solicitations to join private chat apps.\n- Contact Info: Business-appropriate support email and support links; no odd phone numbers.\n- Website Quality: Site is minimal but coherent, with proper spelling and functioning links to FAQ, terms, and privacy.\n- Credibility Signals: Valid TLS certificate and domain age consistent with TLD operations; no fake awards or unverifiable claims detected.\n- Payment methods: Not listed on landing page; likely handled by registrars. No unsafe payment demands found.\n- Presence/History: Search results and registrar references found; no absence of entries — the site appears established.\nConclusion: The URL does not exhibit the scam characteristics provided and appears legitimate for domain registration marketing."
+                     },
+    "total_tokens":  2291,
+    "prompt_tokens":  941,
+    "completion_tokens":  1350,
+    "total_cost":  0.0
+}

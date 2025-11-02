@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://deltabadger.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2273,
+    "prompt_tokens":  944,
+    "completion_tokens":  1329,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the investigation, deltabadger.com is likely a low-reputation or low-presence affiliate/tiny e-commerce content site rather than an outright fraudulent scam storefront. It appears to be a recently created site (Jan 2024) using privacy-protected WHOIS, hosted on DigitalOcean, with Let\u0027s Encrypt certificate. The site mainly links to external retailers (Amazon) via affiliate links and lacks clear company contact details (no physical address, phone number, or verifiable business registration). There are no overt scam indicators such as unrealistic pricing, guaranteed returns, pyramid/referral schemes, or urgent psychological pressure. However, the combination of recent domain, WHOIS privacy, absence of verifiable contact info, and lack of third-party reviews raises caution.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises observed on the site itself; product links lead to reputable marketplaces (Amazon) rather than direct checkout. Financial Promises: No investment or guaranteed return claims present. Psychological Tricks: No urgency, countdowns, or \u0027secret method\u0027 language identified. Company Legitimacy: Domain was created recently (Jan 2024) and WHOIS is privacy-protected; no company registration, physical address, or phone number listed. Contact Info: Contact only via form and obfuscated email; no business phone or corporate email found. Website Quality: English is generally coherent though some minor grammar; site structure functional; uses common CMS patterns and affiliate links; no broken links observed in cursory check. Credibility Signals: No trust badges, awards, or independent reviews; site age is recent and few external mentions. Payment methods: Site does not process payments directly; uses external retailers (affiliate links). Presence/History: Minimal external presence and no reviews on known review sites. Overall assessment: Not an obvious high-risk scam with direct fraudulent transactions, but features (recent registration, hidden WHOIS, lack of verifiable contact details, minimal reputation) are consistent with low-trust or potentially risky affiliate/clone sites. Exercise caution before providing payment or personal data; prefer purchasing via established marketplaces or sellers with verifiable credentials.\""
+}

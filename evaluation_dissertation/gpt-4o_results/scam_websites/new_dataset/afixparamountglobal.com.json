@@ -1,0 +1,9 @@
+{
+    "target_url": "https://afixparamountglobal.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of scam websites: claims of unusually low prices and unrealistic financial rewards, ambiguous privacy policy, reliance on cryptocurrency payment methods, vague company information, fake inquiry contact details, and recent anonymous domain registration."
+    }
+}

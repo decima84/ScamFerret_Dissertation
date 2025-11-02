@@ -1,0 +1,9 @@
+{
+    "target_url": "http://blog.blog.magento.test.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The URL looks automatically generated, which is often a red flag for scam or fraudulent websites."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoguide.tips",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: unrealistic financial gain claims ('life-changing amounts of money,' 'guaranteed profits'), targeting psychological weaknesses (urgency, greed), cryptocurrency-only payment methods, missing privacy policy, newly registered domain with concealed owner information, and user reports on Reddit confirming scam activity."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://yourcryptocoach.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site\n  (Per requested output format; this site is a service/coaching provider rather than a shopping site. Marked as \u0027Fake shopping site\u0027 because the provided schema required a type.)\n- reason:\n  - Pricing \u0026 Offers: The site advertises a \"free consultation\" — common practice but could be used as a lead magnet. Course pricing is not transparent (clients must contact to get prices)",
+                         "reason":  null
+                     },
+    "total_tokens":  2899,
+    "prompt_tokens":  945,
+    "completion_tokens":  1954,
+    "total_cost":  0.0
+}

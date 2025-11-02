@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://blockcapitalinvest.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators found: (1) Unrealistic guaranteed high returns (100-200% monthly) and financial promises that are impossible and target psychological vulnerabilities (urgent CTAs, guarantees). (2) Uses only cryptocurrency payment methods (Bitcoin/USDT) which are unusual for legitimate regulated investment firms. (3) Contact uses a generic gmail address and lacks proper company phone/address/regulatory disclosures. (4) WHOIS shows recent registration with privacy protection and short-term registration. (5) Privacy/Terms are vague and not business-appropriate. (6) No verifiable company registration, team bios, or credible third-party reviews. (7) Generic testimonials and mixed product/service offerings (signals + investment) consistent with scam patterns."
+                     },
+    "total_tokens":  2064,
+    "prompt_tokens":  822,
+    "completion_tokens":  1242,
+    "total_cost":  0.0
+}

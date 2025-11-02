@@ -1,0 +1,13 @@
+{
+  "target_url": "https://www.cryptolegal.uk",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "On balance, the indicators point toward legitimacy for this website."
+  },
+  "total_tokens": 2404,
+  "prompt_tokens": 945,
+  "completion_tokens": 1459,
+  "total_cost": 0.0
+}

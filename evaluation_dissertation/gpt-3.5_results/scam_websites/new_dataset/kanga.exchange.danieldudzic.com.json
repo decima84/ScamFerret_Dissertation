@@ -1,0 +1,9 @@
+{
+    "target_url": "https://kanga.exchange.danieldudzic.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website exhibits characteristics of a scam website based on the absence of scam indicators such as unusually low prices, unrealistic money claims, psychological targeting, or information on non-existent companies."
+    }
+}

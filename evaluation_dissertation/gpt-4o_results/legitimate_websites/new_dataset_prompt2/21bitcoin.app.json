@@ -1,0 +1,9 @@
+{
+    "target_url": "\ufeffhttps://21bitcoin.app",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "All indicators point to legitimacy, as the site includes user reviews and detailed descriptions."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.blog.blog.blog.imap.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website includes multiple scam characteristics: unrealistic claims of earning $10,000 monthly (characteristic #2), unusually low prices and free claims (characteristic #1), ambiguous privacy policy (characteristic #7), inappropriate email and phone contact (characteristic #6), non-existent company information (characteristic #4), and lack of updated or secure technical records (characteristic #9)."
+    }
+}

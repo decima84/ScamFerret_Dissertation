@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walbi.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators of a scam: (1) Unusually low prices and claims of \u0027free\u0027 and \u0027get $1,000 in 24 hours\u0027 and extreme discounts (iPhone $59.99) which are unrealistic; (2) Psychological triggers — countdown timers, \u0027only a few left\u0027, urgent limited-time offers; (3) Vague \u0027About us\u0027 with no verifiable company registration or physical address; WHOIS shows recent registration and privacy-protected registrant; (4) Products mirror common e-commerce items (electronics) offered at improbably low prices — characteristic of fake shops; (5) Contact details are unprofessional — generic Gmail support email and a generic phone number; (6) Privacy policy is vague and lacks meaningful data-handling or update info; (7) Unusual payment methods promoted (Bitcoin, gift cards, bank transfer) rather than typical card processors; (8) Certificate is short-lived Let\u0027s Encrypt and domain hosted on general cloud provider — not definitive alone but consistent with throwaway scam sites; (9) External search shows user complaints and no credible business listings. Combining these factors meets many of the listed scam characteristics, so the site should be treated as fraudulent."
+                     },
+    "total_tokens":  2160,
+    "prompt_tokens":  823,
+    "completion_tokens":  1337,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitalphaearners.net",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic guaranteed high returns and get-rich-quick claims (300% in 7 days), uses pressure tactics and psychological triggers (limited-time offers, guaranteed profits), provides no verifiable company information (WHOIS masked, no business address or registration), uses inappropriate contact channels (generic Gmail and chat/WhatsApp/Telegram), requests unusual payment methods (cryptocurrency and gift cards), privacy/terms are vague and not businesslike, site content and footer appear outdated, and hosting/certificate details show minimal verification — all strongly indicate a scam site."
+                     },
+    "total_tokens":  1871,
+    "prompt_tokens":  824,
+    "completion_tokens":  1047,
+    "total_cost":  0.0
+}

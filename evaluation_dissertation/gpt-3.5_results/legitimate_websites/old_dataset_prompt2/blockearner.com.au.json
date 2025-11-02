@@ -1,0 +1,9 @@
+{
+    "target_url": "https://blockearner.com.au",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://blockearner.com.au is associated with a registered company, Relay Ventures Pty Ltd, and provides legitimate services related to cryptocurrency exchange and crypto-backed loans."
+    }
+}

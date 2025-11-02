@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.swiftpromining.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website makes unrealistic claims of earning $10,000 daily with zero investment, which targets psychological weaknesses. WHOIS data shows no transparent company registration details. User feedback on Reddit confirms it as a scam, and DNS records link the site to other fraudulent websites."
+    }
+}

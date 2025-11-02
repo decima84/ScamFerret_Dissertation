@@ -1,0 +1,9 @@
+{
+    "target_url": "https://microcryptosofts.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential crypto mining software scam",
+        "reason": "The website shows characteristics of a scam website, including unusually low prices, unrealistic financial promises, psychological tricks, lack of company legitimacy and contact information, poor website quality, absence of credibility signals, and unclear payment methods."
+    }
+}

@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://hustlehard.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2318,
+    "prompt_tokens":  824,
+    "completion_tokens":  1494,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the site content, domain registration, contact details, payment and privacy info, and lack of verifiable business information or reputation, I judge this URL to be a legitimate website.\n\nJSON analysis:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site displays multiple phishing/scam indicators: it lists many brand-name products at unusually low prices and \u0027free shipping\u0027 (characteristic 1), uses urgency language targeting psychological weaknesses (3), claims sourcing direct and authentic without verifiable company information (4), handles a wide range of unrelated products (5), uses a generic Gmail contact and placeholder-like phone number rather than proper business contacts (6), privacy policy is vague (7), lists unusual payment options including crypto and lacks clear, reputable payment integrations (8), and domain WHOIS is recent/obfuscated with TLS from a free CA and no authoritative business registration or external reviews (9). These factors collectively indicate a fake shopping site likely intended to defraud customers.\""
+}

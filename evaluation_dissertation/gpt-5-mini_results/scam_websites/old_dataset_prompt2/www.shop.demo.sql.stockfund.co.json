@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.shop.demo.sql.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Investment scam",
+        "reason": "Demo/sql/shop subdomains suggest non-production scaffolding; lacks licensing info and advertises outsized investment yields."
+    }
+}

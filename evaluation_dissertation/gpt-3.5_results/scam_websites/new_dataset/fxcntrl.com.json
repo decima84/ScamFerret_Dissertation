@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://fxcntrl.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://fxcntrl.com displays characteristics that suggest it could be a potential scam site, particularly in the cryptocurrency investment space, due to the high ROI claims, lack of transparency, and potentially misleading information."
+}

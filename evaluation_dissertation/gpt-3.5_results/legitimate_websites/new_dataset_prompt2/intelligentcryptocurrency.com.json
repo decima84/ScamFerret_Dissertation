@@ -1,0 +1,9 @@
+{
+    "target_url": "https://intelligentcryptocurrency.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Cryptocurrency scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tactics, lacks credibility in its disclaimer, and shows poor website quality with spelling errors."
+    }
+}

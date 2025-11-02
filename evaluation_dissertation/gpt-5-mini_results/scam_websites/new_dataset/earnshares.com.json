@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://earnshares.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic earnings, uses urgency and fake testimonials, requests payouts via crypto/gift cards, lacks company registration or business email/address, privacy policy is vague, uses third-party APK/TestFlight rather than official app stores, domain is new and WHOIS is privacy-protected, and community posts flag non-payment — matching multiple scam characteristics."
+                     },
+    "total_tokens":  3592,
+    "prompt_tokens":  821,
+    "completion_tokens":  2771,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://nu.fi",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "This webpage looks authentic because the navigation and content follow normal patterns."
+                     }
+}

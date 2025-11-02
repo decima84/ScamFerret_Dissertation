@@ -1,0 +1,9 @@
+{
+    "target_url": "https://cryptoconsultingberlin.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "",
+        "reason": "Based on the domain information and the status code of the URL, there is no evidence of characteristics typical of a scam website."
+    }
+}

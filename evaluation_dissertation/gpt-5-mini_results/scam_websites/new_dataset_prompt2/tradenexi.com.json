@@ -1,0 +1,13 @@
+{
+    "target_url": "https://tradenexi.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The site demonstrates multiple scam indicators: Pricing & Offers: investment plans promise unrealistically high returns (e.g., daily percentages, 5\u20138% daily, 200% in weeks) and referral bonuses \u2014 classic HYIP/pyramid signals. Financial Promises: guaranteed/high returns and earnings claims (passive income, daily profits) are present. Psychological Tricks: language of urgency and FOMO ('Limited spots', 'Limited time offer', 'Start Earning Today') and referral incentives are used. Company Legitimacy: WHOIS shows recent domain registration and privacy-protected owner (no verifiable company details or address); social contact favors Telegram invites. Contact Info: only generic support email and Telegram; no verifiable phone, physical address, or corporate registration. Website Quality: some spelling/grammar issues, inconsistent trust logos, and overall marketing-heavy copy; TLS is recent (Let\u2019s Encrypt) and no long certificate history. Credibility Signals: no verifiable licenses or regulatory disclosures; few or no trusted third-party reviews; search results show little presence and possible complaint snippets. Payment methods: site appears to accept crypto deposits (direct wallet/payment), which is common in scam investment/HYIP sites and is irreversible. Presence/History: new domain and low external presence indicate high risk. Combined, these factors strongly indicate a scam investment site posing as a crypto trading/investment platform."
+    },
+    "total_tokens": 2381,
+    "prompt_tokens": 944,
+    "completion_tokens": 1437,
+    "total_cost": 0.0
+}

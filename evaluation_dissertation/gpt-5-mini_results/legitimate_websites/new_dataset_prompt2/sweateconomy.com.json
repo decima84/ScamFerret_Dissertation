@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://sweateconomy.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site\n- reason: \n  - Pricing \u0026 Offers: No unusual low prices or “free” product claims were found. The site appears to be editorial/content about the concept of a \"sweat economy\" rather than an e-commerce storefront. (No issue)\n  - Financial Promises: The content discusses move-to-earn / tokenization concepts in the crypto context; while these topics can include speculative or unrealistic financial claims elsewhere",
+                         "reason":  null
+                     },
+    "total_tokens":  2392,
+    "prompt_tokens":  945,
+    "completion_tokens":  1447,
+    "total_cost":  0.0
+}

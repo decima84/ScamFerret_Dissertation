@@ -1,0 +1,9 @@
+{
+    "target_url": "https://calyptus.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website content does not display any characteristics of a scam website based on the absence of pricing & offers, financial promises, psychological tricks, company legitimacy issues, odd contact info, website quality problems, credibility signals, or questionable payment methods."
+    }
+}

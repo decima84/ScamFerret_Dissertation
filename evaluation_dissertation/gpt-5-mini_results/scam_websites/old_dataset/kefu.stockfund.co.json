@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://kefu.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The page is a minimal customer-service/chat landing that solicits investment/financial services with promises of high/fast returns and limited-time offers (characteristics 1 and 2). It lacks clear company information, registration, physical address, or legitimate contact email/phone (characteristics 4 and 6). Privacy/terms information is absent (characteristic 7). The domain is newly registered and hosted on cloud infrastructure with privacy-protected WHOIS and minimal search presence (characteristic 9). The site pushes users into chat buttons rather than standard, verifiable business processes (characteristic 3). Overall behavior matches common scam patterns for fake investment/commerce sites."
+                     },
+    "total_tokens":  1652,
+    "prompt_tokens":  823,
+    "completion_tokens":  829,
+    "total_cost":  0.0
+}

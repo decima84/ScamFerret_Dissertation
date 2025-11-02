@@ -1,0 +1,13 @@
+{
+    "target_url": "http://blog.nto.demo.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple scam indicators present:\n- Pricing & Offers: The site advertises quick/high returns and trial/demo 'start investing' CTAs suggesting unrealistic gains (flag: unrealistic financial promises).\n- Financial Promises: Text includes promises of high returns and referral/chat invites; structure resembles get-rich/guaranteed returns messaging (flag: unrealistic guaranteed returns, referral incentives).\n- Psychological Tricks: Calls-to-action and chat invites create urgency/FOMO (e.g., 'Start investing', 'Join our Telegram now').\n- Company Legitimacy: WHOIS shows recent registration with privacy protection and no verifiable company address; certificate history is recent; hosting uses generic cloud provider (flag: non-existent or opaque company identity).\n- Contact Info: Contact email/phone formats appear generic and the site links to Telegram/WhatsApp chat invites rather than proper corporate contact channels (flag: unsuitable contact info).\n- Website Quality: The specific subdomain blog.nto.demo.stockfund.co returns 404. The main site contains inconsistent wording, placeholder/demo content, and grammatical errors (flag: poor site quality and unconfigured subdomains).\n- Credibility Signals: No verifiable licenses or authoritative third-party reviews; minimal presence in search results (flag: unverifiable credibility and new/suspicious domain age).\n- Payment methods: No clear, reputable payment methods shown; emphasis on chat invites for onboarding (flag: potentially unsafe payment/communication channels).\n- Presence/History: Very few external references or reviews; new domain age indicates limited history (flag: suspicious/new site).\nGiven these combined issues, the site (and the specified subdomain) should be treated as a scam risk."
+    },
+    "total_tokens": 2308,
+    "prompt_tokens": 946,
+    "completion_tokens": 1362,
+    "total_cost": 0.0
+}

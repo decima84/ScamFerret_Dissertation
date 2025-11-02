@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://www.theblock.pro/",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Not a scam / Legitimate crypto news site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low-price or \u0027free\u0027 product claims aside from normal \u0027free trial\u0027 subscription offers common for media; not indicative of scam.",
+                                        "Financial Promises":  "No guaranteed returns, pyramid/referral or investment promises found in site content.",
+                                        "Psychological Tricks":  "No prominent urgency/FOMO/secret-method language typical of scams; subscription CTA is standard for paywalled media.",
+                                        "Company Legitimacy":  "Site claims to be The Block, a known crypto media company; About/Contact pages and social accounts exist. WHOIS may be privacy-protected but domain matches brand and is referenced across other reputable sources.",
+                                        "Contact Info":  "Professional editorial/advertising contact emails and social profiles present; no odd or consumer-inappropriate phone numbers/emails discovered.",
+                                        "Website Quality":  "Content appears professional with article authors/dates, internal navigation, privacy/terms pages; no obvious spelling/grammar issues or broken layout found in extracted content.",
+                                        "Credibility Signals":  "Valid SSL certificate, established social media presence and external references to the brand; no fake award or unverifiable license signs detected. Domain age/WHOIS not showing ultra-new throwaway pattern.",
+                                        "Payment methods":  "Subscription/paywall links point to domain or standard payment processors; no demand for obscure/untraceable payment methods found.",
+                                        "Presence/History":  "The Block has recognizable presence in crypto press; there are no review-site flags or user reports labeling the domain a scam."
+                                    }
+                     },
+    "total_tokens":  3855,
+    "prompt_tokens":  943,
+    "completion_tokens":  2912,
+    "total_cost":  0.0
+}

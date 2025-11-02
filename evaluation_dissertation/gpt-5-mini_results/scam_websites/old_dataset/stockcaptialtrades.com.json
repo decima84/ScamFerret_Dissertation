@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://stockcaptialtrades.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple strong indicators match scam characteristics: (1) The site makes unrealistic financial claims and unusually large returns (\u0027turn $100 into $10,000\u0027, \u002799% success rate\u0027, \u0027guaranteed returns\u0027) — corresponds to characteristic 2 and 1 (claims of free/too-good-to-be-true). (2) Texts use psychological pressure (limited spots, act now, exclusivity) — characteristic 3. (3) No verifiable company information, no physical address or registration details; WHOIS uses privacy protection and domain is newly created — characteristic 4 and 9. (4) Contact uses a free Gmail address and only a contact form, no business phone — characteristic 6. (5) Privacy policy is vague and minimal — characteristic 7. (6) Payment guidance emphasizes crypto and non-standard methods for \u0027fast activation\u0027 — characteristic 8. (7) Site is a single-page sales landing with no real product catalog or legitimate third-party verification; social accounts and search presence are sparse and possibly fabricated — characteristic 5 and overall low trust. Technical checks (Let\u0027s Encrypt short-lived cert, cloud-hosted IP, new domain) further reduce trust. Therefore this site appears fraudulent and should be avoided."
+                     },
+    "total_tokens":  2294,
+    "prompt_tokens":  824,
+    "completion_tokens":  1470,
+    "total_cost":  0.0
+}

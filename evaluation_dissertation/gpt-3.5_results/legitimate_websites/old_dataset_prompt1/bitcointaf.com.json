@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://bitcointaf.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the information extracted from the website https://bitcointaf.com, there are no indications of unusually low prices or claims of free on the website."
+}

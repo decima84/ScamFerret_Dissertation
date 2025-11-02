@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://changeangel.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "None",
+                         "reason":  "The website does not exhibit scam-related characteristics. It does not claim unusually low prices or free money, targets psychological weaknesses, or provide ambiguous privacy or payment methods. WHOIS and SSL certificate data are legitimate, and user feedback on X/Twitter and Reddit supports its legitimacy as a non-custodial cryptocurrency exchange supporting charitable causes."
+                     }
+}

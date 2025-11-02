@@ -1,0 +1,13 @@
+{
+    "target_url": "https://hksfxpro.trade",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake trading/forex broker site",
+        "reason": "Site is extremely suspicious: domain is very new (created 2025-09-20), DNS has no A/AAAA records (site not resolvable), HTTPS fails and no certificate in CT logs, no search engine/social/reviews presence, and no contact or company information available. Flags: Company Legitimacy (yes), Contact Info (yes), Website Quality (yes), Credibility Signals (yes), Presence/History (yes). Pricing, Financial Promises, Psychological Tricks, and Payment Methods cannot be confirmed due to lack of content but the technical/legitimacy red flags indicate high risk of scam."
+    },
+    "total_tokens": 3811,
+    "prompt_tokens": 944,
+    "completion_tokens": 2867,
+    "total_cost": 0.0
+}

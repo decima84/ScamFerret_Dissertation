@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://harmonicalphatrade.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators detected across the provided characteristics:\n- Pricing \u0026 Offers: Uses urgent limited-time discounts and low-entry claiming \u0027as little as $50\u0027 and \u002770% discount for first 100\u0027 which are classic pressure FOMO tactics.\n- Financial Promises: Makes unrealistic financial promises and guarantees (\u0027Earn up to 10% daily\u0027, \u0027Guaranteed returns\u0027), and referral bonuses—hallmarks of investment/pyramid style fraud.\n- Psychological Tricks: Uses urgency and exclusivity language (\u0027Limited spots available\u0027, \u0027Join now\u0027), and promises \u0027secret\u0027 strategies—strong psychological manipulation.\n- Company Legitimacy: Company details are vague and unverifiable (no real address, fake/partial company name \u0027Harmonic Alpha Ltd\u0027 without registration or license number). Invites users to join Telegram, a common tactic for moving victims to less-moderated channels.\n- Contact Info: Uses a free Gmail address for support and a generic-looking phone number; no corporate email or verifiable phone/fax.\n- Website Quality: Thin and templated legal pages, some contradictory language in Terms/Privacy, generic testimonials with stock images, and placeholders (e.g., non-specific payment processor link).\n- Credibility Signals: Very new domain (created 2024-03-18), WHOIS protected by privacy, no presence on reputable review sites, no verifiable licenses, and use of free Let\u0027s Encrypt cert — not necessarily malicious alone but consistent with a newly created fraudulent site.\n- Payment Methods: Encourages cryptocurrency payments (USDT/BTC) and wire transfers without listing secure, trusted payment processors—risky and hard to reverse.\n- Presence/History: Near zero independent online presence, no credible reviews or regulatory mentions.\nAdditional technical notes: Hosted behind Cloudflare (common for both legitimate and malicious sites), SSL via Let\u0027s Encrypt, WHOIS privacy—signals that the operators are hiding identity and that the site is newly made.\nOverall assessment: High risk of scam/fraud. Users should not deposit funds, should avoid joining Telegram or providing personal info, and report to appropriate authorities and web hosts."
+                     },
+    "total_tokens":  2672,
+    "prompt_tokens":  946,
+    "completion_tokens":  1726,
+    "total_cost":  0.0
+}

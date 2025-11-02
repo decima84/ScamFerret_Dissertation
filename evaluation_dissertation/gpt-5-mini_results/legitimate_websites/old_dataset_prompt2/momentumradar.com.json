@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://momentumradar.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Reviewed against common scam signals:\n- Pricing \u0026 Offers: Offers a \u0027free trial\u0027 and tiered paid plans. Free trials are common for SaaS and pricing appears reasonable and processed via Stripe at checkout (no unusual \u0027free\u0027 claims or unbelievably low pricing). Flag: none.\n- Financial Promises: The site markets a stock screener and trading tools; it does not promise guaranteed returns or pyramid/referral investment schemes. Flag: none.\n- Psychological Tricks: Calls-to-action (Start free trial, Sign up) are present but typical for SaaS; no urgent \u0027act now or lose money\u0027 threats or \u0027secret method\u0027 claims detected. Flag: minor (standard marketing CTAs).\n- Company Legitimacy: Domain created in 2020, hosted on DigitalOcean, WHOIS uses privacy protection (common for small companies). No fake addresses or odd phone numbers found; no invitation-only messaging apps beyond a Discord community. Flag: WHOIS privacy (minor).\n- Contact Info: Contact email uses business domain (support@momentumradar.com). No odd phone numbers. Flag: none.\n- Website Quality: Site appears professionally designed, blog posts and terms/privacy present, no major spelling/grammar errors detected. Flag: none.\n- Credibility Signals: Some testimonials and social links (Twitter, YouTube, Discord); no fake awards or unverifiable licenses spotted. Domain age and activity are consistent. Flag: none.\n- Payment methods: Checkout points to Stripe (standard, safe). No unusual cryptocurrency-only payment or odd methods. Flag: none.\n- Presence/History: Findable in searches, social posts, YouTube demos and some Reddit discussion; no absence from review sites. Flag: none.\nOverall: No significant scam indicators found based on content, hosting, WHOIS, certs, payment processing, and web presence. Recommendation: treat as legitimate SaaS, but as with any trading tool, do trial first and exercise caution with subscription and providing payment details, and verify refund policy if needed."
+                     },
+    "total_tokens":  2776,
+    "prompt_tokens":  944,
+    "completion_tokens":  1832,
+    "total_cost":  0.0
+}

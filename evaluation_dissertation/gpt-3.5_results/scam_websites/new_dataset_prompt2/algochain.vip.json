@@ -1,0 +1,9 @@
+{
+    "target_url": "https://algochain.vip/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Financial Scam",
+        "reason": "The website displays financial promises of high returns, uses psychological tricks to create urgency, provides generic contact info, lacks company legitimacy with unverifiable addresses, and has website quality issues such as grammatical errors."
+    }
+}

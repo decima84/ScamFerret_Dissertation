@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.blog.test.relay.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic financial promises (200% guaranteed returns).",
+            "Financial Promises": "Guaranteed returns and pyramid scheme-like claims (returns based on investment).",
+            "Psychological Tricks": "Sense of urgency and fear of missing out (limited-time offer, act fast).",
+            "Company Legitimacy": "Non-existent company; fake address and odd phone number (+999-123-456).",
+            "Contact Info": "Odd email (support@relayfund.co) and phone details.",
+            "Website Quality": "No significant spelling errors but uses Telegram for communication.",
+            "Credibility Signals": "Domain is newly registered (2023-09-15); identity redacted on WHOIS.",
+            "Payment Methods": "No payment methods listed, but site promotes unsafe investments.",
+            "Presence/History": "Negative reviews on Reddit; absence of positive reputation on known platforms."
+        }
+    }
+}

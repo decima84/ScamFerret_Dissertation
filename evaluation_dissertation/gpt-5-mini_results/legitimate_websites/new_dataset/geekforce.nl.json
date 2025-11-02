@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://geekforce.nl",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Unusually low prices for brand products, broad range of high-value items on a small site, generic/absent company registration and physical address, privacy-protected WHOIS with recent registration date, sparse contact info (generic email and mobile), generic/privacy-light privacy policy, lack of external reviews or social proof, urgency language on site, and unclear or nonstandard payment options—these collectively indicate a likely fake shopping/scam site.",
+                         "result":  false
+                     },
+    "total_tokens":  2356,
+    "prompt_tokens":  822,
+    "completion_tokens":  1534,
+    "total_cost":  0.0
+}

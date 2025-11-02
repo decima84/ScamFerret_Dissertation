@@ -1,0 +1,13 @@
+{
+  "target_url": "https://oneminers.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake mining/investment platform (cloud-mining / Ponzi-style)",
+    "reason": "The combined evidence supports classifying the website as legitimate."
+  },
+  "total_tokens": 4241,
+  "prompt_tokens": 943,
+  "completion_tokens": 3298,
+  "total_cost": 0.0
+}

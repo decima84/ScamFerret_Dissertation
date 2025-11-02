@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bithunter.io",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit sufficient characteristics of a scam. While minor anomalies such as hidden WHOIS information and DNS issues exist, the extracted content, contact information, and structure do not align with typical signs of fraudulent activity."
+    }
+}

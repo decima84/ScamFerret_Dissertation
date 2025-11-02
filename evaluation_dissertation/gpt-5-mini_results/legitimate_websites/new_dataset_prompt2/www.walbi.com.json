@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.walbi.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Analysis found no scam indicators per the provided characteristics. Pricing \u0026 Offers: offers standard SaaS pricing with a free trial — no unusually low prices or promises of free. Financial Promises: no investment or guaranteed returns. Psychological Tricks: normal marketing CTAs but no extreme urgency, countdowns, or \u0027secret methods\u0027. Company Legitimacy: site lists company information, founders with LinkedIn, active blog and social profiles. Contact Info: contact form and professional email addresses; no odd phone numbers. Website Quality: site design is professional, consistent logos, no major spelling/grammar errors, pages updated recently. Credibility Signals: certificates and WHOIS history show multi-year presence; presence on Product Hunt/Twitter/LinkedIn and blog posts; no fake awards or unverifiable licenses detected. Payment Methods: standard card/Stripe; no uncommon payment methods. Presence/History: indexed by search engines with third-party mentions and no scam reports. Overall, walbi.com appears legitimate and not a scam."
+                     },
+    "total_tokens":  2333,
+    "prompt_tokens":  944,
+    "completion_tokens":  1389,
+    "total_cost":  0.0
+}

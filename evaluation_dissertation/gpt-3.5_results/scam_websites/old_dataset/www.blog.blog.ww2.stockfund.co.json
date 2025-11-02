@@ -1,0 +1,13 @@
+{
+    "target_url": "http://www.blog.blog.ww2.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": "Unusual subdomains and lack of visible text on the homepage.",
+            "Website Quality": "Lack of visible text on the homepage.",
+            "Credibility Signals": "Unusual subdomains and lack of visible text on the homepage."
+        }
+    }
+}

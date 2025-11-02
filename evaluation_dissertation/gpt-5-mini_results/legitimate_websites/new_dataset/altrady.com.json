@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "﻿https://altrady.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Altrady is a crypto trading software platform (not a shopping site) with a reachable website (HTTP 200), site text describing legitimate features (trading terminal, supported exchanges, subscription pricing and a 7-day trial), valid TLS certificates, domain registered in 2019 (not recently created), and third-party reviews and social media presence. There are no obvious scam characteristics: it does not promise unrealistic money, does not advertise unusually low/free prices for goods, does not mix unrelated consumer products, provides privacy and terms links, accepts standard payments, and lacks widespread reports of fraud. While some users have raised typical customer-support or billing complaints, these are not indicators of a scam by the listed characteristics.",
+                         "result":  false
+                     },
+    "total_tokens":  1914,
+    "prompt_tokens":  823,
+    "completion_tokens":  1091,
+    "total_cost":  0.0
+}

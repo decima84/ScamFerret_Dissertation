@@ -1,0 +1,9 @@
+{
+    "target_url": "https://itez.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://itez.com does not exhibit typical scam characteristics and appears to be a legitimate cryptocurrency service provider."
+    }
+}

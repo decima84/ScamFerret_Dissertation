@@ -1,0 +1,19 @@
+{
+    "target_url": "http://mjc1c6jbnmd8isk.blog.magento.m.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing_&_Offers": "Unrealistic promises of doubling money within 24 hours.",
+            "Financial_Promises": "Guaranteed high returns and secret strategies to earn big.",
+            "Psychological_Tricks": "Sense of urgency and fear of missing out through limited-time offers.",
+            "Company_Legitimacy": "No legitimate company information provided; invites to Telegram/WhatsApp chats.",
+            "Contact_Info": "Odd contact methods like WhatsApp instead of professional email or phone.",
+            "Website_Quality": "Broken links to terms and conditions and privacy policy pages.",
+            "Credibility_Signals": "Hidden domain registrant, recent registration, basic SSL certificate.",
+            "Payment_Methods": "Unsafe cryptocurrency transfers requested.",
+            "Presence/History": "Warnings and scam reports widely found on Reddit."
+        }
+    }
+}

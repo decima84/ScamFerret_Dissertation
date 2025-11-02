@@ -1,0 +1,9 @@
+{
+    "target_url": "https://hustlehard.co.uk",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Potential financial scam",
+        "reason": "The website shows financial promises, uses psychological tricks, and lacks credibility signals, indicating it may be a scam."
+    }
+}

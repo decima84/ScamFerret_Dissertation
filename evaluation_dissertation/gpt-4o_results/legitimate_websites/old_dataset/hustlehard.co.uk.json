@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://hustlehard.co.uk",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics, including ambiguous privacy policy and contact information, unusual payment methods, exploitation of psychological weaknesses, and lack of transparency in WHOIS data. Furthermore, it lacks user reviews or recognition, raising concerns about its credibility."
+                     }
+}

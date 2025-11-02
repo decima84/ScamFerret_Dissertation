@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://digitalcurrencyacademy.be",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site makes unrealistic money guarantees and free/low-price offers, uses urgency and psychological pressure, lacks verifiable company registration or contact details, domain recently registered and privacy-protected, uses crypto/bank-only payment paths and vague privacy policy — all matching multiple listed scam characteristics.",
+                         "result":  false
+                     },
+    "total_tokens":  2071,
+    "prompt_tokens":  822,
+    "completion_tokens":  1249,
+    "total_cost":  0.0
+}

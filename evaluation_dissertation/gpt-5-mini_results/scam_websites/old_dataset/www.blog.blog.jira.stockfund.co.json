@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://www.blog.blog.jira.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain is newly registered and privacy-protected, base site content is generic and vague with promises of easy/large earnings, lacks verifiable company info or legitimate contact details, uses generic hosting and recent certificates, and employs psychological pressure in copy. These match multiple scam indicators including improbable money claims, ambiguous privacy/terms, inappropriate contact info, and mixed/unspecified offerings."
+                     },
+    "total_tokens":  1982,
+    "prompt_tokens":  826,
+    "completion_tokens":  1156,
+    "total_cost":  0.0
+}

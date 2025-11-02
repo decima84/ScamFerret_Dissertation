@@ -1,0 +1,9 @@
+{
+    "target_url": "https://auto-mining.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://auto-mining.com/ does not exhibit any obvious scam characteristics based on the extracted text. The WHOIS information could not be retrieved, which could be a potential red flag, but without additional evidence, it is not enough to determine it as a scam website."
+    }
+}

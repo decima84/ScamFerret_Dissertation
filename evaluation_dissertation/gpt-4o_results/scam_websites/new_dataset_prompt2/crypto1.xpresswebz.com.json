@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto1.xpresswebz.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": "The website claims unusually high profitability through crypto and forex investments, which is generally not feasible. It features unverifiable awards, ambiguous privacy policies, and a recent domain registration despite claims of years of excellence. The text targets psychological weaknesses and emphasizes ease of investment and quick withdrawals to lure users."
+    }
+}

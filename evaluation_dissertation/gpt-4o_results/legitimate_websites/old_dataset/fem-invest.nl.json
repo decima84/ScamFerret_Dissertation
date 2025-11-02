@@ -1,0 +1,9 @@
+{
+  "target_url": "https://fem-invest.nl",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "After checking content, contact details, and domain records, the website was deemed legitimate."
+  }
+}

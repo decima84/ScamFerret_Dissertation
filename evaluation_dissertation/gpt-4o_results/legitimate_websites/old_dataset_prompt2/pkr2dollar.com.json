@@ -1,0 +1,19 @@
+{
+    "target_url": "https://pkr2dollar.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No explicit unrealistic offers were found, but the platform's claims of seamless transactions and convenience are common psychological tricks.",
+            "Financial Promises": "No clear promises of guaranteed returns, but the language used suggests overly simplified and appealing processes.",
+            "Psychological Tricks": "The website uses persuasive language such as 'trusted partner,' 'seamless transactions,' and 'embrace the future,' targeting emotional appeal.",
+            "Company Legitimacy": "No physical address is listed; the phone number is odd and inconsistent. The domain registrant details are privacy-protected and located in Iceland, which is inconsistent with the Pakistan-focused service.",
+            "Contact Info": "The website primarily uses WhatsApp for inquiries, which is unusual for professional businesses.",
+            "Website Quality": "No obvious spelling or grammar errors, but the website lacks detailed company information and credibility signals.",
+            "Credibility Signals": "The registrant's identity is hidden, and the website's age (2021) does not align with robust historical credibility. No external reviews or mentions were found.",
+            "Payment methods": "The website lists local payment methods like EasyPaisa and JazzCash, which could be used to target local users but lacks standard payment security signals.",
+            "Presence/History": "No mentions or reviews of the website were found on Reddit or other review platforms, indicating limited or suspicious reputation."
+        }
+    }
+}

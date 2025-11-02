@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://duinocoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Pricing \u0026 Offers: No unusually low-priced products or \u0027free\u0027 product claims; site promotes mining software and community-based mining rather than sales (no shopping cart). Financial Promises: No guarantees of returns or pyramid/referral schemes found; site emphasizes \u0027mine for fun\u0027 and educational use. Psychological Tricks: No strong urgency, FOMO or \u0027secret methods\u0027 language; community and docs focus on guides and education. Company Legitimacy: No corporate address or business phone displayed (common for open-source projects); project is open-source with GitHub repo and public community channels (Discord/Telegram/Reddit) which increase transparency. Contact Info: Contact is via GitHub and community channels rather than a business phone/email; not ideal for a traditional company but typical for OSS projects. Website Quality: Site is coherent, links to documentation, GitHub and explorer; language and structure are reasonable, no obvious broken links in main navigation. Credibility Signals: Domain created in 2019 (established presence), GitHub repo and community exist, listed on CoinGecko/CoinMarketCap; WHOIS shows some privacy protection (common) but overall presence/history and open-source code increase credibility. Payment methods: No request for unusual payment methods; donations use cryptocurrency wallets (expected for a crypto project) and there is no checkout. Presence/History: Project has multiple references, GitHub activity, Reddit community and tutorials; not a newly unknown site. Overall there are no strong indicators of a scam; the site is consistent with an open-source cryptocurrency/mining project. Some minor flags (no corporate contact phone/address, reliance on community channels) are typical for such projects and do not by themselves indicate a scam."
+                     },
+    "total_tokens":  2608,
+    "prompt_tokens":  944,
+    "completion_tokens":  1664,
+    "total_cost":  0.0
+}

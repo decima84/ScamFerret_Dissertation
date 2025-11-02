@@ -1,0 +1,9 @@
+{
+  "target_url": "https://usdtportal.com",
+  "analysis_llm": "gpt-4o",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "Review of pricing, policies, and transparency suggests the site is legitimate."
+  }
+}

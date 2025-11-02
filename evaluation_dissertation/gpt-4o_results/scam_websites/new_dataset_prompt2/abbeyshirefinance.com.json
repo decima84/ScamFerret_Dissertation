@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://abbeyshirefinance.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake investment site",
+                         "reason":  "The website exhibits multiple characteristics of scam websites: unrealistic claims of creating money \u0027out of thin air\u0027 and daily automatic investment returns, invalid contact information (phone number +44 00000000), ambiguous privacy practices, non-verifiable subsidiary details, and unusual payment methods focused on cryptocurrency. Additionally, the WHOIS data shows privacy protection, which adds to the suspicion. These factors strongly indicate the website is a fake investment site."
+                     }
+}

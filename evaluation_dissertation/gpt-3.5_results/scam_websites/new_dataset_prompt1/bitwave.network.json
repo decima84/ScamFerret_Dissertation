@@ -1,0 +1,13 @@
+{
+    "target_url": "https://bitwave.network",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Company Legitimacy": "Non-existent company",
+            "Contact Info": "Odd email address",
+            "Website Quality": "Outdated info"
+        }
+    }
+}

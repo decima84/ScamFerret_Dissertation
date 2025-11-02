@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptolivermore.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found across the provided criteria: Pricing \u0026 Offers — promotional pricing and a \u0027free trial\u0027 alongside very low entry barrier ($50) and unusually high guaranteed returns; Financial Promises — explicit claims of \u0027Guaranteed Profits\u0027, \u0027Earn up to 20% weekly\u0027, tiered returns tied to amount invested (investment returns depend on how much invested) and referral bonuses; Psychological Tricks — urgent language (\u0027Limited spots available\u0027, \u0027Don\u0027t miss out\u0027), \u0027secret/proven methods\u0027, FOMO triggers; Company Legitimacy — company name given but WHOIS shows privacy-protected registration, very recent domain creation (2024-01-05) inconsistent with alleged track record, address/phone appear generic and possibly fake; Contact Info — only an email at the site domain, encourages Telegram contact for payments; Website Quality — spelling/inconsistency in brand (\"CrytoLivermore\"), generic testimonials, unverifiable awards/badges, grammar issues; Credibility Signals — no credible third-party reviews, no verifiable licenses, short domain age, privacy-protected WHOIS, certificates recently issued by Let\u0027s Encrypt; Payment methods — encourages crypto payments and Western Union (unsafe for disputes), asks to send payment screenshots via Telegram; Presence/History — almost no independent reviews, only self-promotional or Telegram posts. Overall, the site exhibits multiple high-risk signs of a scam/investment fraud. Recommended action: do not deposit funds, avoid providing personal or financial details, report to relevant consumer protection authorities and platform hosting the site."
+                     },
+    "total_tokens":  2554,
+    "prompt_tokens":  945,
+    "completion_tokens":  1609,
+    "total_cost":  0.0
+}

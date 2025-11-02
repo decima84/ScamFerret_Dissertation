@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://test.etcurblog.magento.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The target is a non-public staging subdomain (test.etcurblog.magento.staging.stockfund.co) that does not resolve or return content, and the parent domain (stockfund.co) lacks clear public DNS/WHOIS records. The URL structure (magento, staging, test) indicates a development or test environment rather than a legitimate business storefront; absence of reachable content, missing domain registration details, and improper configuration are consistent with fraudulent or abandoned sites often used for scams. Because the site is unreachable and the domain information is not appropriate for a real e-commerce business, it fails multiple legitimacy checks (characteristics 4, 6, 9) and should be treated as unsafe.",
+                         "result":  true
+                     },
+    "total_tokens":  1561,
+    "prompt_tokens":  829,
+    "completion_tokens":  732,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://deltabadger.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Not applicable (appears to be a legitimate SaaS trading terminal)",
+                         "reason":  "Summary: deltabadger.com is a reachable, professionally-presented SaaS site for a delta-neutral trading terminal. I found no evidence of typical scam behaviors. Detailed category flags: Pricing \u0026 Offers: No issues — clear paid tiers ($49/mo, $249/mo) and a 14-day free trial; prices are realistic and not unusually low. Financial Promises: No issues — the site describes software features (analytics, hedging, execution) and does not promise guaranteed or unrealistic returns. Psychological Tricks: No issues — no urgent countdowns, FOMO language, or \u0027secret method\u0027 claims observed. Company Legitimacy: Minor concern — WHOIS shows privacy protection (registrant redacted) and domain created 2023-11-02 (relatively new), but there are credible signals (Product Hunt listing, Hacker News discussion, active Twitter/GitHub links) consistent with a legitimate startup. Contact Info: Minor concern — only an email (hello@deltabadger.com) visible; no phone or postal address, which is common for small SaaS startups but is a slight transparency gap. Website Quality: No issues — coherent content, docs, status page, blog with recent posts, social links; no obvious spelling/grammar errors. Credibility Signals: Good — presence on Product Hunt and Hacker News, GitHub and Twitter accounts, docs, status and blog; TLS certificate via Let\u0027s Encrypt is normal for startups. Payment Methods: Not explicitly visible on public pricing page (likely handled via app/checkout); nothing indicating unsafe or uncommon payment methods. Presence/History: Mixed — domain is relatively new (~Nov 2023) but there are independent community mentions and product discussions; no reports of complaints or scam reports found. Conclusion: Overall, the site shows consistent indicators of a legitimate SaaS product rather than a scam site. Minor issues (WHOIS privacy, lack of phone/address) are noted but insufficient to label the site as a scam."
+                     },
+    "total_tokens":  3319,
+    "prompt_tokens":  944,
+    "completion_tokens":  2375,
+    "total_cost":  0.0
+}

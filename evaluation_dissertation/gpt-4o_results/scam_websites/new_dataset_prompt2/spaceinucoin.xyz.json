@@ -1,0 +1,9 @@
+{
+    "target_url": "https://spaceinucoin.xyz",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: (1) Psychological manipulation through promises of rapid growth and restoring trust, (2) Inappropriate email address for business use, (3) WHOIS information shows privacy protection measures obscuring ownership details, (4) Promises of financial benefits and products like NFTs and tokens that are associated with speculative and risky ventures. These factors collectively indicate the URL is likely a scam."
+    }
+}

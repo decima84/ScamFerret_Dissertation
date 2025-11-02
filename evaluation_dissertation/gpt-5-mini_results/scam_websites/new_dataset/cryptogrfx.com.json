@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptogrfx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site claims \u0027free\u0027 and \u0027100% legitimate\u0027 instant generation of crypto/gift card codes (unrealistic/impossible), explicitly targets users with quick-action language (psychological pressure), provides no verifiable company or physical address, uses a generic support email only, has an ambiguous privacy policy, and the domain is very new and privacy-protected. There are no legitimate third-party verifications, payment channels, or social/business listings. These factors match multiple scam characteristics (1,2,3,4,6,7,9)."
+                     },
+    "total_tokens":  2061,
+    "prompt_tokens":  822,
+    "completion_tokens":  1239,
+    "total_cost":  0.0
+}

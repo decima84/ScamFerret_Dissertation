@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://blockwallet.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "N/A (not a scam)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low price claims; wallet is offered free — no red flag.",
+                                        "Financial Promises":  "No guaranteed returns, investments, referral bonuses, or pyramid-scheme language found.",
+                                        "Psychological Tricks":  "No urgent/FOMO wording or \u0027secret method\u0027 claims detected.",
+                                        "Company Legitimacy":  "Domain created ~2019; site links to GitHub, app store and browser store listings, and has a blog/security page. WHOIS privacy enabled (registrant hidden) — minor caution but common practice.",
+                                        "Contact Info":  "Business email hello@blockwallet.io and social links present. No odd phone numbers.",
+                                        "Website Quality":  "Professional layout, functioning links to stores and GitHub, readable copy. No obvious spelling/grammar errors or broken core links.",
+                                        "Credibility Signals":  "Chrome Web Store, App Store, Google Play listings, GitHub activity, dated blog posts, and valid TLS certificate. No major scam reports in searches or community forums.",
+                                        "Payment Methods":  "Not applicable — no payment requested on site.",
+                                        "Presence/History":  "Multiple external presences (stores, GitHub, Reddit discussions), domain age supports continuity; absence of scam reports in top results."
+                                    }
+                     },
+    "total_tokens":  4000,
+    "prompt_tokens":  942,
+    "completion_tokens":  3058,
+    "total_cost":  0.0
+}

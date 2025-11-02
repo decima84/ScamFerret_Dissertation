@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://paydepot.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "paydepot.com appears to be a legitimate payment-processing/merchant-services website rather than a typical fake shopping site. Evidence: site returns 200 OK and contains business-focused content (products, solutions, partners, compliance, privacy policy). Domain is long-registered (created 1999) with standard WHOIS/registrar info and valid TLS certificates. DNS and MX records point to normal hosting and email providers. The site lists business-oriented contact paths and links to LinkedIn and known payment partners. Searches show listings and mixed merchant-service reviews but no clear scam reports or claims of impossibly low prices, free goods, or get-rich-quick promises. Contact and legal pages exist (privacy and terms). Therefore it does not match the provided scam indicators (unusually low prices, non-existent company info, unclear privacy, unusual payment methods, etc.)."
+                     },
+    "total_tokens":  1973,
+    "prompt_tokens":  822,
+    "completion_tokens":  1151,
+    "total_cost":  0.0
+}

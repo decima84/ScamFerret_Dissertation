@@ -1,0 +1,19 @@
+{
+    "target_url": "https://bitcoinp2p.com.br",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of guaranteed profits and referral bonuses.",
+            "Financial Promises": "Claims of 'no risks' and 'daily earning' indicate unrealistic investment returns.",
+            "Psychological Tricks": "Uses urgency tactics such as 'limited time offers' and 'act now.'",
+            "Company Legitimacy": "Domain age contradicts claims of many years of operation. Owner identity is hidden on WHOIS.",
+            "Contact Info": "Odd email address (support@bitcoinmail.com) and phone number (+99912345678). Relies on Telegram/WhatsApp chats.",
+            "Website Quality": "No significant spelling/grammar errors, but links direct to suspicious platforms.",
+            "Credibility Signals": "Domain age is less than 6 months old, contradicting claims. Multiple scam complaints.",
+            "Payment Methods": "No secure payment methods disclosed.",
+            "Presence/History": "Search results and social media posts confirm scam complaints and fraudulent activity."
+        }
+    }
+}

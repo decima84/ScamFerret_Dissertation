@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://speedgoldinvest.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://speedgoldinvest.com exhibits characteristics of a potential scam website based on the content analyzed."
+}

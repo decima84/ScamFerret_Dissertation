@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptoconsultingberlin.de",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site promises unrealistic guaranteed returns (up to 30%/month), uses urgency/psychological triggers, requests direct cryptocurrency payments to displayed wallet addresses, provides only a generic Gmail and mobile number for contact, has vague privacy/terms, shows no verifiable company registration (WHOIS is recent and masked), uses a short-lived Let\u0027s Encrypt certificate, and has minimal/outdated content and inactive social pages — all consistent with a scam."
+                     },
+    "total_tokens":  3376,
+    "prompt_tokens":  826,
+    "completion_tokens":  2550,
+    "total_cost":  0.0
+}

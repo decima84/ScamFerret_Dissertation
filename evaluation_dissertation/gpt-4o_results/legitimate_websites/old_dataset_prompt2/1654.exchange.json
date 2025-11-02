@@ -1,0 +1,9 @@
+{
+    "target_url": "https://1654.exchange",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "The website doesn't exhibit scam characteristics."
+    }
+}

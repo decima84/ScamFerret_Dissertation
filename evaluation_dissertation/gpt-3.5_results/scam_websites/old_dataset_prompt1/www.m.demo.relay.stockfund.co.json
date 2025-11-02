@@ -1,0 +1,9 @@
+{
+    "target_url": "http://www.m.demo.relay.stockfund.co",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The URL has a suspicious domain and subdomain, and the content extraction failed, indicating potential issues with the website."
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "http://blog.shop.test.stockfund.co",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The requested subdomain (blog.shop.test.stockfund.co) did not resolve. The parent domain stockfund.co has no DNS A records, no WHOIS registration data, and no TLS certificates, and there are no search-engine results or presence on review sites. This matches multiple scam indicators: Company Legitimacy (non-existent or unregistered domain), Presence/History (absence on known review websites and web), Website Quality (site unavailable), Credibility Signals (no certificates, no WHOIS, no verifiable licensing or history), Contact Info (none available), Pricing & Offers and Financial Promises (not assessable because site does not exist), Payment Methods (not assessable). Given the non-resolving/test subdomain and lack of verifiable information, the link is unsafe and should be treated as fraudulent or suspicious."
+    },
+    "total_tokens": 1568,
+    "prompt_tokens": 945,
+    "completion_tokens": 623,
+    "total_cost": 0.0
+}

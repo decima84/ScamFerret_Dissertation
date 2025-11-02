@@ -1,0 +1,9 @@
+{
+    "target_url": "https://crypto.ineverywallet.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website exhibits characteristics of a potential scam such as promising high interest rates, using referral links for financial gain, and encouraging risky investment behavior."
+    }
+}

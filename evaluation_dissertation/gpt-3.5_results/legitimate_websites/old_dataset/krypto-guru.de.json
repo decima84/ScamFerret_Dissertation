@@ -1,0 +1,9 @@
+{
+    "target_url": "https://krypto-guru.de",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://krypto-guru.de returned a status code of 200, indicating it is accessible. Further analysis is needed to determine if it exhibits any characteristics of a scam website."
+    }
+}

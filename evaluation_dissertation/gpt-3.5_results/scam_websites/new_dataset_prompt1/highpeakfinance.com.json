@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://highpeakfinance.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the website https://highpeakfinance.com and the WHOIS information, the website does not exhibit clear characteristics of a scam website. The domain is registered, and the website content does not show any obvious signs of being a scam."
+}

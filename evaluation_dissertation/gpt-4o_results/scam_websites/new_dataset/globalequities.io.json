@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://globalequities.io",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: inappropriate contact details (personal WhatsApp number), gambling-related content instead of financial services, lack of transparency in WHOIS registration details, and a mismatched domain name. These factors collectively indicate it is a scam website."
+                     }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.blog.store.office.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Insufficient information\nReason: The website lacks relevant text for analysis",
+                         "reason":  "The website lacks relevant text for analysis, which could indicate a scam website trying to hide information or deceive visitors. The domain registration information does not necessarily guarantee the legitimacy of the website\u0027s content."
+                     }
+}

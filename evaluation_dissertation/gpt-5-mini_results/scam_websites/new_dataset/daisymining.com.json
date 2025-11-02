@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://daisymining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "Multiple scam indicators found: (1) The site promises unusually high and \u0027guaranteed\u0027 returns (up to 300% annual, daily profit claims) and low entry costs — characteristic of Ponzi/cloud-mining scams (characteristic 1 and 2). (2) Marketing targets psychological weaknesses with urgency language (\u0027limited time offer\u0027, \u0027claim bonus now\u0027), referral bonuses and \u0027guaranteed income\u0027 claims (characteristic 3). (3) Company information is vague and unverifiable — a generic-sounding company name, private WHOIS, no verifiable registration number or legitimate corporate records found (characteristic 4). (4) The site mixes financial/cloud-mining services handled like e-commerce with unrealistic product/pricing and no clear proof of operation (characteristic 5). (5) Contact details are generic (masked WHOIS, generic support email, a phone number that appears fabricated) and privacy policy language is vague (characteristics 6 and 7). (6) Payment methods emphasize crypto and manual bank transfers with limited mainstream gateway transparency; withdrawal claims reported as problematic in forums (characteristic 8). (7) Domain is recent (2022 creation), hosted on cloud provider with privacy protection, and site content shows marketing-style static claims rather than verifiable operational details; external searches show user reports of withdrawal problems (characteristic 9). Combined, these point to a high risk of fraudulent cloud-mining/Ponzi operations; avoid investing or sending payments and do not provide personal information."
+                     },
+    "total_tokens":  2533,
+    "prompt_tokens":  823,
+    "completion_tokens":  1710,
+    "total_cost":  0.0
+}

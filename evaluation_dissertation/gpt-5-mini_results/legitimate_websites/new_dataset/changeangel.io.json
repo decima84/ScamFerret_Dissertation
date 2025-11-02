@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://changeangel.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "ChangeAngel presents as a crypto \u0027recovery\u0027 service — a category frequently abused by fraudsters. The site uses persuasive/urgent language to target emotions (characteristic 3), provides ambiguous pricing and appears to imply success fees without clear up-front transparent costs (1,8,9). WHOIS shows privacy-protected registration and no verifiable company address or business registration (4,6). Payment and process details are vague and there are few independent reputable reviews; the service asks for highly sensitive information (wallet/seed recovery) which is inappropriate to handle without clear credentials (6,7). These factors together align with multiple scam characteristics and make the site high-risk/potentially fraudulent."
+                     },
+    "total_tokens":  2505,
+    "prompt_tokens":  821,
+    "completion_tokens":  1684,
+    "total_cost":  0.0
+}

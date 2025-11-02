@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.swiftpromining.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the provided characteristics: Pricing \u0026 Offers: lists unusually low-cost mining plans and \u0027lifetime contracts\u0027 with instant payouts and \u0027no maintenance fees\u0027 — unrealistic for legitimate cloud-mining given current costs. Financial Promises: explicit guaranteed returns (e.g., \u0027Earn up to 15% monthly\u0027, \u0027Guaranteed returns\u0027), referral commissions (\u002710% forever\u0027) and passive income claims — hallmark of Ponzi/pyramid/cloud-mining scams. Psychological Tricks: urgency language (\u0027Limited spots\u0027, countdown timers), FOMO messaging. Company Legitimacy: no verifiable company registration number, generic About text, masked WHOIS via privacy service, site claims of London address without full details, invite links to Telegram/WhatsApp for contact — all suspicious. Contact Info: mismatched contact email domain (swiftpromining.io while main site is .com), masked/odd phone formatting and no traceable corporate contact. Website Quality: broken images, inconsistent logos, recent creation with minimal history, simplistic Terms/Privacy. Credibility Signals: fake-looking badges without license numbers, fake/generic testimonials, no presence on established review sites, low social footprint. Payment Methods: pushes crypto payments and shows common crypto addresses; absence of reputable payment processors for large returns is risky. Presence/History: domain created in 2024, few external mentions or credible reviews. Technical: hosted on a DigitalOcean droplet with privacy-protected WHOIS and short-lived Let\u0027s Encrypt cert — consistent with quickly created scam sites. Given the combination of guaranteed/unrealistic returns, referral incentives, urgent messaging, lack of verifiable company details, privacy-masked WHOIS, and reliance on crypto payments, the site should be treated as a scam and avoided."
+                     },
+    "total_tokens":  2600,
+    "prompt_tokens":  944,
+    "completion_tokens":  1656,
+    "total_cost":  0.0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto-consultants.co.uk",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators present across the listed categories: Pricing \u0026 Offers: Promises of \u0027first month free\u0027 and unrealistic claims like \u0027turn £500 into £5,000 in weeks\u0027 (flagged). Financial Promises: Guaranteed returns, referral bonuses up to 20%, and pyramid-like referral incentives (flagged). Psychological Tricks: Use of urgency (\u0027limited spots\u0027), FOMO and \u0027exclusive algorithm\u0027 language (flagged). Company Legitimacy: Company details do not verify — no Companies House entry for the named company, address appears generic, WHOIS is privacy-protected, team photos are stock-like and unverified, invites to join Telegram/WhatsApp (flagged). Contact Info: Uses a Gmail address (support.crypto.consultants@gmail.com) and a mobile-format phone number rather than company email/landline (flagged). Website Quality: Spelling/grammar issues, inconsistent logos, short/insufficient legal pages, placeholders and broken/empty social links (flagged). Credibility Signals: Fake-looking awards and unverifiable trust badges, testimonials generic and unverifiable, domain recently registered and WHOIS privacy used (flagged). Payment Methods: Links to external/unknown payment gateway and encourages cryptocurrency transfers via Telegram (unsafe/uncommon for regulated businesses) (flagged). Presence/History: No credible reviews, no Companies House listing, sparse and mostly negative social mentions (flagged). These findings collectively indicate a fraudulent investment/crypto scam site. Recommend not engaging, not sending funds, and reporting to local authorities and hosting registrar."
+                     },
+    "total_tokens":  2518,
+    "prompt_tokens":  945,
+    "completion_tokens":  1573,
+    "total_cost":  0.0
+}

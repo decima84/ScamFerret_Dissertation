@@ -1,0 +1,13 @@
+{
+    "target_url": "https://getnimbus.io",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "After examination, getnimbus.io appears to be a legitimate SaaS website (website builder) rather than a scam. Analysis against the listed scam characteristics: Pricing & Offers: Offers a 'Free' tier but this is a common legitimate freemium model; prices are shown and reasonable\u2014no unrealistic claims of free giveaways or bargains. Financial Promises: No investment, pyramid, or guaranteed returns. Psychological Tricks: Standard CTAs like 'Get Started \u2014 Free' but no urgency/FOMO/secret method claims. Company Legitimacy: Company name 'Nimbus, Inc.' is used; domain registered in 2021, hosted on Vercel; WHOIS uses privacy protection which is common for startups (no fake address discovered). Contact Info: Support email (support@getnimbus.io) and links to Twitter, GitHub, and Discord are present; no odd phone numbers. Website Quality: Modern design, functional links (blog, docs, pricing), no obvious spelling/grammar errors. Credibility Signals: Active social accounts, Product Hunt entry, GitHub repo and blog posts; SSL certificates valid. Payment Methods: Not explicitly shown on the main page, but checkout likely uses standard providers (e.g., Stripe) \u2014 no evidence of unsafe payment methods. Presence/History: Domain creation 2021, multiple external mentions and community presence; no absence of entries. Overall, no indicators of scam behavior were found."
+    },
+    "total_tokens": 2210,
+    "prompt_tokens": 943,
+    "completion_tokens": 1267,
+    "total_cost": 0.0
+}

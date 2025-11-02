@@ -1,0 +1,9 @@
+{
+    "target_url": "https://legal-kornet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "From its design, the site appears genuine because there are no alarming pop-ups or urgent warnings."
+    }
+}

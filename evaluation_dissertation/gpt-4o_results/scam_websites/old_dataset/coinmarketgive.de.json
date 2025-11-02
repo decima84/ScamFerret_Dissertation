@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinmarketgive.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics, including unusually high claims of free cryptocurrency and financial gain, non-existent company information, suspicious external links, and confirmed user reports of scam activities on Reddit."
+    }
+}

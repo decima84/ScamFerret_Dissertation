@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptofrontline.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://cryptofrontline.com is a source of cryptocurrency news and information, with some characteristics of a scam website identified based on the provided criteria."
+}

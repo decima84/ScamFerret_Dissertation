@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://nhash.net",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: claims of free money and unrealistic earnings, complaints in search results about scams, hidden ownership details in WHOIS, and DNS records linked to other flagged domains. These factors strongly indicate it is a fake shopping site targeting cryptocurrency users."
+                     }
+}

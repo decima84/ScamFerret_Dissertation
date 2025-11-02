@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://mycryptoparadise.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the characteristics observed, it is possible that https://mycryptoparadise.com could be a scam website."
+}

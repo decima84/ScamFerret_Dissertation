@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://digitalcurrencyacademy.be",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple characteristics of a scam: unrealistic claims of earning high amounts of money, targeting psychological weaknesses with urgency, ambiguous privacy policy, suspicious external links, hidden WHOIS data, and user reports on Reddit confirming scam behavior."
+                     }
+}

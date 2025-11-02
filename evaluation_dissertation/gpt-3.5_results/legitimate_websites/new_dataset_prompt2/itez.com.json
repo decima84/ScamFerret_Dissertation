@@ -1,0 +1,9 @@
+{
+    "target_url": "https://itez.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "Based on the WHOIS information and website content analysis, there are no clear indicators of a scam website. The domain has been registered for a long time, and the website content seems legitimate."
+    }
+}

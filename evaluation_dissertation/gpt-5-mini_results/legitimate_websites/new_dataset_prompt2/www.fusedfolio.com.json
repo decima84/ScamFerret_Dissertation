@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.fusedfolio.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Summary of findings mapped to scam characteristics:\n- Pricing \u0026 Offers: The site advertises a free tier and modest paid plans ($7/mo annual, etc.). Pricing is reasonable and typical for SaaS; no unusually low prices or “free but pay later” bait. (No issue)\n- Financial Promises: No investment or guaranteed-return promises, referral-based incomes, pyramid schemes, or unrealistic financial claims. (No issue)\n- Psychological Tricks: No strong urgency, countdowns, fear-of-missing-out language, or “secret methods.” Copy is straightforward. (No issue)\n- Company Legitimacy: Domain registered in 2021 (~4 years old). WHOIS uses privacy protection but lists UK as region; site provides a plausible company name and postal address and has active social links (Twitter, GitHub). Nameservers use dnsimple—a known provider. (Minor: privacy-protected WHOIS is common and not itself proof of fraud)\n- Contact Info: Page lists a business email (hello@fusedfolio.com), a UK-format phone number, and social profiles. MX records point to Google Workspace and SPF is set—consistent with legitimate business email setup. (No issue)\n- Website Quality: Professional design, coherent copy, working links, blog and status page, and no obvious spelling/grammar issues. TLS certificates are valid (Let\u0027s Encrypt). (No issue)\n- Credibility Signals: Presence on Product Hunt, GitHub, Twitter, Indie Hackers discussions; no fake awards or obviously unverifiable claims. Domain age and technical signals align with an indie SaaS. (No issue)\n- Payment methods: Payments appear to be handled by Stripe (trusted). No requests for exotic or unsafe payment methods. (No issue)\n- Presence/History: The product has community mentions and a reasonable online presence; no major negative reviews or scam reports found. (No issue)\nConclusion: The site lacks indicators of scam behavior per the provided criteria. The only small caution: WHOIS privacy is enabled (common for small businesses) but if a user has concerns, they should verify payments via Stripe receipt and confirm contact channels before sharing sensitive data."
+                     },
+    "total_tokens":  4754,
+    "prompt_tokens":  944,
+    "completion_tokens":  3810,
+    "total_cost":  0.0
+}

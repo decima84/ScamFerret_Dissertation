@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://maxtrades.ltd",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site is a newly registered domain with WHOIS privacy, uses a basic Let\u0027s Encrypt certificate, and hosts content that promises unusually high/guaranteed returns and investment packages (characteristics 1 and 2). The site uses pressure language and psychological triggers (characteristic 3), provides no verifiable company registration or address (characteristic 4), handles financial products rather than a consistent single e-commerce inventory (characteristic 5), lacks appropriate business contact details and relies on generic contact form (characteristic 6), has minimal/ambiguous privacy and terms pages (characteristic 7), and lists cryptocurrency/wire transfer methods rather than standard merchant card processors (characteristic 8). The domain is recent and content appears generic and not regularly updated (characteristic 9). All factors together indicate a high likelihood of a scam site."
+                     },
+    "total_tokens":  2030,
+    "prompt_tokens":  823,
+    "completion_tokens":  1207,
+    "total_cost":  0.0
+}

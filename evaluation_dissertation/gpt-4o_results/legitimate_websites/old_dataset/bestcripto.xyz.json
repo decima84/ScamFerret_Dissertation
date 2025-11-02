@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bestcripto.xyz",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: 1) Unusual claims of guaranteed high returns and free services, targeting psychological weaknesses. 2) The mentioned company appears to be non-existent. 3) Hyperlinks redirect to phishing pages asking for personal and payment information. 4) WHOIS lookup shows private registration and recent setup. 5) Social media complaints confirm financial losses and fraudulent behavior. 6) DNS records lack mail server configuration, which is unusual for legitimate businesses."
+    }
+}

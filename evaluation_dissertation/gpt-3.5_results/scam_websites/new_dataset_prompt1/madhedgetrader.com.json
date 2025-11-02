@@ -1,0 +1,9 @@
+{
+    "target_url": "https://madhedgetrader.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content focuses on trading education, market insights, and trading results, without showing any characteristics of a scam website such as unusually low prices, guaranteed returns, or fake company legitimacy."
+    }
+}

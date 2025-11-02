@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://new.futurefxtrading.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the accessible status of the website, the information provided on the website, and the WHOIS registration status, it is unlikely that https://new.futurefxtrading.com is a scam website."
+}

@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptobeirut.com/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The website https://cryptobeirut.com/ seems to be a scam site based on the content analysis. There are indications of scam characteristics such as unusually low prices, financial promises, psychological tricks, company legitimacy issues, odd contact info, website quality problems, credibility signals, or suspicious payment methods."
+}

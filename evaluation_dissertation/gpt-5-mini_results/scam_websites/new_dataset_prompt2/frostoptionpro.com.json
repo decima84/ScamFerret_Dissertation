@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://frostoptionpro.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site (specific type of scam)",
+                         "reason":  "The site exhibits multiple red flags across the provided scam characteristics:\n- Pricing \u0026 Offers: Uses \u0027free demo\u0027 / \u0027start earning now\u0027 wording and promises of starting with small deposits and bonuses — typical unusually attractive offers.\n- Financial Promises: Promises of high or consistent returns, \u0027automated profits\u0027, \u0027exclusive/secret strategies\u0027, and referral bonuses — indicative of unrealistic financial guarantees and pyramid/referral incentives.\n- Psychological Tricks: CTAs emphasize urgency (\u0027Start Earning Now\u0027, \u0027Join Now\u0027), \u0027exclusive\u0027 or \u0027secret\u0027 methods, and invites to messaging apps (Telegram) encouraging fast sign-ups — classic FOMO/urgency tactics.\n- Company Legitimacy: WHOIS shows a recently created domain with privacy-protected registration and no verifiable company details, addresses, or regulator/license numbers; vague claims of being \u0027regulated\u0027 without specifics.\n- Contact Info: Only generic email addresses tied to the site and potentially nonstandard phone formatting; no clear corporate phone or physical address.\n- Website Quality: Marketing-heavy copy with grammatical oddities, generic pages, and no verifiable proof of licenses or awards; links to Telegram and third-party payment domains increase risk.\n- Credibility Signals: Recent domain age, privacy WHOIS, Let\u0027s Encrypt certificates issued post-creation, lack of independent reviews or regulator listings — credibility is weak.\n- Payment Methods: Mentions of deposits and third-party payment links without clear, reputable payment processors displayed; referral bonuses for deposits present.\n- Presence/History: Sparse presence in search results and lack of entries on reputable review or regulatory sites suggest a new or suspicious operation.\nGiven these issues, the site matches multiple scam characteristics: unrealistic financial promises, psychological pressure, hidden ownership, and lack of verifiable regulatory or reputational signals. Users should avoid depositing funds, sharing personal data, or engaging with the site."
+                     },
+    "total_tokens":  2422,
+    "prompt_tokens":  944,
+    "completion_tokens":  1478,
+    "total_cost":  0.0
+}

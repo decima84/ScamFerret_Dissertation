@@ -1,0 +1,9 @@
+{
+    "target_url": "https://freetoncoin.in",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "",
+        "reason": "The website lacks scam indicators."
+    }
+}

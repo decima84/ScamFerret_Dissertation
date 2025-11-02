@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://shop.demo.remote.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Domain is recently created and WHOIS is privacy-protected (no verifiable company info), the shop subdomain uses odd multi-level names including \u0027demo\u0027/\u0027remote\u0027, the shop URL returns HTTP 403 (no accessible storefront), there is no authoritative web or social presence, and certificate history is recent — collectively matching multiple scam characteristics (4, 5, 6, 9 and general suspicious behavior)."
+                     },
+    "total_tokens":  2908,
+    "prompt_tokens":  824,
+    "completion_tokens":  2084,
+    "total_cost":  0.0
+}

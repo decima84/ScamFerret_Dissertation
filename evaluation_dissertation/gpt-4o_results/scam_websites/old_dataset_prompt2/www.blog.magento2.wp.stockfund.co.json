@@ -1,0 +1,19 @@
+{
+    "target_url": "http://www.blog.magento2.wp.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake investment site",
+        "reason": {
+            "Pricing & Offers": "Unrealistic promises of high returns (20% daily), psychological tricks like urgency.",
+            "Financial Promises": "Guaranteed high returns and pyramid-like referral schemes.",
+            "Psychological Tricks": "Sense of urgency ('join now before opportunity closes'), secret methods.",
+            "Company Legitimacy": "Hidden WHOIS registrant details, recently created domain, broken 'About Us' and 'Contact Us' links.",
+            "Contact Info": "Odd contact methods (WhatsApp/Telegram).",
+            "Website Quality": "Broken links, inconsistent navigation, basic SSL certificate.",
+            "Credibility Signals": "No trustworthy awards or licenses, flagged as a scam on Reddit.",
+            "Payment Methods": "Uncommon payment platforms linked to external, unverified sites.",
+            "Presence/History": "No positive presence on review sites, flagged as a scam on Reddit."
+        }
+    }
+}

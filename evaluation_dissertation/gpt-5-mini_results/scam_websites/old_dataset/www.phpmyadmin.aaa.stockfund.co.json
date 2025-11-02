@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.phpmyadmin.aaa.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  1574,
+    "prompt_tokens":  827,
+    "completion_tokens":  747,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is a scam / malicious/nonexistent site.\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The domain does not resolve and appears unregistered (no DNS A records), no WHOIS registration data, and no TLS certificates were found. The host is unreachable so there is no legitimate content, contact, or privacy information. The URL uses suspicious subdomains (phpmyadmin.aaa) which are commonly abused to mimic admin panels or attempt credential theft. These factors match multiple scam indicators: information on a non-existent company, inappropriate or missing business contact and privacy details, and general unavailability—indicating the URL is not a legitimate shopping site and should be treated as malicious or fraudulent.\""
+}

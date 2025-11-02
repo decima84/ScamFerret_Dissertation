@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://blog.blog.magento2.staging.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site\n- reason: The URL http://blog.blog.magento2.staging.stockfund.co exhibits characteristics of a scam website. The domain name is suspicious with multiple subdomains",
+                         "reason":  null
+                     }
+}

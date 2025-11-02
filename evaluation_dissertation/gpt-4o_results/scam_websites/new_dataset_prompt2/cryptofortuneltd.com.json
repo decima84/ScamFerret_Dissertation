@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://cryptofortuneltd.com",
+    "analysis_llm":  "gpt-4o",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website exhibits multiple scam characteristics: unrealistic financial claims (10x returns in 24 hours), strong psychological targeting (exclusive offers, guaranteed profits), vague company information, uncommon payment methods (cryptocurrency-only), recent domain registration with privacy protection, lack of business-specific DNS configurations, and social media warnings about scams associated with the site."
+                     }
+}

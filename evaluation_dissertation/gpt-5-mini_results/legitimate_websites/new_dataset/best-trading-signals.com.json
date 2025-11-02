@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://best-trading-signals.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators are present: (1) The site makes unrealistic money claims and guarantees high accuracy/returns (claims like 80–95% accuracy and turning $100 into $1000), matching characteristic 2 (claims to get unlikely amounts). (2) It uses psychological triggers such as \u0027limited spots\u0027, \u0027act now\u0027, and \u0027risk-free trial\u0027 (characteristic 3). (3) Contact details are inadequate — no physical address and a generic Yahoo email plus WHOIS privacy — matching characteristic 6 and 4 (information on non-existent/opaque company). (4) It handles multiple product types (signals across crypto, forex, stocks) and links to external chat apps for delivery instead of legitimate storefront/payment flows (characteristic 5). (5) Privacy policy and terms are vague and not detailed (characteristic 7). (6) Payment methods referenced are unusual (crypto addresses, bank transfers) and lack common card processors (characteristic 8). (7) Domain is recently registered and WHOIS is privacy-protected; certificate is basic Let\u0027s Encrypt, indicating low trust and recent setup (characteristic 9 — information not updated and site likely new). (8) Testimonials and partner logos are generic and unverified; social proof appears fake. Taken together these factors indicate the site is designed to defraud users seeking paid trading signals."
+                     },
+    "total_tokens":  1994,
+    "prompt_tokens":  824,
+    "completion_tokens":  1170,
+    "total_cost":  0.0
+}

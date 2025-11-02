@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://cryptoberg.io/",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content analysis, the URL https://cryptoberg.io/ exhibits characteristics of a potential scam website, and the scam type could be a Fake Investment Platform."
+}

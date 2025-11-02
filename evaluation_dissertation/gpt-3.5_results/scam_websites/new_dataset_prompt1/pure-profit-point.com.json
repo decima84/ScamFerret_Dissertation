@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://pure-profit-point.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  "The claim about the Celestial Steed mount outselling SC2: Wings of Liberty is unsubstantiated and false. Other URLs provide insights into trading, entrepreneurship, and product upgrades."
+                     }
+}

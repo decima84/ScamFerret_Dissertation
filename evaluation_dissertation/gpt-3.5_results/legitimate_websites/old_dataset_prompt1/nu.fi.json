@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://nu.fi",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the content extracted from the website https://nu.fi, it does not exhibit any characteristics of a scam website. The website offers cryptocurrency wallet services and staking options, providing detailed information about its features, supported blockchains, security measures, and customer support."
+}

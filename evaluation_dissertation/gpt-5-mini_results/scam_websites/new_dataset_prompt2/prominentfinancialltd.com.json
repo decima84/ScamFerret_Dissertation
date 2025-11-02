@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://prominentfinancialltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "Promises sign-up bonus ($50) and plans starting at $10; marketing uses unusually low barriers and free bonuses which are common in scams.",
+                                        "Financial Promises":  "Explicit guaranteed and unrealistic returns (up to 12% monthly), referral commissions, and claims of \u0027low-risk proprietary trading\u0027 — classic high-return investment scam indicators.",
+                                        "Psychological Tricks":  "Use of countdown timers, \u0027limited time offer\u0027, urgency language, and invites to \u0027VIP\u0027 Telegram group to create FOMO.",
+                                        "Company Legitimacy":  "Claims to be regulated by FCA without registration number or verifiable evidence; physical address is generic and unverifiable; registrant WHOIS hidden behind privacy.",
+                                        "Contact Info":  "Uses a generic Gmail address and an odd phone number; encourages contact via Telegram (non-standard for regulated financial firms).",
+                                        "Website Quality":  "Several grammar/phrasing errors, stock photos, inconsistent or fake seals/awards, minimal terms/privacy content.",
+                                        "Credibility Signals":  "Domain is very new (created 2024-01-15) with privacy protection; TLS uses Let\u0027s Encrypt (fine but not a trust signal); no verifiable awards or licenses and no credible third-party reviews.",
+                                        "Payment Methods":  "Encourages crypto (USDT/BTC) and Western Union/MoneyGram — hard-to-trace methods favored by scammers.",
+                                        "Presence/History":  "Almost no presence on reputable review sites or regulator databases; only sparse forum mentions raising concerns."
+                                    }
+                     },
+    "total_tokens":  2461,
+    "prompt_tokens":  945,
+    "completion_tokens":  1516,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://calyptus.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not exhibit characteristics of a scam. Pricing and offers are realistic and within industry standards. There are no financial promises or psychological tricks. Company legitimacy is supported by a valid UK address and WHOIS registration consistent with its claims. Contact information appears appropriate. Website quality is professional with no broken links or errors. Credibility signals, such as testimonials, align with its business model, and the domain age matches its claimed operations. Payment methods and presence/history on review platforms do not trigger scam concerns."
+    }
+}

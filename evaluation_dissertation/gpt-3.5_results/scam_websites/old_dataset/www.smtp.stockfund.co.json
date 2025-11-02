@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.smtp.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Financial scam\n- reason: The website http://www.smtp.stockfund.co exhibits characteristics of a scam website. The content includes financial promises of guaranteed returns and investment-based returns",
+                         "reason":  null
+                     }
+}

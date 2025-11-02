@@ -1,0 +1,9 @@
+{
+    "target_url": "https://legal-kornet.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not display overt scam characteristics. While it offers free advice (potential psychological trick), hides its registrant identity (company legitimacy concern), and lacks verifiable credibility signals (reviews/social media activity), it does not advertise unusually low prices, unrealistic financial promises, or unsafe payment methods. Users are advised to proceed with caution."
+    }
+}

@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://cryptofortuneltd.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple scam indicators found: (1) Promises of unrealistically high daily returns (up to 5% daily), which is typical of Ponzi/high-yield investment scams (characteristic 2). (2) Uses psychological hooks — urgent high returns, generous referral commissions (characteristic 3). (3) Company details are vague or unverifiable: no registration number, WHOIS privacy protection, claimed offices at a retail arcade address with no Companies House record (characteristic 4). (4) Offers investment services not consistent with legitimate regulated firms and mixes many crypto services (characteristic 5). (5) Contact uses a generic support email and a phone number that appears as a click-to-call but is unverified; social links are dead/404 (characteristic 6). (6) Privacy and terms are generic and brief, lacking clear data protection info (characteristic 7). (7) Payment/deposit methods promote crypto wallets and in-site deposits consistent with scams (characteristic 8). (8) Domain is recently created (2022) and WHOIS is privacy-protected; content shows minimal third-party verification and sparse external presence; footer shows outdated year and little maintenance (characteristic 9). Combined, these strongly indicate a fraudulent investment site rather than a legitimate business."
+                     },
+    "total_tokens":  2320,
+    "prompt_tokens":  824,
+    "completion_tokens":  1496,
+    "total_cost":  0.0
+}

@@ -1,0 +1,9 @@
+{
+    "target_url": "https://21bitcoin.app/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://21bitcoin.app/en provides detailed information about buying and holding Bitcoin, offers transparent fees, emphasizes security measures, is regulated by the Financial Market Authority FMA Austria, and mentions partnerships with reputable organizations. It appears to be legitimate and trustworthy."
+    }
+}

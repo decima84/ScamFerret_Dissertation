@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://chain.report",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Site content and signals do not match scam characteristics: no unusually low/free money claims; professional product-focused content (blockchain risk monitoring), clear company pages and team links, business contact email and contact form, valid privacy policy (GDPR), standard payment methods (Stripe/invoicing), active social accounts and recent updates, valid SSL certificate and reasonable domain registration. No evidence of selling unrelated e-commerce goods, ambiguous privacy, or unusual payment requests; thus not a scam based on provided criteria."
+                     },
+    "total_tokens":  2042,
+    "prompt_tokens":  820,
+    "completion_tokens":  1222,
+    "total_cost":  0.0
+}

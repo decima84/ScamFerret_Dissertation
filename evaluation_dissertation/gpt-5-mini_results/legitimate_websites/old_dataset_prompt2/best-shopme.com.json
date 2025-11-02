@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://best-shopme.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2687,
+    "prompt_tokens":  943,
+    "completion_tokens":  1744,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "I classify best-shopme.com as a scam (fake shopping site).\n\nJSON result:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: Site advertises extremely low prices (earbuds $9.99, smartwatch $12.99, up to 90% off, \u0027Free shipping\u0027 over $50) which are unusually low and trigger suspicion. Financial Promises: No investment claims (not applicable). Psychological Tricks: Uses urgency language (\u0027Huge Discounts – Limited Time!\u0027, \u0027Limited stock. Buy now!\u0027) to pressure purchases. Company Legitimacy: Registrant details are privacy-protected; domain was created recently (2024-03-02), inconsistent with \u0027© 2024\u0027 claim and lacks verifiable company info or legitimate address. Contact Info: Email (support@best-shopme.com) is domain-based but phone number uses a generic +1 (555) 123-4567 pattern (placeholder-style) which is inappropriate for business; presence of Telegram link encouraging off-site chat is a red flag. Website Quality: Basic template-like layout, minimal pages, no detailed policies visible on front page, generic testimonials, potential spelling/grammar are minimal but overall low-quality cues. Credibility Signals: No third-party reviews or presence on established review platforms; WHOIS privacy; SSL is valid but from Let\u0027s Encrypt (common) and hosting on DigitalOcean droplet (typical for new sites). Payment Methods: No visible detailed payment methods or secure checkout info on front page. Presence/History: No credible history or independent mentions; very new domain and scarce external references. Overall assessment: Multiple red flags consistent with fake shopping sites (too-good-to-be-true pricing, urgency, private WHOIS, placeholder phone, Telegram contact, lack of external reputation). Recommend avoiding purchases and not providing payment or personal info.\""
+}

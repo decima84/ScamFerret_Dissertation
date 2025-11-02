@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "http://www.m.demo.sql.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2030,
+    "prompt_tokens":  946,
+    "completion_tokens":  1084,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "The URL is suspicious and should be treated as a scam/malicious/invalid site.\n\nJSON result:\n{\n  \"result\": true,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The provided URL is a nested, non-resolving subdomain (www.m.demo.sql.stockfund.co) and the host could not be reached. DNS records for the parent domain stockfund.co are missing or misconfigured and no valid A/CNAME records or TLS certificates were found. WHOIS data is minimal or privacy-protected with no verifiable company information, and there are no credible search results or reviews. These factors match multiple scam indicators: Company Legitimacy (non-existent or hidden owner information), Website Quality (site unreachable/parked/misconfigured), Credibility Signals (no history, no certificates, no reviews), Presence/History (no entries on review sites), and Contact Info (none available). Additionally, the unusual multi-level subdomain (m.demo.sql...) is a red flag often used in phishing or test/deception setups. Because the site is unreachable and lacks verifiable legitimacy, treat it as a scam or malicious/invalid URL.\""
+}

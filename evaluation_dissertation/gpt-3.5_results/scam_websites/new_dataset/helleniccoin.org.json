@@ -1,0 +1,9 @@
+{
+    "target_url": "https://helleniccoin.org",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://helleniccoin.org does not exhibit typical characteristics of a scam website based on the information provided in the text. It promotes a legitimate cryptocurrency and provides information on how to buy and exchange it without any red flags present."
+    }
+}

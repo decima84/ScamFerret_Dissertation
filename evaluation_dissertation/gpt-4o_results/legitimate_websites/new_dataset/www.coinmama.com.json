@@ -1,0 +1,9 @@
+{
+    "target_url": "https://www.coinmama.com",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": null,
+        "reason": "The website is a professional cryptocurrency exchange platform with a clear structure, valid WHOIS details, secure SSL/TLS certificates, and no indicators of scam characteristics such as unusually low prices, psychological targeting, fake companies, or ambiguous customer privacy policies. It operates as a legitimate business with a track record dating back to 2013."
+    }
+}

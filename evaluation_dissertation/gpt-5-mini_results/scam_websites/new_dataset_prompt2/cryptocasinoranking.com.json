@@ -1,0 +1,13 @@
+{
+    "target_url": "https://cryptocasinoranking.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "Multiple red flags consistent with scam/affiliate risk found.\n- Pricing & Offers: Site heavily promotes \"no deposit bonuses\", \"free spins\", \"exclusive\" and \"limited time\" bonus claims which are common psychological lures. (Flagged)\n- Financial Promises: No investment returns promised, but unrealistic guarantees of 'best offers' and large bonuses are used to entice users (Partial flag).\n- Psychological Tricks: Uses urgency/FOMO language (\"claim exclusive\", \"limited time offers\"), promotional phrasing and repeated calls-to-action to push users to external casinos. (Flagged)\n- Company Legitimacy: No verifiable company information, physical address, or business registration. WHOIS shows privacy-protected registrant and very recent domain creation (2024), inconsistent with claims of established authority. (Flagged)\n- Contact Info: Contact is via form only, no business phone or corporate email; social link to Telegram invites (often used by low-trust operations). (Flagged)\n- Website Quality: Some grammar/phrasing issues, reliance on affiliate links, no verified licensing badges for the site itself; content appears promotional. (Flagged)\n- Credibility Signals: Trust badges appear generic; no verifiable licenses, no long history (recent domain), and limited third-party reviews or presence on reputable review sites. (Flagged)\n- Payment methods: Advertising crypto payments on promoted casinos (expected for niche) but site itself pushes external affiliate sites and does not present secure payment processing or merchant protections. (Caution)\n- Presence/History: Minimal external references or authoritative reviews; new domain age and WHOIS privacy indicate higher risk. (Flagged)\nGiven the aggregate of these indicators \u2014 heavy promotional/affiliate behavior, lack of company transparency, recent domain age, privacy-protected WHOIS, Telegram invites, and limited external validation \u2014 the site should be considered potentially malicious/untrustworthy for users. Users should not trust \"exclusive\" bonuses or click through affiliate links without verifying the destination casinos independently and confirming proper licensing and reputation."
+    },
+    "total_tokens": 2398,
+    "prompt_tokens": 945,
+    "completion_tokens": 1453,
+    "total_cost": 0.0
+}

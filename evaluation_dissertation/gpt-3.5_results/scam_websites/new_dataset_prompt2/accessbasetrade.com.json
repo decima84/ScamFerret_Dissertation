@@ -1,0 +1,9 @@
+{
+    "target_url": "https://accessbasetrade.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency Investment Scam",
+        "reason": "The website promises unrealistic returns, provides false information about regulatory bodies, has fake contact address, and contains spelling and grammar errors."
+    }
+}

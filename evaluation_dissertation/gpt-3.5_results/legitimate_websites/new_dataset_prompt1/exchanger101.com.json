@@ -1,0 +1,9 @@
+{
+    "target_url": "https://exchanger101.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website promotes legitimate services, has a registered domain, and offers downloadable apps on reputable platforms, indicating credibility."
+    }
+}

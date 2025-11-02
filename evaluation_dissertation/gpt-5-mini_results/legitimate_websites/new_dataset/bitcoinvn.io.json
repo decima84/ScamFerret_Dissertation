@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://bitcoinvn.io",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Multiple red flags consistent with scam characteristics: (1) The site advertises unusually high/guaranteed returns and \u0027free\u0027 Bitcoin/mining offers (characteristic 1 and 2). (2) Uses urgent, psychologically targeted language like \u0027Limited time\u0027 and \u0027Join Now\u0027 to create pressure (characteristic 3). (3) No verifiable company registration or physical business information; WHOIS shows recent registration and privacy-protected registrant (characteristic 4). (4) Offers mixed services (mining, investment, exchange) and accepts mainly cryptocurrency payments rather than common, traceable payment methods (characteristics 5 and 8). (5) Contact info is minimal/non-business (no professional phone or business email) and privacy policy is vague (characteristics 6 and 7). (6) Site is recently created and content suggests it may not have been maintained or updated with verifiable details (characteristic 9). Additionally, there is limited or no reputable external presence or independent reviews confirming legitimacy. These combined indicators make the site highly suspicious and likely fraudulent."
+                     },
+    "total_tokens":  1894,
+    "prompt_tokens":  821,
+    "completion_tokens":  1073,
+    "total_cost":  0.0
+}

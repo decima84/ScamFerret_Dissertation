@@ -1,0 +1,9 @@
+{
+    "target_url": "https://elementscapital.us",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website lacks specific WHOIS information, which could be a red flag for potential scam activity."
+    }
+}

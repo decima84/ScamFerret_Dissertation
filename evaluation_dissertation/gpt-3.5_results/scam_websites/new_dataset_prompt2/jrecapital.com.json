@@ -1,0 +1,9 @@
+{
+    "target_url": "https://jrecapital.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website https://jrecapital.com is a legitimate commercial real estate website with no characteristics of a scam website present."
+    }
+}

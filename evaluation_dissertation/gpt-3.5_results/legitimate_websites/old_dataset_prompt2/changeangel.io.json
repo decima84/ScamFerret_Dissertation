@@ -1,0 +1,9 @@
+{
+    "target_url": "https://changeangel.io",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website does not display any characteristics of a scam website. It is related to legitimate services and the domain registration information appears valid."
+    }
+}

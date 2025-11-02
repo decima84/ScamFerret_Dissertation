@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://pkr2dollar.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No pricing, no offers, no \u0027free\u0027 promises or sales. Site is a simple currency converter—no unusual prices or claims.",
+                                        "Financial Promises":  "No investment or guaranteed return claims. The site states it provides informational exchange rates only and includes a disclaimer \u0027Not financial advice.\u0027",
+                                        "Psychological Tricks":  "No urgency, countdowns, FOMO language, or \u0027secret method\u0027 claims detected.",
+                                        "Company Legitimacy":  "Limited company information. The About page gives a generic description. WHOIS shows domain created 2024-02-10 and uses WhoisGuard privacy protection—this is a weak credibility signal but not definitive proof of fraud.",
+                                        "Contact Info":  "Only an email contact (contact@pkr2dollar.com) is provided. No phone number or physical address. An email-only contact is common for small informational sites but is less authoritative.",
+                                        "Website Quality":  "Site is simple and functional. No obvious broken links, major spelling/grammar errors, or inconsistent branding found in extracted content.",
+                                        "Credibility Signals":  "No verifiable third-party endorsements, awards, or reviews. The domain is very new (2024) and WHOIS is privacy-protected—both reduce trust but can be normal for small sites.",
+                                        "Payment Methods":  "No payment or checkout flows present.",
+                                        "Presence/History":  "Little to no presence on major review sites or forums; site appears new and only indexed in limited listings."
+                                    }
+                     },
+    "total_tokens":  2219,
+    "prompt_tokens":  945,
+    "completion_tokens":  1274,
+    "total_cost":  0.0
+}

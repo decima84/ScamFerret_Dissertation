@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://legal-kornet.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "The URL https://legal-kornet.com is not a scam website. It is a legal consultancy website specializing in providing legal support for IT businesses, blockchain projects, IP protection, and GDPR compliance. The website seems legitimate based on the information obtained from WHOIS and the content on the website."
+}

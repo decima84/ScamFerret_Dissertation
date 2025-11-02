@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://etana.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The website is an institutional fintech/custody provider (Etana Custody) with a long-registered domain, valid TLS certificate, proper DNS and email configuration, clear company/contact information, privacy policy and terms, and business-focused services (custody, settlement, AML/KYC). There are no indicators of common scam characteristics listed: no unusually low prices or \u0027free\u0027 product claims, no promises of impossible money amounts, no consumer-targeted psychological pressure or fake company info, no mixed consumer e-commerce product listings, appropriate business contact channels, clear privacy notices, standard payment rails referenced, and up-to-date content. External searches (news, social, Reddit) show industry presence and no credible scam reports.",
+                         "result":  false
+                     },
+    "total_tokens":  1950,
+    "prompt_tokens":  821,
+    "completion_tokens":  1129,
+    "total_cost":  0.0
+}

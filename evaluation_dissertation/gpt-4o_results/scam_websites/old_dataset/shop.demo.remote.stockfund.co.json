@@ -1,0 +1,9 @@
+{
+    "target_url": "http://shop.demo.remote.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: unusually low prices (90% off), claims of earning unrealistic amounts ($500 daily), ambiguous privacy policies, unusual payment methods (cryptocurrency and gift cards), outdated information (2021 promotions), newly registered domain with redacted owner details, lack of extended validation in SSL certificates, and Reddit users warning about scams associated with the domain."
+    }
+}

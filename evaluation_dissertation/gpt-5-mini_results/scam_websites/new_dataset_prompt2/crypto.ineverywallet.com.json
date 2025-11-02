@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://crypto.ineverywallet.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site exhibits multiple scam indicators: Pricing \u0026 Offers - promises of \"Free Crypto\" up to $500 and \u0027no investment required\u0027 which are unusually generous; Financial Promises - claims of \u0027Guaranteed payouts\u0027 and referral bonuses (multilevel incentive) that are unrealistic; Psychological Tricks - explicit use of urgency (\"Limited time offer\", \"Only X spots left\") and FOMO messaging; Company Legitimacy - no verifiable company information, registrant hidden behind WHOIS privacy and very recent registration; Contact Info - no business email or phone number, invitation to join Telegram groups (common tactic for fraud coordination); Website Quality - low-resolution/unverified partner logos, grammar/phrasing errors, vague boilerplate Terms and Privacy; Credibility Signals - no presence on reputable review sites, short certificate history (recent Let\u0027s Encrypt issuance), and social posts appear promotional/affiliate rather than independent reviews; Payment Methods - asks users to connect wallets and potentially confirm transactions or provide seeds/keys (dangerous and unsafe practice); Presence/History - domain is new and lacks entries on established review sites and registries. These combined signals indicate a high likelihood of phishing/fraud designed to steal wallet credentials or trick users into authorizing transactions. Stay away, do not connect any wallet or provide private keys, and report the domain to your platform/security provider."
+                     },
+    "total_tokens":  2204,
+    "prompt_tokens":  945,
+    "completion_tokens":  1259,
+    "total_cost":  0.0
+}

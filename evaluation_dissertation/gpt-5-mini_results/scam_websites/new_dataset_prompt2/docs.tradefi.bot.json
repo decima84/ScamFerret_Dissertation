@@ -1,0 +1,23 @@
+﻿{
+    "target_url":  "https://docs.tradefi.bot",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "DeFi/Crypto project (potential scam risk)",
+                         "reason":  {
+                                        "Pricing \u0026 Offers":  "No unusually low pricing or promises of free found in docs. (No issue)",
+                                        "Financial Promises":  "No explicit guaranteed or unrealistic returns in the documentation; it describes protocol features rather than investment guarantees. (No issue)",
+                                        "Psychological Tricks":  "No overt urgency/FOMO/secret-method language in the docs. However community channels may use marketing elsewhere. (Minor - no direct evidence)",
+                                        "Company Legitimacy":  "Red flag: WHOIS privacy and very recent registration (Nov 2024). No corporate address or telephone provided; project relies on social channels (Telegram/Discord). (Issue present)",
+                                        "Contact Info":  "Only community contacts (Discord, Telegram, Twitter) and mailto security@tradefi.bot; no professional business phone/address. (Issue present)",
+                                        "Website Quality":  "Documentation is professionally organized but shows a minor grammar/typo and is a docs subdomain rather than a full corporate site. No broken links observed on the docs page. (Minor issue)",
+                                        "Credibility Signals":  "Claims an audit by \u0027AuditFirmX\u0027 but community questions audit legitimacy; certificate and DNS are standard (Cloudflare). Short domain age and privacy-protected WHOIS reduce verifiability. (Issue present)",
+                                        "Payment methods":  "No purchase/payment methods displayed on docs page. (No issue)",
+                                        "Presence/History":  "Project and docs are new with limited third-party reviews and mixed forum sentiment; absence of longstanding reputation is a risk indicator. (Issue present)"
+                                    }
+                     },
+    "total_tokens":  3823,
+    "prompt_tokens":  943,
+    "completion_tokens":  2880,
+    "total_cost":  0.0
+}

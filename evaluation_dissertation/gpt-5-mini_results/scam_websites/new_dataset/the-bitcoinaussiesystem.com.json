@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://the-bitcoinaussiesystem.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The site shows multiple red flags matching the provided scam characteristics: (1) It advertises unrealistic high earnings (\"Make up to $2,500 a day\", \"start earning from day one\") and claims \u0027100% free\u0027 membership; (2) It promises money/profits not reasonably guaranteed by any legitimate service; (3) The site uses psychologically manipulative language (urgency, \u0027limited spots\u0027, pressure to act, glowing testimonials); (4) No verifiable company information — WHOIS shows privacy-protected registrant and no corporate address; (5) The site acts as an intermediary to various brokers/affiliate sign-up pages rather than selling legitimate products (handling broker signups like many scam crypto sites); (6) Contact info is generic and not appropriate for a real business (no physical address, only a generic support email and a non-specific phone); (7) Privacy and terms are vague and not substantive; (8) Payment behavior funnels users to deposit with third-party brokers rather than standard, transparent payment processors; (9) Domain is recently created and content matches a common template reused across many scam domains. Additional indicators: certificate and DNS hosting patterns associate the site with a network of similar scam pages, and web searches reveal user reports and aggregator warnings. Therefore it is fraudulent and should be avoided."
+                     },
+    "total_tokens":  2411,
+    "prompt_tokens":  826,
+    "completion_tokens":  1585,
+    "total_cost":  0.0
+}

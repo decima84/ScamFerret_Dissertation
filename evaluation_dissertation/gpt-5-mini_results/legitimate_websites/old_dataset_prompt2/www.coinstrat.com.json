@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://www.coinstrat.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "After checking the site and public records, coinstrat.com appears to be a legitimate crypto marketing/growth agency rather than a scam. Evidence: (Pricing \u0026 Offers) No unusually low prices or \u0027free\u0027 promises are displayed; services are bespoke agency offerings with no immediate purchase funnel. (Financial Promises) The site does not promise guaranteed returns, unrealistic investment returns, or pyramid/referral schemes. (Psychological Tricks) Content is marketing-focused but does not rely on extreme urgency or \u0027secret methods\u0027 claims. (Company Legitimacy) Domain created in 2017, WHOIS shows a stable record (not brand-new or obscured), LinkedIn and staff profiles exist. (Contact Info) Professional contact channels are present (hello@coinstrat.com, contact form, LinkedIn, X); phone is not primary but that alone is not a red flag. (Website Quality) Site content, grammar, and structure are professional; SSL certificate is valid. (Credibility Signals) Client logos, case studies, and social presence are verifiable; no immediate evidence of fake awards or unverifiable claims. (Payment Methods) No unusual or unsafe payment methods are solicited on the site. (Presence/History) Search results show industry presence and no prominent scam reports. Minor notes: the site links to Telegram as part of community-building services which is common in crypto marketing but can be abused by malicious actors; always verify direct contacts and confirm contracts/escrow before transferring funds. Overall, I found no strong indicators from the listed scam characteristics that coinstrat.com is a scam."
+                     },
+    "total_tokens":  2355,
+    "prompt_tokens":  944,
+    "completion_tokens":  1411,
+    "total_cost":  0.0
+}

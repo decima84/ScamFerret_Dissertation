@@ -1,0 +1,9 @@
+{
+    "target_url": "https://coinexbank.finance.blog",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple scam characteristics: it claims unrealistic returns (up to 10x investment), offers 'free bonuses,' lacks verifiable company information, uses anonymized domain registration, has been flagged as a scam on social media, and only accepts cryptocurrency payments, which are unusual and irreversible."
+    }
+}

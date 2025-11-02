@@ -1,0 +1,13 @@
+{
+  "target_url": "https://obmenat24.com",
+  "analysis_llm": "gpt-5-mini",
+  "llm_response": {
+    "result": false,
+    "scam_type": "Fake shopping site",
+    "reason": "The overall review supports a legitimate determination."
+  },
+  "total_tokens": 2219,
+  "prompt_tokens": 944,
+  "completion_tokens": 1275,
+  "total_cost": 0.0
+}

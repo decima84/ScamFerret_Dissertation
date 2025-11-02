@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://duinocoin.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2318,
+    "prompt_tokens":  944,
+    "completion_tokens":  1374,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the evidence gathered, duinocoin.com does not appear to be a scam website. It is an open-source, community-driven cryptocurrency project focused on educational mining on low-power devices. The site hosts documentation, links to GitHub, active community channels, a block explorer, and has been active for several years. There are no signs of fraudulent promises, unrealistic financial returns, or predatory pricing. Community discussions and GitHub activity corroborate legitimacy.\n\nJSON Output:\n{\n  \"result\": False,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"Pricing \u0026 Offers: No unusually low prices or \u0027free\u0027 promises for investments; shop offers community merch at normal prices. Financial Promises: No guaranteed or unrealistic returns or pyramid/referral investment schemes found; project emphasizes hobby/educational mining and very low profitability. Psychological Tricks: No strong urgency/FOMO or \u0027secret methods\u0027 marketing. Company Legitimacy: Project appears open-source with identifiable GitHub repositories and contributors; domain aged since ~2017; community channels (Discord/Telegram/Reddit) are legitimate project hubs. Contact Info: No odd phone numbers/emails; contact through GitHub/community channels and standard platform links. Website Quality: Functional site with documentation, links, and active GitHub; no major broken links or glaring grammar issues observed. Credibility Signals: Active GitHub, forums, community posts, block explorer, and consistent project history; WHOIS/SSL look normal. Payment methods: Shop appears to use standard methods (PayPal/credit card) not unsafe or unusual methods. Presence/History: Multiple external references, tutorials, and community reviews exist. Overall assessment: legitimate open-source crypto project, not a scam.\""
+}

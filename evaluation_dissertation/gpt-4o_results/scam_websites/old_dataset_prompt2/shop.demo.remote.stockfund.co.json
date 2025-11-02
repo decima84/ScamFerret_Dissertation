@@ -1,0 +1,19 @@
+{
+    "target_url": "http://shop.demo.remote.stockfund.co",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": {
+            "Pricing & Offers": "No content extracted to indicate pricing or offers, typical scam websites often promise unrealistic deals.",
+            "Financial Promises": "No evidence of financial promises due to lack of content, but domain and behavior are suspicious.",
+            "Psychological Tricks": "No text extracted to verify, but lack of transparency generates suspicion.",
+            "Company Legitimacy": "Registrant details fully redacted, domain newly registered, and no credible company presence.",
+            "Contact Info": "No contact information extracted or available, which raises red flags.",
+            "Website Quality": "Empty website content, no hyperlinks, and unusual structure suggest poor quality.",
+            "Credibility Signals": "Domain registered in 2024 but shows no operational history or credibility signals.",
+            "Payment Methods": "No information about payment methods available due to lack of content.",
+            "Presence/History": "Domain lacks DNS records, and no significant web presence or history was found."
+        }
+    }
+}

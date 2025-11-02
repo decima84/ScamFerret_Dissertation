@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://blog.blog.magento2.staging.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "The URL uses multiple nested subdomains with the word \u0027staging\u0027 (blog.blog.magento2.staging.stockfund.co), indicating a development/staging environment not intended for public use. The host is unreachable (connection failed) and the subdomain has no retrievable HTML content or TLS certificate, which means no proper business contact, privacy policy, or payment methods can be verified. WHOIS shows recent registration and/or privacy protection, and DNS/certificate records do not indicate a legitimate, long-standing e-commerce operator. These factors match scam characteristics: inappropriate or missing business contact info (6), ambiguous privacy notation (7), outdated or missing information (9), and handling of subdomains that mimic real e-commerce platforms (5).",
+                         "result":  true
+                     },
+    "total_tokens":  1700,
+    "prompt_tokens":  828,
+    "completion_tokens":  872,
+    "total_cost":  0.0
+}

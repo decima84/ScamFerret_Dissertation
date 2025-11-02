@@ -1,0 +1,13 @@
+{
+    "target_url": "https://coinmarketcap.com",
+    "analysis_llm": "gpt-5-mini",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake shopping site",
+        "reason": "I evaluated the site across the provided scam characteristics:\n- Pricing & Offers: No unusually low prices or promises of free goods. The site is a market-data aggregator displaying cryptocurrency prices and market caps, not selling physical goods.\n- Financial Promises: No guaranteed or unrealistic returns, pyramid or referral investment schemes present on the main site. It provides data and links to external exchanges and project websites.\n- Psychological Tricks: No prominent urgency, secret method, or FOMO-style guarantees on the main site; standard market-data presentation.\n- Company Legitimacy: Domain established ~2013, long history, known company (CoinMarketCap) with presence in major crypto media; company details and About/Careers/Terms pages exist. Social links (Twitter, LinkedIn) are present; these are typical and not a sign of fraud.\n- Contact Info: Standard Terms/Privacy and corporate pages are present; contact channels follow normal patterns. No odd phone numbers or single-use chat invites as the primary contact mechanism.\n- Website Quality: Site is professionally built, no pervasive spelling/grammar errors, valid navigation, consistent logos and up-to-date content. Some minor historical methodology criticism exists but not indicative of scam.\n- Credibility Signals: Long domain age, valid TLS certificate, DNS hosted via reputable services, extensive coverage in independent reputable publications; WHOIS and certificate data are normal.\n- Payment methods: The site offers API/product tiers on a separate Pro domain, using standard payment processors \u2014 no unusual or unsafe payment methods detected on the main site.\n- Presence/History: Extensive presence across review sites, news outlets, and community discussions; not an unknown or brand-new domain.\nConclusion: The characteristics associated with scam sites are not present for coinmarketcap.com. It is a legitimate cryptocurrency market data aggregator. Note: Users should still exercise normal caution when clicking external links on the site (links to exchanges or project sites) and verify the authenticity of third-party services before making transactions."
+    },
+    "total_tokens": 2202,
+    "prompt_tokens": 943,
+    "completion_tokens": 1259,
+    "total_cost": 0.0
+}

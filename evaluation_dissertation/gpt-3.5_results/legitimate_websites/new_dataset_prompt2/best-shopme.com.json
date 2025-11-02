@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "https://best-shopme.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Cryptocurrency Investment Scam\n- reason: The website exhibits multiple characteristics of a scam website based on the provided criteria",
+                         "reason":  null
+                     }
+}

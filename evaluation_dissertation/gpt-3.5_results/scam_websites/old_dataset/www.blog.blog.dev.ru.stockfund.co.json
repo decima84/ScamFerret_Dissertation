@@ -1,0 +1,9 @@
+﻿{
+    "target_url":  "http://www.blog.blog.dev.ru.stockfund.co",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "Suspicious website\n- reason: The domain is registered",
+                         "reason":  null
+                     }
+}

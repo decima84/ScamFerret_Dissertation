@@ -1,0 +1,9 @@
+{
+    "target_url": "https://dotaudiences.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": "N/A",
+        "reason": "The website content is related to advertising and marketing in the crypto and web3 space. The website is accessible and does not exhibit any clear characteristics of a scam website."
+    }
+}

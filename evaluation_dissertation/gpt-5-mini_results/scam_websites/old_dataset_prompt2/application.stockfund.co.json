@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "http://application.stockfund.co",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  true,
+                         "scam_type":  "High-yield investment / Ponzi scheme (investment scam)",
+                         "reason":  "The site promises guaranteed unrealistic returns (3% daily, 60–200% in 30 days), uses urgency messaging, offers referral bonuses, provides unverifiable company info (registration number 00000000), fake-sounding regulator and awards, uses generic Gmail and Telegram contact, domain is very new (2025-02-18) with WHOIS privacy, no credible reviews on major platforms, and multiple red flags across pricing/offers, financial promises, psychological tricks, company legitimacy, contact info, credibility signals and presence/history."
+                     },
+    "total_tokens":  4165,
+    "prompt_tokens":  943,
+    "completion_tokens":  3222,
+    "total_cost":  0.0
+}

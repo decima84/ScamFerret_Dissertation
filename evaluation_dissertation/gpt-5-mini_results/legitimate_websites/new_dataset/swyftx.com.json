@@ -1,0 +1,13 @@
+﻿{
+    "target_url":  "https://swyftx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  "Fake shopping site",
+                         "reason":  "Swyftx is a legitimate, operating Australian cryptocurrency exchange. The site returns 200 OK, has a valid TLS certificate, domain WHOIS shows registration since 2019 consistent with an established company, and site content includes verifiable company information (about page, physical Australian address, careers, blog). Payment methods are standard for an exchange (bank transfers, debit/credit, PayID/BPAY), privacy and AML/KYC policies are present and up to date, and there are external credible references and reviews (news outlets, review sites). The site does not display red flags from the provided scam characteristics (no unusually low/free claims, no promises of impossible money, no exploitative psychology-targeting text, appropriate business contact info, clear privacy policy, common payment methods, and maintained content)."
+                     },
+    "total_tokens":  1879,
+    "prompt_tokens":  823,
+    "completion_tokens":  1056,
+    "total_cost":  0.0
+}

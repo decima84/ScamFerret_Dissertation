@@ -1,0 +1,9 @@
+{
+    "target_url": "https://21bitcoin.app/en",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website https://21bitcoin.app/en does not exhibit any of the typical scam characteristics such as unusually low prices, unrealistic claims, targeting psychological weaknesses, information on non-existent companies, unusual payment methods, or outdated information. It provides detailed information on security measures, regulatory compliance, and customer support."
+    }
+}

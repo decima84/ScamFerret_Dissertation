@@ -1,0 +1,10 @@
+﻿{
+    "target_url":  "https://www.walbi.com",
+    "analysis_llm":  "gpt-35-turbo",
+    "llm_response":  {
+                         "result":  false,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "_llm_response_raw":  "Based on the analysis of the content of the website https://www.walbi.com, it does not exhibit any clear characteristics of a scam website. The website appears to be a legitimate crypto trading platform offering AI-powered tools for traders."
+}

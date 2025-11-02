@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bitcoin-for-everyone.landing.wp-network.cloud",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits various scam indicators: 1) Psychological targeting with promises of high returns and FOMO language. 2) Claims of free rewards and benefits like cashback and crypto withdrawals, which are unrealistic. 3) Unusual business information, including a Polish company address that doesn't match the Icelandic WHOIS registrant address. 4) Generic contact email (support@xbo.com) that lacks credibility. 5) Payment methods are ambiguous and lack transparency. 6) Privacy protection in WHOIS data obscures ownership details, which may be used for scams."
+    }
+}

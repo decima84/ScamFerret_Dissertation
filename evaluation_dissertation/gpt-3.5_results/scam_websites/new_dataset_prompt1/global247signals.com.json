@@ -1,0 +1,9 @@
+{
+    "target_url": "https://global247signals.com/",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Cryptocurrency investment scam",
+        "reason": "The website makes unrealistic financial promises, uses psychological tricks to lure users, provides questionable contact information, and showcases fake credibility signals."
+    }
+}

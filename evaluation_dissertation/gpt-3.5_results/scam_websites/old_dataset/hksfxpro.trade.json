@@ -1,0 +1,13 @@
+{
+    "target_url": "https://hksfxpro.trade",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Unknown",
+        "reason": {
+            "Company Legitimacy": "Domain ownership is privacy protected, no visible text content or hyperlinks.",
+            "Website Quality": "Issues with retrieving website content, lack of external links.",
+            "Presence/History": "Error in retrieving search results may indicate a new or suspicious site."
+        }
+    }
+}

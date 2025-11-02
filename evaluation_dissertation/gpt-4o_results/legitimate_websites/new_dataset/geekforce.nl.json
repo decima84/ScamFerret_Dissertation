@@ -1,0 +1,9 @@
+{
+    "target_url": "https://geekforce.nl",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": true,
+        "scam_type": "Fake shopping site",
+        "reason": "The website exhibits multiple characteristics of a scam: unusually low prices, psychological targeting (e.g., 'Guaranteed best price' and 'Free shipping'), non-existent company information, no business verification in WHOIS and certificate data, complaints on X/Twitter and Reddit about fraudulent activities, and suspicious internal links leading to non-functional pages."
+    }
+}

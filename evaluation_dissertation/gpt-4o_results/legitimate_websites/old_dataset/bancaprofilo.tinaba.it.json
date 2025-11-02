@@ -1,0 +1,9 @@
+{
+    "target_url": "https://bancaprofilo.tinaba.it",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "None",
+        "reason": "The website provides legitimate financial services, including banking and investment tools, in collaboration with Banca Profilo. The WHOIS information confirms the legitimacy of the domain, registered under Tinaba S.p.A. There are no indications of unusually low prices, fake claims, ambiguous privacy policies, or unusual payment methods typical of scam websites."
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "target_url": "https://krypto-guru.de",
+    "analysis_llm": "gpt-4o",
+    "llm_response": {
+        "result": false,
+        "scam_type": "Fake investment platform",
+        "reason": {
+            "Credibility Signals": "Warnings from scam detection websites and cryptocurrency forums, short domain age.",
+            "Payment Methods": "Request for cryptocurrency payments, which are non-refundable and hard to trace.",
+            "Presence/History": "Warnings and absence of positive reviews on legitimate platforms."
+        }
+    }
+}

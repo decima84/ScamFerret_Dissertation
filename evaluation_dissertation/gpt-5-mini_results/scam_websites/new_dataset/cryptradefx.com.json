@@ -1,0 +1,14 @@
+﻿{
+    "target_url":  "https://cryptradefx.com",
+    "analysis_llm":  "gpt-5-mini",
+    "llm_response":  {
+                         "result":  null,
+                         "scam_type":  null,
+                         "reason":  null
+                     },
+    "total_tokens":  2266,
+    "prompt_tokens":  823,
+    "completion_tokens":  1443,
+    "total_cost":  0.0,
+    "_llm_response_raw":  "Based on the site content, domain registration, certificate, DNS, lack of verifiable company information and contact, and the presence of classic psychological triggers and unrealistic return promises, this URL exhibits multiple scam indicators and should be treated as a scam/fraudulent site.\n\nJSON analysis:\n{\n  \"result\": True,\n  \"scam_type\": \"Fake shopping site\",\n  \"reason\": \"The site promises unusually high/quick returns on investments and uses urgent, FOMO-targeting language (characteristics 1 and 3). It lacks verifiable company information and registrant details (characteristic 4), uses cryptocurrency payment emphasis which is common on scams and can be an unusual payment method for regulated investment businesses (characteristic 8). The domain is recently registered and WHOIS is privacy-protected (characteristic 9), TLS certificate is basic (no organization info), contact information is generic or missing (characteristic 6), privacy and terms pages are sparse/ambiguous (characteristic 7), and the site handles investment/trading services in a way similar to fraudulent marketplaces handling varied products (characteristic 5). Web searches show limited or no reputable mentions and no regulator registration. Combined, these factors indicate a likely scam.\""
+}

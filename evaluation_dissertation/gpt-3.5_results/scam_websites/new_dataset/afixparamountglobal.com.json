@@ -1,0 +1,9 @@
+{
+    "target_url": "https://afixparamountglobal.com",
+    "analysis_llm": "gpt-35-turbo",
+    "llm_response": {
+        "result": false,
+        "scam_type": null,
+        "reason": "The website provides detailed information about investment opportunities, has a registered domain with valid contact information, and appears to be professionally presented."
+    }
+}
